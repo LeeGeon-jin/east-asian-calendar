@@ -201,6 +201,56 @@ export function EventFormSheet() {
   const selectClass =
     "min-w-0 appearance-none rounded-lg bg-[color:var(--event-pill-bg)] px-1.5 py-2 text-[13px] leading-tight outline-none";
 
+  const dateSelectClass =
+    locale === "vi"
+      ? "min-w-0 appearance-none rounded-lg bg-[color:var(--event-pill-bg)] px-1 py-2 text-center text-[13px] leading-tight outline-none"
+      : selectClass;
+
+  const yearSelect = (
+    <select
+      className={dateSelectClass}
+      value={year}
+      aria-label="year"
+      onChange={(e) => onYearChange(Number(e.target.value))}
+    >
+      {yearOptions.map((opt) => (
+        <option key={opt.year} value={opt.year}>
+          {opt.label}
+        </option>
+      ))}
+    </select>
+  );
+
+  const monthSelect = (
+    <select
+      className={dateSelectClass}
+      value={encodeMonthValue(month, isLeapMonth)}
+      aria-label="month"
+      onChange={(e) => onMonthChange(e.target.value)}
+    >
+      {monthOptions.map((opt) => (
+        <option key={opt.value} value={opt.value}>
+          {opt.label}
+        </option>
+      ))}
+    </select>
+  );
+
+  const daySelect = (
+    <select
+      className={dateSelectClass}
+      value={day}
+      aria-label="day"
+      onChange={(e) => setDay(Number(e.target.value))}
+    >
+      {dayOptions.map((opt) => (
+        <option key={opt.day} value={opt.day}>
+          {opt.label}
+        </option>
+      ))}
+    </select>
+  );
+
   return (
     <BottomSheet open={open} onClose={() => { setEditingEvent(null); closeSheet(); }}>
       <h2
@@ -225,45 +275,26 @@ export function EventFormSheet() {
           {label("event.date")}
         </div>
         <div
-          className="grid grid-cols-[minmax(0,1.45fr)_minmax(0,1.05fr)_minmax(0,0.85fr)] gap-1.5"
+          className={
+            locale === "vi"
+              ? "grid grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)_minmax(0,2.1fr)] gap-1"
+              : "grid grid-cols-[minmax(0,1.45fr)_minmax(0,1.05fr)_minmax(0,0.85fr)] gap-1.5"
+          }
           data-testid="traditional-date-picker"
         >
-          <select
-            className={selectClass}
-            value={year}
-            aria-label="year"
-            onChange={(e) => onYearChange(Number(e.target.value))}
-          >
-            {yearOptions.map((opt) => (
-              <option key={opt.year} value={opt.year}>
-                {opt.label}
-              </option>
-            ))}
-          </select>
-          <select
-            className={selectClass}
-            value={encodeMonthValue(month, isLeapMonth)}
-            aria-label="month"
-            onChange={(e) => onMonthChange(e.target.value)}
-          >
-            {monthOptions.map((opt) => (
-              <option key={opt.value} value={opt.value}>
-                {opt.label}
-              </option>
-            ))}
-          </select>
-          <select
-            className={selectClass}
-            value={day}
-            aria-label="day"
-            onChange={(e) => setDay(Number(e.target.value))}
-          >
-            {dayOptions.map((opt) => (
-              <option key={opt.day} value={opt.day}>
-                {opt.label}
-              </option>
-            ))}
-          </select>
+          {locale === "vi" ? (
+            <>
+              {daySelect}
+              {monthSelect}
+              {yearSelect}
+            </>
+          ) : (
+            <>
+              {yearSelect}
+              {monthSelect}
+              {daySelect}
+            </>
+          )}
         </div>
         {gregorianHint ? (
           <div

@@ -331,6 +331,73 @@ function DateBound({
   );
   const gDayOptions = listGregorianDayOptions(g.year, g.month, locale);
 
+  const dateSelectClass =
+    locale === "vi"
+      ? "min-w-0 w-full appearance-none rounded-xl bg-[color:var(--event-pill-bg)] px-3 py-3 text-[15px] leading-tight outline-none sm:px-1 sm:text-center sm:text-[13px]"
+      : selectClass;
+
+  const yearSelect = (
+    <select
+      className={dateSelectClass}
+      value={trad.year}
+      aria-label="year"
+      onChange={(e) =>
+        onTraditional(
+          Number(e.target.value),
+          trad.month,
+          trad.isLeapMonth,
+          trad.day,
+        )
+      }
+    >
+      {yearOptions.map((opt) => (
+        <option key={opt.year} value={opt.year}>
+          {opt.label}
+        </option>
+      ))}
+    </select>
+  );
+
+  const monthSelect = (
+    <select
+      className={dateSelectClass}
+      value={encodeMonthValue(trad.month, trad.isLeapMonth)}
+      aria-label="month"
+      onChange={(e) => {
+        const { month, isLeapMonth } = decodeMonthValue(e.target.value);
+        onTraditional(trad.year, month, isLeapMonth, trad.day);
+      }}
+    >
+      {monthOptions.map((opt) => (
+        <option key={opt.value} value={opt.value}>
+          {opt.label}
+        </option>
+      ))}
+    </select>
+  );
+
+  const daySelect = (
+    <select
+      className={dateSelectClass}
+      value={trad.day}
+      aria-label="day"
+      onChange={(e) =>
+        onTraditional(
+          trad.year,
+          trad.month,
+          trad.isLeapMonth,
+          Number(e.target.value),
+        )
+      }
+    >
+      {dayOptions.map((opt) => (
+        <option key={opt.day} value={opt.day}>
+          {opt.label}
+        </option>
+      ))}
+    </select>
+  );
+
   return (
     <div className="mb-4">
       <div
@@ -339,60 +406,24 @@ function DateBound({
         {title}
       </div>
       {rangeMode === "traditional" ? (
-        <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
-          <select
-            className={selectClass}
-            value={trad.year}
-            aria-label="year"
-            onChange={(e) =>
-              onTraditional(
-                Number(e.target.value),
-                trad.month,
-                trad.isLeapMonth,
-                trad.day,
-              )
-            }
-          >
-            {yearOptions.map((opt) => (
-              <option key={opt.year} value={opt.year}>
-                {opt.label}
-              </option>
-            ))}
-          </select>
-          <select
-            className={selectClass}
-            value={encodeMonthValue(trad.month, trad.isLeapMonth)}
-            aria-label="month"
-            onChange={(e) => {
-              const { month, isLeapMonth } = decodeMonthValue(e.target.value);
-              onTraditional(trad.year, month, isLeapMonth, trad.day);
-            }}
-          >
-            {monthOptions.map((opt) => (
-              <option key={opt.value} value={opt.value}>
-                {opt.label}
-              </option>
-            ))}
-          </select>
-          <select
-            className={selectClass}
-            value={trad.day}
-            aria-label="day"
-            onChange={(e) =>
-              onTraditional(
-                trad.year,
-                trad.month,
-                trad.isLeapMonth,
-                Number(e.target.value),
-              )
-            }
-          >
-            {dayOptions.map((opt) => (
-              <option key={opt.day} value={opt.day}>
-                {opt.label}
-              </option>
-            ))}
-          </select>
+        <div className={
+          locale === "vi"
+            ? "grid grid-cols-1 gap-2 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)_minmax(0,2.1fr)] sm:gap-1"
+            : "grid grid-cols-1 gap-2 sm:grid-cols-3"
+        }>
+          {locale === "vi" ? (
+            <>
+              {daySelect}
+              {monthSelect}
+              {yearSelect}
+            </>
+          ) : (
+            <>
+              {yearSelect}
+              {monthSelect}
+              {daySelect}
+            </>
+          )}
         </div>
       ) : (
         <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">

@@ -354,7 +354,9 @@ export function MonthView({
                   const gLabel =
                     gregorian.day === 1
                       ? formatGregorianMonthLabel(gregorian.month, locale)
-                      : formatGregorianDayNumber(gregorian.day);
+                      : locale === "vi"
+                        ? formatGregorianDayNumber(gregorian.day)
+                        : String(gregorian.day);
                   return (
                     <button
                       key={ymd}

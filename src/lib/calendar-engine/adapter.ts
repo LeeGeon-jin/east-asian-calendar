@@ -96,6 +96,7 @@ export function formatGregorianDate(
   isoOrDate: string | GregorianDate,
   locale: AppLocale,
 ): string {
+  if (locale !== "vi" && typeof isoOrDate === "string") return isoOrDate;
   const g = typeof isoOrDate === "string" ? parseYmd(isoOrDate) : isoOrDate;
   if (locale === "vi") {
     return `${pad(g.day)}-${pad(g.month)}-${g.year}`;

@@ -54,7 +54,8 @@ export function SearchSheet() {
 
     // Quick jump: ISO YYYY-MM-DD or Vietnamese DD-MM-YYYY
     const isoMatch = query.match(/^(\d{4})-(\d{2})-(\d{2})$/);
-    const viMatch = query.match(/^(\d{2})-(\d{2})-(\d{4})$/);
+    const viMatch =
+      locale === "vi" ? query.match(/^(\d{2})-(\d{2})-(\d{4})$/) : null;
     let jumpYmd: string | null = null;
     if (isoMatch) {
       jumpYmd = query;
@@ -84,7 +85,7 @@ export function SearchSheet() {
     }
     // Traditional jump: M/D or Y/M/D
     const tradMatch = query.match(/^(\d{4}[/-])?(\d{1,2})[/-](\d{1,2})$/);
-    if (tradMatch && !isoMatch && !viMatch) {
+    if (tradMatch) {
       const year = tradMatch[1] ? Number(tradMatch[1].replace(/[/-]/, "")) : toTraditional(new Date().toISOString().slice(0, 10), settings.calendarSystem).year;
       const month = Number(tradMatch[2]);
       const day = Number(tradMatch[3]);
