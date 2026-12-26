@@ -7,16 +7,21 @@ import {
   formatMonthSectionTitle,
   formatMonthTitle,
   formatTraditionalDateTitle,
+  formatTraditionalDayHanziKo,
   formatTraditionalMonth,
   formatTraditionalMonthDay,
   formatTraditionalMonthHanzi,
+  formatVietnameseDayMonth,
   formatYearStemBranch,
   formatYearViewTitle,
   getYearStemBranchLocalized,
   localeShowsHanziSideBySide,
   MONTH_NOM_VI,
+  weekDayHeadingParts,
   weekdayShortParts,
   WEEKDAY_HANJA_KO,
+  WEEKDAY_HANJA_KO_FULL,
+  WEEKDAY_NOM_VI,
 } from "@/lib/calendar-engine";
 import {
   localizeFestival,
@@ -222,6 +227,79 @@ describe("festival / solar-term titles", () => {
     });
     expect(weekdayShortParts(0, "월", "ko", false)).toEqual({ primary: "월" });
     expect(weekdayShortParts(0, "T2", "vi", true)).toEqual({ primary: "T2" });
+  });
+
+  it("Day/Week heading splits native and Hanja/Nôm into clean segment lines", () => {
+    expect(formatTraditionalDayHanziKo(15)).toBe("十五日");
+    expect(formatVietnameseDayMonth(11, 18, false)).toBe("18 tháng Một");
+    expect(formatVietnameseDayMonth(1, 1, false)).toBe("mùng 1 tháng Giêng");
+    expect(WEEKDAY_HANJA_KO_FULL[2]).toBe("水曜日");
+    expect(WEEKDAY_NOM_VI[5]).toBe("次𦉱");
+    expect(WEEKDAY_NOM_VI[6]).toBe("主日");
+
+    const koOn = weekDayHeadingParts({
+      year: 2026,
+      month: 11,
+      day: 15,
+      isLeapMonth: false,
+      weekdayIndex: 2,
+      weekdayLabel: "수요일",
+      locale: "ko",
+      sideBySide: true,
+      showYearStem: true,
+    });
+    expect(koOn.primarySegments).toEqual([
+      getYearStemBranchLocalized(2026, "ko"),
+      "11월 15일",
+      "수요일",
+    ]);
+    expect(koOn.hanziSegments).toEqual(["丙午", "十一月 十五日", "水曜日"]);
+
+    const koOff = weekDayHeadingParts({
+      year: 2026,
+      month: 11,
+      day: 15,
+      isLeapMonth: false,
+      weekdayIndex: 2,
+      weekdayLabel: "수요일",
+      locale: "ko",
+      sideBySide: true,
+      showYearStem: false,
+    });
+    expect(koOff.primarySegments).toEqual(["11월 15일", "수요일"]);
+    expect(koOff.hanziSegments).toEqual(["十一月 十五日", "水曜日"]);
+
+    const viOn = weekDayHeadingParts({
+      year: 2026,
+      month: 11,
+      day: 18,
+      isLeapMonth: false,
+      weekdayIndex: 5,
+      weekdayLabel: "Thứ Bảy",
+      locale: "vi",
+      sideBySide: true,
+      showYearStem: true,
+    });
+    expect(viOn.primarySegments).toEqual([
+      getYearStemBranchLocalized(2026, "vi"),
+      "18 tháng Một",
+      "Thứ Bảy",
+    ]);
+    expect(viOn.hanziSegments).toEqual(["丙午", "18 𣎃𠬠", "次𦉱"]);
+
+    const viNoSide = weekDayHeadingParts({
+      year: 2026,
+      month: 11,
+      day: 18,
+      isLeapMonth: false,
+      weekdayIndex: 5,
+      weekdayLabel: "Thứ Bảy",
+      locale: "vi",
+      sideBySide: false,
+      showYearStem: true,
+    });
+    expect(viNoSide.hanziSegments).toBeUndefined();
+    expect(viNoSide.primarySegments.at(-1)).toBe("Thứ Bảy");
   });
 
   it("Korean Seollal / Daeboreum / Chuseok / Baekjung / Jungyang", () => {

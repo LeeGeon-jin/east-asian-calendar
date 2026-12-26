@@ -9,6 +9,7 @@ import {
   toTraditional,
   formatYmd,
   parseYmd,
+  weekDayHeadingParts,
   weekdayShortParts,
 } from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
@@ -20,6 +21,29 @@ import {
   weekdayOrder,
 } from "@/lib/week-start";
 import { ListMode } from "./ListMode";
+
+function HeadingSegments({
+  segments,
+  className,
+}: {
+  segments: string[];
+  className?: string;
+}) {
+  return (
+    <div className={cn("flex flex-wrap items-baseline gap-x-1.5", className)}>
+      {segments.map((seg, i) => (
+        <span key={`${i}-${seg}`} className="contents">
+          {i > 0 ? (
+            <span className="whitespace-nowrap" aria-hidden="true">
+              ·
+            </span>
+          ) : null}
+          <span className="whitespace-nowrap">{seg}</span>
+        </span>
+      ))}
+    </div>
+  );
+}
 
 interface WeekViewProps {
   onOpenDetail: (id: string) => void;
@@ -146,17 +170,48 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
       </div>
 
       <div className="border-b border-[color:var(--separator)] px-4 pb-2">
-        <div className="text-[18px] font-semibold">
-          {formatTraditionalDateTitle({
-            year: trad.year,
-            month: trad.month,
-            day: trad.day,
-            isLeapMonth: trad.isLeapMonth,
-            locale,
-            sideBySide,
-          })}{" "}
-          · {t(`weekday.${weekdayIdx}` as "weekday.0")}
-        </div>
+        {locale === "ko" || locale === "vi" ? (
+          (() => {
+            const heading = weekDayHeadingParts({
+              year: trad.year,
+              month: trad.month,
+              day: trad.day,
+              isLeapMonth: trad.isLeapMonth,
+              weekdayIndex: weekdayIdx,
+              weekdayLabel: t(`weekday.${weekdayIdx}` as "weekday.0"),
+              locale,
+              sideBySide,
+              showYearStem: settings.showGanZhi,
+            });
+            return (
+              <>
+                <div className="text-[18px] font-semibold">
+                  <HeadingSegments segments={heading.primarySegments} />
+                </div>
+                {heading.hanziSegments ? (
+                  <HeadingSegments
+                    segments={heading.hanziSegments}
+                    className={`mt-0.5 text-[13px] font-medium text-[color:var(--foreground-secondary)]${
+                      locale === "vi" ? " font-nom" : ""
+                    }`}
+                  />
+                ) : null}
+              </>
+            );
+          })()
+        ) : (
+          <div className="text-[18px] font-semibold">
+            {formatTraditionalDateTitle({
+              year: trad.year,
+              month: trad.month,
+              day: trad.day,
+              isLeapMonth: trad.isLeapMonth,
+              locale,
+              sideBySide,
+            })}{" "}
+            · {t(`weekday.${weekdayIdx}` as "weekday.0")}
+          </div>
+        )}
         <div className="text-[13px] text-[color:var(--foreground-secondary)]">
           {trad.solarDate}
           {settings.showGanZhi ? ` · ${trad.dayStemBranch}` : ""}
