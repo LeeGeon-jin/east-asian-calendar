@@ -136,15 +136,21 @@ export function SearchSheet() {
         const group = isFu
           ? "数伏 數伏 三伏 삼복 三伏 Sanfu Tam phục"
           : "数九 數九 九九 수구 九九 Shujiu Sổ cửu";
-        seasonalAliases = `${t("category.sanfuShujiu")} ${formatEventFormLabel(
-          "category.sanfuShujiu",
-          t("category.sanfuShujiu"),
-          locale,
-          true,
-        )} ${group}`;
+        seasonalAliases = group;
       }
       const blob = `${loc.title} ${loc.hanzi} ${loc.introduction} ${seasonalAliases}`.toLowerCase();
-      if (blob.includes(query)) {
+      const categoryQuery =
+        f.type === "seasonalMarker" &&
+        [
+          t("category.sanfuShujiu"),
+          formatEventFormLabel(
+            "category.sanfuShujiu",
+            t("category.sanfuShujiu"),
+            locale,
+            true,
+          ),
+        ].some((category) => category.toLowerCase() === query);
+      if (blob.includes(query) || categoryQuery) {
         out.push({
           id: f.id,
           title: loc.title,
