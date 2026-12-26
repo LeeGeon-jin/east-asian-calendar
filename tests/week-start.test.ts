@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import { SettingsSchema, DEFAULT_SETTINGS } from "@/lib/db/schema";
 import {
@@ -91,5 +93,31 @@ describe("weekStart settings schema", () => {
     expect(() =>
       SettingsSchema.parse({ ...DEFAULT_SETTINGS, weekStart: "saturday" }),
     ).toThrow();
+  });
+});
+
+describe("Settings general tab section order", () => {
+  it("places weekStart directly below festivals", () => {
+    const source = readFileSync(
+      resolve(__dirname, "../src/components/settings/SettingsSheet.tsx"),
+      "utf8",
+    );
+    const generalPanel = source.slice(
+      source.indexOf('id="settings-panel-general"'),
+      source.indexOf('id="settings-panel-appearance"'),
+    );
+    const sectionKeys = [
+      ...generalPanel.matchAll(
+        /<Section title=\{label\("(settings\.[^"]+)"\)\}/g,
+      ),
+    ].map((match) => match[1]);
+
+    expect(sectionKeys).toEqual([
+      "settings.language",
+      "settings.calendarSystem",
+      "settings.festivals",
+      "settings.weekStart",
+      "settings.data",
+    ]);
   });
 });
