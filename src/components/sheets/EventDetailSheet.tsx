@@ -12,6 +12,7 @@ import {
 import {
   formatDetailDateLine,
   formatEventFormLabel,
+  nextSanfuShujiuDate,
   toTraditional,
 } from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
@@ -64,7 +65,12 @@ export function EventDetailSheet() {
     localized?.introduction ||
     "";
   const image = item?.image || festival?.image;
-  const trad = toTraditional(selectedYmd, system, locale);
+  // Search can open a seasonal marker while another day is selected.
+  const detailYmd =
+    !item && !user && festival?.type === "seasonalMarker"
+      ? (nextSanfuShujiuDate(festival.id, selectedYmd, system) ?? selectedYmd)
+      : selectedYmd;
+  const trad = toTraditional(detailYmd, system, locale);
   const [imageFailed, setImageFailed] = useState(false);
 
   // Reset load-failure state whenever the displayed image URL changes.
@@ -126,7 +132,7 @@ export function EventDetailSheet() {
               day: trad.day,
               isLeapMonth: trad.isLeapMonth,
               locale,
-              gregorianYmd: selectedYmd,
+              gregorianYmd: detailYmd,
               // Built-in traditional festivals omit the leading traditional year;
               // solar terms and custom user events keep it.
               includeTraditionalYear: item?.kind !== "festival",
