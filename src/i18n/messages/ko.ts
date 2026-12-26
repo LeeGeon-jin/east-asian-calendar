@@ -47,7 +47,7 @@ const ko: Record<MessageKey, string> = {
   "settings.festivals.pack.ethnic": "소수민족 명절",
   "settings.festivals.pack.regional": "지역 민속 명절",
   "settings.festivals.pack.daoist": "도교 명절",
-  "settings.festivals.pack.buddhist": "한전불교 명절",
+  "settings.festivals.pack.buddhist": "중국 대승불교 명절",
   "settings.data": "자료 보관",
   "settings.backup": "자료 보관 (.json)",
   "settings.restore": "자료 되돌리기 (.json)",
@@ -155,7 +155,7 @@ const ko: Record<MessageKey, string> = {
   "category.ethnic": "소수민족 명절",
   "category.regional": "지역 민속 명절",
   "category.daoist": "도교 명절",
-  "category.buddhist": "한전불교 명절",
+  "category.buddhist": "중국 대승불교 명절",
   "common.loading": "불러오는 중…",
   "common.error": "오류가 발생했습니다",
 };

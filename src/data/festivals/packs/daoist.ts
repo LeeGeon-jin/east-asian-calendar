@@ -18,9 +18,9 @@ export const DAOIST_FESTIVALS = [
     hanzi: {
       "zh-CN": "上元天官",
       "zh-TW": "上元天官",
-      en: "上元天官",
+      en: "上元天官聖誕",
       ja: "上元天官",
-      ko: "上元天官",
+      ko: "上元 天官 聖誕",
       vi: "上元天官",
     },
     introductions: {
@@ -28,10 +28,10 @@ export const DAOIST_FESTIVALS = [
         "正月十五上元，道教恭祝天官赐福圣诞。与民间元宵节同日并存：灯市团圆之外，道观建醮祈福，愿天官赦罪赐福。灯火与香火各表其意，互不取代。",
       "zh-TW":
         "正月十五上元，道教恭祝天官賜福聖誕。與民間元宵節同日並存：燈市團圓之外，道觀建醮祈福，願天官赦罪賜福。燈火與香火各表其意，互不取代。",
-      en: "On the fifteenth of the first traditional month—Shangyuan—Daoist communities honor the Heavenly Official who bestows blessing. The day coexists with the Lantern Festival: besides lanterns and reunion, temples hold jiao rites for pardon and fortune. Lamp light and incense each keep their meaning without overwriting the other.",
-      ja: "正月十五日の上元に、道教は天官賜福の聖誕を恭しく祝います。民間の元宵節と同じ日に並び立ち、灯と団らんのほか道観では建醮して赦罪と賜福を願います。灯火と香火はそれぞれ意味を保ち、互いに取って代わりません。",
-      ko: "정월 보름 상원에 도교는 천관사복 성탄을 공손히 기립니다. 민간의 원소절과 같은 날에 함께 있어, 등불과 단란 외에 도관에서 재초를 올려 사죄와 사복을 빕니다. 등불과 향불이 저마다의 뜻을 지키며 서로를 대신하지 않습니다.",
-      vi: "Rằm tháng Giêng Thượng nguyên, Đạo giáo kính mừng thánh đản Thiên Quan ban phúc. Ngày này song song với Tết Nguyên tiêu: ngoài đèn hoa đoàn viên, đạo quán lập trai cầu phúc, xin Thiên Quan xá tội ban ơn. Đèn và hương mỗi bên giữ ý nghĩa, không thay thế nhau.",
+      en: "On the fifteenth of the first traditional month—Shangyuan—Daoist communities honor the Heavenly Official who bestows blessing. The day coexists with the Lantern Festival: besides lanterns and reunion, temples hold jiao rites for pardon and fortune. Lanterns and incense express the festive and devotional meanings of the day.",
+      ja: "正月十五日の上元に、道教は天官賜福の聖誕を恭しく祝います。民間の元宵節と同じ日に並び立ち、灯と団らんのほか道観では建醮して赦罪と賜福を願います。灯火と香火は、それぞれ祝いと祈りの心を表します。",
+      ko: "정월 보름 상원에 도교는 천관사복 성탄을 공손히 기립니다. 민간의 원소절과 같은 날에 함께 있어, 등불과 단란 외에 도관에서 재초를 올려 사죄와 사복을 빕니다. 등불과 향불은 각각 축하와 기도의 마음을 나타냅니다.",
+      vi: "Rằm tháng Giêng Thượng nguyên, Đạo giáo kính mừng thánh đản Thiên Quan ban phúc. Ngày này song song với Tết Nguyên tiêu: ngoài đèn hoa đoàn viên, đạo quán lập trai cầu phúc, xin Thiên Quan xá tội ban ơn. Đèn và hương lần lượt thể hiện niềm vui và lòng cầu nguyện.",
     },
   }),
   packFestival({
@@ -42,7 +42,7 @@ export const DAOIST_FESTIVALS = [
     titles: {
       "zh-CN": "太上老君圣诞",
       "zh-TW": "太上老君聖誕",
-      en: "Lord Lao Birthday",
+      en: "Birthday of Taishang Laojun",
       ja: "太上老君聖誕",
       ko: "태상노군 성탄",
       vi: "Thánh đản Thái Thượng Lão Quân",
@@ -50,10 +50,10 @@ export const DAOIST_FESTIVALS = [
     hanzi: {
       "zh-CN": "老君圣诞",
       "zh-TW": "老君聖誕",
-      en: "老君聖誕",
+      en: "太上老君聖誕",
       ja: "老君聖誕",
-      ko: "老君聖誕",
-      vi: "老君聖誕",
+      ko: "太上老君 聖誕",
+      vi: "聖誕太上老君",
     },
     introductions: {
       "zh-CN":
@@ -82,10 +82,10 @@ export const DAOIST_FESTIVALS = [
     hanzi: {
       "zh-CN": "真武圣诞",
       "zh-TW": "真武聖誕",
-      en: "真武聖誕",
+      en: "真武大帝聖誕",
       ja: "真武聖誕",
-      ko: "真武聖誕",
-      vi: "真武聖誕",
+      ko: "真武大帝 聖誕",
+      vi: "聖誕真武",
     },
     introductions: {
       "zh-CN":
@@ -93,8 +93,8 @@ export const DAOIST_FESTIVALS = [
       "zh-TW":
         "三月初三真武大帝（玄天上帝）聖誕。武當與各地真武廟建醮朝聖，祈願北方鎮護、災厄遠退。玄天信仰把剛正與清修，寫進暮春的朝拜路上。",
       en: "The third of the third traditional month is the birthday of Zhenwu, the Mysterious Heavenly Lord. Wudang and Zhenwu temples hold jiao rites and pilgrimages, asking northern guardianship and the retreat of calamity. Devotion writes uprightness and pure practice onto late-spring roads of homage.",
-      ja: "三月三日は真武大帝（玄天上帝）の聖誕です。武当や各地の真武廟で建醮と参拝が行われ、北方の鎮護と災いの退散を祈ります。玄天の信仰が、剛正と清修を晩春の礼拝の道に記します。",
-      ko: "삼월 초사흘은 진무대제(현천상제)의 성탄입니다. 무당과 각지 진무묘에서 재초와 참배를 올려 북쪽의 진호와 재앙이 물러가기를 빕니다. 현천 신앙이 강정과 청수를 늦봄의 조배길에 적습니다.",
+      ja: "三月三日は真武大帝（玄天上帝）の聖誕です。武当山や各地の真武廟で建醮と参拝が行われ、北方の鎮護と災いの退散を祈ります。玄天の信仰が、剛正と清修を晩春の礼拝の道に記します。",
+      ko: "삼월 초사흘은 진무대제(현천상제)의 성탄입니다. 우당산과 각지의 진무묘에서 재초와 참배를 올려 북쪽의 진호와 재앙이 물러가기를 빕니다. 현천 신앙이 강정과 청수를 늦봄의 조배길에 적습니다.",
       vi: "Mùng ba tháng Ba là thánh đản Chân Vũ Đại Đế (Huyền Thiên Thượng Đế). Võ Đương và các miếu Chân Vũ lập trai hành hương, cầu trấn hộ phương Bắc, tai ách tránh xa. Tín ngưỡng Huyền Thiên ghi chính trực và thanh tu vào đường triều bái cuối xuân.",
     },
   }),
@@ -116,8 +116,8 @@ export const DAOIST_FESTIVALS = [
       "zh-TW": "呂祖聖誕",
       en: "呂祖聖誕",
       ja: "呂祖聖誕",
-      ko: "呂祖聖誕",
-      vi: "呂祖聖誕",
+      ko: "呂祖 聖誕",
+      vi: "聖誕呂祖",
     },
     introductions: {
       "zh-CN":
@@ -146,9 +146,9 @@ export const DAOIST_FESTIVALS = [
     hanzi: {
       "zh-CN": "中元地官",
       "zh-TW": "中元地官",
-      en: "中元地官",
+      en: "中元地官聖誕",
       ja: "中元地官",
-      ko: "中元地官",
+      ko: "中元 地官 聖誕",
       vi: "中元地官",
     },
     introductions: {
@@ -157,8 +157,8 @@ export const DAOIST_FESTIVALS = [
       "zh-TW":
         "七月十五中元，道教恭祝地官赦罪聖誕。與民間祭祖、佛教盂蘭盆同日並存：道觀齋醮赦罪，各以教門禮儀安頓幽明。三元信仰中的中元，重在赦罪與濟度。",
       en: "On the fifteenth of the seventh traditional month—Zhongyuan—Daoists honor the Earthly Official who pardons sins. The day coexists with folk ancestor rites and the Buddhist Ullambana: temples hold fasting jiao for pardon, each path settling the seen and unseen in its own liturgy. Among the Three Primes, Zhongyuan stresses pardon and deliverance.",
-      ja: "七月十五日の中元に、道教は地官赦罪の聖誕を恭しく祝います。民間の祭祖や仏教の盂蘭盆と同じ日に並び、道観では斎醮して赦罪を願います。三元の中の中元は、赦罪と済度を重んじます。",
-      ko: "칠월 보름 중원에 도교는 지관사죄 성탄을 공손히 기립니다. 민간의 제조와 불교 우란분과 같은 날에 함께 있어, 도관에서 재초로 사죄를 빕니다. 삼원 가운데 중원은 사죄와 제도를 중히 여깁니다.",
+      ja: "七月十五日の中元に、道教は地官赦罪の聖誕を恭しく祝います。民間の祭祖や仏教の盂蘭盆と同じ日に並び、道観では斎醮して赦罪を願います。三元のうち中元は、赦罪と済度を重んじます。",
+      ko: "칠월 보름 중원에 도교는 지관사죄 성탄을 공손히 기립니다. 민간의 조상 제사와 불교 우란분과 같은 날에 함께 있어, 도관에서 재초로 사죄를 빕니다. 삼원 가운데 중원은 사죄와 제도를 중히 여깁니다.",
       vi: "Rằm tháng Bảy Trung nguyên, Đạo giáo kính mừng thánh đản Địa Quan xá tội. Ngày này song song với tế tổ dân gian và lễ Vu Lan Phật giáo: đạo quán trai đàn xin xá tội, mỗi môn lấy lễ nghi an ủi cõi âm dương. Trong tam nguyên, Trung nguyên trọng xá tội và tế độ.",
     },
   }),
@@ -170,7 +170,7 @@ export const DAOIST_FESTIVALS = [
     titles: {
       "zh-CN": "太阴星君圣诞",
       "zh-TW": "太陰星君聖誕",
-      en: "Taiyin Star Lord Birthday",
+      en: "Birthday of the Taiyin Star Lord",
       ja: "太陰星君聖誕",
       ko: "태음성군 성탄",
       vi: "Thánh đản Thái Âm",
@@ -178,10 +178,10 @@ export const DAOIST_FESTIVALS = [
     hanzi: {
       "zh-CN": "太阴圣诞",
       "zh-TW": "太陰聖誕",
-      en: "太陰聖誕",
+      en: "太陰星君聖誕",
       ja: "太陰聖誕",
-      ko: "太陰聖誕",
-      vi: "太陰聖誕",
+      ko: "太陰星君 聖誕",
+      vi: "聖誕太陰",
     },
     introductions: {
       "zh-CN":
@@ -210,10 +210,10 @@ export const DAOIST_FESTIVALS = [
     hanzi: {
       "zh-CN": "斗姆圣诞",
       "zh-TW": "斗姆聖誕",
-      en: "斗姆聖誕",
+      en: "斗姆元君聖誕",
       ja: "斗姆聖誕",
-      ko: "斗姆聖誕",
-      vi: "斗姆聖誕",
+      ko: "斗姆元君 聖誕",
+      vi: "聖誕斗母",
     },
     introductions: {
       "zh-CN":
@@ -242,9 +242,9 @@ export const DAOIST_FESTIVALS = [
     hanzi: {
       "zh-CN": "下元水官",
       "zh-TW": "下元水官",
-      en: "下元水官",
+      en: "下元水官聖誕",
       ja: "下元水官",
-      ko: "下元水官",
+      ko: "下元 水官 聖誕",
       vi: "下元水官",
     },
     introductions: {

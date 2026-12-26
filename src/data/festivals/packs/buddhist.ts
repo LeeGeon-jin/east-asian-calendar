@@ -18,10 +18,10 @@ export const BUDDHIST_FESTIVALS = [
     hanzi: {
       "zh-CN": "弥勒圣诞",
       "zh-TW": "彌勒聖誕",
-      en: "彌勒聖誕",
+      en: "彌勒菩薩聖誕",
       ja: "彌勒聖誕",
-      ko: "彌勒聖誕",
-      vi: "彌勒聖誕",
+      ko: "彌勒菩薩 聖誕",
+      vi: "𤽸彌勒",
     },
     introductions: {
       "zh-CN":
@@ -30,7 +30,7 @@ export const BUDDHIST_FESTIVALS = [
         "正月初一漢傳佛教恭祝彌勒菩薩聖誕。寺院供奉歡喜佛像，信眾禮拜發願，祈求慈悲喜捨、歲首吉祥。與民間春節同日，佛門以彌勒的笑顏迎接新歲。",
       en: "On the first day of the first traditional month, Chinese Buddhist temples honor Maitreya's birthday. Devotees bow before the joyful image and vow compassion, joy, and an auspicious year opening. Sharing the date with Chinese New Year, the sangha greets the new year with Maitreya's smile.",
       ja: "正月一日に漢伝仏教は彌勒菩薩の聖誕を恭しく祝います。寺では喜びの仏像をまつり、人々は礼拝発願して慈悲喜捨と歳首の吉祥を祈ります。民間の春節と同じ日に、仏門は彌勒の笑みで新しい年を迎えます。",
-      ko: "정월 초하루에 한전불교는 미륵보살 성탄을 공손히 기립니다. 사찰에서 환희의 불상을 모시고 신도들은 예배 발원하며 자비희사와 세수의 길상을 빕니다. 민간의 춘절과 같은 날, 불문은 미륵의 웃음으로 새해를 맞이합니다.",
+      ko: "정월 초하루에 중국 대승불교는 미륵보살 성탄을 공손히 기립니다. 사찰에서 환희의 불상을 모시고 신도들은 예배 발원하며 자비와 기쁨, 새해의 길상을 빕니다. 민간의 춘절과 같은 날, 불문은 미륵의 웃음으로 새해를 맞이합니다.",
       vi: "Mùng một tháng Giêng, Phật giáo Hán truyền kính mừng vía Bồ Tát Di Lặc. Chùa thờ tượng Phật hoan hỷ, tín đồ lễ bái phát nguyện, cầu từ bi hỷ xả, đầu năm cát tường. Cùng ngày Tết dân gian, cửa Phật lấy nụ cười Di Lặc đón năm mới.",
     },
   }),
@@ -52,19 +52,19 @@ export const BUDDHIST_FESTIVALS = [
     hanzi: {
       "zh-CN": "观音圣诞",
       "zh-TW": "觀音聖誕",
-      en: "觀音聖誕",
+      en: "觀世音菩薩聖誕",
       ja: "觀音聖誕",
-      ko: "觀音聖誕",
-      vi: "觀音聖誕",
+      ko: "觀世音菩薩 聖誕",
+      vi: "𤽸觀世音",
     },
     introductions: {
       "zh-CN":
         "二月十九观世音菩萨圣诞。寺院法会诵《普门品》，信众进香放生，祈求寻声救苦、家宅安宁。观音三诞之一，把慈悲接引写在仲春。",
       "zh-TW":
-        "二月十九觀世音菩薩聖誕。寺院法會誦《普門品》，信眾進香放生，祈求尋聲救苦、家宅安寧。觀音三誕之一，把慈悲接引寫在仲春。",
+        "二月十九觀世音菩薩聖誕。寺院法會誦《普門品》，信眾進香放生，祈求尋聲救苦、家宅安寧。觀音三個紀念日之一，讓人們在仲春感念菩薩的慈悲指引。",
       en: "The nineteenth of the second traditional month is Avalokitesvara's birthday. Temples chant the Universal Gate chapter; devotees offer incense and free captive beings, asking that suffering be heard and homes kept peaceful. One of Guanyin's three feast days, it writes compassionate guidance into mid-spring.",
-      ja: "二月十九日は觀世音菩薩の聖誕です。寺では法会で普門品を誦し、人々は進香や放生をして、苦しみに応えて救う加護と家の安寧を祈ります。觀音三誕の一つとして、慈悲の接引を仲春に記します。",
-      ko: "이월 열아흐레는 관세음보살 성탄입니다. 사찰 법회에서 보문품을 독송하고 신도들은 향을 올리며 방생하여, 소리를 따라 구고하는 가호와 집안의 안녕을 빕니다. 관음 삼탄의 하나로 자비의 접인을 중춘에 적습니다.",
+      ja: "二月十九日は觀世音菩薩の聖誕です。寺では法会で普門品を誦し、人々は進香や放生をして、苦しみに応えて救う加護と家の安寧を祈ります。観音の三つの縁日の一つとして、慈悲による導きを仲春に偲びます。",
+      ko: "이월 열아흐레는 관세음보살 성탄입니다. 사찰 법회에서 보문품을 독송하고 신도들은 향을 올리며 방생하여, 소리를 따라 구고하는 가호와 집안의 안녕을 빕니다. 관음보살의 세 기념일 가운데 하나로 자비로운 구원을 봄날에 기립니다.",
       vi: "Mười chín tháng Hai là vía Bồ Tát Quán Thế Âm. Chùa làm lễ tụng Phổ Môn, tín đồ dâng hương phóng sinh, cầu tìm tiếng cứu khổ, nhà cửa yên ổn. Một trong ba vía Quan Âm, ghi lòng từ bi tiếp dẫn vào giữa xuân.",
     },
   }),
@@ -84,10 +84,10 @@ export const BUDDHIST_FESTIVALS = [
     hanzi: {
       "zh-CN": "普贤圣诞",
       "zh-TW": "普賢聖誕",
-      en: "普賢聖誕",
+      en: "普賢菩薩聖誕",
       ja: "普賢聖誕",
-      ko: "普賢聖誕",
-      vi: "普賢聖誕",
+      ko: "普賢菩薩 聖誕",
+      vi: "𤽸普賢",
     },
     introductions: {
       "zh-CN":
@@ -116,10 +116,10 @@ export const BUDDHIST_FESTIVALS = [
     hanzi: {
       "zh-CN": "文殊圣诞",
       "zh-TW": "文殊聖誕",
-      en: "文殊聖誕",
+      en: "文殊菩薩聖誕",
       ja: "文殊聖誕",
-      ko: "文殊聖誕",
-      vi: "文殊聖誕",
+      ko: "文殊菩薩 聖誕",
+      vi: "𤽸文殊",
     },
     introductions: {
       "zh-CN":
@@ -150,20 +150,20 @@ export const BUDDHIST_FESTIVALS = [
     hanzi: {
       "zh-CN": "佛诞",
       "zh-TW": "佛誕",
-      en: "佛誕",
+      en: "釋迦牟尼佛聖誕",
       ja: "佛誕",
-      ko: "佛誕",
-      vi: "佛誕",
+      ko: "釋迦牟尼佛 聖誕",
+      vi: "誕生釋迦",
     },
     introductions: {
       "zh-CN":
-        "四月初八释迦牟尼佛圣诞，亦称浴佛节、佛诞日。寺院浴佛、斋僧、放生，纪念太子诞生。与民俗浴佛条目同日并存，教内更重本师出世之恩。",
+        "四月初八释迦牟尼佛圣诞，亦称浴佛节、佛诞日。寺院浴佛、斋僧、放生，纪念太子诞生。这一天也流传着民间浴佛的习俗，佛门借此感念释迦牟尼佛降生世间。",
       "zh-TW":
-        "四月初八釋迦牟尼佛聖誕，亦稱浴佛節、佛誕日。寺院浴佛、齋僧、放生，紀念太子誕生。與民俗浴佛條目同日並存，教內更重本師出世之恩。",
-      en: "The eighth of the fourth traditional month is Shakyamuni's birthday, also called the Buddha Bathing Festival. Temples bathe the infant image, offer meals to monastics, and free captive beings. It coexists with the folk bathing feast while emphasizing gratitude for the teacher's birth.",
-      ja: "四月八日は釋迦牟尼佛の聖誕で、浴仏節・佛誕日とも呼ばれます。寺では浴仏・斎僧・放生を行い、太子の誕生を記念します。民俗の浴仏と同じ日に並び、教内では本師出世の恩を一層重んじます。",
-      ko: "사월 초파일은 석가모니불 성탄으로, 욕불절·불탄일이라고도 합니다. 사찰에서 욕불·재승·방생을 하며 태자의 탄생을 기립니다. 민속의 욕불과 같은 날에 함께 있어, 교내에서는 본사 출세의 은혜를 더욱 중히 여깁니다.",
-      vi: "Mùng tám tháng Tư là đản sinh Đức Phật Thích Ca, cũng gọi lễ tắm Phật, ngày Phật đản. Chùa tắm Phật, trai tăng, phóng sinh, tưởng niệm Thái tử ra đời. Song song mục tục tắm Phật cùng ngày; trong đạo càng trọng ơn bản sư xuất thế.",
+        "四月初八釋迦牟尼佛聖誕，亦稱浴佛節、佛誕日。寺院浴佛、齋僧、放生，紀念太子誕生。這一天也流傳著民間浴佛的習俗，佛門藉此感念釋迦牟尼佛降生世間。",
+      en: "The eighth of the fourth traditional month is Shakyamuni's birthday, also called the Buddha Bathing Festival. Temples bathe the infant image, offer meals to monastics, and free captive beings. The celebration expresses gratitude for the birth of the teacher.",
+      ja: "四月八日は釋迦牟尼佛の聖誕で、浴仏節・佛誕日とも呼ばれます。寺では浴仏・斎僧・放生を行い、太子の誕生を記念します。民間にも浴仏の習わしがあり、仏門では釈迦牟尼仏が世に生まれた恩を偲びます。",
+      ko: "사월 초파일은 석가모니불 성탄으로, 욕불절·불탄일이라고도 합니다. 사찰에서 욕불·재승·방생을 하며 태자의 탄생을 기립니다. 민간에도 욕불 풍습이 있으며, 불문에서는 석가모니불이 세상에 태어난 은혜를 기립니다.",
+      vi: "Mùng tám tháng Tư là đản sinh Đức Phật Thích Ca, cũng gọi lễ tắm Phật, ngày Phật đản. Chùa tắm Phật, trai tăng, phóng sinh, tưởng niệm Thái tử ra đời. Dân gian cũng có tục tắm Phật trong ngày này; người theo Phật ghi nhớ ơn Đức Phật ra đời.",
     },
   }),
   packFestival({
@@ -178,16 +178,16 @@ export const BUDDHIST_FESTIVALS = [
       "zh-TW": "觀音成道日",
       en: "Avalokitesvara Enlightenment Day",
       ja: "觀音成道の日",
-      ko: "관음 성도일",
+      ko: "관음보살 성도일",
       vi: "Ngày Quán Âm thành đạo",
     },
     hanzi: {
       "zh-CN": "观音成道",
       "zh-TW": "觀音成道",
-      en: "觀音成道",
+      en: "觀音成道日",
       ja: "觀音成道",
-      ko: "觀音成道",
-      vi: "觀音成道",
+      ko: "觀音菩薩 成道日",
+      vi: "𣈜觀音成道",
     },
     introductions: {
       "zh-CN":
@@ -195,8 +195,8 @@ export const BUDDHIST_FESTIVALS = [
       "zh-TW":
         "六月十九觀世音菩薩成道日。信眾誦經念佛，感念菩薩修證圓滿、倒駕慈航。三誕之中，此日側重悟道成就與迴向眾生。",
       en: "The nineteenth of the sixth traditional month is Avalokitesvara's enlightenment day. Devotees chant and recite the Buddha's name, recalling completed practice and the compassionate return to aid beings. Among the three Guanyin feasts, this day stresses awakening and dedication to all.",
-      ja: "六月十九日は觀世音菩薩の成道の日です。人々は誦経念仏し、菩薩の修証円満と慈航の還りを偲びます。三誕の中で、この日は悟道の成就と衆生への回向を重んじます。",
-      ko: "유월 열아흐레는 관세음보살 성도일입니다. 신도들은 송경 염불하며 보살의 수증 원만과 자항의 돌아옴을 기립니다. 삼탄 가운데 이날은 오도의 성취와 중생에 대한 회향을 중히 여깁니다.",
+      ja: "六月十九日は觀世音菩薩の成道の日です。人々は誦経念仏し、菩薩の修証円満と慈航の還りを偲びます。観音の三つの縁日の中で、この日は悟道の成就と衆生への回向を重んじます。",
+      ko: "유월 열아흐레는 관세음보살 성도일입니다. 신도들은 송경 염불하며 보살의 수증 원만과 자항의 돌아옴을 기립니다. 세 기념일 가운데 이날은 오도의 성취와 중생에 대한 회향을 중히 여깁니다.",
       vi: "Mười chín tháng Sáu là ngày Bồ Tát Quán Thế Âm thành đạo. Tín đồ tụng kinh niệm Phật, nhớ công tu chứng viên mãn và thuyền từ trở lại cứu chúng sinh. Trong ba vía, ngày này nghiêng về ngộ đạo thành tựu và hồi hướng chúng sinh.",
     },
   }),
@@ -216,10 +216,10 @@ export const BUDDHIST_FESTIVALS = [
     hanzi: {
       "zh-CN": "盂兰盆",
       "zh-TW": "盂蘭盆",
-      en: "盂蘭盆",
+      en: "盂蘭盆節",
       ja: "盂蘭盆",
-      ko: "盂蘭盆",
-      vi: "盂蘭盆",
+      ko: "盂蘭盆節",
+      vi: "禮盂蘭",
     },
     introductions: {
       "zh-CN":
@@ -227,8 +227,8 @@ export const BUDDHIST_FESTIVALS = [
       "zh-TW":
         "七月十五盂蘭盆節，亦稱佛歡喜日。寺院供僧、薦亡、誦《盂蘭盆經》，報父母恩、濟拔倒懸。與道教中元、民間祭祖同日並存，各以教門禮儀慎終追遠。",
       en: "The fifteenth of the seventh traditional month is Ullambana, also called the Buddha's Joyful Day. Temples offer to the sangha, dedicate merit for the departed, and chant the Ullambana sutra in gratitude to parents. It coexists with Daoist Zhongyuan and folk ancestor rites, each path keeping reverence for the dead.",
-      ja: "七月十五日の盂蘭盆節は、佛歡喜日とも呼ばれます。寺では供僧・薦亡を行い盂蘭盆経を誦し、父母の恩に報い倒懸を済けます。道教の中元や民間の祭祖と同じ日に並び、それぞれ教門の礼で慎終追遠します。",
-      ko: "칠월 보름 우란분절은 불환희일이라고도 합니다. 사찰에서 공승·천망을 올리고 우란분경을 독송하며 부모 은혜에 보답하고 도현을 구제합니다. 도교 중원·민간 제조와 같은 날에 함께 있어, 저마다 교문의 예로 신종추원합니다.",
+      ja: "七月十五日の盂蘭盆節は、佛歡喜日とも呼ばれます。寺では供僧・薦亡を行い盂蘭盆経を誦し、父母の恩に報い倒懸の苦しみから救います。道教の中元や民間の祭祖と同じ日に並び、それぞれ教門の礼で慎終追遠します。",
+      ko: "칠월 보름 우란분절은 불환희일이라고도 합니다. 사찰에서 공승·천도재를 올리고 우란분경을 독송하며 부모 은혜에 보답하고 고통받는 이들을 구제합니다. 도교 중원·민간 제사와 같은 날에 함께 있어, 저마다 교문의 예로 신종추원합니다.",
       vi: "Rằm tháng Bảy lễ Vu Lan, cũng gọi ngày Phật hoan hỷ. Chùa cúng tăng, tiến vong, tụng kinh Vu Lan báo ân cha mẹ, cứu khổ đảo huyền. Song song Trung nguyên Đạo giáo và tế tổ dân gian; mỗi môn lấy lễ nghi thận chung truy viễn.",
     },
   }),
@@ -249,19 +249,19 @@ export const BUDDHIST_FESTIVALS = [
     hanzi: {
       "zh-CN": "地藏圣诞",
       "zh-TW": "地藏聖誕",
-      en: "地藏聖誕",
+      en: "地藏王菩薩聖誕",
       ja: "地藏聖誕",
-      ko: "地藏聖誕",
-      vi: "地藏聖誕",
+      ko: "地藏王菩薩 聖誕",
+      vi: "𤽸地藏",
     },
     introductions: {
       "zh-CN":
-        "七月三十地藏王菩萨圣诞；若七月仅二十九日，则提前在廿九恭祝。寺院诵《地藏经》、超度荐亡，感念「地狱不空，誓不成佛」的大愿。小月顺延至月末，礼敬不缺。",
+        "七月三十地藏王菩萨圣诞；若七月仅二十九日，则提前在廿九恭祝。寺院诵《地藏经》、超度荐亡，感念「地狱不空，誓不成佛」的大愿。七月为小月时，信众在月末礼拜，同样表达敬意。",
       "zh-TW":
-        "七月三十地藏王菩薩聖誕；若七月僅二十九日，則提前在廿九恭祝。寺院誦《地藏經》、超度薦亡，感念「地獄不空，誓不成佛」的大願。小月順延至月末，禮敬不缺。",
+        "七月三十地藏王菩薩聖誕；若七月僅二十九日，則提前在廿九恭祝。寺院誦《地藏經》、超度薦亡，感念「地獄不空，誓不成佛」的大願。七月為小月時，信眾在月末禮拜，同樣表達敬意。",
       en: "Ksitigarbha's birthday falls on the thirtieth of the seventh traditional month; when that month has only twenty-nine days, the feast is kept on the twenty-ninth. Temples chant the Ksitigarbha sutra and dedicate merit for the departed, recalling the vow not to attain Buddhahood while hells remain. In a short month the observance moves to the last day so reverence is not skipped.",
       ja: "七月三十日は地藏王菩薩の聖誕です。七月が二十九日しかない年は、二十九日に繰り上げて恭祝します。寺では地藏経を誦し薦亡し、「地獄が空でない限り佛と成らない」大願を偲びます。小の月は月末に移して礼敬を欠かしません。",
-      ko: "칠월 서른날은 지장왕보살 성탄입니다. 칠월이 스무아흐레뿐인 해에는 스무아흐레로 앞당겨 공경히 지냅니다. 사찰에서 지장경을 독송하고 천망하며, 지옥이 비지 않으면 부처가 되지 않겠다는 대원을 기립니다. 작은달에는 월말로 옮겨 예경을 빠뜨리지 않습니다.",
+      ko: "칠월 서른날은 지장왕보살 성탄입니다. 칠월이 스무아흐레뿐인 해에는 스무아흐레로 앞당겨 공경히 지냅니다. 사찰에서 지장경을 독송하고 천도하며, 지옥이 비지 않으면 부처가 되지 않겠다는 대원을 기립니다. 작은달에는 월말로 옮겨 예경을 빠뜨리지 않습니다.",
       vi: "Ba mươi tháng Bảy là vía Bồ Tát Địa Tạng Vương; nếu tháng Bảy chỉ hai mươi chín ngày thì dời lên ngày hai mươi chín. Chùa tụng kinh Địa Tạng, siêu độ tiến vong, nhớ đại nguyện địa ngục chưa trống thì thề chưa thành Phật. Tháng thiếu dời đến cuối tháng, lễ kính không thiếu.",
     },
   }),
@@ -277,26 +277,26 @@ export const BUDDHIST_FESTIVALS = [
       "zh-TW": "觀音出家日",
       en: "Avalokitesvara Renunciation Day",
       ja: "觀音出家の日",
-      ko: "관음 출가일",
+      ko: "관음보살 출가일",
       vi: "Ngày Quán Âm xuất gia",
     },
     hanzi: {
       "zh-CN": "观音出家",
       "zh-TW": "觀音出家",
-      en: "觀音出家",
+      en: "觀音出家日",
       ja: "觀音出家",
-      ko: "觀音出家",
-      vi: "觀音出家",
+      ko: "觀音菩薩 出家日",
+      vi: "𣈜觀音出家",
     },
     introductions: {
       "zh-CN":
-        "九月十九观世音菩萨出家日。信众忆念舍王位入道场的典范，诵经茹素，发心出离烦恼。三诞之中，此日侧重弃俗向道的决断。",
+        "九月十九观世音菩萨出家日。信众忆念舍弃世俗生活、出家修行的典范，诵经茹素，发心出离烦恼。三诞之中，此日侧重弃俗向道的决断。",
       "zh-TW":
-        "九月十九觀世音菩薩出家日。信眾憶念捨王位入道場的典範，誦經茹素，發心出離煩惱。三誕之中，此日側重棄俗向道的決斷。",
-      en: "The nineteenth of the ninth traditional month is Avalokitesvara's renunciation day. Devotees recall leaving royal rank for the path, chant, keep a vegetarian day, and vow to leave affliction. Among the three Guanyin feasts, this day stresses the resolve to turn from worldly ways toward the Way.",
-      ja: "九月十九日は觀世音菩薩の出家の日です。人々は王位を捨て道場に入った範を偲び、誦経し精進し、煩悩を離れる心を発します。三誕の中で、この日は俗を捨て道に向かう決断を重んじます。",
-      ko: "구월 열아흐레는 관세음보살 출가일입니다. 신도들은 왕위를 버리고 도량에 든 모범을 기리며 송경하고 채식하며 번뇌를 여의는 마음을 발합니다. 삼탄 가운데 이날은 속을 버리고 도를 향한 결단을 중히 여깁니다.",
-      vi: "Mười chín tháng Chín là ngày Bồ Tát Quán Thế Âm xuất gia. Tín đồ nhớ gương bỏ ngôi vào đạo tràng, tụng kinh ăn chay, phát tâm xuất ly phiền não. Trong ba vía, ngày này nghiêng về quyết tâm bỏ tục hướng đạo.",
+        "九月十九觀世音菩薩出家日。信眾憶念捨棄世俗生活、出家修行的典範，誦經茹素，發心出離煩惱。三誕之中，此日側重棄俗向道的決斷。",
+      en: "The nineteenth of the ninth traditional month is Avalokitesvara's renunciation day. Devotees recall leaving worldly life for the path, chant, keep a vegetarian day, and vow to leave affliction. Among the three Guanyin feasts, this day stresses the resolve to turn from worldly ways toward the Way.",
+      ja: "九月十九日は觀世音菩薩の出家の日です。人々は俗世を離れて道場に入った範を偲び、誦経し精進し、煩悩を離れる心を発します。観音の三つの縁日の中で、この日は俗を捨て道に向かう決断を重んじます。",
+      ko: "구월 열아흐레는 관세음보살 출가일입니다. 신도들은 세속을 떠나 도량에 든 모범을 기리며 송경하고 채식하며 번뇌를 여의는 마음을 발합니다. 세 기념일 가운데 이날은 속을 버리고 도를 향한 결단을 중히 여깁니다.",
+      vi: "Mười chín tháng Chín là ngày Bồ Tát Quán Thế Âm xuất gia. Tín đồ nhớ gương rời đời sống thế tục vào đạo tràng, tụng kinh ăn chay, phát tâm xuất ly phiền não. Trong ba vía, ngày này nghiêng về quyết tâm bỏ tục hướng đạo.",
     },
   }),
   packFestival({
@@ -315,10 +315,10 @@ export const BUDDHIST_FESTIVALS = [
     hanzi: {
       "zh-CN": "弥陀圣诞",
       "zh-TW": "彌陀聖誕",
-      en: "彌陀聖誕",
+      en: "阿彌陀佛聖誕",
       ja: "彌陀聖誕",
-      ko: "彌陀聖誕",
-      vi: "彌陀聖誕",
+      ko: "阿彌陀佛 聖誕",
+      vi: "𤽸阿彌陀",
     },
     introductions: {
       "zh-CN":
@@ -326,8 +326,8 @@ export const BUDDHIST_FESTIVALS = [
       "zh-TW":
         "十一月十七阿彌陀佛聖誕。淨土宗寺院念佛繞佛，信眾發願往生極樂。把無量光壽的接引，安放在冬月的佛號聲中。",
       en: "The seventeenth of the eleventh traditional month is Amitabha's birthday. Pure Land temples recite the name and circumambulate; devotees vow rebirth in the Land of Bliss. Infinite light and life are welcomed in the Buddha-name chanted through the winter month.",
-      ja: "十一月十七日は阿彌陀佛の聖誕です。淨土の寺では念佛と繞佛が行われ、人々は極楽往生を発願します。無量の光寿の接引を、冬の月の佛号の声に託します。",
-      ko: "십일월 열이레는 아미타불 성탄입니다. 정토 사찰에서 염불·요불을 하고 신도들은 극락왕생을 발원합니다. 무량광수의 접인을 겨울달의 불호 소리에 담습니다.",
+      ja: "十一月十七日は阿彌陀佛の聖誕です。淨土の寺では念佛と繞佛が行われ、人々は極楽往生を発願します。冬の日々に佛の名を唱え、無量の光と命を持つ阿彌陀佛の導きを願います。",
+      ko: "십일월 열이레는 아미타불 성탄입니다. 정토 사찰에서 염불·요불을 하고 신도들은 극락왕생을 발원합니다. 겨울에 부처님의 이름을 부르며 아미타불의 인도를 빕니다.",
       vi: "Mười bảy tháng Mười Một là vía Đức Phật A Di Đà. Chùa Tịnh Độ niệm Phật nhiễu Phật, tín đồ phát nguyện vãng sinh Cực Lạc. Tiếp dẫn vô lượng quang thọ gửi vào tiếng hồng danh tháng đông.",
     },
   }),
@@ -337,22 +337,22 @@ export const BUDDHIST_FESTIVALS = [
     traditionalMonth: 12,
     traditionalDay: 8,
     image: "/festivals/cn-laba.webp",
-    imageCredit: "Laba_Festival_at_Yonghe_Temple.JPG · Wikimedia Commons",
+    imageCredit: "Wikimedia / Wikipedia · Laba Festival",
     titles: {
       "zh-CN": "佛成道日",
       "zh-TW": "佛成道日",
       en: "Buddha's Enlightenment Day",
       ja: "佛成道の日",
-      ko: "불 성도일",
+      ko: "석가모니불 성도일",
       vi: "Ngày Phật thành đạo",
     },
     hanzi: {
       "zh-CN": "佛成道",
       "zh-TW": "佛成道",
-      en: "佛成道",
+      en: "佛成道日",
       ja: "佛成道",
-      ko: "佛成道",
-      vi: "佛成道",
+      ko: "釋迦牟尼佛 成道日",
+      vi: "𣈜佛成道",
     },
     introductions: {
       "zh-CN":

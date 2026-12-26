@@ -14,6 +14,7 @@ import {
   weekdayShortParts,
 } from "@/lib/calendar-engine";
 import { cn } from "@/lib/cn";
+import { getEnabledPackFestivals, matchesPackFestival } from "@/lib/festivals";
 import {
   appendYears,
   buildYearWindow,
@@ -37,6 +38,7 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
   const { settings, locale, t } = useApp();
   const system = settings.calendarSystem;
   const sideBySide = settings.hanziSideBySide;
+  const packFestivals = getEnabledPackFestivals(settings);
   const weekStart = settings.weekStart;
   const weekHeader = weekdayOrder(weekStart).map((dow) => ({
     dow,
@@ -204,9 +206,22 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
                         const weekend = isWeekendMondayIndex(
                           mondayBasedWeekday(gregorian.date),
                         );
+                        const dayPacks = packFestivals.filter((f) =>
+                          matchesPackFestival(f, traditional, days.length),
+                        );
                         return (
                           <div
                             key={gregorian.date}
+                            title={
+                              dayPacks.length
+                                ? dayPacks.map((f) => f.titles[locale]).join(" · ")
+                                : undefined
+                            }
+                            data-pack-festivals={
+                              dayPacks.length
+                                ? dayPacks.map((f) => f.id).join(" ")
+                                : undefined
+                            }
                             className={cn(
                               "leading-tight",
                               isToday &&
@@ -219,6 +234,20 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
                             )}
                           >
                             {formatTraditionalDayCell(traditional.day, locale)}
+                            {packFestivals.length > 0 && (
+                              <span
+                                className="flex h-[4px] items-center justify-center gap-px"
+                                aria-hidden="true"
+                              >
+                                {dayPacks.map((f) => (
+                                  <span
+                                    key={f.id}
+                                    className="h-[3px] w-[3px] shrink-0 rounded-full"
+                                    style={{ backgroundColor: f.color }}
+                                  />
+                                ))}
+                              </span>
+                            )}
                           </div>
                         );
                       })}

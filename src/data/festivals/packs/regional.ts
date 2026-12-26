@@ -10,7 +10,7 @@ export const REGIONAL_FESTIVALS = [
     titles: {
       "zh-CN": "破五",
       "zh-TW": "破五",
-      en: "Breaking of the Fifth",
+      en: "Welcoming the God of Wealth",
       ja: "破五",
       ko: "파오",
       vi: "Phá Ngũ",
@@ -25,13 +25,13 @@ export const REGIONAL_FESTIVALS = [
     },
     introductions: {
       "zh-CN":
-        "正月初五俗称破五，许多地方迎财神、开市营业，结束年前禁忌。饺子剪窗花、祭拜财神，祈求新岁财源畅通。破除正月前几日的忌讳，把新年正式推向日常生计。",
+        "正月初五俗称破五，许多地方迎财神、开市营业，结束新年头几天的禁忌。人们吃饺子、祭拜财神，祈求新岁财源畅通。破除正月前几日的忌讳，把新年正式推向日常生计。",
       "zh-TW":
-        "正月初五俗稱破五，許多地方迎財神、開市營業，結束年前禁忌。餃子剪窗花、祭拜財神，祈求新歲財源暢通。破除正月前幾日的忌諱，把新年正式推向日常生計。",
-      en: "The fifth day of the first traditional month is called Breaking of the Fifth, when many regions welcome the God of Wealth and reopen shops after New Year taboos. Dumplings, paper cuttings, and offerings ask for open livelihood. The day lifts early-month restraints and returns the year to ordinary work.",
-      ja: "正月五日は破五と呼ばれ、多くの土地で財神を迎え店を開き、年始の禁忌を解きます。餃子や切り紙を整え財神を祀り、新しい年の財の道が開くよう願います。正月初めの忌みを破って、日常の生業へ年を戻す日です。",
-      ko: "정월 초닷새는 파오로 불리며, 많은 고장에서 재신을 맞이하고 가게를 열어 설 금기를 풉니다. 만두와 창호지를 준비하고 재신에게 빌어 새해 재물이 통하기를 바랍니다. 정월 초의 꺼림을 풀어 한 해를 일상 생업으로 되돌리는 날입니다.",
-      vi: "Mùng năm tháng Giêng gọi là Phá Ngũ; nhiều nơi đón Thần Tài, mở cửa hàng, hết kỳ kiêng cữ đầu năm. Bày bánh bao, cắt giấy cửa sổ, cúng Thần Tài cầu nguồn lợi hanh thông. Ngày này phá những điều kiêng đầu tháng Giêng, đưa năm mới trở lại sinh kế thường ngày.",
+        "正月初五俗稱破五，許多地方迎財神、開市營業，結束新年前幾天的禁忌。人們吃餃子、祭拜財神，祈求新歲財源暢通。破除正月前幾日的忌諱，把新年正式推向日常生計。",
+      en: "The fifth day of the first traditional month is called Breaking of the Fifth, when many regions welcome the God of Wealth and reopen shops after New Year taboos. Families eat dumplings and make offerings, asking for a prosperous year. The day lifts early-month restraints and returns the year to ordinary work.",
+      ja: "正月五日は破五と呼ばれ、多くの土地で財神を迎え店を開き、年始の禁忌を解きます。餃子を食べて財神を祀り、新しい年の財の道が開くよう願います。正月初めの忌みを破って、日常の生業へ年を戻す日です。",
+      ko: "정월 초닷새는 파오로 불리며, 많은 고장에서 재신을 맞이하고 가게를 열어 설 금기를 풉니다. 만두를 먹고 재신에게 빌어 새해 재물이 통하기를 바랍니다. 정월 초의 꺼림을 풀어 한 해를 일상 생업으로 되돌리는 날입니다.",
+      vi: "Mùng năm tháng Giêng gọi là Phá Ngũ; nhiều nơi đón Thần Tài, mở cửa hàng, hết kỳ kiêng cữ đầu năm. Người ta ăn sủi cảo, cúng Thần Tài cầu nguồn lợi hanh thông. Ngày này phá những điều kiêng đầu tháng Giêng, đưa năm mới trở lại sinh kế thường ngày.",
     },
   }),
   packFestival({
@@ -42,7 +42,7 @@ export const REGIONAL_FESTIVALS = [
     titles: {
       "zh-CN": "人日",
       "zh-TW": "人日",
-      en: "People's Day",
+      en: "Renri Festival",
       ja: "人日",
       ko: "인일",
       vi: "Ngày Người",
@@ -53,7 +53,7 @@ export const REGIONAL_FESTIVALS = [
       en: "人日",
       ja: "人日",
       ko: "人日",
-      vi: "人日",
+      vi: "𣈜𠊛",
     },
     introductions: {
       "zh-CN":
@@ -85,7 +85,7 @@ export const REGIONAL_FESTIVALS = [
       en: "天公生",
       ja: "天公生",
       ko: "天公生",
-      vi: "天公生",
+      vi: "𤽸玉皇",
     },
     introductions: {
       "zh-CN":
@@ -93,7 +93,7 @@ export const REGIONAL_FESTIVALS = [
       "zh-TW":
         "正月初九閩南、臺灣等地稱為天公生，紀念玉皇大帝誕辰。家戶齋戒、搭天公壇、燃香點燭，祈求風調雨順、闔家平安。與北方天倉習俗同日而意涵不同，沿海民間尤為鄭重。",
       en: "In Minnan, Taiwan, and nearby coasts, the ninth of the first traditional month is the Jade Emperor's birthday. Households keep a vegetarian day, raise an altar, and light incense for fair weather and family peace. It shares the date with northern granary customs but carries a distinct coastal devotion.",
-      ja: "正月九日は閩南や台湾などで天公生と呼ばれ、玉皇大帝の誕生日を記念します。家々は精進し祭壇を設け香を焚き、天候と一家の平安を祈ります。北方の天倉の習わしと同じ日でも意味が異なり、沿海ではとりわけ鄭重に行われます。",
+      ja: "正月九日は福建南部や台湾などで天公生と呼ばれ、玉皇大帝の誕生日を記念します。家々は精進し祭壇を設け香を焚き、天候と一家の平安を祈ります。北方の天倉の習わしと同じ日でも意味が異なり、沿海ではとりわけ鄭重に行われます。",
       ko: "정월 초아흐레는 민남·대만 등지에서 천공생이라 하여 옥황대제의 탄신을 기립니다. 집집마다 재계하고 단을 차려 향을 피워 순조로운 날씨와 집안 평안을 빕니다. 북쪽의 천창 풍습과 같은 날이지만 뜻이 다르며, 바닷가 민간에서는 특히 정중히 지냅니다.",
       vi: "Mùng chín tháng Giêng, miền Mân Nam và Đài Loan gọi là vía Ngọc Hoàng. Nhà nhà trai giới, dựng bàn thiên công, thắp hương cầu mưa thuận gió hòa, gia đình bình an. Cùng ngày với tục Thiên Thương phương Bắc nhưng ý nghĩa khác, dân duyên hải giữ rất trang trọng.",
     },
@@ -117,7 +117,7 @@ export const REGIONAL_FESTIVALS = [
       en: "走百病",
       ja: "走百病",
       ko: "走百病",
-      vi: "走百病",
+      vi: "𠫾百病",
     },
     introductions: {
       "zh-CN":
@@ -149,7 +149,7 @@ export const REGIONAL_FESTIVALS = [
       en: "天穿日",
       ja: "天穿日",
       ko: "天穿日",
-      vi: "天穿日",
+      vi: "𣈜𦀪𡗶",
     },
     introductions: {
       "zh-CN":
@@ -180,18 +180,18 @@ export const REGIONAL_FESTIVALS = [
       "zh-TW": "媽祖誕",
       en: "媽祖誕",
       ja: "媽祖誕",
-      ko: "媽祖誕",
-      vi: "媽祖誕",
+      ko: "媽祖 誕辰",
+      vi: "𤽸天后",
     },
     introductions: {
       "zh-CN":
         "三月廿三妈祖诞辰，闽粤台及沿海渔商虔敬庆祝。庙会进香、抬轿巡境，祈求海不扬波、行旅平安。妈祖信仰把对海上生计的托付，写成一年一度的香火与锣鼓。",
       "zh-TW":
-        "三月廿三媽祖誕辰，閩粵臺及沿海漁商虔敬慶祝。廟會進香、抬轎巡境，祈求海不揚波、行旅平安。媽祖信仰把對海上生計的託付，寫成一年一度的香火與鑼鼓。",
+        "三月廿三媽祖誕辰，閩粵臺及沿海漁商虔敬慶祝。廟會進香、抬轎巡境，祈求海不揚波、行旅平安。媽祖信仰把對海上生計的託付，寫成一年一度的香火與銅鑼と太鼓。",
       en: "The twenty-third of the third traditional month is Mazu's birthday, kept devoutly in Fujian, Guangdong, Taiwan, and coastal fishing towns. Temple fairs, incense, and processions ask for calm seas and safe travel. Devotion to Mazu turns trust in seafaring livelihood into yearly drums and fragrant smoke.",
-      ja: "三月二十三日は媽祖の誕生日で、閩・粤・台湾と沿海の漁商が虔んで祝います。廟会で進香し神輿を巡幸し、波静と旅の平安を祈ります。媽祖への信仰が、海の生業への託しを一年一度の香と鑼鼓にします。",
-      ko: "삼월 스무사흘은 마조 탄신으로, 민·월·대만과 바닷가 어민·상인이 공경히 지냅니다. 묘회에서 향을 올리고 가마를 메고 돌며 바다가 잔잔하고 길이 평안하기를 빕니다. 마조 신앙이 바다 생업에 대한 부탁을 해마다의 향불과 징북으로 적습니다.",
-      vi: "Hai mươi ba tháng Ba là vía Thiên Hậu (Mã Tổ); Mân, Việt, Đài Loan và ngư thương duyên hải thành kính kỷ niệm. Hội đền dâng hương, rước kiệu cầu biển lặng, đường đi bình an. Tín ngưỡng Mã Tổ gửi sinh kế biển cả vào hương khói và trống chiêng thường niên.",
+      ja: "三月二十三日は媽祖の誕生日で、福建・広東・台湾と沿海の漁師や商人が敬虔に祝います。廟会で進香し神輿を巡幸し、海の平穏と旅の平安を祈ります。媽祖への信仰が、海の生業への託しを一年一度の香と銅鑼、太鼓にします。",
+      ko: "삼월 스무사흘은 마조 탄신으로, 복건·광둥·대만과 바닷가 어민·상인이 공경히 지냅니다. 묘회에서 향을 올리고 가마를 메고 돌며 바다가 잔잔하고 길이 평안하기를 빕니다. 마조 신앙이 바다 생업에 대한 부탁을 해마다의 향불과 징북으로 적습니다.",
+      vi: "Hai mươi ba tháng Ba là vía Thiên Hậu (Mã Tổ); Phúc Kiến, Quảng Đông, Đài Loan và ngư dân, thương nhân duyên hải thành kính kỷ niệm. Hội đền dâng hương, rước kiệu cầu biển lặng, đường đi bình an. Tín ngưỡng Mã Tổ gửi sinh kế biển cả vào hương khói và trống chiêng thường niên.",
     },
   }),
   packFestival({
@@ -210,10 +210,10 @@ export const REGIONAL_FESTIVALS = [
     hanzi: {
       "zh-CN": "神农诞",
       "zh-TW": "神農誕",
-      en: "神農誕",
+      en: "神農大帝誕",
       ja: "神農誕",
-      ko: "神農誕",
-      vi: "神農誕",
+      ko: "神農大帝 誕辰",
+      vi: "𤽸神農",
     },
     introductions: {
       "zh-CN":
@@ -221,7 +221,7 @@ export const REGIONAL_FESTIVALS = [
       "zh-TW":
         "四月廿六相傳為神農大帝誕辰。藥行、農戶與廟宇祭拜嘗百草的先農，祈求藥食平安、五穀豐登。把對農耕與醫藥源頭的感念，安放在春末夏初的香火裡。",
       en: "The twenty-sixth of the fourth traditional month is kept as Shennong's birthday. Herb shops, farm households, and temples honor the farming ancestor who tasted the herbs, asking safe medicine and a rich harvest. Gratitude for the roots of farming and healing rests in late-spring incense.",
-      ja: "四月二十六日は神農大帝の誕生日と伝えられます。薬舗や農家、廟が百草を尝めた先農を祀り、薬食の平安と五穀の豊穣を祈ります。農と医の源への思いを、晩春初夏の香に託します。",
+      ja: "四月二十六日は神農大帝の誕生日と伝えられます。薬舗や農家、廟が百草を味わった先農を祀り、薬食の平安と五穀の豊穣を祈ります。農と医の源への思いを、晩春初夏の香に託します。",
       ko: "사월 스물여섯은 신농대제의 탄신으로 전합니다. 약방과 농가, 사묘가 백초를 맛본 선농을 제사하며 약과 음식의 평안과 오곡 풍년을 빕니다. 농사와 의약의 뿌리에 대한 감사를 늦봄 초여름의 향불에 둡니다.",
       vi: "Hai mươi sáu tháng Tư tương truyền là vía Thần Nông. Hàng thuốc, nhà nông và đền miếu tế vị tiên nông nếm trăm cỏ, cầu thuốc ăn bình an, ngũ cốc bội thu. Lòng nhớ nguồn nông nghiệp và y dược gửi vào hương khói cuối xuân đầu hè.",
     },
@@ -242,10 +242,10 @@ export const REGIONAL_FESTIVALS = [
     hanzi: {
       "zh-CN": "关帝磨刀",
       "zh-TW": "關帝磨刀",
-      en: "關帝磨刀",
+      en: "關帝磨刀日",
       ja: "關帝磨刀",
-      ko: "關帝磨刀",
-      vi: "關帝磨刀",
+      ko: "關帝磨刀日",
+      vi: "𣈜磨刀關帝",
     },
     introductions: {
       "zh-CN":
@@ -254,7 +254,7 @@ export const REGIONAL_FESTIVALS = [
         "五月十三民間有關帝磨刀日之說，與關聖忠義護佑相連。商家行會祭關、整備器具，祈願公道暢行、邪祟遠避。磨刀之喻，提醒行事鋒利而心存信義。",
       en: "The thirteenth of the fifth traditional month is kept in folk custom as Guan Yu Sharpening Day, linked to Lord Guan's loyal protection. Guilds and shops honor Guan Yu and ready their tools, asking fairness and the warding off of harm. The sharpening image urges keen action kept within trust and righteousness.",
       ja: "五月十三日は民間で關帝磨刀の日とされ、關聖の忠義と加護に結びつきます。商家や同行が関公を祀り道具を整え、公道が通り災いが遠ざかるよう願います。刀を研ぐたとえは、鋭く働きつつ信義を失わないよう戒めます。",
-      ko: "오월 열사흘은 민간에서 관제 마도일로 전하며, 관성제군의 충의와 가호에 이어집니다. 상점과 길드가 관공을 제사하고 연장을 닦아 공정이 통하고 사귀가 물러가기를 빕니다. 칼을 가는 비유는 날카롭게 일하되 신의를 지키라는 가르침입니다.",
+      ko: "오월 열사흘은 민간에서 관제 마도일로 전하며, 관성제군의 충의와 가호에 이어집니다. 상점과 동업조합이 관공을 제사하고 연장을 닦아 공정이 통하고 사귀가 물러가기를 빕니다. 칼을 가는 비유는 날카롭게 일하되 신의를 지키라는 가르침입니다.",
       vi: "Mười ba tháng Năm, dân gian gọi Ngày mài đao Quan Đế, gắn với trung nghĩa và che chở của Quan Thánh. Thương hội cúng Quan, sửa soạn đồ nghề, cầu công đạo được nêu, tà khí tránh xa. Ví mài đao nhắc làm việc sắc bén mà giữ chữ tín.",
     },
   }),
@@ -277,7 +277,7 @@ export const REGIONAL_FESTIVALS = [
       en: "開鬼門",
       ja: "開鬼門",
       ko: "開鬼門",
-      vi: "開鬼門",
+      vi: "𨷑𨴦鬼",
     },
     introductions: {
       "zh-CN":

@@ -15,6 +15,7 @@ import {
 import {
   getFestivalsForSettings,
   packCategoryMessageKey,
+  packFestivalDate,
 } from "@/lib/festivals";
 import { SideBySideTitle } from "@/components/ui/SideBySideTitle";
 
@@ -26,6 +27,7 @@ export function SearchSheet() {
     settings,
     locale,
     events,
+    selectedYmd,
     setSelectedYmd,
     setView,
     setDetailId,
@@ -44,6 +46,7 @@ export function SearchSheet() {
         hanzi?: string;
         subtitle: string;
         ymd?: string;
+        festivalYmd?: string;
       }>;
     const out: Array<{
       id: string;
@@ -51,6 +54,7 @@ export function SearchSheet() {
       hanzi?: string;
       subtitle: string;
       ymd?: string;
+      festivalYmd?: string;
     }> = [];
 
     // Quick jump: YYYY-MM-DD
@@ -92,6 +96,13 @@ export function SearchSheet() {
               : f.pack
                 ? t(packCategoryMessageKey(f.pack))
                 : t("category.festival"),
+          festivalYmd: f.pack
+            ? packFestivalDate(
+                f,
+                toTraditional(selectedYmd, settings.calendarSystem).year,
+                settings.calendarSystem,
+              )
+            : undefined,
         });
       }
     }
@@ -106,7 +117,7 @@ export function SearchSheet() {
       }
     }
     return out.slice(0, 40);
-  }, [q, settings, locale, events, t]);
+  }, [q, settings, locale, events, t, selectedYmd]);
 
   return (
     <BottomSheet open={open} onClose={closeSheet}>
@@ -141,6 +152,15 @@ export function SearchSheet() {
                 setView("week");
                 closeSheet();
               } else {
+                if (r.festivalYmd) {
+                  setSelectedYmd(r.festivalYmd);
+                  const tr = toTraditional(r.festivalYmd, settings.calendarSystem, locale);
+                  setFocusTraditional({
+                    year: tr.year,
+                    month: tr.month,
+                    isLeapMonth: tr.isLeapMonth,
+                  });
+                }
                 setDetailId(r.id);
                 openSheet("event-detail");
               }
