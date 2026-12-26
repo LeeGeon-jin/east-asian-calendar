@@ -117,8 +117,8 @@
     "id": "kr-hansik",
     "system": "kr",
     "type": "festival",
-    "traditionalMonth": 3,
-    "traditionalDay": 5,
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
     "isLeapMonth": false,
     "color": "#FF375F",
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Korean.culture-Jesa-01.jpg",
@@ -147,7 +147,8 @@
       "vi": "Hansik là ngày Hàn thực của Hàn Quốc, khoảng một trăm linh năm ngày sau đông chí, thường gần Thanh minh. Tục cũ kiêng lửa, ăn đồ nguội; nay chủ yếu tảo mộ, sửa phần mộ, cúng tổ tiên. Khi cỏ xuân mới nhú, người ta gom nỗi nhớ trước phần mộ tổ tiên."
     },
     "flags": {
-      "lastDayOfMonth12": false
+      "lastDayOfMonth12": false,
+      "daysAfterPrevWinterSolstice": 105
     },
     "imageCredit": "Wikimedia / Wikipedia · Jesa"
   },

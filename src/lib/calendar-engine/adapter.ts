@@ -1,10 +1,13 @@
 import {
   toLunar,
   toSolar,
-  solarTerms,
-  solarTermOn,
+  solarTerms as amSolarTerms,
   yearPillar,
   dayPillar,
+  allTietKhi,
+  kinhDoMatTroiUT,
+  jdFromDate,
+  jdToDate,
 } from "@nhatnguyet/am-lich";
 import type {
   AppLocale,
@@ -15,6 +18,60 @@ import type {
   TraditionalDateInfo,
 } from "./types";
 import { systemCountry, SYSTEMS } from "./systems";
+
+/** Vietnam civil zone used by @nhatnguyet/am-lich solar-term solver. */
+const TIME_ZONE_VN = 7;
+const MEAN_SUN_DEG_PER_DAY = 360 / 365.2422;
+/** Same convergence threshold as am-lich `tinhMocTietKhi` (minutes). */
+const SOLAR_TERM_NEWTON_MINUTES = 0.001;
+
+function roundHalfAwayFromZero(x: number): number {
+  const t = Math.trunc(x);
+  return Math.abs(x - t) >= 0.5 ? t + Math.sign(x) : t;
+}
+
+/**
+ * Exact (unrounded) Vietnam-local Julian day when the Sun reaches `longitude`.
+ * Mirrors am-lich Newton solve before its minute rounding step.
+ */
+function exactSolarTermJdVn(longitude: number, index: number, year: number): number {
+  const residual = (jd: number): number => {
+    let d = kinhDoMatTroiUT(jd - TIME_ZONE_VN / 24) - longitude;
+    while (d >= 180) d -= 360;
+    while (d < -180) d += 360;
+    return d;
+  };
+
+  let jd = jdFromDate(20, 3, year) + (index * 365.2422) / 24;
+  if (index >= 19) jd -= 365.2422;
+  for (let i = 0; i < 30; i++) {
+    const step = residual(jd) / MEAN_SUN_DEG_PER_DAY;
+    jd -= step;
+    if (Math.abs(step) * 1440 < SOLAR_TERM_NEWTON_MINUTES) break;
+  }
+  return jd;
+}
+
+/**
+ * Format an exact VN-local JD into a civil date/time in `timeZoneHours`.
+ * Applies am-lich's minute rounding and clamps the last half-minute of a day
+ * to 23:59 of that same day — fixing UTC+9 midnight rollover (e.g. 2030 雨水
+ * at 23:59:45 JST must stay on 2030-02-18, not become 00:00 on the 19th).
+ */
+function formatSolarTermLocal(
+  jdVn: number,
+  timeZoneHours: number,
+): { date: string; time: string } {
+  const jdLocal = jdVn - TIME_ZONE_VN / 24 + timeZoneHours / 24;
+  const dayJd = Math.floor(jdLocal + 0.5);
+  let minutes = Math.trunc(roundHalfAwayFromZero((jdLocal + 0.5 - dayJd) * 1440));
+  if (minutes > 1439) minutes = 1439;
+  const sd = jdToDate(dayJd);
+  return {
+    date: formatYmd({ year: sd.year, month: sd.month, day: sd.day }),
+    time: `${pad(Math.floor(minutes / 60))}:${pad(minutes % 60)}`,
+  };
+}
 
 function pad(n: number): string {
   return String(n).padStart(2, "0");
@@ -151,23 +208,62 @@ export function getLeapMonth(
   return null;
 }
 
+/**
+ * 24 solar-term moments that fall in a Gregorian year, in the calendar
+ * system's civil timezone.
+ *
+ * Uses am-lich's astronomical solve, then rounds in the *target* timezone
+ * (with same-day 23:59 clamp) so near-midnight instants like 2030 Rain Water
+ * at 23:59:45 UTC+9 stay on 02-18 instead of rolling to 00:00 on 02-19.
+ */
 export function getSolarTerms(
   year: number,
   system: CalendarSystem,
   locale: AppLocale = "en",
 ): SolarTermMoment[] {
-  const country = systemCountry(system);
-  const terms = solarTerms(year, { country, lang: amLang(locale) });
-  return terms.map((t) => ({
-    index: t.index,
-    name: t.name,
-    nameVi: t.nameVi,
-    kind: t.kind,
-    date: t.date,
-    time: t.time,
-    timeZone: t.timeZone,
-    longitude: t.longitude,
-  }));
+  const timeZone = SYSTEMS[system].timeZoneHours;
+  const lang = amLang(locale);
+
+  // Labels from am-lich (timezone-independent); civil date/time recomputed below.
+  const metaByLon = new Map<
+    number,
+    { name: string; nameVi: string; kind: "jie" | "qi" }
+  >();
+  for (const y of [year - 1, year, year + 1]) {
+    for (const t of amSolarTerms(y, { country: "VN", lang })) {
+      metaByLon.set(t.longitude, {
+        name: t.name,
+        nameVi: t.nameVi,
+        kind: t.kind,
+      });
+    }
+  }
+
+  const out: SolarTermMoment[] = [];
+  // Terms near year boundaries may be solved in year-1 / year / year+1.
+  for (const solveYear of [year - 1, year, year + 1]) {
+    for (const tk of allTietKhi()) {
+      const jdVn = exactSolarTermJdVn(tk.kinhDo, tk.index, solveYear);
+      const local = formatSolarTermLocal(jdVn, timeZone);
+      if (Number(local.date.slice(0, 4)) !== year) continue;
+      const meta = metaByLon.get(tk.kinhDo);
+      out.push({
+        index: tk.index,
+        name: meta?.name ?? (lang === "vi" ? tk.ten : tk.tenEn),
+        nameVi: meta?.nameVi ?? tk.ten,
+        kind: meta?.kind ?? (tk.laTiet ? "jie" : "qi"),
+        date: local.date,
+        time: local.time,
+        timeZone,
+        longitude: tk.kinhDo,
+      });
+    }
+  }
+
+  out.sort((a, b) =>
+    a.date === b.date ? a.time.localeCompare(b.time) : a.date.localeCompare(b.date),
+  );
+  return out;
 }
 
 export function getSolarTermOn(
@@ -176,19 +272,44 @@ export function getSolarTermOn(
   locale: AppLocale = "en",
 ): { current: SolarTermMoment; next: SolarTermMoment } {
   const solarDate = typeof date === "string" ? date : formatYmd(date);
-  const country = systemCountry(system);
-  const r = solarTermOn(solarDate, { country, lang: amLang(locale) });
-  const map = (t: typeof r.current): SolarTermMoment => ({
-    index: t.index,
-    name: t.name,
-    nameVi: t.nameVi,
-    kind: t.kind,
-    date: t.date,
-    time: t.time,
-    timeZone: t.timeZone,
-    longitude: t.longitude,
+  const y = Number(solarDate.slice(0, 4));
+  const ds = [
+    ...getSolarTerms(y - 1, system, locale),
+    ...getSolarTerms(y, system, locale),
+    ...getSolarTerms(y + 1, system, locale),
+  ];
+  let i = -1;
+  for (let k = 0; k < ds.length; k++) {
+    if (ds[k].date <= solarDate) i = k;
+  }
+  return { current: ds[i]!, next: ds[i + 1]! };
+}
+
+/** Gregorian YYYY-MM-DD plus an integer day offset (UTC calendar arithmetic). */
+export function addGregorianDays(ymd: string, days: number): string {
+  const g = parseYmd(ymd);
+  const dt = new Date(Date.UTC(g.year, g.month - 1, g.day + days));
+  return formatYmd({
+    year: dt.getUTCFullYear(),
+    month: dt.getUTCMonth() + 1,
+    day: dt.getUTCDate(),
   });
-  return { current: map(r.current), next: map(r.next) };
+}
+
+/**
+ * Korean Hansik: previous Winter Solstice (index 18) in this system's
+ * timezone + `days` (normally 105).
+ */
+export function getHansikGregorianDate(
+  year: number,
+  system: CalendarSystem,
+  daysAfterPrevWinterSolstice = 105,
+): string {
+  const prevSolstice = getSolarTerms(year - 1, system).find((t) => t.index === 18);
+  if (!prevSolstice) {
+    throw new Error(`Winter Solstice missing for ${year - 1} (${system})`);
+  }
+  return addGregorianDays(prevSolstice.date, daysAfterPrevWinterSolstice);
 }
 
 export function getNewYearGregorian(

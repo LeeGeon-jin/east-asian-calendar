@@ -6,6 +6,7 @@ import {
   type FestivalEntry,
 } from "@/data/festivals";
 import {
+  addGregorianDays,
   getMonthLength,
   getSolarTerms,
   toTraditional,
@@ -25,6 +26,7 @@ function matchesTraditionalDay(
   // Festivals pinned to a solar-term instant (e.g. Korean 동지) are matched
   // by Gregorian solar-term date, not lunar month/day.
   if (entry.solarTermIndex != null) return false;
+  if (entry.flags?.daysAfterPrevWinterSolstice != null) return false;
   // Northern (腊月廿三) and Southern (腊月廿四) Xiaonian both always display.
   if (entry.flags?.lastDayOfMonth12) {
     if (t.month !== 12 || t.isLeapMonth) return false;
@@ -43,6 +45,8 @@ function solarTermsAroundYear(
   system: CalendarSystem,
   locale: Locale,
 ): SolarTermMoment[] {
+  // Strictly the active calendar system's timezone (cn UTC+8 / vi UTC+7 /
+  // kr·jp UTC+9) — never mixes other systems' solar-term civil dates.
   return [
     ...getSolarTerms(year - 1, system, locale),
     ...getSolarTerms(year, system, locale),
@@ -61,6 +65,23 @@ function matchesSolarTermLinkedFestival(
   );
 }
 
+/** Korean Hansik: previous Winter Solstice (active system TZ) + N days. */
+function matchesDaysAfterPrevWinterSolstice(
+  entry: FestivalEntry,
+  ymd: string,
+  year: number,
+  terms: SolarTermMoment[],
+): boolean {
+  const days = entry.flags?.daysAfterPrevWinterSolstice;
+  if (days == null) return false;
+  const prevYear = String(year - 1);
+  const prevSolstice = terms.find(
+    (term) => term.index === 18 && term.date.startsWith(prevYear),
+  );
+  if (!prevSolstice) return false;
+  return addGregorianDays(prevSolstice.date, days) === ymd;
+}
+
 export function itemsForGregorianDate(
   ymd: string,
   system: CalendarSystem,
@@ -75,9 +96,11 @@ export function itemsForGregorianDate(
 
   for (const f of getBaseFestivals(system)) {
     const hit =
-      f.solarTermIndex != null
-        ? matchesSolarTermLinkedFestival(f, ymd, termsAround)
-        : matchesTraditionalDay(f, t, system);
+      f.flags?.daysAfterPrevWinterSolstice != null
+        ? matchesDaysAfterPrevWinterSolstice(f, ymd, year, termsAround)
+        : f.solarTermIndex != null
+          ? matchesSolarTermLinkedFestival(f, ymd, termsAround)
+          : matchesTraditionalDay(f, t, system);
     if (!hit) continue;
     const loc = localizeFestival(f, locale);
     items.push({
