@@ -6,7 +6,7 @@ export function exportColoredMarkdown(
   days: Array<{ date: string; title: string; items: DayItem[] }>,
   locale?: Locale,
 ): string {
-  const localized = locale === "ko" || locale === "vi" ? locale : undefined;
+  const localized = locale === "ja" || locale === "ko" || locale === "vi" ? locale : undefined;
   const heading = localized ? t(localized, "archive.title") : "East Asian Calendar Archive";
   const lines: string[] = [
     `# ${heading}`,

@@ -12,7 +12,7 @@
       "zh-CN": "越南春节",
       "zh-TW": "越南春節",
       "en": "Vietnamese New Year",
-      "ja": "テト",
+      "ja": "ベトナムの元旦",
       "ko": "뗏",
       "vi": "Tết Nguyên Đán"
     },
@@ -20,7 +20,7 @@
       "zh-CN": "元旦",
       "zh-TW": "元旦",
       "en": "元旦",
-      "ja": "元旦",
+      "ja": "ベトナムの元旦",
       "ko": "元旦",
       "vi": "元旦"
     },
@@ -28,7 +28,7 @@
       "zh-CN": "越南春节称为Tết Nguyên Đán，是越南传统历法的岁首。家人扫墓祭祖、包粽、摆五果盘，晚辈向长辈拜年，并领取压岁钱。桃花、金橘与 bánh chưng 的香气，把一年的团圆放在正月的门槛上。",
       "zh-TW": "越南春節稱為Tết Nguyên Đán，是越南傳統曆法的歲首。家人掃墓祭祖、包粽、擺五果盤，晚輩向長輩拜年，並領取壓歲錢。桃花、金橘與 bánh chưng 的香氣，把一年的團圓放在正月的門檻上。",
       "en": "Vietnamese New Year, Tết Nguyên Đán, opens the traditional year. Families tend graves, honor ancestors, wrap bánh chưng, and set out the five-fruit tray; younger people greet elders and receive lucky money. Peach blossoms, kumquat trees, and the scent of sticky-rice cakes place the year’s reunion on the threshold of the first month.",
-      "ja": "ベトナムの正月はテト・グエンダンと呼ばれ、伝統暦の歳首です。家族は墓参りと祖先祭祀をし、バインチュンを包み、五果の盆を飾り、年少者は目上に挨拶してお年玉を受け取ります。桃の花、金柑、バインチュンの香りが、一年の団らんを正月の敷居に置きます。",
+      "ja": "ベトナムの元旦は伝統暦の歳首です。家族は墓参りと祖先祭祀をし、角粽を包み、五果の盆を飾り、年少者は目上に挨拶してお年玉を受け取ります。桃の花、金柑、角粽の香りが、一年の団らんを正月の敷居に置きます。",
       "ko": "베트남 설은 뗏 응우옌 단이라 부르며, 전통력의 새해 첫날입니다. 가족이 성묘하고 조상을 제사하며, 반쯩을 싸고 다섯 가지 과일을 차리며, 아랫사람은 웃어른께 세배하고 세뱃돈을 받습니다. 복숭아꽃과 금귤, 반쯩 향이 한 해의 단란을 정월 문턱에 올려 둡니다.",
       "vi": "Tết Nguyên Đán mở đầu năm theo lịch truyền thống Việt Nam. Gia đình tảo mộ, cúng tổ tiên, gói bánh chưng, bày mâm ngũ quả; con cháu chúc Tết ông bà và nhận lì xì. Hoa đào, cây quất và hương bánh chưng đặt cuộc đoàn viên của cả năm lên ngưỡng cửa tháng Giêng."
     },
@@ -88,7 +88,7 @@
       "zh-CN": "雄王祭祖日",
       "zh-TW": "雄王祭祖日",
       "en": "Hung Kings’ Commemoration",
-      "ja": "フン王の命日",
+      "ja": "雄王の命日",
       "ko": "훙왕 기일",
       "vi": "Giỗ Tổ Hùng Vương"
     },
@@ -104,7 +104,7 @@
       "zh-CN": "三月初十是越南雄王祭祖日，纪念传说中建国的雄王。人们前往义庙或各地祠庙上香，饮水思源，铭记“越南子孙不忘祖先”。这一天把民族起源的故事，写成共同的祭礼。",
       "zh-TW": "三月初十是越南雄王祭祖日，紀念傳說中建國的雄王。人們前往義廟或各地祠廟上香，飲水思源，銘記「越南子孫不忘祖先」。這一天把民族起源的故事，寫成共同的祭禮。",
       "en": "The tenth of the third traditional month is Hung Kings’ Commemoration Day, honoring the legendary founding kings of Vietnam. People offer incense at the Hung Temple and at local shrines, remembering their source. The day turns a story of national origin into a shared rite of remembrance.",
-      "ja": "三月十日はベトナムのフン王命日で、建国を伝承されるフン王を偲びます。人々はフン廟や各地の祠に香を供え、源を忘れない心を確かめます。民族の始まりの物語を、共通の祭祀として行う日です。",
+      "ja": "三月十日はベトナムの雄王の命日で、建国を伝承される雄王を偲びます。人々は雄王廟や各地の祠に香を供え、源を忘れない心を確かめます。民族の始まりの物語を、共通の祭祀として行う日です。",
       "ko": "삼월 초열흘은 베트남 훙왕 기일로, 나라를 세웠다고 전하는 훙왕을 기립니다. 사람들은 훙 사당과 고장의 사당에 향을 올리며 근원을 잊지 않습니다. 민족의 시작 이야기를 함께하는 제례로 만드는 날입니다.",
       "vi": "Mùng mười tháng Ba là ngày Giỗ Tổ Hùng Vương, tưởng nhớ các vua Hùng dựng nước. Người dân dâng hương tại Đền Hùng và đình miếu các nơi, uống nước nhớ nguồn. Ngày này biến câu chuyện khởi nguồn dân tộc thành lễ giỗ chung."
     },
@@ -332,7 +332,7 @@
       "zh-CN": "越南除夕是传统历法一年的最后一夜，称为Giao thừa。家人祭祖、守岁，子时举行 giao thừa 迎新仪式，辞旧迎新。若腊月为小月，则以廿九为除夕。鞭炮与香火把一年交接到正月。",
       "zh-TW": "越南除夕是傳統曆法一年的最後一夜，稱為Giao thừa。家人祭祖、守歲，子時舉行 giao thừa 迎新儀式，辭舊迎新。若臘月為小月，則以廿九為除夕。鞭炮與香火把一年交接到正月。",
       "en": "Vietnamese New Year's Eve, Giao thừa, is the last night of the traditional year. Families honor ancestors, stay up, and at midnight perform the giao thừa rite that hands the old year to the new. If the twelfth month is short, the eve falls on the twenty-ninth. Firecrackers and incense carry the year across into the first month.",
-      "ja": "ベトナムの除夜は伝統暦の一年の最後の夜で、ザオトゥアと呼ばれます。家族は祖先を祀り、夜を守り、子の刻に新旧を交代する儀式を行います。十二月が小の月なら二十九日が除夜です。爆竹と香が、一年を正月へ渡します。",
+      "ja": "ベトナムの除夜は伝統暦の一年の最後の夜です。家族は祖先を祀り、夜を守り、子の刻に新旧を交代する儀式を行います。十二月が小の月なら二十九日が除夜です。爆竹と香が、一年を正月へ渡します。",
       "ko": "베트남 제야는 전통력 한 해의 마지막 밤으로, 자오트어라 부릅니다. 가족이 조상을 제사하고 밤을 지키며, 자정에 묵은해를 새해에 넘기는 의식을 올립니다. 섣달이 작은달이면 스무아흐레가 제야입니다. 폭죽과 향이 한 해를 정월로 건넵니다.",
       "vi": "Giao thừa là đêm cuối năm theo lịch truyền thống Việt Nam. Gia đình cúng tổ tiên, thức đêm, đến giờ Tý làm lễ giao thừa tiễn năm cũ đón năm mới. Nếu tháng Chạp thiếu thì nhằm ngày hai mươi chín. Pháo và hương đưa năm cũ sang tháng Giêng."
     },
@@ -370,7 +370,7 @@
       "zh-CN": "越南寒食在三月初三，民间制作 bánh trôi、bánh chay，以冷食或甜汤圆祭祀祖先。这一天与上巳相近，人们扫墓、忆旧，也品尝节令点心。春深时节，一碗汤圆把追思与春味放在一起。",
       "zh-TW": "越南寒食在三月初三，民間製作 bánh trôi、bánh chay，以冷食或甜湯圓祭祀祖先。這一天與上巳相近，人們掃墓、憶舊，也品嚐節令點心。春深時節，一碗湯圓把追思與春味放在一起。",
       "en": "Vietnamese Cold Food Festival falls on the third of the third traditional month. Households make bánh trôi and bánh chay, sweet rice balls offered to ancestors. Near the Shangsi season, families also tend graves and share festival sweets. In deep spring, a bowl of rice balls holds both remembrance and the taste of the season.",
-      "ja": "ベトナムの寒食は三月三日で、バインジョイやバインチャイといった甘い団子を作り、祖先に供えます。上巳に近いこの日、墓参りや昔を偲ぶこともあり、季節の菓子を味わいます。春が深まるころ、一碗の団子が追善と春の味を重ねます。",
+      "ja": "ベトナムの寒食は三月三日で、白玉と精進団子を作り、祖先に供えます。上巳に近いこの日、墓参りや昔を偲ぶこともあり、季節の菓子を味わいます。春が深まるころ、一碗の団子が追善と春の味を重ねます。",
       "ko": "베트남 한식은 삼월 삼짇날로, 반쪼이·반짜이 같은 단 경단을 빚어 조상께 올립니다. 상사와 가까운 이날 성묘를 하고 옛일을 기리며 철 과자를 맛보기도 합니다. 봄이 깊을 무렵, 경단 한 그릇이 추모와 봄맛을 함께 담습니다.",
       "vi": "Tết Hàn Thực Việt Nam nhằm mùng ba tháng Ba. Dân gian làm bánh trôi, bánh chay, dâng tổ tiên. Ngày gần Thượng Tỵ, người ta còn tảo mộ, nhớ chuyện cũ và thưởng thức bánh thời lệnh. Xuân đã sâu, một bát bánh đặt lòng nhớ nguồn cạnh vị mùa."
     },

@@ -132,7 +132,7 @@ export function SettingsSheet() {
         gregorianDate: e.gregorianDate,
       })),
       settings.calendarSystem,
-      { years: 10, reminderText: locale === "ko" || locale === "vi" ? t("event.reminder") : undefined },
+      { years: 10, reminderText: locale === "ja" || locale === "ko" || locale === "vi" ? t("event.reminder") : undefined },
     );
     const blob = new Blob([ics], { type: "text/calendar;charset=utf-8" });
     const url = URL.createObjectURL(blob);
@@ -467,7 +467,7 @@ export function SettingsSheet() {
                   min={0}
                   max={16}
                   value={settings.backgroundBlur ?? 4}
-                  suffix={locale === "ko" ? " 화소" : locale === "vi" ? " điểm ảnh" : "px"}
+                  suffix={locale === "ja" ? " 画素" : locale === "ko" ? " 화소" : locale === "vi" ? " điểm ảnh" : "px"}
                   onChange={(v) => updateSettings({ backgroundBlur: v })}
                 />
               </div>
