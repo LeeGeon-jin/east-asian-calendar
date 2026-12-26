@@ -118,6 +118,7 @@ export function EventDetailSheet() {
           <div className="flex items-start justify-between gap-2">
             <SideBySideTitle
               as="h2"
+              wrapLongText
               className="text-[28px] font-bold leading-tight"
               title={rawTitle}
               hanzi={rawHanzi}

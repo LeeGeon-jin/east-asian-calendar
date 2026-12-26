@@ -17,6 +17,8 @@ type Props = {
   className?: string;
   /** When false, keep a single truncated line (month-grid pills). Default true. */
   allowWrap?: boolean;
+  /** Allow a single long title to wrap within its container. */
+  wrapLongText?: boolean;
 };
 
 /**
@@ -32,10 +34,21 @@ export function SideBySideTitle({
   as: Tag = "span",
   className = "",
   allowWrap = true,
+  wrapLongText = false,
 }: Props): ReactNode {
   const parts = sideBySideParts(title, hanzi, enabled, locale);
   if (!parts.hanzi || !localeShowsHanziSideBySide(locale)) {
-    return <Tag className={className}>{parts.primary}</Tag>;
+    return (
+      <Tag
+        className={
+          wrapLongText
+            ? `${className} max-w-full [overflow-wrap:anywhere]`
+            : className
+        }
+      >
+        {parts.primary}
+      </Tag>
+    );
   }
 
   if (!allowWrap) {
@@ -51,11 +64,27 @@ export function SideBySideTitle({
     <Tag
       className={`inline-flex max-w-full flex-wrap items-baseline gap-x-2 ${className}`.trim()}
     >
-      <span className="whitespace-nowrap">{parts.primary}</span>
+      <span
+        className={
+          wrapLongText
+            ? "min-w-0 max-w-full whitespace-normal [overflow-wrap:anywhere]"
+            : "whitespace-nowrap"
+        }
+      >
+        {parts.primary}
+      </span>
       <span className="whitespace-nowrap" aria-hidden="true">
         ·
       </span>
-      <span className={`whitespace-nowrap${nomClass}`}>{parts.hanzi}</span>
+      <span
+        className={`${
+          wrapLongText
+            ? "min-w-0 max-w-full whitespace-normal [overflow-wrap:anywhere]"
+            : "whitespace-nowrap"
+        }${nomClass}`}
+      >
+        {parts.hanzi}
+      </span>
     </Tag>
   );
 }

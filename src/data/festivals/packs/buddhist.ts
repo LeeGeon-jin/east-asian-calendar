@@ -211,7 +211,7 @@ export const BUDDHIST_FESTIVALS = [
       en: "Ullambana",
       ja: "盂蘭盆節",
       ko: "우란분절",
-      vi: "Lễ Vu Lan",
+      vi: "Lễ Vu Lan Trung Hoa",
     },
     hanzi: {
       "zh-CN": "盂兰盆",
@@ -219,7 +219,7 @@ export const BUDDHIST_FESTIVALS = [
       en: "盂蘭盆節",
       ja: "盂蘭盆",
       ko: "盂蘭盆節",
-      vi: "禮盂蘭",
+      vi: "禮盂蘭中華",
     },
     introductions: {
       "zh-CN":

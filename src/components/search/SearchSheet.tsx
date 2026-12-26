@@ -96,7 +96,13 @@ export function SearchSheet() {
               : f.pack
                 ? t(packCategoryMessageKey(f.pack))
                 : t("category.festival"),
-          festivalYmd: f.pack
+          festivalYmd:
+            f.type === "festival" &&
+            f.traditionalMonth > 0 &&
+            f.traditionalDay > 0 &&
+            f.solarTermIndex == null &&
+            f.flags.daysAfterPrevWinterSolstice == null &&
+            !f.flags.lastDayOfMonth12
             ? packFestivalDate(
                 f,
                 toTraditional(selectedYmd, settings.calendarSystem).year,
