@@ -859,6 +859,24 @@ describe("Event form side-by-side labels", () => {
       "New Event",
     );
   });
+
+  it("Edit Event title side-by-side for vi / ko / en", () => {
+    expect(
+      formatEventFormLabel("event.edit", "Sửa sự kiện", "vi", true),
+    ).toBe("Sửa sự kiện · 所事件");
+    expect(
+      formatEventFormLabel("event.edit", "Sửa sự kiện", "vi", false),
+    ).toBe("Sửa sự kiện");
+    expect(formatEventFormLabel("event.edit", "일정 편집", "ko", true)).toBe(
+      "일정 편집 · 日程 編輯",
+    );
+    expect(formatEventFormLabel("event.edit", "Edit Event", "en", true)).toBe(
+      "Edit Event · 編輯事件",
+    );
+    expect(formatEventFormLabel("event.edit", "Edit Event", "en", false)).toBe(
+      "Edit Event",
+    );
+  });
 });
 
 describe("Settings sheet side-by-side labels", () => {

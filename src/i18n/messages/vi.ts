@@ -119,6 +119,7 @@ const vi: Record<MessageKey, string> = {
   "event.leapEvent.bothInLeapYear": "Cả hai trong năm nhuận",
   "event.leapMonth": "Tháng nhuận",
   "event.new": "Sự kiện mới",
+  "event.edit": "Sửa sự kiện",
   "event.details": "Chi tiết",
   "event.category": "Lịch",
   "event.introduction": "Giới thiệu",

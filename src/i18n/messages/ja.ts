@@ -119,6 +119,7 @@ const ja: Record<MessageKey, string> = {
   "event.leapEvent.bothInLeapYear": "閏年は両方",
   "event.leapMonth": "閏月",
   "event.new": "新規予定",
+  "event.edit": "予定を編集",
   "event.details": "詳細",
   "event.category": "暦",
   "event.introduction": "紹介",

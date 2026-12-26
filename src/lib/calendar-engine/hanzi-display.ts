@@ -453,6 +453,7 @@ const UI_LABEL_SIDE: Partial<
 > = {
   vi: {
     "event.new": "事件𡤓", // Sự=事, kiện=件, mới=𡤓 (U+21913)
+    "event.edit": "所事件", // Sửa=所, sự=事, kiện=件 (Wiktionary)
     "event.title": "標題", // Tiêu đề
     "event.date": "𣈜陰曆", // Ngày âm lịch
     allDay: "哿𣈜", // Cả ngày
@@ -500,6 +501,7 @@ const UI_LABEL_SIDE: Partial<
   },
   en: {
     "event.new": "新建事件",
+    "event.edit": "編輯事件",
     "event.category": "日曆",
     "event.details": "詳細",
     "category.solarTerm": "二十四節氣",
@@ -526,6 +528,7 @@ const UI_LABEL_SIDE: Partial<
   },
   ko: {
     "event.new": "새 日程",
+    "event.edit": "日程 編輯",
     "event.title": "題目",
     "event.date": "陰曆 날짜",
     allDay: "終日",

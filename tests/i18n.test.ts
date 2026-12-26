@@ -47,6 +47,21 @@ describe("i18n key completeness", () => {
     expect(t("en", "moreEvents", { n: 2 })).toBe("+2");
   });
 
+  it("event.new vs event.edit titles across locales", () => {
+    expect(en["event.new"]).toBe("New Event");
+    expect(en["event.edit"]).toBe("Edit Event");
+    expect(zhCN["event.new"]).toBe("新建事件");
+    expect(zhCN["event.edit"]).toBe("编辑事件");
+    expect(zhTW["event.new"]).toBe("新建事件");
+    expect(zhTW["event.edit"]).toBe("編輯事件");
+    expect(ja["event.new"]).toBe("新規予定");
+    expect(ja["event.edit"]).toBe("予定を編集");
+    expect(ko["event.new"]).toBe("새 일정");
+    expect(ko["event.edit"]).toBe("일정 편집");
+    expect(vi["event.new"]).toBe("Sự kiện mới");
+    expect(vi["event.edit"]).toBe("Sửa sự kiện");
+  });
+
   it("background settings keys exist in every locale without English fallback", () => {
     const bgKeys = [
       "settings.background",

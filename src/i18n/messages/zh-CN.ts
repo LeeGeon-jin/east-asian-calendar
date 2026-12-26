@@ -121,6 +121,7 @@ const zhCN: Record<MessageKey, string> = {
   "event.leapEvent.bothInLeapYear": "闰年正月和闰月都提醒",
   "event.leapMonth": "闰月",
   "event.new": "新建事件",
+  "event.edit": "编辑事件",
   "event.details": "详细信息",
   "event.category": "日历",
   "event.introduction": "介绍",
