@@ -64,6 +64,7 @@ const KO_LOANWORDS = [
   "리셋",
   "마크다운",
   "픽셀",
+  "베트남",
 ] as const;
 
 /**
@@ -139,18 +140,11 @@ const JA_LOANWORDS = [
   "カード", "タブ", "スクリーン", "ネットワーク", "アプリ", "ページ",
   "リンク", "アイコン", "デザイン", "イメージ", "テキスト", "コンテンツ",
   "サービス", "プログラム", "インターネット", "オンライン", "オフライン",
-  "リセット", "ピクセル", "ドラゴンボート", "ブランコ", "リズム",
+  "リセット", "ピクセル", "ドラゴンボート", "ブランコ", "リズム", "ベトナム",
 ] as const;
 
-// ベトナム is the country name Vietnam, retained as a proper noun.
-const JA_ALLOWED_COUNTRY_NAMES = ["ベトナム"] as const;
-
 function japaneseKatakana(text: string): string[] {
-  let remaining = text.normalize("NFKC");
-  for (const country of JA_ALLOWED_COUNTRY_NAMES) {
-    remaining = remaining.replaceAll(country, " ");
-  }
-  return remaining.match(/[ァ-ヺー]+/g) ?? [];
+  return text.normalize("NFKC").match(/[ァ-ヺー]+/g) ?? [];
 }
 
 function unexpectedLatin(text: string): string[] {
@@ -225,8 +219,9 @@ describe("ja / ko / vi strict traditional vocabulary", () => {
   it("detects full-width and half-width Japanese loanwords", () => {
     expect(japaneseKatakana("システムとテーマ")).toEqual(["システム", "テーマ"]);
     expect(japaneseKatakana("ｶﾚﾝﾀﾞｰ")).toEqual(["カレンダー"]);
-    expect(japaneseKatakana("ベトナムの伝統")).toEqual([]);
-    expect(japaneseKatakana("ベトナムのシステム")).toEqual(["システム"]);
+    expect(japaneseKatakana("ベトナムの伝統")).toEqual(["ベトナム"]);
+    expect(japaneseKatakana("越南の伝統")).toEqual([]);
+    expect(japaneseKatakana("ベトナムのシステム")).toEqual(["ベトナム", "システム"]);
     expect(unexpectedLatin("PDF と .ics、UTC+9")).toEqual([]);
     expect(unexpectedLatin("Step 2")).toEqual(["Step"]);
   });

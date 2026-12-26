@@ -12,7 +12,7 @@
       "zh-CN": "越南春节",
       "zh-TW": "越南春節",
       "en": "Vietnamese New Year",
-      "ja": "ベトナムの元旦",
+      "ja": "越南の元旦",
       "ko": "뗏",
       "vi": "Tết Nguyên Đán"
     },
@@ -20,7 +20,7 @@
       "zh-CN": "元旦",
       "zh-TW": "元旦",
       "en": "元旦",
-      "ja": "ベトナムの元旦",
+      "ja": "越南の元旦",
       "ko": "元旦",
       "vi": "元旦"
     },
@@ -28,8 +28,8 @@
       "zh-CN": "越南春节称为Tết Nguyên Đán，是越南传统历法的岁首。家人扫墓祭祖、包粽、摆五果盘，晚辈向长辈拜年，并领取压岁钱。桃花、金橘与 bánh chưng 的香气，把一年的团圆放在正月的门槛上。",
       "zh-TW": "越南春節稱為Tết Nguyên Đán，是越南傳統曆法的歲首。家人掃墓祭祖、包粽、擺五果盤，晚輩向長輩拜年，並領取壓歲錢。桃花、金橘與 bánh chưng 的香氣，把一年的團圓放在正月的門檻上。",
       "en": "Vietnamese New Year, Tết Nguyên Đán, opens the traditional year. Families tend graves, honor ancestors, wrap bánh chưng, and set out the five-fruit tray; younger people greet elders and receive lucky money. Peach blossoms, kumquat trees, and the scent of sticky-rice cakes place the year’s reunion on the threshold of the first month.",
-      "ja": "ベトナムの元旦は伝統暦の歳首です。家族は墓参りと祖先祭祀をし、角粽を包み、五果の盆を飾り、年少者は目上に挨拶してお年玉を受け取ります。桃の花、金柑、角粽の香りが、一年の団らんを正月の敷居に置きます。",
-      "ko": "베트남 설은 뗏 응우옌 단이라 부르며, 전통력의 새해 첫날입니다. 가족이 성묘하고 조상을 제사하며, 반쯩을 싸고 다섯 가지 과일을 차리며, 아랫사람은 웃어른께 세배하고 세뱃돈을 받습니다. 복숭아꽃과 금귤, 반쯩 향이 한 해의 단란을 정월 문턱에 올려 둡니다.",
+      "ja": "越南の元旦は伝統暦の歳首です。家族は墓参りと祖先祭祀をし、角粽を包み、五果の盆を飾り、年少者は目上に挨拶してお年玉を受け取ります。桃の花、金柑、角粽の香りが、一年の団らんを正月の敷居に置きます。",
+      "ko": "월남 설은 뗏 응우옌 단이라 부르며, 전통력의 새해 첫날입니다. 가족이 성묘하고 조상을 제사하며, 반쯩을 싸고 다섯 가지 과일을 차리며, 아랫사람은 웃어른께 세배하고 세뱃돈을 받습니다. 복숭아꽃과 금귤, 반쯩 향이 한 해의 단란을 정월 문턱에 올려 둡니다.",
       "vi": "Tết Nguyên Đán mở đầu năm theo lịch truyền thống Việt Nam. Gia đình tảo mộ, cúng tổ tiên, gói bánh chưng, bày mâm ngũ quả; con cháu chúc Tết ông bà và nhận lì xì. Hoa đào, cây quất và hương bánh chưng đặt cuộc đoàn viên của cả năm lên ngưỡng cửa tháng Giêng."
     },
     "flags": {
@@ -50,8 +50,8 @@
       "zh-CN": "越南上元",
       "zh-TW": "越南上元",
       "en": "First Full Moon of the Year",
-      "ja": "ベトナムの正月十五夜",
-      "ko": "베트남 정월 대보름",
+      "ja": "越南の正月十五夜",
+      "ko": "월남 정월 대보름",
       "vi": "Rằm tháng Giêng"
     },
     "hanzi": {
@@ -66,8 +66,8 @@
       "zh-CN": "越南正月十五称为Rằm tháng Giêng，是新年后的第一个望日。民间说“拜年一整年，不如拜正月十五”，许多人入寺进香、吃斋，祈求一年平安。月圆之夜，新年的祈愿再次被郑重提起。",
       "zh-TW": "越南正月十五稱為Rằm tháng Giêng，是新年後的第一個望日。民間說「拜年一整年，不如拜正月十五」，許多人入寺進香、吃齋，祈求一年平安。月圓之夜，新年的祈願再次被鄭重提起。",
       "en": "The first full moon of the Vietnamese year, Rằm tháng Giêng, is the first full-moon night after New Year. A folk saying holds that one temple visit on this night outweighs visits through the rest of the year, so many people go to pagodas, keep a vegetarian meal, and pray for peace. Under the full moon, New Year wishes are spoken again with care.",
-      "ja": "ベトナムの正月十五夜は、新年最初の満月です。「一年参るより正月十五夜に参るほうがよい」という言い伝えがあり、多くの人が寺に詣で、精進し、一年の平安を祈ります。満月の夜、新年の願いが改めて丁寧に述べられます。",
-      "ko": "베트남 정월 대보름은 새해 뒤 첫 보름입니다. ‘한 해 절에 가는 것보다 정월 보름에 가는 편이 낫다’는 말이 있어, 많은 이가 절에 향을 올리고 채식하며 한 해의 평안을 빕니다. 보름달 밤에 새해의 바람이 다시 정중히 올려집니다.",
+      "ja": "越南の正月十五夜は、新年最初の満月です。「一年参るより正月十五夜に参るほうがよい」という言い伝えがあり、多くの人が寺に詣で、精進し、一年の平安を祈ります。満月の夜、新年の願いが改めて丁寧に述べられます。",
+      "ko": "월남 정월 대보름은 새해 뒤 첫 보름입니다. ‘한 해 절에 가는 것보다 정월 보름에 가는 편이 낫다’는 말이 있어, 많은 이가 절에 향을 올리고 채식하며 한 해의 평안을 빕니다. 보름달 밤에 새해의 바람이 다시 정중히 올려집니다.",
       "vi": "Rằm tháng Giêng là đêm trăng tròn đầu tiên sau Tết. Tục ngữ nói lễ quanh năm không bằng rằm tháng Giêng, nên nhiều người đi chùa dâng hương, ăn chay, cầu bình an cả năm. Đêm trăng tròn, lời nguyện đầu năm được nhắc lại một cách trang trọng."
     },
     "flags": {
@@ -104,8 +104,8 @@
       "zh-CN": "三月初十是越南雄王祭祖日，纪念传说中建国的雄王。人们前往义庙或各地祠庙上香，饮水思源，铭记“越南子孙不忘祖先”。这一天把民族起源的故事，写成共同的祭礼。",
       "zh-TW": "三月初十是越南雄王祭祖日，紀念傳說中建國的雄王。人們前往義廟或各地祠廟上香，飲水思源，銘記「越南子孫不忘祖先」。這一天把民族起源的故事，寫成共同的祭禮。",
       "en": "The tenth of the third traditional month is Hung Kings’ Commemoration Day, honoring the legendary founding kings of Vietnam. People offer incense at the Hung Temple and at local shrines, remembering their source. The day turns a story of national origin into a shared rite of remembrance.",
-      "ja": "三月十日はベトナムの雄王の命日で、建国を伝承される雄王を偲びます。人々は雄王廟や各地の祠に香を供え、源を忘れない心を確かめます。民族の始まりの物語を、共通の祭祀として行う日です。",
-      "ko": "삼월 초열흘은 베트남 훙왕 기일로, 나라를 세웠다고 전하는 훙왕을 기립니다. 사람들은 훙 사당과 고장의 사당에 향을 올리며 근원을 잊지 않습니다. 민족의 시작 이야기를 함께하는 제례로 만드는 날입니다.",
+      "ja": "三月十日は越南の雄王の命日で、建国を伝承される雄王を偲びます。人々は雄王廟や各地の祠に香を供え、源を忘れない心を確かめます。民族の始まりの物語を、共通の祭祀として行う日です。",
+      "ko": "삼월 초열흘은 월남 훙왕 기일로, 나라를 세웠다고 전하는 훙왕을 기립니다. 사람들은 훙 사당과 고장의 사당에 향을 올리며 근원을 잊지 않습니다. 민족의 시작 이야기를 함께하는 제례로 만드는 날입니다.",
       "vi": "Mùng mười tháng Ba là ngày Giỗ Tổ Hùng Vương, tưởng nhớ các vua Hùng dựng nước. Người dân dâng hương tại Đền Hùng và đình miếu các nơi, uống nước nhớ nguồn. Ngày này biến câu chuyện khởi nguồn dân tộc thành lễ giỗ chung."
     },
     "flags": {
@@ -126,8 +126,8 @@
       "zh-CN": "越南端午",
       "zh-TW": "越南端午",
       "en": "Vietnamese Doan Ngo",
-      "ja": "ベトナムの端午",
-      "ko": "베트남 단오",
+      "ja": "越南の端午",
+      "ko": "월남 단오",
       "vi": "Tết Đoan Ngọ"
     },
     "hanzi": {
@@ -142,8 +142,8 @@
       "zh-CN": "越南端午在五月初五，民间称为杀虫节。清晨吃酒酿、李子或粽子，认为可以清除体内虫豸，并佩香囊、饮雄黄酒一类习俗也有流传。仲夏湿热，人们以节令食物守护身体。",
       "zh-TW": "越南端午在五月初五，民間稱為殺蟲節。清晨吃酒釀、李子或粽子，認為可以清除體內蟲豸，並佩香囊、飲雄黃酒一類習俗也有流傳。仲夏濕熱，人們以節令食物守護身體。",
       "en": "Vietnamese Doan Ngo falls on the fifth of the fifth traditional month and is popularly called the insect-killing festival. At dawn people eat fermented rice, plums, or sticky-rice cakes, believing this clears the body, and some still wear scent pouches. In humid midsummer, seasonal foods are used to guard health.",
-      "ja": "ベトナムの端午は五月五日で、民間では虫殺しの節句とも呼ばれます。朝に酒醸や李、粽を食べて体内の虫を除くとされ、香袋を身につける習わしも残ります。湿った夏の盛りに、季節の食べ物で体を守ります。",
-      "ko": "베트남 단오는 오월 초닷새로, 민간에서는 벌레를 잡는 명절이라고도 합니다. 아침에 술지게미나 자두, 쭝쯔를 먹어 몸속 벌레를 없앤다고 여기며, 향낭을 차는 풍습도 남아 있습니다. 습한 한여름에 철 음식으로 몸을 지킵니다.",
+      "ja": "越南の端午は五月五日で、民間では虫殺しの節句とも呼ばれます。朝に酒醸や李、粽を食べて体内の虫を除くとされ、香袋を身につける習わしも残ります。湿った夏の盛りに、季節の食べ物で体を守ります。",
+      "ko": "월남 단오는 오월 초닷새로, 민간에서는 벌레를 잡는 명절이라고도 합니다. 아침에 술지게미나 자두, 쭝쯔를 먹어 몸속 벌레를 없앤다고 여기며, 향낭을 차는 풍습도 남아 있습니다. 습한 한여름에 철 음식으로 몸을 지킵니다.",
       "vi": "Tết Đoan Ngọ Việt Nam nhằm mùng năm tháng Năm, dân gian gọi là Tết diệt sâu bọ. Sáng sớm ăn rượu nếp, mận hoặc bánh ú, tin rằng sẽ trừ sâu bọ trong người; tục đeo túi thơm cũng còn lưu truyền. Giữa hè ẩm thấp, người ta lấy thức thời lệnh để giữ thân."
     },
     "flags": {
@@ -164,8 +164,8 @@
       "zh-CN": "越南中元",
       "zh-TW": "越南中元",
       "en": "Vu Lan Festival",
-      "ja": "ベトナムの盂蘭盆",
-      "ko": "베트남 우란분",
+      "ja": "越南の盂蘭盆",
+      "ko": "월남 우란분",
       "vi": "Lễ Vu Lan"
     },
     "hanzi": {
@@ -180,8 +180,8 @@
       "zh-CN": "越南七月十五兼有中元与盂兰盆的意义，民间尤重孝亲报恩。寺院举行盂兰盆会，子女佩玫瑰花纪念父母：红玫瑰表示父母健在，白玫瑰表示已经过世。施食孤魂的习俗，也与这一天的慈悲相连。",
       "zh-TW": "越南七月十五兼有中元與盂蘭盆的意義，民間尤重孝親報恩。寺院舉行盂蘭盆會，子女佩玫瑰花紀念父母：紅玫瑰表示父母健在，白玫瑰表示已經過世。施食孤魂的習俗，也與這一天的慈悲相連。",
       "en": "The fifteenth of the seventh Vietnamese traditional month carries both Zhongyuan and Vu Lan meaning, with special weight on filial gratitude. Pagodas hold Vu Lan rites, and children wear roses for their parents: red if a parent is living, white if a parent has died. Offerings for wandering spirits also belong to the compassion of this day.",
-      "ja": "ベトナムの七月十五日は中元と盂蘭盆の意味を重ね、とくに親への孝と報恩が重んじられます。寺院では盂蘭盆会が行われ、子は両親を偲んで薔薇を着けます。親が健在なら赤、亡くなっていれば白です。無縁の霊への施しも、この日の慈悲と結びつきます。",
-      "ko": "베트남 칠월 보름은 중원과 우란분의 뜻을 함께 지니며, 부모에 대한 효와 보은을 특히 중히 여깁니다. 절에서는 우란분 법회를 열고, 자녀는 부모를 기려 장미를 답니다. 부모가 살아 계시면 붉은 장미, 돌아가셨으면 흰 장미입니다. 주인 없는 혼에게 음식을 베푸는 풍습도 이날의 자비와 이어집니다.",
+      "ja": "越南の七月十五日は中元と盂蘭盆の意味を重ね、とくに親への孝と報恩が重んじられます。寺院では盂蘭盆会が行われ、子は両親を偲んで薔薇を着けます。親が健在なら赤、亡くなっていれば白です。無縁の霊への施しも、この日の慈悲と結びつきます。",
+      "ko": "월남 칠월 보름은 중원과 우란분의 뜻을 함께 지니며, 부모에 대한 효와 보은을 특히 중히 여깁니다. 절에서는 우란분 법회를 열고, 자녀는 부모를 기려 장미를 답니다. 부모가 살아 계시면 붉은 장미, 돌아가셨으면 흰 장미입니다. 주인 없는 혼에게 음식을 베푸는 풍습도 이날의 자비와 이어집니다.",
       "vi": "Rằm tháng Bảy ở Việt Nam mang cả ý nghĩa Trung nguyên và Vu lan, đặc biệt đề cao chữ hiếu. Chùa làm lễ Vu lan; con cái cài hoa hồng nhớ cha mẹ: hồng đỏ khi cha mẹ còn, hồng trắng khi đã khuất. Tục cúng cô hồn cũng gắn với lòng từ bi của ngày này."
     },
     "flags": {
@@ -202,8 +202,8 @@
       "zh-CN": "越南中秋",
       "zh-TW": "越南中秋",
       "en": "Vietnamese Mid-Autumn",
-      "ja": "ベトナムの中秋",
-      "ko": "베트남 중추",
+      "ja": "越南の中秋",
+      "ko": "월남 중추",
       "vi": "Tết Trung Thu"
     },
     "hanzi": {
@@ -218,8 +218,8 @@
       "zh-CN": "越南中秋在八月十五，尤其是儿童的节日。孩子们提灯游行，观看舞狮，分享月饼与水果。满月之下，家庭团聚，也把对孩子的疼爱写成街巷里的灯火。",
       "zh-TW": "越南中秋在八月十五，尤其是兒童的節日。孩子們提燈遊行，觀看舞獅，分享月餅與水果。滿月之下，家庭團聚，也把對孩子的疼愛寫成街巷裡的燈火。",
       "en": "Vietnamese Mid-Autumn falls on the fifteenth of the eighth traditional month and is especially a children’s festival. Children parade with lanterns, watch lion dances, and share mooncakes and fruit. Under the full moon, families reunite and turn affection for children into lights along the streets.",
-      "ja": "ベトナムの中秋は八月十五日で、とりわけ子どもたちの祭りです。子どもは提灯を持って歩き、獅子舞を見物し、月餅や果物を分け合います。満月の下で家族が集まり、子どもへの慈しみが街の灯火になります。",
-      "ko": "베트남 중추는 팔월 보름으로, 특히 어린이의 명절입니다. 아이들은 등을 들고 행진하며 사자춤을 보고, 월병과 과일을 나눕니다. 보름달 아래 가족이 모이고, 아이를 아끼는 마음이 거리의 등불이 됩니다.",
+      "ja": "越南の中秋は八月十五日で、とりわけ子どもたちの祭りです。子どもは提灯を持って歩き、獅子舞を見物し、月餅や果物を分け合います。満月の下で家族が集まり、子どもへの慈しみが街の灯火になります。",
+      "ko": "월남 중추는 팔월 보름으로, 특히 어린이의 명절입니다. 아이들은 등을 들고 행진하며 사자춤을 보고, 월병과 과일을 나눕니다. 보름달 아래 가족이 모이고, 아이를 아끼는 마음이 거리의 등불이 됩니다.",
       "vi": "Tết Trung Thu Việt Nam nhằm rằm tháng Tám, đặc biệt là Tết của thiếu nhi. Trẻ em rước đèn, xem múa lân, chia bánh trung thu và hoa quả. Dưới trăng rằm, gia đình đoàn viên, lòng thương trẻ hóa thành ánh đèn trên phố."
     },
     "flags": {
@@ -240,8 +240,8 @@
       "zh-CN": "越南重阳",
       "zh-TW": "越南重陽",
       "en": "Vietnamese Double Ninth",
-      "ja": "ベトナムの重陽",
-      "ko": "베트남 중양",
+      "ja": "越南の重陽",
+      "ko": "월남 중양",
       "vi": "Tết Trùng Cửu"
     },
     "hanzi": {
@@ -256,8 +256,8 @@
       "zh-CN": "越南重阳在九月初九。人们登高、赏菊，也有祭祖与敬老的习俗。秋高气爽，这一天把登高望远与对长辈的敬意放在一起。",
       "zh-TW": "越南重陽在九月初九。人們登高、賞菊，也有祭祖與敬老的習俗。秋高氣爽，這一天把登高望遠與對長輩的敬意放在一起。",
       "en": "Vietnamese Double Ninth falls on the ninth of the ninth traditional month. People climb hills, enjoy chrysanthemums, and in many families honor ancestors and elders. On a clear autumn day, looking far from a height joins respect for the older generation.",
-      "ja": "ベトナムの重陽は九月九日です。高い所に登り、菊を愛で、祖先を祀り年長者を敬う習わしもあります。澄んだ秋の日、遠くを望むことと目上への敬意が重なります。",
-      "ko": "베트남 중양은 구월 초아흐레입니다. 높은 곳에 오르고 국화를 구경하며, 조상을 제사하고 어른을 공경하는 풍습도 있습니다. 가을 하늘이 맑은 날, 멀리 보는 일과 웃어른을 높이는 마음이 함께합니다.",
+      "ja": "越南の重陽は九月九日です。高い所に登り、菊を愛で、祖先を祀り年長者を敬う習わしもあります。澄んだ秋の日、遠くを望むことと目上への敬意が重なります。",
+      "ko": "월남 중양은 구월 초아흐레입니다. 높은 곳에 오르고 국화를 구경하며, 조상을 제사하고 어른을 공경하는 풍습도 있습니다. 가을 하늘이 맑은 날, 멀리 보는 일과 웃어른을 높이는 마음이 함께합니다.",
       "vi": "Tết Trùng Cửu Việt Nam nhằm mùng chín tháng Chín. Người ta lên cao, thưởng cúc, nhiều nhà còn cúng tổ tiên và kính người già. Trời thu trong, việc nhìn xa từ chỗ cao đi cùng lòng kính bậc trên."
     },
     "flags": {
@@ -278,8 +278,8 @@
       "zh-CN": "越南灶君节",
       "zh-TW": "越南灶君節",
       "en": "Kitchen Gods’ Day",
-      "ja": "ベトナムの竈神送り",
-      "ko": "베트남 조왕 전송",
+      "ja": "越南の竈神送り",
+      "ko": "월남 조왕 전송",
       "vi": "Ông Công Ông Táo"
     },
     "hanzi": {
@@ -294,8 +294,8 @@
       "zh-CN": "腊月二十三是越南送灶日，祭祀灶君与土地神，传说他们上天禀报一年家事。许多人家放生鲤鱼，作为灶神升天的坐骑，并准备新年。送灶之后，春节的准备便全面展开。",
       "zh-TW": "臘月二十三是越南送灶日，祭祀灶君與土地神，傳說他們上天稟報一年家事。許多人家放生鯉魚，作為灶神升天的坐騎，並準備新年。送灶之後，春節的準備便全面展開。",
       "en": "The twenty-third of the twelfth Vietnamese traditional month is Kitchen Gods’ Day. Families honor the Kitchen Gods and the Earth God, who are said to ascend and report the household’s year. Many people release carp, imagined as the gods’ mounts, and begin New Year preparations in earnest.",
-      "ja": "十二月二十三日はベトナムの竈神送りの日で、竈神と土地神を祀ります。神々が天に昇り、一年の家のことを報告すると伝えられます。多くの家が鯉を放ち、神の乗り物とし、新年の準備を本格的に始めます。",
-      "ko": "섣달 스무사흘은 베트남에서 조왕을 보내는 날로, 조왕과 토지를 제사합니다. 신들이 하늘에 올라 한 해의 집안일을 아뢴다고 전합니다. 많은 집이 잉어를 놓아주어 신의 탈것으로 삼고, 설 준비를 본격적으로 시작합니다.",
+      "ja": "十二月二十三日は越南の竈神送りの日で、竈神と土地神を祀ります。神々が天に昇り、一年の家のことを報告すると伝えられます。多くの家が鯉を放ち、神の乗り物とし、新年の準備を本格的に始めます。",
+      "ko": "섣달 스무사흘은 월남에서 조왕을 보내는 날로, 조왕과 토지를 제사합니다. 신들이 하늘에 올라 한 해의 집안일을 아뢴다고 전합니다. 많은 집이 잉어를 놓아주어 신의 탈것으로 삼고, 설 준비를 본격적으로 시작합니다.",
       "vi": "Hai mươi ba tháng Chạp là ngày tiễn Ông Công Ông Táo. Gia đình cúng Táo quân và Thổ công, tương truyền các vị lên trời tâu việc nhà cả năm. Nhiều nhà phóng sinh cá chép làm ngựa cho Táo về trời, rồi bắt tay chuẩn bị Tết."
     },
     "flags": {
@@ -316,8 +316,8 @@
       "zh-CN": "越南除夕",
       "zh-TW": "越南除夕",
       "en": "Vietnamese New Year's Eve",
-      "ja": "ベトナムの除夜",
-      "ko": "베트남 제야",
+      "ja": "越南の除夜",
+      "ko": "월남 제야",
       "vi": "Giao thừa"
     },
     "hanzi": {
@@ -332,8 +332,8 @@
       "zh-CN": "越南除夕是传统历法一年的最后一夜，称为Giao thừa。家人祭祖、守岁，子时举行 giao thừa 迎新仪式，辞旧迎新。若腊月为小月，则以廿九为除夕。鞭炮与香火把一年交接到正月。",
       "zh-TW": "越南除夕是傳統曆法一年的最後一夜，稱為Giao thừa。家人祭祖、守歲，子時舉行 giao thừa 迎新儀式，辭舊迎新。若臘月為小月，則以廿九為除夕。鞭炮與香火把一年交接到正月。",
       "en": "Vietnamese New Year's Eve, Giao thừa, is the last night of the traditional year. Families honor ancestors, stay up, and at midnight perform the giao thừa rite that hands the old year to the new. If the twelfth month is short, the eve falls on the twenty-ninth. Firecrackers and incense carry the year across into the first month.",
-      "ja": "ベトナムの除夜は伝統暦の一年の最後の夜です。家族は祖先を祀り、夜を守り、子の刻に新旧を交代する儀式を行います。十二月が小の月なら二十九日が除夜です。爆竹と香が、一年を正月へ渡します。",
-      "ko": "베트남 제야는 전통력 한 해의 마지막 밤으로, 자오트어라 부릅니다. 가족이 조상을 제사하고 밤을 지키며, 자정에 묵은해를 새해에 넘기는 의식을 올립니다. 섣달이 작은달이면 스무아흐레가 제야입니다. 폭죽과 향이 한 해를 정월로 건넵니다.",
+      "ja": "越南の除夜は伝統暦の一年の最後の夜です。家族は祖先を祀り、夜を守り、子の刻に新旧を交代する儀式を行います。十二月が小の月なら二十九日が除夜です。爆竹と香が、一年を正月へ渡します。",
+      "ko": "월남 제야는 전통력 한 해의 마지막 밤으로, 자오트어라 부릅니다. 가족이 조상을 제사하고 밤을 지키며, 자정에 묵은해를 새해에 넘기는 의식을 올립니다. 섣달이 작은달이면 스무아흐레가 제야입니다. 폭죽과 향이 한 해를 정월로 건넵니다.",
       "vi": "Giao thừa là đêm cuối năm theo lịch truyền thống Việt Nam. Gia đình cúng tổ tiên, thức đêm, đến giờ Tý làm lễ giao thừa tiễn năm cũ đón năm mới. Nếu tháng Chạp thiếu thì nhằm ngày hai mươi chín. Pháo và hương đưa năm cũ sang tháng Giêng."
     },
     "flags": {
@@ -354,8 +354,8 @@
       "zh-CN": "越南寒食",
       "zh-TW": "越南寒食",
       "en": "Vietnamese Cold Food Festival",
-      "ja": "ベトナムの寒食",
-      "ko": "베트남 한식",
+      "ja": "越南の寒食",
+      "ko": "월남 한식",
       "vi": "Tết Hàn Thực"
     },
     "hanzi": {
@@ -370,8 +370,8 @@
       "zh-CN": "越南寒食在三月初三，民间制作 bánh trôi、bánh chay，以冷食或甜汤圆祭祀祖先。这一天与上巳相近，人们扫墓、忆旧，也品尝节令点心。春深时节，一碗汤圆把追思与春味放在一起。",
       "zh-TW": "越南寒食在三月初三，民間製作 bánh trôi、bánh chay，以冷食或甜湯圓祭祀祖先。這一天與上巳相近，人們掃墓、憶舊，也品嚐節令點心。春深時節，一碗湯圓把追思與春味放在一起。",
       "en": "Vietnamese Cold Food Festival falls on the third of the third traditional month. Households make bánh trôi and bánh chay, sweet rice balls offered to ancestors. Near the Shangsi season, families also tend graves and share festival sweets. In deep spring, a bowl of rice balls holds both remembrance and the taste of the season.",
-      "ja": "ベトナムの寒食は三月三日で、白玉と精進団子を作り、祖先に供えます。上巳に近いこの日、墓参りや昔を偲ぶこともあり、季節の菓子を味わいます。春が深まるころ、一碗の団子が追善と春の味を重ねます。",
-      "ko": "베트남 한식은 삼월 삼짇날로, 반쪼이·반짜이 같은 단 경단을 빚어 조상께 올립니다. 상사와 가까운 이날 성묘를 하고 옛일을 기리며 철 과자를 맛보기도 합니다. 봄이 깊을 무렵, 경단 한 그릇이 추모와 봄맛을 함께 담습니다.",
+      "ja": "越南の寒食は三月三日で、白玉と精進団子を作り、祖先に供えます。上巳に近いこの日、墓参りや昔を偲ぶこともあり、季節の菓子を味わいます。春が深まるころ、一碗の団子が追善と春の味を重ねます。",
+      "ko": "월남 한식은 삼월 삼짇날로, 반쪼이·반짜이 같은 단 경단을 빚어 조상께 올립니다. 상사와 가까운 이날 성묘를 하고 옛일을 기리며 철 과자를 맛보기도 합니다. 봄이 깊을 무렵, 경단 한 그릇이 추모와 봄맛을 함께 담습니다.",
       "vi": "Tết Hàn Thực Việt Nam nhằm mùng ba tháng Ba. Dân gian làm bánh trôi, bánh chay, dâng tổ tiên. Ngày gần Thượng Tỵ, người ta còn tảo mộ, nhớ chuyện cũ và thưởng thức bánh thời lệnh. Xuân đã sâu, một bát bánh đặt lòng nhớ nguồn cạnh vị mùa."
     },
     "flags": {
@@ -392,8 +392,8 @@
       "zh-CN": "越南七夕",
       "zh-TW": "越南七夕",
       "en": "Vietnamese Qixi",
-      "ja": "ベトナムの七夕",
-      "ko": "베트남 칠석",
+      "ja": "越南の七夕",
+      "ko": "월남 칠석",
       "vi": "Thất tịch"
     },
     "hanzi": {
@@ -408,8 +408,8 @@
       "zh-CN": "越南七夕在七月初七，传说牛郎织女鹊桥相会。民间有人祭拜、祈愿姻缘，也把这一夜看作诉说思念的日子。夏末星空下，离合的故事仍被轻轻提起。",
       "zh-TW": "越南七夕在七月初七，傳說牛郎織女鵲橋相會。民間有人祭拜、祈願姻緣，也把這一夜看作訴說思念的日子。夏末星空下，離合的故事仍被輕輕提起。",
       "en": "Vietnamese Qixi falls on the seventh of the seventh traditional month, when the Cowherd and Weaver Girl are said to meet. Some people make offerings and pray for a good match, and the night is also a time to speak of longing. Under late-summer stars, the story of parting and reunion is told again.",
-      "ja": "ベトナムの七夕は七月七日で、牽牛と織女が鵲の橋で会うと伝えられます。縁を願って祈る人もあり、この夜は思いを語る夜ともされます。夏の終わりの星空の下、別れと再会の物語が静かに語られます。",
-      "ko": "베트남 칠석은 칠월 칠석으로, 견우와 직녀가 까치다리에서 만난다고 전합니다. 인연을 비는 이도 있고, 이 밤을 그리움을 말하는 때로 여기기도 합니다. 늦여름 별하늘 아래, 헤어짐과 만남의 이야기가 다시 조용히 오갑니다.",
+      "ja": "越南の七夕は七月七日で、牽牛と織女が鵲の橋で会うと伝えられます。縁を願って祈る人もあり、この夜は思いを語る夜ともされます。夏の終わりの星空の下、別れと再会の物語が静かに語られます。",
+      "ko": "월남 칠석은 칠월 칠석으로, 견우와 직녀가 까치다리에서 만난다고 전합니다. 인연을 비는 이도 있고, 이 밤을 그리움을 말하는 때로 여기기도 합니다. 늦여름 별하늘 아래, 헤어짐과 만남의 이야기가 다시 조용히 오갑니다.",
       "vi": "Thất tịch Việt Nam nhằm mùng bảy tháng Bảy, tương truyền Ngưu Lang Chức Nữ gặp nhau trên cầu ô thước. Có người cúng vái, cầu duyên; đêm ấy cũng là lúc nói nỗi nhớ. Dưới trời sao cuối hạ, chuyện tan hợp vẫn được nhắc khẽ."
     },
     "flags": {
@@ -430,8 +430,8 @@
       "zh-CN": "越南下元",
       "zh-TW": "越南下元",
       "en": "Vietnamese Lower Origin",
-      "ja": "ベトナムの下元",
-      "ko": "베트남 하원",
+      "ja": "越南の下元",
+      "ko": "월남 하원",
       "vi": "Hạ nguyên"
     },
     "hanzi": {
@@ -446,8 +446,8 @@
       "zh-CN": "越南下元在十月十五。道教与民间在这一天祭祀、祈福，感谢一年将尽时的护佑，也有扫墓、斋戒的习俗。冬意渐近，人们以清净与感恩收束岁晚。",
       "zh-TW": "越南下元在十月十五。道教與民間在這一天祭祀、祈福，感謝一年將盡時的護佑，也有掃墓、齋戒的習俗。冬意漸近，人們以清淨與感恩收束歲晚。",
       "en": "Vietnamese Lower Origin falls on the fifteenth of the tenth traditional month. Daoist and folk custom keep offerings and prayers of thanks as the year draws toward its close, and some families tend graves or keep a fast. As winter nears, quiet gratitude gathers the late year.",
-      "ja": "ベトナムの下元は十月十五日です。道教や民間ではこの日に祭祀と祈福を行い、年の暮れの加護に感謝し、墓参りや斎戒をする家もあります。冬が近づくころ、清らかさと感謝で歳晩をまとめます。",
-      "ko": "베트남 하원은 시월 보름입니다. 도교와 민간에서는 이날 제사하고 복을 빌며, 해가 저물 무렵의 가호에 감사하고, 성묘하거나 재계하는 집도 있습니다. 겨울이 가까워질 때, 맑은 마음과 감사로 한 해의 끝을 모읍니다.",
+      "ja": "越南の下元は十月十五日です。道教や民間ではこの日に祭祀と祈福を行い、年の暮れの加護に感謝し、墓参りや斎戒をする家もあります。冬が近づくころ、清らかさと感謝で歳晩をまとめます。",
+      "ko": "월남 하원은 시월 보름입니다. 도교와 민간에서는 이날 제사하고 복을 빌며, 해가 저물 무렵의 가호에 감사하고, 성묘하거나 재계하는 집도 있습니다. 겨울이 가까워질 때, 맑은 마음과 감사로 한 해의 끝을 모읍니다.",
       "vi": "Hạ nguyên Việt Nam nhằm rằm tháng Mười. Đạo giáo và dân gian cúng tế, cầu phúc, tạ ơn sự che chở khi năm sắp hết; có nhà tảo mộ, ăn chay. Khi đông gần tới, người ta lấy sự thanh tịnh và lòng biết ơn để khép năm muộn."
     },
     "flags": {
