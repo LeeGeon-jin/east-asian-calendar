@@ -23,6 +23,8 @@ const ko: Record<MessageKey, string> = {
   "noEvents": "일정 없음",
   "moreEvents": "+{n}",
   "overflowMore": "+{n}",
+  "settings.tab.general": "일반",
+  "settings.tab.appearance": "모양",
   "settings.language": "표시 언어",
   "settings.language.system": "시스템 기본값",
   "settings.theme": "모양",

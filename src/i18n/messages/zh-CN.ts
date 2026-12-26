@@ -24,6 +24,8 @@ const zhCN: Record<MessageKey, string> = {
   moreEvents: "+{n}",
   overflowMore: "+{n}",
 
+  "settings.tab.general": "通用",
+  "settings.tab.appearance": "外观",
   "settings.language": "显示语言",
   "settings.language.system": "跟随系统",
   "settings.theme": "外观主题",

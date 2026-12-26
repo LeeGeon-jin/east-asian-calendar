@@ -23,6 +23,8 @@ const ja: Record<MessageKey, string> = {
   "noEvents": "予定なし",
   "moreEvents": "+{n}",
   "overflowMore": "+{n}",
+  "settings.tab.general": "一般",
+  "settings.tab.appearance": "外観",
   "settings.language": "表示言語",
   "settings.language.system": "システム既定",
   "settings.theme": "外観",

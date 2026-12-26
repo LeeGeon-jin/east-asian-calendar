@@ -77,4 +77,29 @@ describe("i18n key completeness", () => {
       }
     }
   });
+
+  it("settings tab labels match all 6 locales with no English fallback", () => {
+    expect(en["settings.tab.general"]).toBe("General");
+    expect(en["settings.tab.appearance"]).toBe("Appearance");
+    expect(zhCN["settings.tab.general"]).toBe("通用");
+    expect(zhCN["settings.tab.appearance"]).toBe("外观");
+    expect(zhTW["settings.tab.general"]).toBe("一般");
+    expect(zhTW["settings.tab.appearance"]).toBe("外觀");
+    expect(ja["settings.tab.general"]).toBe("一般");
+    expect(ja["settings.tab.appearance"]).toBe("外観");
+    expect(ko["settings.tab.general"]).toBe("일반");
+    expect(ko["settings.tab.appearance"]).toBe("모양");
+    expect(vi["settings.tab.general"]).toBe("Chung");
+    expect(vi["settings.tab.appearance"]).toBe("Giao diện");
+
+    for (const locale of LOCALES) {
+      if (locale === "en") continue;
+      expect(tables[locale]["settings.tab.general"]).not.toBe(
+        en["settings.tab.general"],
+      );
+      expect(tables[locale]["settings.tab.appearance"]).not.toBe(
+        en["settings.tab.appearance"],
+      );
+    }
+  });
 });

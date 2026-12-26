@@ -23,6 +23,8 @@ const vi: Record<MessageKey, string> = {
   "noEvents": "Không có sự kiện",
   "moreEvents": "+{n}",
   "overflowMore": "+{n}",
+  "settings.tab.general": "Chung",
+  "settings.tab.appearance": "Giao diện",
   "settings.language": "Ngôn ngữ hiển thị",
   "settings.language.system": "Theo hệ thống",
   "settings.theme": "Giao diện",

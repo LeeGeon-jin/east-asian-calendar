@@ -17,6 +17,8 @@ import {
 import { exportToIcs } from "@/lib/ics/export";
 import type { CalendarSystem } from "@/lib/calendar-engine";
 
+type SettingsTab = "general" | "appearance";
+
 export function SettingsSheet() {
   const { sheet, closeSheet, t, settings, updateSettings, events, locale } =
     useApp();
@@ -26,6 +28,11 @@ export function SettingsSheet() {
   const [hasUpload, setHasUpload] = useState(false);
   const [uploadPreview, setUploadPreview] = useState<string | null>(null);
   const [uploadTick, setUploadTick] = useState(0);
+  const [tab, setTab] = useState<SettingsTab>("general");
+
+  useEffect(() => {
+    if (open) setTab("general");
+  }, [open]);
 
   useEffect(() => {
     if (!open) return;
@@ -135,254 +142,321 @@ export function SettingsSheet() {
   }
 
   return (
-    <BottomSheet open={open} onClose={closeSheet}>
-      <h2 className="mb-4 text-[22px] font-bold">{t("settings")}</h2>
-
-      <Section title={t("settings.language")}>
-        <Radio
-          checked={settings.localeMode === "system"}
-          label={t("settings.language.system")}
-          onChange={() => updateSettings({ localeMode: "system" })}
-        />
-        {LOCALES.map((loc) => (
-          <Radio
-            key={loc}
-            checked={settings.localeMode === "manual" && settings.locale === loc}
-            label={
-              (
-                {
-                  "zh-CN": "简体中文",
-                  "zh-TW": "繁體中文",
-                  en: "English",
-                  ja: "日本語",
-                  ko: "한국어",
-                  vi: "Tiếng Việt",
-                } as const
-              )[loc]
-            }
-            onChange={() => setLocaleManual(loc)}
-          />
-        ))}
-        <div className="mt-1 text-[12px] text-[color:var(--foreground-secondary)]">
-          {locale}
-        </div>
-      </Section>
-
-      <Section title={t("settings.calendarSystem")}>
-        {(["cn", "kr", "vi", "jp"] as CalendarSystem[]).map((sys) => (
-          <Radio
-            key={sys}
-            checked={settings.calendarSystem === sys}
-            label={t(`settings.system.${sys}`)}
-            onChange={() => toggle("calendarSystem", sys)}
-          />
-        ))}
-      </Section>
-
-      <Section title={t("settings.theme")}>
-        {(["system", "light", "dark"] as const).map((th) => (
-          <Radio
-            key={th}
-            checked={settings.theme === th}
-            label={t(`settings.theme.${th}`)}
-            onChange={() => {
-              localStorage.setItem(
-                "eac-theme-pref",
-                th === "system" ? "" : th,
+    <BottomSheet
+      open={open}
+      onClose={closeSheet}
+      translucent
+      header={
+        <>
+          <h2 className="mb-3 text-[22px] font-bold">{t("settings")}</h2>
+          <div
+            role="tablist"
+            aria-label={t("settings")}
+            className="grid grid-cols-2 gap-0.5 rounded-[9px] bg-[color:var(--segment-track)] p-0.5"
+          >
+            {(
+              [
+                ["general", "settings.tab.general"],
+                ["appearance", "settings.tab.appearance"],
+              ] as const
+            ).map(([id, labelKey]) => {
+              const selected = tab === id;
+              return (
+                <button
+                  key={id}
+                  type="button"
+                  role="tab"
+                  id={`settings-tab-${id}`}
+                  aria-selected={selected}
+                  aria-controls={`settings-panel-${id}`}
+                  tabIndex={selected ? 0 : -1}
+                  className={`rounded-[7px] px-3 py-1.5 text-[13px] font-semibold transition-[background-color,box-shadow,color] duration-150 ${
+                    selected
+                      ? "bg-[color:var(--segment-thumb)] text-[color:var(--foreground)] shadow-[var(--segment-thumb-shadow)]"
+                      : "bg-transparent text-[color:var(--foreground-secondary)]"
+                  }`}
+                  onClick={() => setTab(id)}
+                >
+                  {t(labelKey)}
+                </button>
               );
-              if (th === "system") localStorage.removeItem("eac-theme-pref");
-              toggle("theme", th);
-            }}
-          />
-        ))}
-
-        <div className="border-t border-[color:var(--separator)] py-3">
-          <div className="mb-2 text-[15px]">{t("settings.background")}</div>
-          <div className="flex flex-wrap gap-2">
-            <BackgroundChip
-              checked={(settings.backgroundMode ?? "none") === "none"}
-              label={t("settings.background.none")}
-              placeholder="—"
-              onChange={() => updateSettings({ backgroundMode: "none" })}
+            })}
+          </div>
+        </>
+      }
+    >
+      {tab === "general" ? (
+        <div
+          role="tabpanel"
+          id="settings-panel-general"
+          aria-labelledby="settings-tab-general"
+        >
+          <Section title={t("settings.language")}>
+            <Radio
+              checked={settings.localeMode === "system"}
+              label={t("settings.language.system")}
+              onChange={() => updateSettings({ localeMode: "system" })}
             />
-            {BACKGROUND_PRESETS.map((preset) => (
-              <BackgroundChip
-                key={preset.id}
-                checked={
-                  settings.backgroundMode === "preset" &&
-                  settings.backgroundPresetId === preset.id
+            {LOCALES.map((loc) => (
+              <Radio
+                key={loc}
+                checked={settings.localeMode === "manual" && settings.locale === loc}
+                label={
+                  (
+                    {
+                      "zh-CN": "简体中文",
+                      "zh-TW": "繁體中文",
+                      en: "English",
+                      ja: "日本語",
+                      ko: "한국어",
+                      vi: "Tiếng Việt",
+                    } as const
+                  )[loc]
                 }
-                label={t(preset.labelKey)}
-                thumb={preset.image}
-                onChange={() =>
-                  updateSettings({
-                    backgroundMode: "preset",
-                    backgroundPresetId: preset.id,
-                  })
-                }
+                onChange={() => setLocaleManual(loc)}
               />
             ))}
-            <BackgroundChip
-              checked={settings.backgroundMode === "upload"}
-              label={t("settings.background.upload")}
-              thumb={uploadPreview ?? undefined}
-              placeholder="+"
-              onChange={() => {
-                if (hasUpload) {
-                  void updateSettings({ backgroundMode: "upload" });
-                } else {
-                  bgFileRef.current?.click();
-                }
+            <div className="mt-1 text-[12px] text-[color:var(--foreground-secondary)]">
+              {locale}
+            </div>
+          </Section>
+
+          <Section title={t("settings.calendarSystem")}>
+            {(["cn", "kr", "vi", "jp"] as CalendarSystem[]).map((sys) => (
+              <Radio
+                key={sys}
+                checked={settings.calendarSystem === sys}
+                label={t(`settings.system.${sys}`)}
+                onChange={() => toggle("calendarSystem", sys)}
+              />
+            ))}
+          </Section>
+
+          <Section title={t("settings.festivals")}>
+            <Toggle
+              label={t("settings.festivals.solarTerms")}
+              checked={settings.showSolarTerms}
+              onChange={(v) => toggle("showSolarTerms", v)}
+            />
+            <Toggle
+              label={t("settings.festivals.ganZhi")}
+              checked={settings.showGanZhi}
+              onChange={(v) => toggle("showGanZhi", v)}
+            />
+            <Toggle
+              label={t("settings.festivals.hanziSideBySide")}
+              checked={settings.hanziSideBySide}
+              onChange={(v) => toggle("hanziSideBySide", v)}
+            />
+            <Toggle
+              label={t("settings.festivals.rokuyo")}
+              checked={settings.showRokuyo}
+              onChange={(v) => toggle("showRokuyo", v)}
+            />
+            <Radio
+              checked={settings.xiaonianDay === 23}
+              label={t("settings.festivals.xiaonian23")}
+              onChange={() => toggle("xiaonianDay", 23)}
+            />
+            <Radio
+              checked={settings.xiaonianDay === 24}
+              label={t("settings.festivals.xiaonian24")}
+              onChange={() => toggle("xiaonianDay", 24)}
+            />
+            <Toggle
+              label={t("settings.festivals.pack.ethnic")}
+              checked={settings.packEthnic}
+              onChange={(v) => toggle("packEthnic", v)}
+            />
+            <Toggle
+              label={t("settings.festivals.pack.regional")}
+              checked={settings.packRegional}
+              onChange={(v) => toggle("packRegional", v)}
+            />
+            <Toggle
+              label={t("settings.festivals.pack.daoist")}
+              checked={settings.packDaoist}
+              onChange={(v) => toggle("packDaoist", v)}
+            />
+            <Toggle
+              label={t("settings.festivals.pack.buddhist")}
+              checked={settings.packBuddhist}
+              onChange={(v) => toggle("packBuddhist", v)}
+            />
+          </Section>
+
+          <Section title={t("settings.data")}>
+            <button
+              type="button"
+              className="block w-full border-b border-[color:var(--separator)] py-3 text-left text-[15px]"
+              onClick={backup}
+            >
+              {t("settings.backup")}
+            </button>
+            <button
+              type="button"
+              className="block w-full border-b border-[color:var(--separator)] py-3 text-left text-[15px]"
+              onClick={() => fileRef.current?.click()}
+            >
+              {t("settings.restore")}
+            </button>
+            <input
+              ref={fileRef}
+              type="file"
+              accept="application/json,.json"
+              className="hidden"
+              onChange={(e) => {
+                const f = e.target.files?.[0];
+                if (f) void restoreFile(f);
               }}
             />
-          </div>
-          <input
-            ref={bgFileRef}
-            type="file"
-            accept="image/*"
-            className="hidden"
-            onChange={(e) => {
-              const f = e.target.files?.[0];
-              e.target.value = "";
-              if (f) void pickBackgroundFile(f);
-            }}
-          />
-          {(settings.backgroundMode === "upload" || hasUpload) && (
-            <div className="mt-2 flex flex-wrap gap-2">
-              <button
-                type="button"
-                className="rounded-full bg-[color:var(--event-pill-bg)] px-3 py-1.5 text-[13px]"
-                onClick={() => bgFileRef.current?.click()}
-              >
-                {t("settings.background.upload")}
-              </button>
-              <button
-                type="button"
-                className="rounded-full bg-[color:var(--event-pill-bg)] px-3 py-1.5 text-[13px] text-[color:var(--accent)]"
-                onClick={() => void removeUploadedBackground()}
-              >
-                {t("settings.background.removeUpload")}
-              </button>
-            </div>
-          )}
-          {(settings.backgroundMode ?? "none") !== "none" && (
-            <div className="mt-3 space-y-3">
-              <SliderRow
-                label={t("settings.background.overlay")}
-                min={30}
-                max={90}
-                value={Math.round((settings.backgroundOverlay ?? 0.68) * 100)}
-                suffix="%"
-                onChange={(v) =>
-                  updateSettings({ backgroundOverlay: v / 100 })
-                }
-              />
-              <SliderRow
-                label={t("settings.background.blur")}
-                min={0}
-                max={16}
-                value={settings.backgroundBlur ?? 4}
-                suffix="px"
-                onChange={(v) => updateSettings({ backgroundBlur: v })}
-              />
-            </div>
-          )}
+            <button
+              type="button"
+              className="block w-full py-3 text-left text-[15px]"
+              onClick={icsExport}
+            >
+              {t("settings.icsExport")}
+            </button>
+          </Section>
         </div>
-      </Section>
+      ) : (
+        <div
+          role="tabpanel"
+          id="settings-panel-appearance"
+          aria-labelledby="settings-tab-appearance"
+        >
+          <Section title={t("settings.theme")} translucent>
+            {(["system", "light", "dark"] as const).map((th) => (
+              <Radio
+                key={th}
+                checked={settings.theme === th}
+                label={t(`settings.theme.${th}`)}
+                onChange={() => {
+                  localStorage.setItem(
+                    "eac-theme-pref",
+                    th === "system" ? "" : th,
+                  );
+                  if (th === "system") localStorage.removeItem("eac-theme-pref");
+                  toggle("theme", th);
+                }}
+              />
+            ))}
+          </Section>
 
-      <Section title={t("settings.festivals")}>
-        <Toggle
-          label={t("settings.festivals.solarTerms")}
-          checked={settings.showSolarTerms}
-          onChange={(v) => toggle("showSolarTerms", v)}
-        />
-        <Toggle
-          label={t("settings.festivals.ganZhi")}
-          checked={settings.showGanZhi}
-          onChange={(v) => toggle("showGanZhi", v)}
-        />
-        <Toggle
-          label={t("settings.festivals.hanziSideBySide")}
-          checked={settings.hanziSideBySide}
-          onChange={(v) => toggle("hanziSideBySide", v)}
-        />
-        <Toggle
-          label={t("settings.festivals.rokuyo")}
-          checked={settings.showRokuyo}
-          onChange={(v) => toggle("showRokuyo", v)}
-        />
-        <Radio
-          checked={settings.xiaonianDay === 23}
-          label={t("settings.festivals.xiaonian23")}
-          onChange={() => toggle("xiaonianDay", 23)}
-        />
-        <Radio
-          checked={settings.xiaonianDay === 24}
-          label={t("settings.festivals.xiaonian24")}
-          onChange={() => toggle("xiaonianDay", 24)}
-        />
-        <Toggle
-          label={t("settings.festivals.pack.ethnic")}
-          checked={settings.packEthnic}
-          onChange={(v) => toggle("packEthnic", v)}
-        />
-        <Toggle
-          label={t("settings.festivals.pack.regional")}
-          checked={settings.packRegional}
-          onChange={(v) => toggle("packRegional", v)}
-        />
-        <Toggle
-          label={t("settings.festivals.pack.daoist")}
-          checked={settings.packDaoist}
-          onChange={(v) => toggle("packDaoist", v)}
-        />
-        <Toggle
-          label={t("settings.festivals.pack.buddhist")}
-          checked={settings.packBuddhist}
-          onChange={(v) => toggle("packBuddhist", v)}
-        />
-      </Section>
-
-      <Section title={t("settings.data")}>
-        <button
-          type="button"
-          className="block w-full border-b border-[color:var(--separator)] py-3 text-left text-[15px]"
-          onClick={backup}
-        >
-          {t("settings.backup")}
-        </button>
-        <button
-          type="button"
-          className="block w-full border-b border-[color:var(--separator)] py-3 text-left text-[15px]"
-          onClick={() => fileRef.current?.click()}
-        >
-          {t("settings.restore")}
-        </button>
-        <input
-          ref={fileRef}
-          type="file"
-          accept="application/json,.json"
-          className="hidden"
-          onChange={(e) => {
-            const f = e.target.files?.[0];
-            if (f) void restoreFile(f);
-          }}
-        />
-        <button
-          type="button"
-          className="block w-full py-3 text-left text-[15px]"
-          onClick={icsExport}
-        >
-          {t("settings.icsExport")}
-        </button>
-      </Section>
+          <Section title={t("settings.background")} translucent>
+            <div className="flex flex-wrap gap-2 py-2">
+              <BackgroundChip
+                checked={(settings.backgroundMode ?? "none") === "none"}
+                label={t("settings.background.none")}
+                placeholder="—"
+                onChange={() => updateSettings({ backgroundMode: "none" })}
+              />
+              {BACKGROUND_PRESETS.map((preset) => (
+                <BackgroundChip
+                  key={preset.id}
+                  checked={
+                    settings.backgroundMode === "preset" &&
+                    settings.backgroundPresetId === preset.id
+                  }
+                  label={t(preset.labelKey)}
+                  thumb={preset.image}
+                  onChange={() =>
+                    updateSettings({
+                      backgroundMode: "preset",
+                      backgroundPresetId: preset.id,
+                    })
+                  }
+                />
+              ))}
+              <BackgroundChip
+                checked={settings.backgroundMode === "upload"}
+                label={t("settings.background.upload")}
+                thumb={uploadPreview ?? undefined}
+                placeholder="+"
+                onChange={() => {
+                  if (hasUpload) {
+                    void updateSettings({ backgroundMode: "upload" });
+                  } else {
+                    bgFileRef.current?.click();
+                  }
+                }}
+              />
+            </div>
+            <input
+              ref={bgFileRef}
+              type="file"
+              accept="image/*"
+              className="hidden"
+              onChange={(e) => {
+                const f = e.target.files?.[0];
+                e.target.value = "";
+                if (f) void pickBackgroundFile(f);
+              }}
+            />
+            {(settings.backgroundMode === "upload" || hasUpload) && (
+              <div className="mb-2 flex flex-wrap gap-2">
+                <button
+                  type="button"
+                  className="rounded-full bg-[color:var(--event-pill-bg)] px-3 py-1.5 text-[13px]"
+                  onClick={() => bgFileRef.current?.click()}
+                >
+                  {t("settings.background.upload")}
+                </button>
+                <button
+                  type="button"
+                  className="rounded-full bg-[color:var(--event-pill-bg)] px-3 py-1.5 text-[13px] text-[color:var(--accent)]"
+                  onClick={() => void removeUploadedBackground()}
+                >
+                  {t("settings.background.removeUpload")}
+                </button>
+              </div>
+            )}
+            {(settings.backgroundMode ?? "none") !== "none" && (
+              <div className="space-y-3 border-t border-[color:var(--separator)] py-3">
+                <SliderRow
+                  label={t("settings.background.overlay")}
+                  min={30}
+                  max={90}
+                  value={Math.round((settings.backgroundOverlay ?? 0.68) * 100)}
+                  suffix="%"
+                  onChange={(v) =>
+                    updateSettings({ backgroundOverlay: v / 100 })
+                  }
+                />
+                <SliderRow
+                  label={t("settings.background.blur")}
+                  min={0}
+                  max={16}
+                  value={settings.backgroundBlur ?? 4}
+                  suffix="px"
+                  onChange={(v) => updateSettings({ backgroundBlur: v })}
+                />
+              </div>
+            )}
+          </Section>
+        </div>
+      )}
     </BottomSheet>
   );
 }
 
-function Section({ title, children }: { title: string; children: React.ReactNode }) {
+function Section({
+  title,
+  children,
+  translucent = false,
+}: {
+  title: string;
+  children: React.ReactNode;
+  translucent?: boolean;
+}) {
   return (
-    <section className="mb-5 overflow-hidden rounded-2xl bg-[color:var(--surface-elevated)] px-4 py-2">
+    <section
+      className={`mb-5 overflow-hidden rounded-2xl px-4 py-2 ${
+        translucent
+          ? "settings-section-glass"
+          : "bg-[color:var(--surface-elevated)]"
+      }`}
+    >
       <div className="py-2 text-[13px] font-semibold text-[color:var(--foreground-secondary)]">
         {title}
       </div>
