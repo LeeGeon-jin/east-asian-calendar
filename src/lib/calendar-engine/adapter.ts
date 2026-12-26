@@ -267,7 +267,7 @@ const MONTH_ZH_TW = [
   "臘月",
 ];
 
-/** Format traditional day number for display */
+/** Format traditional day number for display (detail / week / archive — full wording) */
 export function formatTraditionalDay(day: number, locale: AppLocale): string {
   if (locale === "zh-CN" || locale === "zh-TW" || locale === "ja") {
     return DAY_ZH[day] ?? String(day);
@@ -282,6 +282,21 @@ export function formatTraditionalDay(day: number, locale: AppLocale): string {
   }
   // en: use Chinese characters for authenticity in East Asian calendar context
   return DAY_ZH[day] ?? String(day);
+}
+
+/**
+ * Compact traditional day label for month / year calendar cells.
+ * zh-CN / zh-TW keep classic two-character names; vi / ko / ja / en use
+ * plain Arabic numerals so narrow grids stay aligned (no wrap / truncation).
+ */
+export function formatTraditionalDayCell(
+  day: number,
+  locale: AppLocale,
+): string {
+  if (locale === "zh-CN" || locale === "zh-TW") {
+    return DAY_ZH[day] ?? String(day);
+  }
+  return String(day);
 }
 
 /** Format traditional month name */

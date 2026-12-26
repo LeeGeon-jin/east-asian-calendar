@@ -5,7 +5,7 @@ import { useApp } from "@/app/providers";
 import {
   daysInTraditionalMonth,
   formatGregorianMonthLabel,
-  formatTraditionalDay,
+  formatTraditionalDayCell,
   formatTraditionalMonth,
   getYearStemBranch,
   monthsInTraditionalYear,
@@ -147,7 +147,7 @@ export function MonthView({ onOpenDay, onOpenDetail, scrollToken }: MonthViewPro
                         )}
                       >
                         <span className="text-[15px] font-semibold leading-none">
-                          {formatTraditionalDay(traditional.day, locale)}
+                          {formatTraditionalDayCell(traditional.day, locale)}
                         </span>
                         <span
                           className={cn(
