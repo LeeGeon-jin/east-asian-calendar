@@ -25,7 +25,10 @@ export function TopBar({
   onSearch,
   onAdd,
 }: TopBarProps) {
-  const { t } = useApp();
+  const { t, locale, settings } = useApp();
+  const backParts = backLabel ? backLabel.split(" · ") : [];
+  const backNom =
+    locale === "vi" && settings.hanziSideBySide ? " font-nom" : "";
   return (
     <header className="no-print z-30 flex items-center justify-between gap-2 px-3 pb-2 pt-[calc(0.5rem+var(--safe-top))]">
       <div className="min-w-0 flex-1">
@@ -33,10 +36,24 @@ export function TopBar({
           <button
             type="button"
             onClick={onBack}
-            className="glass-pill max-w-full px-3 py-1.5 text-[15px] font-medium leading-tight text-[color:var(--accent)]"
+            className={`glass-pill inline-flex min-h-14 max-w-full items-center px-4 py-2 text-[15px] font-medium leading-snug text-[color:var(--accent)]${backNom}`}
           >
-            <span className="inline-block max-w-[min(52vw,14rem)] truncate align-bottom">
-              ‹ {backLabel}
+            {/*
+              Match right action-pill height (h-11 + p-1.5). Never truncate —
+              grow/wrap at · boundaries so labels like `tháng Một · 𣎃𠬠` stay intact.
+            */}
+            <span className="inline-flex min-w-0 flex-wrap items-baseline gap-x-1.5">
+              <span className="whitespace-nowrap">‹</span>
+              {backParts.map((part, i) => (
+                <span key={`${i}-${part}`} className="contents">
+                  {i > 0 ? (
+                    <span className="whitespace-nowrap" aria-hidden="true">
+                      ·
+                    </span>
+                  ) : null}
+                  <span className="whitespace-nowrap">{part}</span>
+                </span>
+              ))}
             </span>
           </button>
         ) : title ? (
@@ -45,7 +62,7 @@ export function TopBar({
           </h1>
         ) : null}
       </div>
-      <div className="glass-pill flex items-center gap-1 p-1.5">
+      <div className="glass-pill flex shrink-0 items-center gap-1 p-1.5">
         {showViewToggle && (
           <button
             type="button"
