@@ -79,6 +79,11 @@
   --font-sans: var(--font-system);
 }
 
+/* Prefer NomNaTong for Chữ Nôm / Ext-B glyphs (e.g. 𡤓). */
+.font-nom {
+  font-family: "NomNaTongSubset", var(--font-system);
+}
+
 * {
   box-sizing: border-box;
 }

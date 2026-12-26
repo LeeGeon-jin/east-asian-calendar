@@ -1,6 +1,8 @@
 import { describe, expect, it } from "vitest";
 import {
   formatDetailDateLine,
+  formatEventFormLabel,
+  formatSettingsLabel,
   formatFestivalTitle,
   formatMonthSectionTitle,
   formatMonthTitle,
@@ -286,5 +288,103 @@ describe("no parentheses in side-by-side titles", () => {
     expect(
       formatMonthSectionTitle(2026, 10, false, "en", true),
     ).not.toMatch(/[（）()]/);
+  });
+});
+
+describe("Event form side-by-side labels", () => {
+  it("Vietnamese New Event title uses word-for-word 事件𡤓", () => {
+    expect(
+      formatEventFormLabel("event.new", "Sự kiện mới", "vi", true),
+    ).toBe("Sự kiện mới · 事件𡤓");
+    expect(
+      formatEventFormLabel("event.new", "Sự kiện mới", "vi", true),
+    ).toContain("\u{21913}");
+    expect(
+      formatEventFormLabel("event.new", "Sự kiện mới", "vi", false),
+    ).toBe("Sự kiện mới");
+  });
+
+  it("Korean form labels use authentic Hanja without forcing native words", () => {
+    expect(formatEventFormLabel("event.new", "새 일정", "ko", true)).toBe(
+      "새 일정 · 새 日程",
+    );
+    expect(formatEventFormLabel("event.title", "제목", "ko", true)).toBe(
+      "제목 · 題目",
+    );
+    expect(formatEventFormLabel("event.date", "음력 날짜", "ko", true)).toBe(
+      "음력 날짜 · 陰曆 날짜",
+    );
+    expect(formatEventFormLabel("event.repeat", "반복", "ko", true)).toBe(
+      "반복 · 反復",
+    );
+    expect(formatEventFormLabel("event.notes", "기록", "ko", true)).toBe(
+      "기록 · 記錄",
+    );
+    expect(formatEventFormLabel("save", "저장", "ko", true)).toBe(
+      "저장 · 貯藏",
+    );
+    // Pure native — no Hanja forced onto 알림
+    expect(formatEventFormLabel("event.reminder", "알림", "ko", true)).toBe(
+      "알림",
+    );
+    expect(formatEventFormLabel("event.new", "새 일정", "ko", true)).not.toMatch(
+      /[（）()]/,
+    );
+  });
+
+  it("English New Event title side-by-side", () => {
+    expect(formatEventFormLabel("event.new", "New Event", "en", true)).toBe(
+      "New Event · 新建事件",
+    );
+    expect(formatEventFormLabel("event.new", "New Event", "en", false)).toBe(
+      "New Event",
+    );
+  });
+});
+
+describe("Settings sheet side-by-side labels", () => {
+  it("Korean settings title, tabs, and sections", () => {
+    expect(formatSettingsLabel("settings", "설정", "ko", true)).toBe(
+      "설정 · 設定",
+    );
+    expect(
+      formatSettingsLabel("settings.tab.general", "일반", "ko", true),
+    ).toBe("일반 · 一般");
+    expect(
+      formatSettingsLabel("settings.tab.appearance", "화면", "ko", true),
+    ).toBe("화면 · 畫面");
+    expect(
+      formatSettingsLabel("settings.language", "표시 언어", "ko", true),
+    ).toBe("표시 언어 · 表示 言語");
+    expect(
+      formatSettingsLabel("settings.calendarSystem", "역법 체계", "ko", true),
+    ).toBe("역법 체계 · 曆法 體系");
+    expect(
+      formatSettingsLabel("settings.festivals", "명절과 문화", "ko", true),
+    ).toBe("명절과 문화 · 名節과 文化");
+    expect(formatSettingsLabel("settings", "설정", "ko", true)).not.toMatch(
+      /[（）()]/,
+    );
+  });
+
+  it("Vietnamese settings title uses verified 掑達", () => {
+    expect(formatSettingsLabel("settings", "Cài đặt", "vi", true)).toBe(
+      "Cài đặt · 掑達",
+    );
+    expect(
+      formatSettingsLabel("settings.language", "Ngôn ngữ hiển thị", "vi", true),
+    ).toBe("Ngôn ngữ hiển thị · 言語顯示");
+    expect(
+      formatSettingsLabel("settings.calendarSystem", "Hệ lịch", "vi", true),
+    ).toBe("Hệ lịch · 系曆");
+    expect(
+      formatSettingsLabel("settings.tab.appearance", "Sắc thái", "vi", true),
+    ).toBe("Sắc thái · 色態");
+  });
+
+  it("English settings title side-by-side", () => {
+    expect(formatSettingsLabel("settings", "Settings", "en", true)).toBe(
+      "Settings · 設定",
+    );
   });
 });

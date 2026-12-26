@@ -316,3 +316,98 @@ export function formatDetailDateLine(options: {
   const monthDay = formatTraditionalMonthDay(month, day, isLeapMonth, locale);
   return `${year} ${monthDay} · ${gregorianYmd}`;
 }
+
+/**
+ * Side-by-side traditional characters for chrome labels (Event form + Settings).
+ * Pure native words (알림, 새, 날짜, …) stay as Hangul / quốc ngữ; only
+ * verified Sino-Korean / Hán-Việt / Chữ Nôm / Hanzi counterparts are paired.
+ * Never wraps in parentheses.
+ */
+const UI_LABEL_SIDE: Partial<
+  Record<AppLocale, Partial<Record<string, string>>>
+> = {
+  vi: {
+    "event.new": "事件𡤓", // Sự=事, kiện=件, mới=𡤓 (U+21913)
+    settings: "掑達", // Cài đặt — cài=掑, đặt=達 (Wiktionary)
+    // "Chung" (General tab) has no single verified Nôm we can assert — leave unpaired
+    "settings.tab.appearance": "色態", // Sắc thái
+    "settings.language": "言語顯示", // Ngôn ngữ hiển thị
+    "settings.theme": "色態交面", // Sắc thái giao diện
+    "settings.calendarSystem": "系曆", // Hệ lịch
+    "settings.festivals": "禮會 & 文化", // Lễ hội & văn hóa
+    "settings.festivals.solarTerms": "24節氣",
+    "settings.festivals.ganZhi": "干支",
+    "settings.background": "形 nền", // Hình nền — nền is native
+  },
+  en: {
+    "event.new": "新建事件",
+    settings: "設定",
+    "settings.tab.general": "一般",
+    "settings.tab.appearance": "外觀",
+    "settings.language": "顯示語言",
+    "settings.theme": "主題",
+    "settings.calendarSystem": "曆法體系",
+    "settings.festivals": "節慶與文化",
+    "settings.data": "資料",
+    "settings.background": "背景",
+  },
+  ko: {
+    "event.new": "새 日程",
+    "event.title": "題目",
+    "event.date": "陰曆 날짜",
+    allDay: "終日",
+    "event.repeat": "反復",
+    "event.repeat.yearly": "陰曆 每年",
+    "event.repeat.monthly": "陰曆 每月",
+    "event.notes": "記錄",
+    save: "貯藏",
+    "event.specialRules": "陰曆 特殊 날짜 規則",
+    "event.leapMonth": "閏月",
+    "event.leapEvent": "閏月 日程",
+    "event.leapRegular": "閏月이 있는 해의 一般日",
+    settings: "設定",
+    "settings.tab.general": "一般",
+    "settings.tab.appearance": "畫面",
+    "settings.language": "表示 言語",
+    "settings.theme": "畫面 色調",
+    "settings.calendarSystem": "曆法 體系",
+    "settings.festivals": "名節과 文化",
+    "settings.festivals.solarTerms": "24節氣",
+    "settings.festivals.ganZhi": "干支",
+    "settings.festivals.hanziSideBySide": "傳統 漢字 倂記",
+    "settings.data": "資料 保管",
+    "settings.background": "背景",
+  },
+};
+
+function formatUiSideBySideLabel(
+  key: string,
+  primary: string,
+  locale: AppLocale,
+  sideBySide: boolean,
+): string {
+  if (!sideBySide || !localeShowsHanziSideBySide(locale)) return primary;
+  const hanzi = UI_LABEL_SIDE[locale]?.[key];
+  if (!hanzi || hanzi === primary) return primary;
+  return joinWithHanzi(primary, hanzi);
+}
+
+/** New/Edit Event sheet label with optional traditional side-by-side. */
+export function formatEventFormLabel(
+  key: string,
+  primary: string,
+  locale: AppLocale,
+  sideBySide: boolean,
+): string {
+  return formatUiSideBySideLabel(key, primary, locale, sideBySide);
+}
+
+/** Settings sheet title / tab / section label with optional side-by-side. */
+export function formatSettingsLabel(
+  key: string,
+  primary: string,
+  locale: AppLocale,
+  sideBySide: boolean,
+): string {
+  return formatUiSideBySideLabel(key, primary, locale, sideBySide);
+}
