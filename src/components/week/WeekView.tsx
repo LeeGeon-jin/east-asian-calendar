@@ -8,6 +8,7 @@ import {
   formatTraditionalDateTitle,
   formatTraditionalDay,
   formatTraditionalDayCell,
+  getRokuyo,
   mondayBasedWeekday,
   todayInSystem,
   toTraditional,
@@ -68,6 +69,7 @@ type StripPaneProps = {
   system: CalendarSystem;
   locale: Locale;
   sideBySide: boolean;
+  showRokuyo: boolean;
   t: Translate;
   onSelectDay: (ymd: string) => void;
 };
@@ -80,6 +82,7 @@ function WeekStripPane({
   system,
   locale,
   sideBySide,
+  showRokuyo,
   t,
   onSelectDay,
 }: StripPaneProps) {
@@ -95,6 +98,7 @@ function WeekStripPane({
         const dow = headerOrder[i];
         const circle = dayCircleClass(isSel, isToday);
         const contrastOnCircle = isSel;
+        const rokuyo = showRokuyo ? getRokuyo(ymd, system, locale).name : null;
         return (
           <button
             key={ymd}
@@ -152,6 +156,11 @@ function WeekStripPane({
                 {formatGregorianDayNumber(tr.solarDate)}
               </span>
             </span>
+            {rokuyo ? (
+              <span className="max-w-full truncate text-[9px] leading-none text-[color:var(--foreground-secondary)]">
+                {rokuyo}
+              </span>
+            ) : null}
           </button>
         );
       })}
@@ -199,6 +208,9 @@ function DayPane({
   const timed = dayItems.filter((i) => !i.allDay);
   const localMinutes = now.getHours() * 60 + now.getMinutes();
   const showNow = ymd === today;
+  const rokuyoName = settings.showRokuyo
+    ? getRokuyo(ymd, system, locale).name
+    : null;
   const scrollRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
@@ -259,6 +271,7 @@ function DayPane({
           {formatSolarDateWithDayStem(trad.solarDate, locale, {
             showGanZhi: settings.showGanZhi,
             sideBySide,
+            rokuyo: rokuyoName,
           })}
         </div>
       </div>
@@ -462,6 +475,7 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
               system={system}
               locale={locale}
               sideBySide={sideBySide}
+              showRokuyo={settings.showRokuyo}
               t={t}
               onSelectDay={setSelectedYmd}
             />

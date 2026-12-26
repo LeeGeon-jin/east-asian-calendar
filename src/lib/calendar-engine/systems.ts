@@ -37,3 +37,11 @@ export function defaultSystemForLocale(
 export function defaultShowSanfuShujiu(system: CalendarSystem): boolean {
   return system !== "jp";
 }
+
+/**
+ * Default for the Japanese Rokuyo (`showRokuyo`) toggle by calendar system.
+ * On for Japanese; off for Chinese / Vietnamese / Korean.
+ */
+export function defaultShowRokuyo(system: CalendarSystem): boolean {
+  return system === "jp";
+}

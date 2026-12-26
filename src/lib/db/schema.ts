@@ -3,6 +3,7 @@ import { z } from "zod";
 import type { CalendarSystem } from "@/lib/calendar-engine";
 import type { Locale } from "@/i18n";
 import { resolveShowSanfuShujiu } from "@/lib/sanfu-shujiu-setting";
+import { resolveShowRokuyo } from "@/lib/rokuyo-setting";
 import { defaultWeekStartForLocale } from "@/lib/week-start";
 
 export const UserEventSchema = z.object({
@@ -52,7 +53,13 @@ export const SettingsSchema = z.object({
    * (on for cn/vi/kr, off for jp). Set true when the user toggles it.
    */
   showSanfuShujiuManual: z.boolean().default(false),
+  /** Japanese Rokuyo (六曜) day labels. */
   showRokuyo: z.boolean().default(false),
+  /**
+   * When false, `showRokuyo` follows the calendar-system default
+   * (on for jp, off for cn/vi/kr). Set true when the user toggles it.
+   */
+  showRokuyoManual: z.boolean().default(false),
   /** Kept for old backup JSON compatibility; both Xiaonian days always display. */
   xiaonianDay: z.union([z.literal(23), z.literal(24)]).default(23),
   packEthnic: z.boolean().default(false),
@@ -80,6 +87,7 @@ export const DEFAULT_SETTINGS: AppSettings = {
   showSanfuShujiu: true,
   showSanfuShujiuManual: false,
   showRokuyo: false,
+  showRokuyoManual: false,
   xiaonianDay: 23,
   packEthnic: false,
   packRegional: false,
@@ -139,15 +147,32 @@ export class CalendarDB extends Dexie {
 
 export const db = typeof indexedDB !== "undefined" ? new CalendarDB() : null;
 
-function finalizeSettings(parsed: AppSettings): AppSettings {
+/** Align linked festival toggles after parse / merge (also used by tests). */
+export function finalizeSettings(parsed: AppSettings): AppSettings {
+  let next = parsed;
+
   // No manual override → keep the effective toggle aligned with calendar system.
-  if (!parsed.showSanfuShujiuManual) {
-    const linked = resolveShowSanfuShujiu(parsed);
-    if (linked !== parsed.showSanfuShujiu) {
-      return { ...parsed, showSanfuShujiu: linked };
+  if (!next.showSanfuShujiuManual) {
+    const linked = resolveShowSanfuShujiu(next);
+    if (linked !== next.showSanfuShujiu) {
+      next = { ...next, showSanfuShujiu: linked };
     }
   }
-  return parsed;
+
+  if (!next.showRokuyoManual) {
+    // Old rows without showRokuyoManual: preserve an existing opt-in on
+    // systems whose default is off (cn/vi/kr) by treating it as manual.
+    if (next.showRokuyo && next.calendarSystem !== "jp") {
+      next = { ...next, showRokuyoManual: true };
+    } else {
+      const linked = resolveShowRokuyo(next);
+      if (linked !== next.showRokuyo) {
+        next = { ...next, showRokuyo: linked };
+      }
+    }
+  }
+
+  return next;
 }
 
 export async function getSettings(): Promise<AppSettings> {

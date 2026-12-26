@@ -15,6 +15,7 @@ import {
   formatMonthSectionTitle,
   formatTraditionalDayCell,
   formatYearStemBranch,
+  getRokuyo,
   mondayBasedWeekday,
   monthTitleParts,
   todayInSystem,
@@ -402,6 +403,9 @@ export function MonthView({
                       : locale === "vi"
                         ? formatGregorianDayNumber(gregorian.day)
                         : String(gregorian.day);
+                  const rokuyo = settings.showRokuyo
+                    ? getRokuyo(ymd, system, locale).name
+                    : null;
                   return (
                     <button
                       key={ymd}
@@ -451,6 +455,11 @@ export function MonthView({
                           {gLabel}
                         </span>
                       </div>
+                      {rokuyo ? (
+                        <span className="mt-0.5 max-w-full truncate text-[9px] leading-none text-[color:var(--foreground-secondary)]">
+                          {rokuyo}
+                        </span>
+                      ) : null}
                       <div className="mt-0.5 flex w-full min-w-0 flex-col gap-0.5">
                         {dayItems.map((item) => (
                           <div

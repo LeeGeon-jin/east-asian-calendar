@@ -171,18 +171,26 @@ export function formatDayStemBranch(
 }
 
 /**
- * Gregorian date line with optional day stem-branch:
- * `26-12-2026 · Giáp Tuất 甲戌` / `2026-12-26 · 갑술 甲戌`.
+ * Gregorian date line with optional day stem-branch and/or Rokuyo:
+ * `26-12-2026 · Giáp Tuất 甲戌 · 仏滅` / `2026-12-26 · 大安`.
  */
 export function formatSolarDateWithDayStem(
   date: string | GregorianDate,
   locale: AppLocale,
-  options: { showGanZhi: boolean; sideBySide: boolean },
+  options: {
+    showGanZhi: boolean;
+    sideBySide: boolean;
+    /** Rokuyo label to append when the toggle is on (already localized). */
+    rokuyo?: string | null;
+  },
 ): string {
   const solarDate = solarYmd(date);
-  const gregorian = formatGregorianDate(solarDate, locale);
-  if (!options.showGanZhi) return gregorian;
-  return `${gregorian} · ${formatDayStemBranch(solarDate, locale, options.sideBySide)}`;
+  const parts: string[] = [formatGregorianDate(solarDate, locale)];
+  if (options.showGanZhi) {
+    parts.push(formatDayStemBranch(solarDate, locale, options.sideBySide));
+  }
+  if (options.rokuyo) parts.push(options.rokuyo);
+  return parts.join(" · ");
 }
 
 /**

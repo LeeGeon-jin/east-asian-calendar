@@ -570,31 +570,44 @@ export function formatGregorianMonthLabel(
   return `${month}月`;
 }
 
+/** Rokuyo names in Japanese (also used for CJK / ko / vi UI). */
+const ROKUYO_JA = ["大安", "赤口", "先勝", "友引", "先負", "仏滅"] as const;
+/** English romanizations for Rokuyo (index matches ROKUYO_JA). */
+const ROKUYO_EN = [
+  "Taian",
+  "Shakku",
+  "Sensho",
+  "Tomobiki",
+  "Sembu",
+  "Butsumetsu",
+] as const;
+
 /**
- * Japanese Rokuyo (六曜) for a Gregorian date.
- * Cycle of 6 starting from a known epoch near traditional New Year reckoning.
+ * Rokuyo index from traditional month + day.
+ * Formula: `(month + day) % 6` with 0=大安 … 5=仏滅.
+ * Leap months use the same month number as the regular month.
+ */
+export function rokuyoIndex(traditionalMonth: number, traditionalDay: number): number {
+  return (((traditionalMonth + traditionalDay) % 6) + 6) % 6;
+}
+
+export function rokuyoName(index: number, locale: AppLocale = "ja"): string {
+  const i = ((index % 6) + 6) % 6;
+  return locale === "en" ? ROKUYO_EN[i] : ROKUYO_JA[i];
+}
+
+/**
+ * Japanese Rokuyo (六曜) for a Gregorian date under the active calendar system.
+ * Uses traditional month/day: `(month + day) % 6` (leap month keeps the same month number).
  */
 export function getRokuyo(
   date: string | GregorianDate,
+  system: CalendarSystem = "jp",
   locale: AppLocale = "ja",
 ): { index: number; name: string } {
-  const namesJa = ["大安", "赤口", "先勝", "友引", "先負", "仏滅"];
-  const namesEn = [
-    "Taian",
-    "Sekkgu",
-    "Sensho",
-    "Tomobiki",
-    "Sembu",
-    "Butsumetsu",
-  ];
-  const ymd = typeof date === "string" ? parseYmd(date) : date;
-  // Simple continuous cycle from a fixed epoch (1900-01-01 → index 0)
-  const utc = Date.UTC(ymd.year, ymd.month - 1, ymd.day);
-  const epoch = Date.UTC(1900, 0, 1);
-  const days = Math.floor((utc - epoch) / 86400000);
-  const index = ((days % 6) + 6) % 6;
-  const name = locale === "en" ? namesEn[index] : namesJa[index];
-  return { index, name };
+  const trad = toTraditional(date, system, locale);
+  const index = rokuyoIndex(trad.month, trad.day);
+  return { index, name: rokuyoName(index, locale) };
 }
 
 export function getYearStemBranch(
