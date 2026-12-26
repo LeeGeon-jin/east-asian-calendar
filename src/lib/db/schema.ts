@@ -17,6 +17,7 @@ export const UserEventSchema = z.object({
   startTime: z.string().optional(),
   endTime: z.string().optional(),
   repeat: z.enum(["none", "yearlyTraditional", "monthlyTraditional"]).default("none"),
+  /** Minutes before start; null = none. All-day 09:00 presets use offsets vs local midnight (see reminders.ts). */
   reminderMinutes: z.number().int().nullable().optional(),
   missingDay30: z.enum(["advance29", "defer1", "skip"]).default("advance29"),
   leapMonthRegular: z.enum(["regularOnly", "leapOnly", "both"]).default("regularOnly"),

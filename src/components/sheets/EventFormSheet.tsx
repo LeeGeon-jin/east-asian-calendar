@@ -23,6 +23,12 @@ import {
 } from "@/lib/calendar-engine";
 import type { UserEvent } from "@/lib/db/schema";
 import type { MessageKey } from "@/i18n/messages/en";
+import {
+  coerceReminderForMode,
+  defaultReminderMinutes,
+  reminderLabelKey,
+  reminderOptionsForMode,
+} from "@/lib/events/reminders";
 
 export function EventFormSheet() {
   const {
@@ -52,7 +58,9 @@ export function EventFormSheet() {
   const [startTime, setStartTime] = useState("09:00");
   const [endTime, setEndTime] = useState("10:00");
   const [repeat, setRepeat] = useState<UserEvent["repeat"]>("none");
-  const [reminder, setReminder] = useState<number | null>(15);
+  const [reminder, setReminder] = useState<number | null>(
+    defaultReminderMinutes(true),
+  );
   const [notes, setNotes] = useState("");
   const [missingDay30, setMissingDay30] =
     useState<UserEvent["missingDay30"]>("advance29");
@@ -74,7 +82,12 @@ export function EventFormSheet() {
       setStartTime(editingEvent.startTime ?? "09:00");
       setEndTime(editingEvent.endTime ?? "10:00");
       setRepeat(editingEvent.repeat);
-      setReminder(editingEvent.reminderMinutes ?? null);
+      setReminder(
+        coerceReminderForMode(
+          editingEvent.reminderMinutes ?? null,
+          editingEvent.allDay,
+        ),
+      );
       setNotes(editingEvent.notes ?? "");
       setMissingDay30(editingEvent.missingDay30);
       setLeapMonthRegular(editingEvent.leapMonthRegular);
@@ -87,10 +100,21 @@ export function EventFormSheet() {
       setDay(b.day);
       setIsLeapMonth(b.isLeapMonth);
       setAllDay(true);
+      setStartTime("09:00");
+      setEndTime("10:00");
       setRepeat("none");
+      setReminder(defaultReminderMinutes(true));
       setNotes("");
+      setMissingDay30("advance29");
+      setLeapMonthRegular("regularOnly");
+      setLeapMonthEvent("preferLeap");
     }
   }, [open, editingEvent, selectedYmd, system, locale]);
+
+  function onAllDayChange(nextAllDay: boolean) {
+    setAllDay(nextAllDay);
+    setReminder((current) => coerceReminderForMode(current, nextAllDay));
+  }
 
   const yearOptions = useMemo(() => listYearOptions(locale), [locale]);
   const monthOptions = useMemo(
@@ -308,7 +332,11 @@ export function EventFormSheet() {
 
       <label className="mb-3 flex items-center justify-between rounded-xl bg-[color:var(--surface-elevated)] px-3 py-3">
         <span>{label("allDay")}</span>
-        <input type="checkbox" checked={allDay} onChange={(e) => setAllDay(e.target.checked)} />
+        <input
+          type="checkbox"
+          checked={allDay}
+          onChange={(e) => onAllDayChange(e.target.checked)}
+        />
       </label>
       {!allDay && (
         <div className="mb-3 flex gap-2">
@@ -376,15 +404,24 @@ export function EventFormSheet() {
         <div className="mb-1 text-[13px] text-[color:var(--foreground-secondary)]">{label("event.reminder")}</div>
         <select
           className="w-full rounded-xl bg-[color:var(--surface-elevated)] px-3 py-3"
-          value={reminder ?? -1}
-          onChange={(e) => setReminder(Number(e.target.value) < 0 ? null : Number(e.target.value))}
+          value={reminder == null ? "none" : String(reminder)}
+          onChange={(e) => {
+            const v = e.target.value;
+            setReminder(v === "none" ? null : Number(v));
+          }}
         >
-          <option value={-1}>{t("event.reminder.none")}</option>
-          <option value={0}>{t("event.reminder.0")}</option>
-          <option value={5}>{t("event.reminder.5")}</option>
-          <option value={15}>{t("event.reminder.15")}</option>
-          <option value={60}>{t("event.reminder.60")}</option>
-          <option value={1440}>{t("event.reminder.1440")}</option>
+          <option value="none">{t("event.reminder.none")}</option>
+          {reminderOptionsForMode(allDay).map((minutes) => {
+            const key = reminderLabelKey(minutes, allDay);
+            return (
+              <option
+                key={`${allDay ? "allDay" : "timed"}-${minutes}`}
+                value={String(minutes)}
+              >
+                {key ? t(key) : String(minutes)}
+              </option>
+            );
+          })}
         </select>
       </label>
 
