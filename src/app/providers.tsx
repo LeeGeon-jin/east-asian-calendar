@@ -18,7 +18,6 @@ import {
 } from "@/i18n";
 import {
   DEFAULT_SETTINGS,
-  db,
   deleteEvent as dbDeleteEvent,
   getSettings,
   listEvents,
@@ -114,18 +113,12 @@ export function AppProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     (async () => {
-      const raw = db ? await db.settings.get("app") : null;
       const s = await getSettings();
-      // First visit: sync calendar system + week start from detected locale
+      // First visit: sync calendar system from detected locale
       if (s.localeMode === "system") {
         const loc = detectSystemLocale(navigator.language);
         if (s.calendarSystem === "cn" && loc !== "en" && loc !== "zh-CN" && loc !== "zh-TW") {
           s.calendarSystem = defaultSystemForLocale(loc);
-        }
-        // Seed weekStart from locale only when unset in storage (never clobber a
-        // manual Monday/Sunday choice already persisted by the user).
-        if (!raw || !("weekStart" in raw)) {
-          s.weekStart = defaultWeekStartForLocale(loc);
         }
         s.locale = loc;
       }

@@ -1,7 +1,8 @@
 import Dexie, { type Table } from "dexie";
 import { z } from "zod";
 import type { CalendarSystem } from "@/lib/calendar-engine";
-import type { Locale } from "@/i18n";
+import { detectSystemLocale, type Locale } from "@/i18n/locales";
+import { defaultWeekStartForLocale } from "@/lib/calendar-engine/week-start";
 
 export const UserEventSchema = z.object({
   id: z.string(),
@@ -127,10 +128,30 @@ export class CalendarDB extends Dexie {
 
 export const db = typeof indexedDB !== "undefined" ? new CalendarDB() : null;
 
+/** Fill in the active locale's default for settings saved before weekStart existed. */
+function parseSettingsWithWeekStart(input: object): AppSettings {
+  const parsed = SettingsSchema.parse(input);
+  if (!("weekStart" in input) || (input as { weekStart?: unknown }).weekStart === undefined) {
+    const locale =
+      parsed.localeMode === "manual"
+        ? parsed.locale
+        : typeof navigator !== "undefined"
+          ? detectSystemLocale(navigator.language)
+          : parsed.locale;
+    parsed.weekStart = defaultWeekStartForLocale(locale);
+  }
+  return parsed;
+}
+
 export async function getSettings(): Promise<AppSettings> {
   if (!db) return DEFAULT_SETTINGS;
   const row = await db.settings.get("app");
-  return row ? SettingsSchema.parse(row) : DEFAULT_SETTINGS;
+  if (row) return parseSettingsWithWeekStart(row);
+  const locale =
+    typeof navigator !== "undefined"
+      ? detectSystemLocale(navigator.language)
+      : DEFAULT_SETTINGS.locale;
+  return { ...DEFAULT_SETTINGS, weekStart: defaultWeekStartForLocale(locale) };
 }
 
 export async function saveSettings(patch: Partial<AppSettings>): Promise<AppSettings> {
@@ -201,7 +222,7 @@ export function parseBackupJson(raw: string): BackupPayload {
     events?: UserEvent[];
   };
   const settings = data.settings
-    ? SettingsSchema.parse({ ...(data.settings as object), id: "app" })
+    ? parseSettingsWithWeekStart({ ...(data.settings as object), id: "app" })
     : undefined;
   return {
     version: typeof data.version === "number" ? data.version : 1,

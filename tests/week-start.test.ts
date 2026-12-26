@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { parseBackupJson } from "@/lib/db/schema";
 import {
   defaultWeekStartForLocale,
   formatSettingsLabel,
@@ -196,5 +197,34 @@ describe("weekStart settings copy", () => {
     expect(
       formatSettingsLabel("settings.weekStart", "주 시작 요일", "ko", false),
     ).toBe("주 시작 요일");
+  });
+});
+
+describe("weekStart backup compatibility", () => {
+  it("derives legacy backups' week start from their saved locale", () => {
+    for (const locale of LOCALES) {
+      const parsed = parseBackupJson(
+        JSON.stringify({
+          settings: { id: "app", localeMode: "manual", locale },
+          events: [],
+        }),
+      );
+      expect(parsed.settings.weekStart).toBe(defaultWeekStartForLocale(locale));
+    }
+  });
+
+  it("preserves an explicit saved week start", () => {
+    const parsed = parseBackupJson(
+      JSON.stringify({
+        settings: {
+          id: "app",
+          localeMode: "manual",
+          locale: "ja",
+          weekStart: "monday",
+        },
+        events: [],
+      }),
+    );
+    expect(parsed.settings.weekStart).toBe("monday");
   });
 });
