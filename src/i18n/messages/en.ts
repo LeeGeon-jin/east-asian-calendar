@@ -120,6 +120,7 @@ const en = {
   "event.leapEvent.bothInLeapYear": "Both in leap years",
   "event.leapMonth": "Leap month",
   "event.new": "New Event",
+  "event.edit": "Edit Event",
   "event.details": "Details",
   "event.category": "Calendar",
   "event.introduction": "About",

@@ -280,7 +280,7 @@ export function EventFormSheet() {
       <h2
         className={`mb-4 text-[22px] font-bold${locale === "vi" && sideBySide ? " font-nom" : ""}`}
       >
-        {label("event.new")}
+        {label(editingEvent ? "event.edit" : "event.new")}
       </h2>
       <label className="mb-3 block">
         <div className="mb-1 text-[13px] text-[color:var(--foreground-secondary)]">

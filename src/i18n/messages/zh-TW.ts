@@ -118,6 +118,7 @@ const zhTW: Record<MessageKey, string> = {
   "event.leapEvent.bothInLeapYear": "閏年正月和閏月都提醒",
   "event.leapMonth": "閏月",
   "event.new": "新建事件",
+  "event.edit": "編輯事件",
   "event.details": "詳細資訊",
   "event.category": "日曆",
   "event.introduction": "介紹",

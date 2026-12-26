@@ -118,6 +118,7 @@ const ko: Record<MessageKey, string> = {
   "event.leapEvent.bothInLeapYear": "윤년에 둘 다",
   "event.leapMonth": "윤달",
   "event.new": "새 일정",
+  "event.edit": "일정 편집",
   "event.details": "상세 정보",
   "event.category": "달력",
   "event.introduction": "소개",
