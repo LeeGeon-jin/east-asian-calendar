@@ -100,7 +100,7 @@ export function MonthView({ onOpenDay, onOpenDetail, scrollToken }: MonthViewPro
           );
           return (
             <section key={`${block.year}-${block.month}-${block.isLeapMonth}`} className="mb-3">
-              <div className="sticky top-0 z-10 mb-1 bg-[color-mix(in_srgb,var(--surface)_92%,transparent)] px-2 py-1.5 backdrop-blur">
+              <div className="sticky top-0 z-10 mb-1 bg-[color-mix(in_srgb,var(--surface)_72%,transparent)] px-2 py-1.5 backdrop-blur-md">
                 <div className="text-[15px] font-bold text-[color:var(--accent)]">
                   {getYearStemBranch(block.year, locale)} · {label}
                 </div>

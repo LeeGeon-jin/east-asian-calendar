@@ -135,7 +135,7 @@ body {
 }
 
 .phone-frame.has-calendar-backdrop .calendar-scroll {
-  background: color-mix(in srgb, var(--surface) 42%, transparent);
+  background: color-mix(in srgb, var(--surface) 28%, transparent);
 }
 
 @media (min-width: 421px) {

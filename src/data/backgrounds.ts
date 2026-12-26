@@ -33,12 +33,13 @@ export const BACKGROUND_PRESETS: BackgroundPreset[] = [
     id: "courtyard",
     labelKey: "settings.background.preset.courtyard",
     image:
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Chinese_garden.jpg/800px-Chinese_garden.jpg",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Lingering_Garden.jpg/960px-Lingering_Garden.jpg",
   },
   {
     id: "plum",
     labelKey: "settings.background.preset.plum",
-    image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Ume.jpg",
+    image:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Pink_Prunus_mume_flowers.jpg/960px-Pink_Prunus_mume_flowers.jpg",
   },
   {
     id: "maple",
