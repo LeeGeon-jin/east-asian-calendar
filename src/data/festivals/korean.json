@@ -456,5 +456,81 @@
       "lastDayOfMonth12": true
     },
     "imageCredit": "Steve46814 · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "kr-yeongdeung",
+    "system": "kr",
+    "type": "festival",
+    "traditionalMonth": 2,
+    "traditionalDay": 1,
+    "isLeapMonth": false,
+    "color": "#FF375F",
+    "image": "/festivals/kr-yeongdeung.webp",
+    "titles": {
+      "zh-CN": "灵登日",
+      "zh-TW": "靈登日",
+      "en": "Yeongdeungnal",
+      "ja": "霊登の日",
+      "ko": "영등날",
+      "vi": "Ngày Yeongdeung"
+    },
+    "hanzi": {
+      "zh-CN": "灵登",
+      "zh-TW": "靈登",
+      "en": "靈登",
+      "ja": "靈登",
+      "ko": "靈登날",
+      "vi": "𣈜靈登"
+    },
+    "introductions": {
+      "zh-CN": "二月初一是韩国灵登日，民间迎接风神灵登奶奶，祈求航海与农事顺风。这一天又称雇工日，东家犒劳长工，商定一年雇约。春风将起，人与风神、田工的约定一同立下。",
+      "zh-TW": "二月初一是韓國靈登日，民間迎接風神靈登奶奶，祈求航海與農事順風。這一天又稱僱工日，東家犒勞長工，商定一年僱約。春風將起，人與風神、田工的約定一同立下。",
+      "en": "Yeongdeungnal falls on the first of the second Korean traditional month, when people welcome the wind goddess Yeongdeung Halmeoni and pray for fair winds for seafaring and farming. The day is also called hired-hands' day: households treat farm workers and settle the year's labor. As spring wind rises, promises to the wind deity and to field workers are made together.",
+      "ja": "二月一日は韓国の霊登の日で、風の神・霊登の老婆を迎え、航海と農事が順風であるよう願います。雇い人をねぎらう日でもあり、東家は長工をもてなし一年の雇いを定めます。春風が立つころ、風の神と田の働き手への約束が同時に立たされます。",
+      "ko": "영등날은 한국 이월 초하루로, 바람의 신 영등할머니를 맞이하며 뱃길과 농사가 순풍이기를 빕니다. 머슴날이라고도 하여, 지주는 머슴을 대접하고 한 해 품팔이를 정합니다. 봄바람이 일어설 무렵, 바람 신과 일꾼과의 약속이 함께 세워집니다.",
+      "vi": "Ngày Yeongdeung nhằm mùng một tháng Hai của Hàn Quốc; dân gian đón bà thần gió Yeongdeung, cầu thuận gió cho đi biển và làm nông. Còn gọi ngày người làm thuê: chủ đãi người làm đồng, định thuê cả năm. Khi gió xuân sắp nổi, lời hẹn với thần gió và người làm ruộng cùng được lập."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    },
+    "imageCredit": "Republic of Korea from Seoul, Republic of Korea · CC BY-SA 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "kr-bucheonim",
+    "system": "kr",
+    "type": "festival",
+    "traditionalMonth": 4,
+    "traditionalDay": 8,
+    "isLeapMonth": false,
+    "color": "#FF375F",
+    "image": "/festivals/kr-bucheonim.webp",
+    "titles": {
+      "zh-CN": "释迦诞辰日",
+      "zh-TW": "釋迦誕辰日",
+      "en": "Buddha's Birthday",
+      "ja": "釈迦の誕生日",
+      "ko": "부처님 오신 날",
+      "vi": "Ngày Đức Phật đản sinh"
+    },
+    "hanzi": {
+      "zh-CN": "释迦诞辰",
+      "zh-TW": "釋迦誕辰",
+      "en": "釋迦誕辰",
+      "ja": "釋迦誕辰",
+      "ko": "",
+      "vi": "釋迦誕辰"
+    },
+    "introductions": {
+      "zh-CN": "四月初八是韩国释迦诞辰日，又称初八日，是重要的传统法定节日。寺院张灯结彩，举行莲灯会，信众浴佛祈福。春夜灯火把佛诞写成满城的光明。",
+      "zh-TW": "四月初八是韓國釋迦誕辰日，又稱初八日，是重要的傳統法定節日。寺院張燈結彩，舉行蓮燈會，信眾浴佛祈福。春夜燈火把佛誕寫成滿城的光明。",
+      "en": "Buddha's Birthday falls on the eighth of the fourth Korean traditional month, also called the eighth-day festival, and is a major official traditional holiday. Temples hang lanterns for the Lotus Lantern Festival, and devotees bathe the Buddha image in prayer. Spring-night lights turn the birth celebration into citywide radiance.",
+      "ja": "四月八日は韓国の釈迦の誕生日で、初八日とも呼ばれ、大切な伝統の祝日です。寺院では灯籠を飾り蓮灯の行事が行われ、信者は灌仏して祈ります。春の夜の灯が、仏誕を町じゅうの光にします。",
+      "ko": "부처님 오신 날은 한국 사월 초파일로, 중요한 전통 공휴일입니다. 사찰에서는 연등회를 열고 등을 밝히며, 신도는 욕불하고 복을 빕니다. 봄밤의 등이 부처님 오신 날을 온 마을의 빛으로 만듭니다.",
+      "vi": "Ngày Đức Phật đản sinh của Hàn Quốc nhằm mùng tám tháng Tư, còn gọi ngày sơ tám, là ngày lễ truyền thống quan trọng. Chùa treo đèn làm hội hoa đăng, tín đồ tắm Phật cầu phúc. Đèn đêm xuân hóa ngày đản sinh thành ánh sáng khắp phố."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    },
+    "imageCredit": "Korea.net / Korean Culture and Information Service (Jeon Han) · CC BY-SA 2.0 · Wikimedia Commons"
   }
 ]

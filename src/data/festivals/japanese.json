@@ -454,5 +454,195 @@
       "lastDayOfMonth12": false
     },
     "imageCredit": "Itsukushima_Torii.jpg · Wikimedia Commons"
+  },
+  {
+    "id": "jp-juurokunichi",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 1,
+    "traditionalDay": 16,
+    "isLeapMonth": false,
+    "color": "#FF9F0A",
+    "image": "/festivals/jp-juurokunichi.webp",
+    "titles": {
+      "zh-CN": "十六日祭",
+      "zh-TW": "十六日祭",
+      "en": "Sixteenth-Day Festival",
+      "ja": "十六日祭",
+      "ko": "십육일제",
+      "vi": "Lễ mùng mười sáu"
+    },
+    "hanzi": {
+      "zh-CN": "十六日祭",
+      "zh-TW": "十六日祭",
+      "en": "十六日祭",
+      "ja": "十六日祭",
+      "ko": "十六日祭",
+      "vi": "十六日祭"
+    },
+    "introductions": {
+      "zh-CN": "十六日祭在日本旧历正月十六，是冲绳、琉球一带的祖先新年祭。家人扫墓、供奉年饭，向先祖报告新年，祈愿家门平安。旧历年节的余韵里，追思写成琉球特有的岁首礼。",
+      "zh-TW": "十六日祭在日本舊曆正月十六，是沖繩、琉球一帶的祖先新年祭。家人掃墓、供奉年飯，向先祖報告新年，祈願家門平安。舊曆年節的餘韻裡，追思寫成琉球特有的歲首禮。",
+      "en": "The Sixteenth-Day Festival falls on the sixteenth of the first month in the Japanese old calendar and is an ancestral New Year rite still widely kept in Okinawa and the Ryukyu islands. Families tend graves, offer New Year foods, report the new year to their forebears, and pray for household peace. In the afterglow of old-calendar New Year, remembrance becomes a Ryukyu first-of-year rite.",
+      "ja": "十六日祭は旧暦の正月十六日で、沖縄・琉球に伝わる祖先の年迎えです。家族は墓参りをし、年の供え物を捧げ、先祖に新年を告げて家の無事を願います。旧暦の正月の余韻のなかで、追善が琉球ならではの歳首の礼となります。",
+      "ko": "십육일제는 일본 구력 정월 열엿새로, 오키나와·유구에 전하는 조상 새해 제사입니다. 가족이 성묘하고 설 제물을 올리며 선조께 새해를 아뢰고 집안의 평안을 빕니다. 구력 설의 여운 속에서 추모가 유구 특유의 세수 예로 남습니다.",
+      "vi": "Lễ mùng mười sáu nhằm ngày mười sáu tháng Giêng lịch cũ Nhật Bản, là Tết tổ tiên còn phổ biến ở Okinawa và Quần đảo Lưu Cầu. Gia đình tảo mộ, dâng cơm Tết, báo năm mới với tổ tiên, cầu nhà cửa bình an. Trong dư vị Tết lịch cũ, lòng nhớ nguồn thành lễ đầu năm riêng của Lưu Cầu."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    },
+    "imageCredit": "Kugel~commonswiki · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "jp-kanbutsue",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 4,
+    "traditionalDay": 8,
+    "isLeapMonth": false,
+    "color": "#FF9F0A",
+    "image": "/festivals/jp-kanbutsue.webp",
+    "titles": {
+      "zh-CN": "灌佛会",
+      "zh-TW": "灌佛會",
+      "en": "Buddha Bathing Ceremony",
+      "ja": "灌仏会",
+      "ko": "관불회",
+      "vi": "Lễ quán Phật"
+    },
+    "hanzi": {
+      "zh-CN": "灌佛会",
+      "zh-TW": "灌佛會",
+      "en": "灌佛會",
+      "ja": "灌仏会",
+      "ko": "灌佛會",
+      "vi": "禮灌佛"
+    },
+    "introductions": {
+      "zh-CN": "灌佛会在日本旧历四月初八，纪念释迦诞生，又称花祭。寺院以花御堂供奉诞生佛，信众以甘茶灌浴佛像。春花与香汤，把佛诞写成清净的祝福。",
+      "zh-TW": "灌佛會在日本舊曆四月初八，紀念釋迦誕生，又稱花祭。寺院以花御堂供奉誕生佛，信眾以甘茶灌浴佛像。春花與香湯，把佛誕寫成清淨的祝福。",
+      "en": "The Buddha Bathing Ceremony falls on the eighth of the fourth month in the Japanese old calendar, commemorating the Buddha's birth, and is also called the Flower Festival. Temples set a flower pavilion around the infant Buddha image, and devotees pour sweet tea over it. Spring blossoms and fragrant water turn the birth day into a clear blessing.",
+      "ja": "灌仏会は旧暦の四月八日で、釈迦の誕生を記念し、花の祭りとも呼ばれます。寺院では花御堂に誕生仏を安置し、甘茶を注いで仏を灌ぎます。春の花と香湯が、仏誕を清らかな祝いにします。",
+      "ko": "관불회는 일본 구력 사월 초파일로, 석가의 탄생을 기리며 꽃 명절이라고도 합니다. 사찰에서는 꽃 어당에 탄생불을 모시고, 감차를 부어 불상을 씻깁니다. 봄꽃과 향탕이 불탄을 맑은 축복으로 만듭니다.",
+      "vi": "Lễ quán Phật nhằm mùng tám tháng Tư lịch cũ Nhật Bản, tưởng niệm đản sinh Đức Thích Ca, còn gọi lễ hoa. Chùa dựng hoa ngự đường thờ tượng Phật sơ sinh, tín đồ tưới nước ngọt lên tượng. Hoa xuân và nước thơm hóa ngày đản thành lời chúc thanh tịnh."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    },
+    "imageCredit": "katorisi · CC BY 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "jp-yokanoihi",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 5,
+    "traditionalDay": 4,
+    "isLeapMonth": false,
+    "color": "#FF9F0A",
+    "image": "/festivals/jp-yokanoihi.webp",
+    "titles": {
+      "zh-CN": "四日之日",
+      "zh-TW": "四日之日",
+      "en": "Fourth-Day Festival",
+      "ja": "四日之日",
+      "ko": "사일지일",
+      "vi": "Ngày mùng bốn"
+    },
+    "hanzi": {
+      "zh-CN": "四日之日",
+      "zh-TW": "四日之日",
+      "en": "四日之日",
+      "ja": "四日之日",
+      "ko": "四日之日",
+      "vi": "四日之日"
+    },
+    "introductions": {
+      "zh-CN": "四日之日在日本旧历五月初四，是冲绳、琉球祭祀海神的节日。港口举行爬龙舟竞渡，祈愿航海平安与渔获丰饶。端午将至，海风把对海神的敬意送到岸边。",
+      "zh-TW": "四日之日在日本舊曆五月初四，是沖繩、琉球祭祀海神的節日。港口舉行爬龍舟競渡，祈願航海平安與漁獲豐饒。端午將至，海風把對海神的敬意送到岸邊。",
+      "en": "The Fourth-Day Festival falls on the fourth of the fifth month in the Japanese old calendar and is an Okinawa and Ryukyu rite for the sea god. Ports hold traditional dragon-boat races, praying for safe voyages and rich catches. As Boys' Festival nears, the sea wind carries respect for the sea deity to the shore.",
+      "ja": "四日之日は旧暦の五月四日で、沖縄・琉球に伝わる海神を祀る祭りです。港では爬竜船の競漕が行われ、航海の無事と豊漁を祈ります。端午が近づくころ、潮風が海神への敬意を岸へ運びます。",
+      "ko": "사일지일은 일본 구력 오월 초나흘로, 오키나와·유구에서 해신을 제사하는 날입니다. 항구에서는 용선 경주를 하며 뱃길의 무사와 풍어를 빕니다. 단오가 가까워질 무렵, 바닷바람이 해신에 대한 공경을 언덕으로 실어 옵니다.",
+      "vi": "Ngày mùng bốn nhằm mùng bốn tháng Năm lịch cũ Nhật Bản, là lễ tế thần biển ở Okinawa và Lưu Cầu. Bến cảng đua thuyền rồng, cầu đi biển bình an và cá tôm đầy. Khi Đoan Ngọ gần tới, gió biển đưa lòng kính thần biển vào bờ."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    },
+    "imageCredit": "U.S. Army USAG-O by Natalie Stanley · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "jp-jusanya",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 9,
+    "traditionalDay": 13,
+    "isLeapMonth": false,
+    "color": "#FF9F0A",
+    "image": "/festivals/jp-jusanya.webp",
+    "titles": {
+      "zh-CN": "十三夜",
+      "zh-TW": "十三夜",
+      "en": "Thirteenth Night",
+      "ja": "十三夜",
+      "ko": "십삼야",
+      "vi": "Đêm mười ba"
+    },
+    "hanzi": {
+      "zh-CN": "十三夜",
+      "zh-TW": "十三夜",
+      "en": "十三夜",
+      "ja": "十三夜",
+      "ko": "十三夜",
+      "vi": "十三夜"
+    },
+    "introductions": {
+      "zh-CN": "十三夜在日本旧历九月十三，是与八月十五夜并列的赏月之夜，又称栗名月、豆名月。人们供奉栗子、大豆与団子，在秋气渐深时再望一轮月。两次名月，把秋天的圆满说了两遍。",
+      "zh-TW": "十三夜在日本舊曆九月十三，是與八月十五夜並列的賞月之夜，又稱栗名月、豆名月。人們供奉栗子、大豆與糰子，在秋氣漸深時再望一輪月。兩次名月，把秋天的圓滿說了兩遍。",
+      "en": "Thirteenth Night falls on the thirteenth of the ninth month in the Japanese old calendar, a moon-viewing night paired with the fifteenth-night harvest moon, also called the chestnut moon or bean moon. People offer chestnuts, soybeans, and rice dumplings, then watch the moon again as autumn deepens. Two famous moons tell autumn's fullness twice.",
+      "ja": "十三夜は旧暦の九月十三日で、八月十五夜と対をなす月見の夜であり、栗名月、豆名月とも呼ばれます。栗や大豆、団子を供え、秋が深まるころにもう一度月を眺めます。二つの名月が、秋の実りを二度語ります。",
+      "ko": "십삼야는 일본 구력 구월 열사흘로, 팔월 보름밤과 짝을 이루는 달맞이 밤이며, 밤명월·콩명월이라고도 합니다. 밤과 콩, 경단을 올리고 가을이 깊어갈 때 달을 다시 봅니다. 두 번의 명월이 가을의 원만을 두 번 말합니다.",
+      "vi": "Đêm mười ba nhằm ngày mười ba tháng Chín lịch cũ Nhật Bản, là đêm ngắm trăng đôi với rằm tháng Tám, còn gọi trăng hạt dẻ, trăng đậu. Người ta dâng hạt dẻ, đậu nành và bánh dango, rồi nhìn lại vầng trăng khi thu đã sâu. Hai lần danh nguyệt kể sự viên mãn của mùa thu hai lượt."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    },
+    "imageCredit": "小池 隆 · CC BY 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "jp-tookanya",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 10,
+    "traditionalDay": 10,
+    "isLeapMonth": false,
+    "color": "#FF9F0A",
+    "image": "/festivals/jp-tookanya.webp",
+    "titles": {
+      "zh-CN": "十日夜",
+      "zh-TW": "十日夜",
+      "en": "Tenth-Night Festival",
+      "ja": "十日夜",
+      "ko": "십일야",
+      "vi": "Đêm mùng mười"
+    },
+    "hanzi": {
+      "zh-CN": "十日夜",
+      "zh-TW": "十日夜",
+      "en": "十日夜",
+      "ja": "十日夜",
+      "ko": "十日夜",
+      "vi": "十日夜"
+    },
+    "introductions": {
+      "zh-CN": "十日夜在日本旧历十月初十，是关东等地秋收后感谢田神的节日。孩子们敲鼓驱鸟，人们供奉新谷，祈愿来年丰收。秋田收尽，鼓声把对田神的谢意送入夜色。",
+      "zh-TW": "十日夜在日本舊曆十月初十，是關東等地秋收後感謝田神的節日。孩子們敲鼓驅鳥，人們供奉新穀，祈願來年豐收。秋田收盡，鼓聲把對田神的謝意送入夜色。",
+      "en": "The Tenth-Night Festival falls on the tenth of the tenth month in the Japanese old calendar and is an eastern Japan harvest rite thanking the rice-field deity. Children beat drums to drive birds away, and households offer new grain while praying for next year's crop. When the autumn fields are cleared, drumbeats carry thanks to the field god into the night.",
+      "ja": "十日夜は旧暦の十月十日で、関東などで秋の実りを田の神に感謝する祭りです。子どもたちが太鼓を打って鳥を追い、人々は新穀を供えて来年の豊作を願います。秋の田が収まったあと、太鼓の音が田の神への礼を夜へ送ります。",
+      "ko": "십일야는 일본 구력 시월 초열흘로, 관동 등지에서 가을걷이 뒤 논밭의 신에게 감사하는 명절입니다. 아이들이 북을 두드려 새를 쫓고, 사람들은 햅쌀을 올리며 이듬해 풍년을 빕니다. 가을 논이 거둬진 뒤, 북소리가 논신에 대한 감사를 밤으로 보냅니다.",
+      "vi": "Đêm mùng mười nhằm mùng mười tháng Mười lịch cũ Nhật Bản, là lễ tạ thần ruộng sau mùa gặt ở Quan Đông và nhiều nơi. Trẻ em đánh trống đuổi chim; người ta dâng lúa mới, cầu sang năm được mùa. Khi đồng thu đã gặt xong, tiếng trống đưa lời cảm tạ thần ruộng vào đêm."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    },
+    "imageCredit": "山村直樹 · CC BY-SA 4.0 · Wikimedia Commons"
   }
 ]

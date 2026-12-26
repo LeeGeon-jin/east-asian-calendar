@@ -20,9 +20,9 @@ const LOCALES = ["zh-CN", "zh-TW", "en", "ja", "ko", "vi"] as const;
 describe("festival packs", () => {
   it("has complete base packs", () => {
     expect(CHINESE_FESTIVALS.length).toBeGreaterThanOrEqual(20);
-    expect(KOREAN_FESTIVALS.length).toBeGreaterThanOrEqual(12);
-    expect(VIETNAMESE_FESTIVALS.length).toBeGreaterThanOrEqual(12);
-    expect(JAPANESE_FESTIVALS.length).toBeGreaterThanOrEqual(12);
+    expect(KOREAN_FESTIVALS.length).toBeGreaterThanOrEqual(14);
+    expect(VIETNAMESE_FESTIVALS.length).toBeGreaterThanOrEqual(15);
+    expect(JAPANESE_FESTIVALS.length).toBeGreaterThanOrEqual(17);
     expect(SOLAR_TERM_FESTIVALS).toHaveLength(24);
   });
 
