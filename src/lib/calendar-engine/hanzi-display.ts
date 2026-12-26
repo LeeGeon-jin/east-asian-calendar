@@ -1,6 +1,10 @@
 import { yearPillar } from "@nhatnguyet/am-lich";
 import type { AppLocale } from "./types";
-import { formatTraditionalDay, formatTraditionalMonth } from "./adapter";
+import {
+  formatGregorianDate,
+  formatTraditionalDay,
+  formatTraditionalMonth,
+} from "./adapter";
 
 /** Locales that benefit from traditional Hanzi / Han-Nom side-by-side (CJK UIs already are Hanzi). */
 export function localeShowsHanziSideBySide(locale: AppLocale): boolean {
@@ -315,9 +319,10 @@ export function formatTraditionalDateTitle(options: {
 }
 
 /**
- * Detail sheet date: `2026 tháng Mười 14 · 2026-11-22`.
- * Built-in traditional festivals omit the leading traditional year
- * (`tháng Mười 14 · 2026-11-22`); solar terms and user events keep it.
+ * Detail sheet date: `2026 tháng Mười 14 · 22-11-2026` (vi)
+ * / `2026 十月 14 · 2026-11-22` (other locales keep ISO).
+ * Built-in traditional festivals omit the leading traditional year;
+ * solar terms and user events keep it.
  */
 export function formatDetailDateLine(options: {
   year: number;
@@ -338,8 +343,9 @@ export function formatDetailDateLine(options: {
     includeTraditionalYear = true,
   } = options;
   const monthDay = formatTraditionalMonthDay(month, day, isLeapMonth, locale);
-  if (!includeTraditionalYear) return `${monthDay} · ${gregorianYmd}`;
-  return `${year} ${monthDay} · ${gregorianYmd}`;
+  const gregorian = formatGregorianDate(gregorianYmd, locale);
+  if (!includeTraditionalYear) return `${monthDay} · ${gregorian}`;
+  return `${year} ${monthDay} · ${gregorian}`;
 }
 
 /**

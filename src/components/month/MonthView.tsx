@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { useApp } from "@/app/providers";
 import {
   daysInTraditionalMonth,
+  formatGregorianDayNumber,
   formatGregorianMonthLabel,
   formatMonthSectionTitle,
   formatTraditionalDayCell,
@@ -353,7 +354,7 @@ export function MonthView({
                   const gLabel =
                     gregorian.day === 1
                       ? formatGregorianMonthLabel(gregorian.month, locale)
-                      : String(gregorian.day);
+                      : formatGregorianDayNumber(gregorian.day);
                   return (
                     <button
                       key={ymd}

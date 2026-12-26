@@ -10,6 +10,7 @@ import {
   decodeMonthValue,
   encodeMonthValue,
   formatFestivalTitle,
+  formatGregorianDate,
   formatSettingsLabel,
   formatTraditionalMonthDay,
   formatYmd,
@@ -101,15 +102,24 @@ export function ArchiveSheet() {
   function downloadMd() {
     const start = from <= to ? from : to;
     const end = from <= to ? to : from;
-    const md = exportColoredMarkdown(`${start} → ${end}`, days, {
-      locale,
-      hanziSideBySide: settings.hanziSideBySide,
-    });
+    const startLabel = formatGregorianDate(start, locale);
+    const endLabel = formatGregorianDate(end, locale);
+    const md = exportColoredMarkdown(
+      `${startLabel} → ${endLabel}`,
+      days.map((d) => ({
+        ...d,
+        date: formatGregorianDate(d.date, locale),
+      })),
+      {
+        locale,
+        hanziSideBySide: settings.hanziSideBySide,
+      },
+    );
     const blob = new Blob([md], { type: "text/markdown;charset=utf-8" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `east-asian-calendar-${start}_${end}.md`;
+    a.download = `east-asian-calendar-${startLabel}_${endLabel}.md`;
     a.click();
     URL.revokeObjectURL(url);
   }
@@ -238,12 +248,14 @@ export function ArchiveSheet() {
           {locale === "ja" || locale === "ko" || locale === "vi"
             ? t("appName")
             : "East Asian Calendar"}{" "}
-          · {from} → {to}
+          · {formatGregorianDate(from, locale)} → {formatGregorianDate(to, locale)}
         </h1>
         {days.map((d) => (
           <div key={d.date} className="event-row">
             <strong style={{ color: "#FF3B30" }}>{d.title}</strong>{" "}
-            <span style={{ color: "#666" }}>{d.date}</span>
+            <span style={{ color: "#666" }}>
+              {formatGregorianDate(d.date, locale)}
+            </span>
             <ul>
               {d.items.map((i) => (
                 <li key={i.id}>

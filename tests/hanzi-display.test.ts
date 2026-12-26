@@ -547,7 +547,7 @@ describe("Vietnamese date spacing", () => {
         locale: "vi",
         gregorianYmd: "2026-11-22",
       }),
-    ).toBe("2026 tháng Mười 14 · 2026-11-22");
+    ).toBe("2026 tháng Mười 14 · 22-11-2026");
     expect(
       formatDetailDateLine({
         year: 2026,
@@ -557,7 +557,7 @@ describe("Vietnamese date spacing", () => {
         locale: "vi",
         gregorianYmd: "2026-12-22",
       }),
-    ).toBe("2026 tháng Một 14 · 2026-12-22");
+    ).toBe("2026 tháng Một 14 · 22-12-2026");
     expect(
       formatDetailDateLine({
         year: 2026,
@@ -567,7 +567,7 @@ describe("Vietnamese date spacing", () => {
         locale: "vi",
         gregorianYmd: "2027-01-30",
       }),
-    ).toBe("2026 tháng Chạp 23 · 2027-01-30");
+    ).toBe("2026 tháng Chạp 23 · 30-01-2027");
   });
 
   it("user events never receive hanzi from itemsForGregorianDate", () => {
