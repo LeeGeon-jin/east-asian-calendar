@@ -5,6 +5,7 @@ import { useApp } from "@/app/providers";
 import {
   formatTraditionalDateTitle,
   formatTraditionalDay,
+  formatTraditionalDayCell,
   todayInSystem,
   toTraditional,
   formatYmd,
@@ -154,7 +155,9 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
                 )}
               >
                 <span className="text-[15px] font-semibold leading-none">
-                  {formatTraditionalDay(tr.day, locale)}
+                  {locale === "ko"
+                    ? formatTraditionalDayCell(tr.day, locale)
+                    : formatTraditionalDay(tr.day, locale)}
                 </span>
                 <span className="text-[10px] leading-none opacity-80">
                   {tr.solarDate.slice(8)}
