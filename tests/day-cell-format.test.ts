@@ -81,4 +81,11 @@ describe("formatTraditionalDayCell — month / year grid labels", () => {
       expect(formatTraditionalDayCell(day, "ko")).toBe(String(day));
     }
   });
+
+  it("English week strip uses Arabic numerals while headings keep Day N", () => {
+    for (let day = 1; day <= 30; day++) {
+      expect(formatTraditionalDay(day, "en")).toBe(`Day ${day}`);
+      expect(formatTraditionalDayCell(day, "en")).toBe(String(day));
+    }
+  });
 });

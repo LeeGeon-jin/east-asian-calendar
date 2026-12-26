@@ -8,6 +8,9 @@ import {
   localizeFestival,
 } from "@/data/festivals";
 import {
+  formatGregorianDate,
+  formatVietnameseDayMonth,
+  parseYmd,
   toGregorian,
   toTraditional,
   traditionalDateExists,
@@ -57,23 +60,70 @@ export function SearchSheet() {
       festivalYmd?: string;
     }> = [];
 
-    // Quick jump: YYYY-MM-DD
-    if (/^\d{4}-\d{2}-\d{2}$/.test(query)) {
-      out.push({ id: `jump-g-${query}`, title: t("search.jumpGregorian"), subtitle: query, ymd: query });
+    // Quick jump: ISO YYYY-MM-DD or Vietnamese DD-MM-YYYY
+    const isoMatch = query.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+    const viMatch =
+      locale === "vi" ? query.match(/^(\d{2})-(\d{2})-(\d{4})$/) : null;
+    let jumpYmd: string | null = null;
+    if (isoMatch) {
+      jumpYmd = query;
+    } else if (viMatch) {
+      const [, dd, mm, yyyy] = viMatch;
+      const candidate = `${yyyy}-${mm}-${dd}`;
+      const g = parseYmd(candidate);
+      if (
+        g.year === Number(yyyy) &&
+        g.month === Number(mm) &&
+        g.day === Number(dd) &&
+        g.month >= 1 &&
+        g.month <= 12 &&
+        g.day >= 1 &&
+        g.day <= 31
+      ) {
+        jumpYmd = candidate;
+      }
     }
-    // Traditional jump: M/D or Y/M/D
+    if (jumpYmd) {
+      out.push({
+        id: `jump-g-${jumpYmd}`,
+        title: t("search.jumpGregorian"),
+        subtitle: formatGregorianDate(jumpYmd, locale),
+        ymd: jumpYmd,
+      });
+    }
+    // Traditional jump: Vietnamese D/M or D/M/Y; other locales M/D or Y/M/D.
+    const viTradMatch =
+      locale === "vi"
+        ? query.match(/^(\d{1,2})[/-](\d{1,2})(?:[/-](\d{4}))?$/)
+        : null;
     const tradMatch = query.match(/^(\d{4}[/-])?(\d{1,2})[/-](\d{1,2})$/);
-    if (tradMatch) {
-      const year = tradMatch[1] ? Number(tradMatch[1].replace(/[/-]/, "")) : toTraditional(new Date().toISOString().slice(0, 10), settings.calendarSystem).year;
-      const month = Number(tradMatch[2]);
-      const day = Number(tradMatch[3]);
+    if (viTradMatch || tradMatch) {
+      let year: number;
+      let month: number;
+      let day: number;
+      if (viTradMatch) {
+        year = viTradMatch[3]
+          ? Number(viTradMatch[3])
+          : toTraditional(new Date().toISOString().slice(0, 10), settings.calendarSystem).year;
+        day = Number(viTradMatch[1]);
+        month = Number(viTradMatch[2]);
+      } else {
+        const match = tradMatch!;
+        year = match[1] ? Number(match[1].replace(/[/-]/, "")) : toTraditional(new Date().toISOString().slice(0, 10), settings.calendarSystem).year;
+        month = Number(match[2]);
+        day = Number(match[3]);
+      }
       const td = { year, month, day, isLeapMonth: false };
       if (traditionalDateExists(td, settings.calendarSystem)) {
         const g = toGregorian(td, settings.calendarSystem);
+        const traditionalLabel =
+          locale === "vi"
+            ? `${formatVietnameseDayMonth(month, day, false)} năm ${year}`
+            : `${year}/${month}/${day}`;
         out.push({
           id: `jump-t-${g.date}`,
           title: t("search.jumpTraditional"),
-          subtitle: `${year}/${month}/${day} → ${g.date}`,
+          subtitle: `${traditionalLabel} → ${formatGregorianDate(g.date, locale)}`,
           ymd: g.date,
         });
       }
@@ -117,7 +167,7 @@ export function SearchSheet() {
         out.push({
           id: e.id,
           title: e.title,
-          subtitle: e.gregorianDate,
+          subtitle: formatGregorianDate(e.gregorianDate, locale),
           ymd: e.gregorianDate,
         });
       }

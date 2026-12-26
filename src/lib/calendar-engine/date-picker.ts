@@ -1,6 +1,7 @@
 import { yearPillar } from "@nhatnguyet/am-lich";
 import type { AppLocale, CalendarSystem } from "./types";
 import {
+  formatGregorianDate,
   formatTraditionalDay,
   formatTraditionalMonth,
   getLeapMonth,
@@ -285,10 +286,8 @@ export function formatGregorianConversionHint(
     return `양력 ${g.year}년 ${g.month}월 ${g.day}일 · ${weekdayLabel}`;
   }
   if (locale === "vi") {
-    return `Dương lịch ${g.day} tháng ${g.month} năm ${g.year} · ${weekdayLabel}`;
+    return `Dương lịch ${formatGregorianDate(ymd, "vi")} · ${weekdayLabel}`;
   }
   // en — never use the word "Lunar"
-  const mm = String(g.month).padStart(2, "0");
-  const dd = String(g.day).padStart(2, "0");
-  return `Gregorian ${g.year}-${mm}-${dd} · ${weekdayLabel}`;
+  return `Gregorian ${formatGregorianDate(ymd, "en")} · ${weekdayLabel}`;
 }

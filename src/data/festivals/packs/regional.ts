@@ -187,7 +187,7 @@ export const REGIONAL_FESTIVALS = [
       "zh-CN":
         "三月廿三妈祖诞辰，闽粤台及沿海渔商虔敬庆祝。庙会进香、抬轿巡境，祈求海不扬波、行旅平安。妈祖信仰把对海上生计的托付，写成一年一度的香火与锣鼓。",
       "zh-TW":
-        "三月廿三媽祖誕辰，閩粵臺及沿海漁商虔敬慶祝。廟會進香、抬轎巡境，祈求海不揚波、行旅平安。媽祖信仰把對海上生計的託付，寫成一年一度的香火與銅鑼と太鼓。",
+        "三月廿三媽祖誕辰，閩粵臺及沿海漁商虔敬慶祝。廟會進香、抬轎巡境，祈求海不揚波、行旅平安。媽祖信仰把對海上生計的託付，寫成一年一度的香火與鑼鼓。",
       en: "The twenty-third of the third traditional month is Mazu's birthday, kept devoutly in Fujian, Guangdong, Taiwan, and coastal fishing towns. Temple fairs, incense, and processions ask for calm seas and safe travel. Devotion to Mazu turns trust in seafaring livelihood into yearly drums and fragrant smoke.",
       ja: "三月二十三日は媽祖の誕生日で、福建・広東・台湾と沿海の漁師や商人が敬虔に祝います。廟会で進香し神輿を巡幸し、海の平穏と旅の平安を祈ります。媽祖への信仰が、海の生業への託しを一年一度の香と銅鑼、太鼓にします。",
       ko: "삼월 스무사흘은 마조 탄신으로, 복건·광둥·대만과 바닷가 어민·상인이 공경히 지냅니다. 묘회에서 향을 올리고 가마를 메고 돌며 바다가 잔잔하고 길이 평안하기를 빕니다. 마조 신앙이 바다 생업에 대한 부탁을 해마다의 향불과 징북으로 적습니다.",

@@ -1,6 +1,11 @@
-import { yearPillar } from "@nhatnguyet/am-lich";
-import type { AppLocale } from "./types";
-import { formatTraditionalDay, formatTraditionalMonth } from "./adapter";
+import { dayPillar, yearPillar } from "@nhatnguyet/am-lich";
+import type { AppLocale, GregorianDate } from "./types";
+import {
+  formatGregorianDate,
+  formatTraditionalDay,
+  formatTraditionalMonth,
+  formatYmd,
+} from "./adapter";
 
 /** Locales that benefit from traditional Hanzi / Han-Nom side-by-side (CJK UIs already are Hanzi). */
 export function localeShowsHanziSideBySide(locale: AppLocale): boolean {
@@ -103,6 +108,81 @@ export function getYearStemBranchLocalized(
 /** Always traditional Chinese characters for a year pillar. */
 export function getYearStemBranchHanzi(traditionalYear: number): string {
   return yearPillar(traditionalYear, { lang: "zh", terms: "han" }).label;
+}
+
+function solarYmd(date: string | GregorianDate): string {
+  return typeof date === "string" ? date : formatYmd(date);
+}
+
+/**
+ * Localized day stem-branch for the active UI language.
+ * - vi → quốc ngữ (`Giáp Tuất`)
+ * - ko → Hangul (`갑술`)
+ * - zh-CN / zh-TW / ja / en → traditional Hanzi (`甲戌`)
+ *   (English day pillars stay Hanzi so side-by-side never duplicates.)
+ */
+export function getDayStemBranchLocalized(
+  date: string | GregorianDate,
+  locale: AppLocale,
+): string {
+  const solarDate = solarYmd(date);
+  if (locale === "ko") {
+    const p = dayPillar(solarDate, { lang: "zh", terms: "han" });
+    return `${STEM_KO[p.stemIndex]}${BRANCH_KO[p.branchIndex]}`;
+  }
+  if (locale === "vi") {
+    return dayPillar(solarDate, { lang: "vi" }).label;
+  }
+  return dayPillar(solarDate, { lang: "zh", terms: "han" }).label;
+}
+
+/** Always traditional Chinese characters for a day pillar. */
+export function getDayStemBranchHanzi(date: string | GregorianDate): string {
+  return dayPillar(solarYmd(date), { lang: "zh", terms: "han" }).label;
+}
+
+/**
+ * Join localized stem-branch with traditional Hanzi using a single space
+ * (no middle dot). Used for day pillars on the Gregorian line.
+ */
+export function joinStemBranchWithHanzi(
+  primary: string,
+  hanzi?: string,
+): string {
+  if (!hanzi) return primary;
+  return `${primary} ${hanzi}`;
+}
+
+/**
+ * Day stem-branch, optionally with Hanzi side-by-side via a single space.
+ * Examples (ON): `Giáp Tuất 甲戌` / `갑술 甲戌`
+ * CJK / English already-Hanzi locales never duplicate.
+ */
+export function formatDayStemBranch(
+  date: string | GregorianDate,
+  locale: AppLocale,
+  sideBySide: boolean,
+): string {
+  const primary = getDayStemBranchLocalized(date, locale);
+  if (!sideBySide || !localeShowsHanziSideBySide(locale)) return primary;
+  const hanzi = getDayStemBranchHanzi(date);
+  if (hanzi === primary) return primary;
+  return joinStemBranchWithHanzi(primary, hanzi);
+}
+
+/**
+ * Gregorian date line with optional day stem-branch:
+ * `26-12-2026 · Giáp Tuất 甲戌` / `2026-12-26 · 갑술 甲戌`.
+ */
+export function formatSolarDateWithDayStem(
+  date: string | GregorianDate,
+  locale: AppLocale,
+  options: { showGanZhi: boolean; sideBySide: boolean },
+): string {
+  const solarDate = solarYmd(date);
+  const gregorian = formatGregorianDate(solarDate, locale);
+  if (!options.showGanZhi) return gregorian;
+  return `${gregorian} · ${formatDayStemBranch(solarDate, locale, options.sideBySide)}`;
 }
 
 /**
@@ -233,7 +313,7 @@ export function formatMonthTitle(
  * Sticky / section month heading — side-by-side with · only (no parentheses).
  * Year stem is shown only on the first traditional month of a year
  * (`正月` / month 1, non-leap); other months show the month name alone.
- * vi (month 1): `Bính Ngọ · tháng Giêng · 丙午 · 𣎃正`
+ * vi (month 1): `tháng Giêng · Bính Ngọ · 𣎃正 · 丙午`
  * vi (month 10): `tháng Mười · 𣎃𨒒`
  * ko (month 10): `10월 · 十月`
  */
@@ -252,9 +332,15 @@ export function formatMonthSectionTitle(
     return joinWithHanzi(monthPrimary, monthHanzi);
   }
   const yearPrimary = getYearStemBranchLocalized(year, locale);
-  const primary = `${yearPrimary} · ${monthPrimary}`;
+  const primary =
+    locale === "vi"
+      ? `${monthPrimary} · ${yearPrimary}`
+      : `${yearPrimary} · ${monthPrimary}`;
   if (!sideBySide || !localeShowsHanziSideBySide(locale)) return primary;
   const yearHanzi = getYearStemBranchHanzi(year);
+  if (locale === "vi") {
+    return `${primary} · ${formatTraditionalMonthHanzi(month, isLeapMonth, locale)} · ${yearHanzi}`;
+  }
   const monthHanzi = formatTraditionalMonthHanzi(month, isLeapMonth, locale);
   return `${primary} · ${yearHanzi} · ${monthHanzi}`;
 }
@@ -271,8 +357,9 @@ export function formatTraditionalMonthDay(
 ): string {
   const m = formatTraditionalMonth(month, isLeapMonth, locale);
   const d = formatTraditionalDay(day, locale);
-  // Always separate month and day for vi/ko (fixes `tháng Một14` / `tháng Chạp23`).
-  if (locale === "vi" || locale === "ko") return `${m} ${d}`.replace(/\s+/g, " ").trim();
+  if (locale === "vi") return formatVietnameseDayMonth(month, day, isLeapMonth);
+  // Always separate month and day for ko (fixes `tháng Một14` / `tháng Chạp23`).
+  if (locale === "ko") return `${m} ${d}`.replace(/\s+/g, " ").trim();
   // English: "Month 10, Day 1" (space+comma required; bare concat yields Month 10Day 1).
   if (locale === "en") return `${m}, ${d}`;
   return `${m}${d}`;
@@ -280,7 +367,7 @@ export function formatTraditionalMonthDay(
 
 /**
  * Detail / week header date line with optional year stem and side-by-side Hanzi.
- * Examples (vi, on): `Bính Ngọ · tháng Mười 14 · 丙午 · 𣎃𨒒` (no parentheses).
+ * Examples (vi, on): `14 tháng Mười · Bính Ngọ · 𨒒𦊚 𣎃𨒒 · 丙午` (no parentheses).
  */
 export function formatTraditionalDateTitle(options: {
   year: number;
@@ -302,12 +389,22 @@ export function formatTraditionalDateTitle(options: {
   } = options;
   const monthDay = formatTraditionalMonthDay(month, day, isLeapMonth, locale);
   const yearPrimary = getYearStemBranchLocalized(year, locale);
-  const primary = includeYearStem ? `${yearPrimary} · ${monthDay}` : monthDay;
+  const primary = includeYearStem
+    ? locale === "vi"
+      ? `${monthDay} · ${yearPrimary}`
+      : `${yearPrimary} · ${monthDay}`
+    : monthDay;
 
   if (!sideBySide || !localeShowsHanziSideBySide(locale)) return primary;
 
   const yearHanzi = getYearStemBranchHanzi(year);
   const monthHanzi = formatTraditionalMonthHanzi(month, isLeapMonth, locale);
+  if (locale === "vi") {
+    const monthDayNom = `${formatTraditionalDayNomVi(day)} ${monthHanzi}`;
+    return includeYearStem
+      ? `${primary} · ${monthDayNom} · ${yearHanzi}`
+      : `${primary} · ${monthDayNom}`;
+  }
   if (includeYearStem) {
     return `${primary} · ${yearHanzi} · ${monthHanzi}`;
   }
@@ -315,9 +412,10 @@ export function formatTraditionalDateTitle(options: {
 }
 
 /**
- * Detail sheet date: `2026 tháng Mười 14 · 2026-11-22`.
- * Built-in traditional festivals omit the leading traditional year
- * (`tháng Mười 14 · 2026-11-22`); solar terms and user events keep it.
+ * Detail sheet date: `14 tháng Mười năm 2026 · 22-11-2026` (vi)
+ * / `2026 十月 14 · 2026-11-22` (other locales keep ISO).
+ * Built-in traditional festivals omit the leading traditional year;
+ * solar terms and user events keep it.
  */
 export function formatDetailDateLine(options: {
   year: number;
@@ -338,8 +436,10 @@ export function formatDetailDateLine(options: {
     includeTraditionalYear = true,
   } = options;
   const monthDay = formatTraditionalMonthDay(month, day, isLeapMonth, locale);
-  if (!includeTraditionalYear) return `${monthDay} · ${gregorianYmd}`;
-  return `${year} ${monthDay} · ${gregorianYmd}`;
+  const gregorian = formatGregorianDate(gregorianYmd, locale);
+  if (!includeTraditionalYear) return `${monthDay} · ${gregorian}`;
+  if (locale === "vi") return `${monthDay} năm ${year} · ${gregorian}`;
+  return `${year} ${monthDay} · ${gregorian}`;
 }
 
 /**
@@ -533,6 +633,51 @@ export const WEEKDAY_NOM_VI = [
   "主日", // Chủ Nhật
 ] as const;
 
+/**
+ * Strict word-for-word Vietnamese Hán-Nôm for lunar day numbers (1–30).
+ * `mùng` = 曚; teens use 𨒒…; twenties use 𠄩𨒒…; 30 = 𠀧𨒒.
+ * Note: day 4/14 use 𦊚 (not month Tư's 四); day 15/25 use 𠄻 (not 𠄼).
+ * All glyphs are covered by `public/fonts/nom-subset.woff2`.
+ */
+export const DAY_NOM_VI = [
+  "",
+  "曚𠬠", // mùng 1
+  "曚𠄩", // mùng 2
+  "曚𠀧", // mùng 3
+  "曚𦊚", // mùng 4
+  "曚𠄼", // mùng 5
+  "曚𦒹", // mùng 6
+  "曚𦉱", // mùng 7
+  "曚𠔭", // mùng 8
+  "曚𠃩", // mùng 9
+  "曚𨒒", // mùng 10
+  "𨒒𠬠", // 11
+  "𨒒𠄩", // 12
+  "𨒒𠀧", // 13
+  "𨒒𦊚", // 14
+  "𨒒𠄻", // 15
+  "𨒒𦒹", // 16
+  "𨒒𦉱", // 17
+  "𨒒𠔭", // 18
+  "𨒒𠃩", // 19
+  "𠄩𨒒", // 20
+  "𠄩𨒒𠬠", // 21
+  "𠄩𨒒𠄩", // 22
+  "𠄩𨒒𠀧", // 23
+  "𠄩𨒒𦊚", // 24
+  "𠄩𨒒𠄻", // 25
+  "𠄩𨒒𦒹", // 26
+  "𠄩𨒒𦉱", // 27
+  "𠄩𨒒𠔭", // 28
+  "𠄩𨒒𠃩", // 29
+  "𠀧𨒒", // 30
+] as const;
+
+/** Vietnamese classical day Nôm (`𨒒𠔭`), matching quốc ngữ `18` / `mùng 1`. */
+export function formatTraditionalDayNomVi(day: number): string {
+  return DAY_NOM_VI[day] ?? String(day);
+}
+
 const DAY_HANJA_KO = [
   "",
   "一日",
@@ -584,8 +729,8 @@ export function formatVietnameseDayMonth(
 }
 
 /**
- * Structured Day/Week heading for Korean / Vietnamese:
- * Line 1 = native segments; Line 2 = parallel Hanja / Hán-Nôm when side-by-side.
+ * Structured Day/Week heading for Korean / Vietnamese / English:
+ * Line 1 = native segments; Line 2 = parallel Hanja / Hán-Nôm / Hanzi when side-by-side.
  * Segments are meant to render with `whitespace-nowrap` so words never mid-break.
  */
 export function weekDayHeadingParts(options: {
@@ -634,15 +779,29 @@ export function weekDayHeadingParts(options: {
   if (locale === "vi") {
     const monthDay = formatVietnameseDayMonth(month, day, isLeapMonth);
     const primarySegments = showYearStem
-      ? [getYearStemBranchLocalized(year, "vi"), monthDay, weekdayLabel]
-      : [monthDay, weekdayLabel];
+      ? [weekdayLabel, monthDay, getYearStemBranchLocalized(year, "vi")]
+      : [weekdayLabel, monthDay];
     if (!sideBySide) return { primarySegments };
     const monthNom = formatTraditionalMonthHanzi(month, isLeapMonth, "vi");
-    const monthDayNom = `${day} ${monthNom}`;
+    const monthDayNom = `${formatTraditionalDayNomVi(day)} ${monthNom}`;
     const weekdayNom = WEEKDAY_NOM_VI[weekdayIndex] ?? "";
     const hanziSegments = showYearStem
-      ? [getYearStemBranchHanzi(year), monthDayNom, weekdayNom]
-      : [monthDayNom, weekdayNom];
+      ? [weekdayNom, monthDayNom, getYearStemBranchHanzi(year)]
+      : [weekdayNom, monthDayNom];
+    return { primarySegments, hanziSegments };
+  }
+
+  if (locale === "en") {
+    const monthDay = formatTraditionalMonthDay(month, day, isLeapMonth, "en");
+    const primarySegments = showYearStem
+      ? [getYearStemBranchLocalized(year, "en"), monthDay, weekdayLabel]
+      : [monthDay, weekdayLabel];
+    if (!sideBySide) return { primarySegments };
+    // Concise traditional Chinese: `冬月十五` (no trailing 日 / weekday).
+    const monthDayHanzi = `${formatTraditionalMonthHanzi(month, isLeapMonth, "en")}${formatTraditionalDay(day, "zh-TW")}`;
+    const hanziSegments = showYearStem
+      ? [getYearStemBranchHanzi(year), monthDayHanzi]
+      : [monthDayHanzi];
     return { primarySegments, hanziSegments };
   }
 
@@ -703,4 +862,21 @@ export function formatSettingsLabel(
   sideBySide: boolean,
 ): string {
   return formatUiSideBySideLabel(key, primary, locale, sideBySide);
+}
+
+/**
+ * Concatenate every Vietnamese Hán-Nôm string that `nom-subset.woff2`
+ * must cover (days, months, weekdays, and UI chrome labels).
+ */
+export function vietnameseNomGlyphCorpus(): string {
+  const ui = Object.values(UI_LABEL_SIDE.vi ?? {}).join("");
+  const stemsAndBranches = "甲乙丙丁戊己庚辛壬癸子丑寅卯辰巳午未申酉戌亥";
+  return [
+    ...DAY_NOM_VI,
+    ...MONTH_NOM_VI,
+    ...WEEKDAY_NOM_VI,
+    ui,
+    stemsAndBranches,
+    "潤",
+  ].join("");
 }

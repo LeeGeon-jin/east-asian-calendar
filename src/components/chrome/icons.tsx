@@ -20,6 +20,15 @@ function iconProps({ size = 22, className, ...rest }: IconProps) {
   };
 }
 
+/** Left chevron — TopBar back pill (iOS Calendar–style). */
+export function IconChevronBack(props: IconProps) {
+  return (
+    <svg {...iconProps({ size: 20, strokeWidth: 2.25, ...props })}>
+      <path d="M15 5l-7 7 7 7" />
+    </svg>
+  );
+}
+
 /** Magnifying glass — Search. */
 export function IconSearch(props: IconProps) {
   return (

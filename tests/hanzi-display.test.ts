@@ -1,22 +1,29 @@
 import { describe, expect, it } from "vitest";
 import {
+  formatDayStemBranch,
   formatDetailDateLine,
   formatEventFormLabel,
   formatSettingsLabel,
   formatFestivalTitle,
   formatMonthSectionTitle,
   formatMonthTitle,
+  formatSolarDateWithDayStem,
   formatTraditionalDateTitle,
+  DAY_NOM_VI,
   formatTraditionalDayHanziKo,
+  formatTraditionalDayNomVi,
   formatTraditionalMonth,
   formatTraditionalMonthDay,
   formatTraditionalMonthHanzi,
   formatVietnameseDayMonth,
   formatYearStemBranch,
   formatYearViewTitle,
+  getDayStemBranchHanzi,
+  getDayStemBranchLocalized,
   getYearStemBranchLocalized,
   localeShowsHanziSideBySide,
   MONTH_NOM_VI,
+  vietnameseNomGlyphCorpus,
   weekDayHeadingParts,
   weekdayShortParts,
   WEEKDAY_HANJA_KO,
@@ -83,6 +90,69 @@ describe("Vietnamese word-for-word Hán-Nôm months", () => {
   });
 });
 
+describe("day stem-branch with hanziSideBySide (space, no ·)", () => {
+  const ymd = "2026-12-26";
+
+  it("Vietnamese pairs quốc ngữ with Hanzi via a single space", () => {
+    expect(getDayStemBranchLocalized(ymd, "vi")).toBe("Giáp Tuất");
+    expect(getDayStemBranchHanzi(ymd)).toBe("甲戌");
+    expect(formatDayStemBranch(ymd, "vi", true)).toBe("Giáp Tuất 甲戌");
+    expect(formatDayStemBranch(ymd, "vi", false)).toBe("Giáp Tuất");
+    expect(formatDayStemBranch(ymd, "vi", true)).not.toMatch(/·/);
+    expect(
+      formatSolarDateWithDayStem(ymd, "vi", {
+        showGanZhi: true,
+        sideBySide: true,
+      }),
+    ).toBe("26-12-2026 · Giáp Tuất 甲戌");
+    expect(
+      formatSolarDateWithDayStem(ymd, "vi", {
+        showGanZhi: true,
+        sideBySide: false,
+      }),
+    ).toBe("26-12-2026 · Giáp Tuất");
+    expect(
+      formatSolarDateWithDayStem(ymd, "vi", {
+        showGanZhi: false,
+        sideBySide: true,
+      }),
+    ).toBe("26-12-2026");
+  });
+
+  it("Korean pairs Hangul with Hanzi via a single space", () => {
+    expect(getDayStemBranchLocalized(ymd, "ko")).toBe("갑술");
+    expect(formatDayStemBranch(ymd, "ko", true)).toBe("갑술 甲戌");
+    expect(formatDayStemBranch(ymd, "ko", false)).toBe("갑술");
+    expect(formatDayStemBranch(ymd, "ko", true)).not.toMatch(/·/);
+    expect(
+      formatSolarDateWithDayStem(ymd, "ko", {
+        showGanZhi: true,
+        sideBySide: true,
+      }),
+    ).toBe("2026-12-26 · 갑술 甲戌");
+    expect(
+      formatSolarDateWithDayStem(ymd, "ko", {
+        showGanZhi: true,
+        sideBySide: false,
+      }),
+    ).toBe("2026-12-26 · 갑술");
+  });
+
+  it("does not duplicate Hanzi for zh-CN / zh-TW / ja / en", () => {
+    for (const locale of ["zh-CN", "zh-TW", "ja", "en"] as const) {
+      expect(getDayStemBranchLocalized(ymd, locale)).toBe("甲戌");
+      expect(formatDayStemBranch(ymd, locale, true)).toBe("甲戌");
+      expect(formatDayStemBranch(ymd, locale, false)).toBe("甲戌");
+      expect(
+        formatSolarDateWithDayStem(ymd, locale, {
+          showGanZhi: true,
+          sideBySide: true,
+        }),
+      ).toBe("2026-12-26 · 甲戌");
+    }
+  });
+});
+
 describe("year / month titles with hanziSideBySide", () => {
   it("Vietnamese year and month titles", () => {
     expect(getYearStemBranchLocalized(2026, "vi")).toBe("Bính Ngọ");
@@ -102,7 +172,7 @@ describe("year / month titles with hanziSideBySide", () => {
       "tháng Mười",
     );
     expect(formatMonthSectionTitle(2026, 1, false, "vi", true)).toBe(
-      "Bính Ngọ · tháng Giêng · 丙午 · 𣎃正",
+      "tháng Giêng · Bính Ngọ · 𣎃正 · 丙午",
     );
     expect(formatMonthSectionTitle(2026, 10, false, "vi", true)).not.toMatch(
       /[（）()]/,
@@ -229,6 +299,50 @@ describe("festival / solar-term titles", () => {
     expect(weekdayShortParts(0, "T2", "vi", true)).toEqual({ primary: "T2" });
   });
 
+  it("maps Vietnamese lunar days 1–30 to word-for-word Hán-Nôm", () => {
+    const expected = [
+      ,
+      "曚𠬠",
+      "曚𠄩",
+      "曚𠀧",
+      "曚𦊚",
+      "曚𠄼",
+      "曚𦒹",
+      "曚𦉱",
+      "曚𠔭",
+      "曚𠃩",
+      "曚𨒒",
+      "𨒒𠬠",
+      "𨒒𠄩",
+      "𨒒𠀧",
+      "𨒒𦊚",
+      "𨒒𠄻",
+      "𨒒𦒹",
+      "𨒒𦉱",
+      "𨒒𠔭",
+      "𨒒𠃩",
+      "𠄩𨒒",
+      "𠄩𨒒𠬠",
+      "𠄩𨒒𠄩",
+      "𠄩𨒒𠀧",
+      "𠄩𨒒𦊚",
+      "𠄩𨒒𠄻",
+      "𠄩𨒒𦒹",
+      "𠄩𨒒𦉱",
+      "𠄩𨒒𠔭",
+      "𠄩𨒒𠃩",
+      "𠀧𨒒",
+    ] as const;
+    for (let d = 1; d <= 30; d++) {
+      expect(DAY_NOM_VI[d]).toBe(expected[d]);
+      expect(formatTraditionalDayNomVi(d)).toBe(expected[d]!);
+      expect(formatTraditionalDayNomVi(d)).not.toMatch(/[0-9]/);
+    }
+    expect(vietnameseNomGlyphCorpus()).toContain("曚");
+    expect(vietnameseNomGlyphCorpus()).toContain("𦊚");
+    expect(vietnameseNomGlyphCorpus()).toContain("𠄻");
+  });
+
   it("Day/Week heading splits native and Hanja/Nôm into clean segment lines", () => {
     expect(formatTraditionalDayHanziKo(15)).toBe("十五日");
     expect(formatVietnameseDayMonth(11, 18, false)).toBe("18 tháng Một");
@@ -281,11 +395,30 @@ describe("festival / solar-term titles", () => {
       showYearStem: true,
     });
     expect(viOn.primarySegments).toEqual([
-      getYearStemBranchLocalized(2026, "vi"),
-      "18 tháng Một",
       "Thứ Bảy",
+      "18 tháng Một",
+      getYearStemBranchLocalized(2026, "vi"),
     ]);
-    expect(viOn.hanziSegments).toEqual(["丙午", "18 𣎃𠬠", "次𦉱"]);
+    expect(viOn.hanziSegments).toEqual(["次𦉱", "𨒒𠔭 𣎃𠬠", "丙午"]);
+    expect(viOn.hanziSegments?.join("")).not.toMatch(/[0-9]/);
+
+    const viMung1 = weekDayHeadingParts({
+      year: 2026,
+      month: 1,
+      day: 1,
+      isLeapMonth: false,
+      weekdayIndex: 1, // Thứ Ba (Monday-first index)
+      weekdayLabel: "Thứ Ba",
+      locale: "vi",
+      sideBySide: true,
+      showYearStem: true,
+    });
+    expect(viMung1.primarySegments).toEqual([
+      "Thứ Ba",
+      "mùng 1 tháng Giêng",
+      getYearStemBranchLocalized(2026, "vi"),
+    ]);
+    expect(viMung1.hanziSegments).toEqual(["次𠀧", "曚𠬠 𣎃正", "丙午"]);
 
     const viNoSide = weekDayHeadingParts({
       year: 2026,
@@ -299,7 +432,48 @@ describe("festival / solar-term titles", () => {
       showYearStem: true,
     });
     expect(viNoSide.hanziSegments).toBeUndefined();
-    expect(viNoSide.primarySegments.at(-1)).toBe("Thứ Bảy");
+    expect(viNoSide.primarySegments).toEqual([
+      "Thứ Bảy",
+      "18 tháng Một",
+      "Bính Ngọ",
+    ]);
+
+    const enOn = weekDayHeadingParts({
+      year: 2026,
+      month: 11,
+      day: 15,
+      isLeapMonth: false,
+      weekdayIndex: 2,
+      weekdayLabel: "Wed",
+      locale: "en",
+      sideBySide: true,
+      showYearStem: true,
+    });
+    expect(enOn.primarySegments).toEqual([
+      "Bing-Wu",
+      "Month 11, Day 15",
+      "Wed",
+    ]);
+    expect(enOn.hanziSegments).toEqual(["丙午", "冬月十五"]);
+    expect(enOn.primarySegments.join(" · ")).not.toMatch(/[丙午冬月]/);
+
+    const enOff = weekDayHeadingParts({
+      year: 2026,
+      month: 11,
+      day: 15,
+      isLeapMonth: false,
+      weekdayIndex: 2,
+      weekdayLabel: "Wed",
+      locale: "en",
+      sideBySide: false,
+      showYearStem: true,
+    });
+    expect(enOff.primarySegments).toEqual([
+      "Bing-Wu",
+      "Month 11, Day 15",
+      "Wed",
+    ]);
+    expect(enOff.hanziSegments).toBeUndefined();
   });
 
   it("Korean Seollal / Daeboreum / Chuseok / Baekjung / Jungyang", () => {
@@ -461,16 +635,16 @@ describe("festival / solar-term titles", () => {
 describe("Vietnamese date spacing", () => {
   it("puts a space between month name and day number", () => {
     expect(formatTraditionalMonthDay(10, 14, false, "vi")).toBe(
-      "tháng Mười 14",
+      "14 tháng Mười",
     );
     expect(formatTraditionalMonthDay(11, 14, false, "vi")).toBe(
-      "tháng Một 14",
+      "14 tháng Một",
     );
     expect(formatTraditionalMonthDay(12, 23, false, "vi")).toBe(
-      "tháng Chạp 23",
+      "23 tháng Chạp",
     );
     expect(formatTraditionalMonthDay(1, 28, false, "vi")).toBe(
-      "tháng Giêng 28",
+      "28 tháng Giêng",
     );
     expect(
       formatDetailDateLine({
@@ -481,7 +655,7 @@ describe("Vietnamese date spacing", () => {
         locale: "vi",
         gregorianYmd: "2026-11-22",
       }),
-    ).toBe("2026 tháng Mười 14 · 2026-11-22");
+    ).toBe("14 tháng Mười năm 2026 · 22-11-2026");
     expect(
       formatDetailDateLine({
         year: 2026,
@@ -491,7 +665,7 @@ describe("Vietnamese date spacing", () => {
         locale: "vi",
         gregorianYmd: "2026-12-22",
       }),
-    ).toBe("2026 tháng Một 14 · 2026-12-22");
+    ).toBe("14 tháng Một năm 2026 · 22-12-2026");
     expect(
       formatDetailDateLine({
         year: 2026,
@@ -501,7 +675,7 @@ describe("Vietnamese date spacing", () => {
         locale: "vi",
         gregorianYmd: "2027-01-30",
       }),
-    ).toBe("2026 tháng Chạp 23 · 2027-01-30");
+    ).toBe("23 tháng Chạp năm 2026 · 30-01-2027");
   });
 
   it("user events never receive hanzi from itemsForGregorianDate", () => {
@@ -557,7 +731,7 @@ describe("no parentheses in side-by-side titles", () => {
       locale: "vi",
       sideBySide: true,
     });
-    expect(dateTitle).toBe("Bính Ngọ · tháng Mười 14 · 丙午 · 𣎃𨒒");
+    expect(dateTitle).toBe("14 tháng Mười · Bính Ngọ · 𨒒𦊚 𣎃𨒒 · 丙午");
     expect(dateTitle).not.toMatch(/[（）()]/);
 
     expect(
