@@ -204,10 +204,10 @@ export function formatMonthTitle(
 }
 
 /**
- * Sticky / section month heading:
- * vi `Bính Ngọ · tháng Mười（丙午 · 𣎃𨒒）`
- * ko `병오 · 10월（丙午 · 十月）`
- * en `Bing-Wu · Month 10 (丙午 · 十月)`
+ * Sticky / section month heading — side-by-side with · only (no parentheses):
+ * vi `Bính Ngọ · tháng Mười · 丙午 · 𣎃𨒒`
+ * ko `병오 · 10월 · 丙午 · 十月`
+ * en `Bing-Wu · Month 10 · 丙午 · 十月`
  */
 export function formatMonthSectionTitle(
   year: number,
@@ -222,10 +222,7 @@ export function formatMonthSectionTitle(
   if (!sideBySide || !localeShowsHanziSideBySide(locale)) return primary;
   const yearHanzi = getYearStemBranchHanzi(year);
   const monthHanzi = formatTraditionalMonthHanzi(month, isLeapMonth, locale);
-  if (locale === "en") {
-    return `${primary} (${yearHanzi} · ${monthHanzi})`;
-  }
-  return `${primary}（${yearHanzi} · ${monthHanzi}）`;
+  return `${primary} · ${yearHanzi} · ${monthHanzi}`;
 }
 
 /**
@@ -246,7 +243,7 @@ export function formatTraditionalMonthDay(
 
 /**
  * Detail / week header date line with optional year stem and side-by-side Hanzi.
- * Examples (vi, on): `Bính Ngọ · tháng Mười 14（丙午 · 𣎃𨒒）`
+ * Examples (vi, on): `Bính Ngọ · tháng Mười 14 · 丙午 · 𣎃𨒒` (no parentheses).
  */
 export function formatTraditionalDateTitle(options: {
   year: number;
@@ -274,11 +271,10 @@ export function formatTraditionalDateTitle(options: {
 
   const yearHanzi = getYearStemBranchHanzi(year);
   const monthHanzi = formatTraditionalMonthHanzi(month, isLeapMonth, locale);
-  const hanzi = includeYearStem
-    ? `${yearHanzi} · ${monthHanzi}`
-    : monthHanzi;
-  if (locale === "en") return `${primary} (${hanzi})`;
-  return `${primary}（${hanzi}）`;
+  if (includeYearStem) {
+    return `${primary} · ${yearHanzi} · ${monthHanzi}`;
+  }
+  return `${primary} · ${monthHanzi}`;
 }
 
 /** Detail sheet date: `2026 tháng Mười 14 · 2026-11-22` */

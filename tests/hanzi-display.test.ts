@@ -4,6 +4,7 @@ import {
   formatFestivalTitle,
   formatMonthSectionTitle,
   formatMonthTitle,
+  formatTraditionalDateTitle,
   formatTraditionalMonth,
   formatTraditionalMonthDay,
   formatTraditionalMonthHanzi,
@@ -85,10 +86,13 @@ describe("year / month titles with hanziSideBySide", () => {
     expect(formatMonthTitle(12, false, "vi", true)).toBe("tháng Chạp · 𣎃臘");
 
     expect(formatMonthSectionTitle(2026, 10, false, "vi", true)).toBe(
-      "Bính Ngọ · tháng Mười（丙午 · 𣎃𨒒）",
+      "Bính Ngọ · tháng Mười · 丙午 · 𣎃𨒒",
     );
     expect(formatMonthSectionTitle(2026, 10, false, "vi", false)).toBe(
       "Bính Ngọ · tháng Mười",
+    );
+    expect(formatMonthSectionTitle(2026, 10, false, "vi", true)).not.toMatch(
+      /[（）()]/,
     );
   });
 
@@ -102,7 +106,7 @@ describe("year / month titles with hanziSideBySide", () => {
     expect(formatMonthTitle(11, false, "ko", true)).toBe("11월 · 冬月");
 
     expect(formatMonthSectionTitle(2026, 10, false, "ko", true)).toBe(
-      "병오 · 10월（丙午 · 十月）",
+      "병오 · 10월 · 丙午 · 十月",
     );
   });
 
@@ -113,7 +117,7 @@ describe("year / month titles with hanziSideBySide", () => {
 
     expect(formatMonthTitle(10, false, "en", true)).toBe("Month 10 · 十月");
     expect(formatMonthSectionTitle(2026, 10, false, "en", true)).toBe(
-      "Bing-Wu · Month 10 (丙午 · 十月)",
+      "Bing-Wu · Month 10 · 丙午 · 十月",
     );
   });
 
@@ -253,5 +257,28 @@ describe("Vietnamese date spacing", () => {
 
   it("spaces Korean month and day", () => {
     expect(formatTraditionalMonthDay(10, 14, false, "ko")).toBe("10월 14일");
+  });
+});
+
+describe("no parentheses in side-by-side titles", () => {
+  it("section and date titles use · only", () => {
+    const section = formatMonthSectionTitle(2026, 11, false, "vi", true);
+    expect(section).toBe("Bính Ngọ · tháng Một · 丙午 · 𣎃𠬠");
+    expect(section).not.toMatch(/[（）()]/);
+
+    const dateTitle = formatTraditionalDateTitle({
+      year: 2026,
+      month: 10,
+      day: 14,
+      isLeapMonth: false,
+      locale: "vi",
+      sideBySide: true,
+    });
+    expect(dateTitle).toBe("Bính Ngọ · tháng Mười 14 · 丙午 · 𣎃𨒒");
+    expect(dateTitle).not.toMatch(/[（）()]/);
+
+    expect(
+      formatMonthSectionTitle(2026, 10, false, "en", true),
+    ).not.toMatch(/[（）()]/);
   });
 });
