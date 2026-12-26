@@ -157,7 +157,7 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
                 )}
               >
                 <span className="text-[15px] font-semibold leading-none">
-                  {locale === "ko"
+                  {locale === "ko" || locale === "en"
                     ? formatTraditionalDayCell(tr.day, locale)
                     : formatTraditionalDay(tr.day, locale)}
                 </span>
@@ -171,7 +171,7 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
       </div>
 
       <div className="border-b border-[color:var(--separator)] px-4 pb-2">
-        {locale === "ko" || locale === "vi" ? (
+        {locale === "ko" || locale === "vi" || locale === "en" ? (
           (() => {
             const heading = weekDayHeadingParts({
               year: trad.year,

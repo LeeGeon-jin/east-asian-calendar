@@ -232,8 +232,8 @@ const unchanged = [
     festival: "Month 11, Day 14 · 2026-12-22",
     section: "Bing-Wu · Month 1 · 丙午 · 正月",
     title: "Bing-Wu · Month 11, Day 14 · 丙午 · 冬月",
-    heading: ["Bing-Wu · Month 11, Day 14 · weekday"],
-    hanzi: undefined,
+    heading: ["Bing-Wu", "Month 11, Day 14", "weekday"],
+    hanzi: ["丙午", "冬月十四"],
     hint: "Gregorian 2026-12-22 · weekday",
   },
 ] as const;

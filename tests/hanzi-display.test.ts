@@ -370,6 +370,43 @@ describe("festival / solar-term titles", () => {
       "18 tháng Một",
       "Bính Ngọ",
     ]);
+
+    const enOn = weekDayHeadingParts({
+      year: 2026,
+      month: 11,
+      day: 15,
+      isLeapMonth: false,
+      weekdayIndex: 2,
+      weekdayLabel: "Wed",
+      locale: "en",
+      sideBySide: true,
+      showYearStem: true,
+    });
+    expect(enOn.primarySegments).toEqual([
+      "Bing-Wu",
+      "Month 11, Day 15",
+      "Wed",
+    ]);
+    expect(enOn.hanziSegments).toEqual(["丙午", "冬月十五"]);
+    expect(enOn.primarySegments.join(" · ")).not.toMatch(/[丙午冬月]/);
+
+    const enOff = weekDayHeadingParts({
+      year: 2026,
+      month: 11,
+      day: 15,
+      isLeapMonth: false,
+      weekdayIndex: 2,
+      weekdayLabel: "Wed",
+      locale: "en",
+      sideBySide: false,
+      showYearStem: true,
+    });
+    expect(enOff.primarySegments).toEqual([
+      "Bing-Wu",
+      "Month 11, Day 15",
+      "Wed",
+    ]);
+    expect(enOff.hanziSegments).toBeUndefined();
   });
 
   it("Korean Seollal / Daeboreum / Chuseok / Baekjung / Jungyang", () => {

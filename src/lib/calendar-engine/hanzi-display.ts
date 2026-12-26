@@ -629,8 +629,8 @@ export function formatVietnameseDayMonth(
 }
 
 /**
- * Structured Day/Week heading for Korean / Vietnamese:
- * Line 1 = native segments; Line 2 = parallel Hanja / Hán-Nôm when side-by-side.
+ * Structured Day/Week heading for Korean / Vietnamese / English:
+ * Line 1 = native segments; Line 2 = parallel Hanja / Hán-Nôm / Hanzi when side-by-side.
  * Segments are meant to render with `whitespace-nowrap` so words never mid-break.
  */
 export function weekDayHeadingParts(options: {
@@ -688,6 +688,20 @@ export function weekDayHeadingParts(options: {
     const hanziSegments = showYearStem
       ? [weekdayNom, monthDayNom, getYearStemBranchHanzi(year)]
       : [weekdayNom, monthDayNom];
+    return { primarySegments, hanziSegments };
+  }
+
+  if (locale === "en") {
+    const monthDay = formatTraditionalMonthDay(month, day, isLeapMonth, "en");
+    const primarySegments = showYearStem
+      ? [getYearStemBranchLocalized(year, "en"), monthDay, weekdayLabel]
+      : [monthDay, weekdayLabel];
+    if (!sideBySide) return { primarySegments };
+    // Concise traditional Chinese: `冬月十五` (no trailing 日 / weekday).
+    const monthDayHanzi = `${formatTraditionalMonthHanzi(month, isLeapMonth, "en")}${formatTraditionalDay(day, "zh-TW")}`;
+    const hanziSegments = showYearStem
+      ? [getYearStemBranchHanzi(year), monthDayHanzi]
+      : [monthDayHanzi];
     return { primarySegments, hanziSegments };
   }
 
