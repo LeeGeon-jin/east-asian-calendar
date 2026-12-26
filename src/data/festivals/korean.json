@@ -12,7 +12,7 @@
       "zh-CN": "韩国春节",
       "zh-TW": "韓國春節",
       "en": "Seollal",
-      "ja": "ソルラル",
+      "ja": "韓国旧正月",
       "ko": "설날",
       "vi": "Tết Seollal"
     },
@@ -28,7 +28,7 @@
       "zh-CN": "韩国春节称为岁首，正当正月初一。家人团聚祭祖行茶礼，晚辈向长辈拜年，并喝年糕汤，表示又添一岁。节日前后扫墓、做松饼，把新年的敬意与团聚放在同一张桌上。",
       "zh-TW": "韓國春節稱為歲首，正當正月初一。家人團聚祭祖行茶禮，晚輩向長輩拜年，並喝年糕湯，表示又添一歲。節日前後掃墓、做松餅，把新年的敬意與團聚放在同一張桌上。",
       "en": "Seollal is Korean New Year, the first day of the first traditional month. Families hold ancestral rites, younger people bow to elders, and everyone shares rice-cake soup as a sign of adding a year. Around the holiday people also tend graves and prepare festive foods, joining respect and reunion at one table.",
-      "ja": "ソルラルは韓国の伝統暦の歳首で、正月一日にあたります。家族が集まって茶礼を行い、年少者は目上に新年の挨拶をし、トックを食べて一つ年を重ねたことを祝います。前後には墓参りや祝いの料理もあり、敬意と団らんが一つの膳に集まります。",
+      "ja": "韓国旧正月は伝統暦の歳首で、正月一日にあたります。家族が集まって茶礼を行い、年少者は目上に新年の挨拶をし、餅入りの汁物を食べて一つ年を重ねたことを祝います。前後には墓参りや祝いの料理もあり、敬意と団らんが一つの膳に集まります。",
       "ko": "설날은 한국 전통력의 새해 첫날로, 정월 초하루에 지냅니다. 가족이 모여 차례를 올리고, 아랫사람은 웃어른께 세배하며, 떡국을 나누어 나이를 한 살 더합니다. 앞뒤로 성묘를 하고 명절 음식을 마련해, 새해의 공경과 단란을 한상에 모읍니다.",
       "vi": "Seollal là Tết theo lịch truyền thống Hàn Quốc, nhằm mùng một tháng Giêng. Gia đình làm lễ tổ tiên, người nhỏ tuổi lạy người lớn, cùng ăn canh bánh gạo như dấu hiệu thêm một tuổi. Quanh dịp lễ còn tảo mộ, làm món ngày Tết, đặt lòng kính trọng và đoàn viên trên cùng một mâm."
     },
@@ -66,7 +66,7 @@
       "zh-CN": "正月大满月是韩国正月十五的望日。人们清晨咬坚果，以求一年牙齿健康，并吃五谷饭、喝耳明酒。夜里赏月、燃鼠火戏或拔河，祈求丰年与村落和睦。",
       "zh-TW": "正月大滿月是韓國正月十五的望日。人們清晨咬堅果，以求一年牙齒健康，並吃五穀飯、喝耳明酒。夜裡賞月、燃鼠火戲或拔河，祈求豐年與村落和睦。",
       "en": "Jeongwol Daeboreum is the great full moon of the first Korean traditional month. At dawn people crack nuts, a custom called bureom, for healthy teeth, and they eat five-grain rice and drink ear-brightening wine. At night they watch the moon, play fire games, or hold tug-of-war, praying for a good harvest and village harmony.",
-      "ja": "正月大満月は、韓国の正月十五夜の大きな満月です。朝に木の実を噛む「プノム」の習わしで歯の健康を願い、五穀飯を食べ、耳がよくなる酒を酌みます。夜は月を眺め、火遊びや綱引きをして、豊作と村の和を祈ります。",
+      "ja": "正月大満月は、韓国の正月十五夜の大きな満月です。朝に木の実を噛む習わしで歯の健康を願い、五穀飯を食べ、耳がよくなる酒を酌みます。夜は月を眺め、火遊びや綱引きをして、豊作と村の和を祈ります。",
       "ko": "정월대보름은 한국 정월 보름의 큰 보름달 밤입니다. 아침에 부럼을 깨물어 한 해 이가 성하기를 빌고, 오곡밥을 먹으며 귀밝이술을 마십니다. 밤에는 달을 보고 쥐불놀이나 줄다리기를 하며 풍년과 마을의 화합을 기원합니다.",
       "vi": "Rằm tháng Giêng Hàn Quốc là đêm trăng tròn lớn của tháng Giêng. Sáng sớm người ta cắn hạt, tục gọi bureom, cầu răng chắc cả năm, ăn cơm ngũ cốc và uống rượu sáng tai. Đêm đến ngắm trăng, chơi lửa hoặc kéo co, cầu mùa màng và làng xóm hòa thuận."
     },
@@ -88,7 +88,7 @@
       "zh-CN": "韩国三月三",
       "zh-TW": "韓國三月三",
       "en": "Samjinnal",
-      "ja": "サムジンナル",
+      "ja": "韓国の上巳",
       "ko": "삼짇날",
       "vi": "Tết Samjinnal"
     },
@@ -104,7 +104,7 @@
       "zh-CN": "韩国三月三，燕子归来、春意渐浓。人们做花煎，到郊外踏青，也有以杜鹃花酿酒赏春的习俗。这一天把冬去春来的喜悦，写成可以品尝的花香。",
       "zh-TW": "韓國三月三，燕子歸來、春意漸濃。人們做花煎，到郊外踏青，也有以杜鵑花釀酒賞春的習俗。這一天把冬去春來的喜悅，寫成可以品嚐的花香。",
       "en": "Samjinnal is the Korean third day of the third traditional month, when swallows return and spring deepens. People fry flower pancakes, walk in the countryside, and in some places brew azalea wine. The day turns the joy of winter’s end into a taste of blossoms.",
-      "ja": "サムジンナルは韓国の三月三日で、燕が戻り春が深まるころです。花煎を焼き、郊外へ出て、土地によっては躑躅の酒を酌んで春を愛でます。冬が去り春が来る喜びを、花の香りとして味わう日です。",
+      "ja": "韓国の上巳は三月三日で、燕が戻り春が深まるころです。花煎を焼き、郊外へ出て、土地によっては躑躅の酒を酌んで春を愛でます。冬が去り春が来る喜びを、花の香りとして味わう日です。",
       "ko": "삼짇날은 한국의 삼월 삼짇날로, 제비가 돌아오고 봄기운이 짙어지는 때입니다. 화전을 부쳐 먹고 들에 나가며, 어떤 고장은 진달래술을 빚어 봄을 즐깁니다. 겨울이 가고 봄이 오는 기쁨을 꽃향기로 맛보는 날입니다.",
       "vi": "Samjinnal là mùng ba tháng Ba của Hàn Quốc, khi én về và xuân đã đậm. Người ta rán bánh hoa, đi chơi đồng, có nơi ủ rượu đỗ quyên để thưởng xuân. Ngày này biến niềm vui hết đông sang xuân thành hương hoa có thể nếm."
     },
@@ -180,7 +180,7 @@
       "zh-CN": "韩国端午在五月初五。女子用菖蒲汤洗头、荡秋千，男子则举行摔跤，村落还有祭神与农乐。仲夏时节，人们以洁净身体与热闹竞技迎接盛夏。",
       "zh-TW": "韓國端午在五月初五。女子用菖蒲湯洗頭、盪鞦韆，男子則舉行摔跤，村落還有祭神與農樂。仲夏時節，人們以潔淨身體與熱鬧競技迎接盛夏。",
       "en": "Dano is the Korean Dragon Boat season festival on the fifth of the fifth traditional month. Women wash their hair in sweet-flag water and swing, men hold wrestling matches, and villages keep rites and farmers’ music. At midsummer, clean bodies and lively contests welcome the height of the season.",
-      "ja": "韓国の端午は五月五日です。女性は菖蒲湯で髪を洗い、ブランコに乗り、男性はシルムを行い、村では神祭りや農楽も見られます。夏の盛りに、身を清め、にぎやかな競技で盛夏を迎えます。",
+      "ja": "韓国の端午は五月五日です。女性は菖蒲湯で髪を洗い、吊り縄に揺られて遊び、男性は相撲を行い、村では神祭りや農楽も見られます。夏の盛りに、身を清め、にぎやかな競技で盛夏を迎えます。",
       "ko": "단오는 한국 오월 초닷새의 명절입니다. 여인들은 창포물에 머리를 감고 그네를 뛰며, 남자들은 씨름을 하고, 마을에서는 제사와 농악도 이어집니다. 한여름을 앞두고 몸을 깨끗이 하고 흥겨운 경기로 성하를 맞이합니다.",
       "vi": "Dano là Tết Đoan Ngọ của Hàn Quốc, mùng năm tháng Năm. Phụ nữ gội đầu bằng nước xương bồ, đánh đu; nam giới đấu vật; làng còn tế thần và nhạc nông. Giữa hè, người ta lấy thân sạch và cuộc vui để đón mùa thịnh."
     },
@@ -294,8 +294,8 @@
       "zh-CN": "百中节在韩国七月十五，又称百种、中元。农家在忙碌的夏秋之间歇一口气，祭祀祖先，雇工也得到犒劳。佛教盂兰盆的气息与农事节奏在这一天相遇。",
       "zh-TW": "百中節在韓國七月十五，又稱百種、中元。農家在忙碌的夏秋之間歇一口氣，祭祀祖先，僱工也得到犒勞。佛教盂蘭盆的氣息與農事節奏在這一天相遇。",
       "en": "Baekjung falls on the fifteenth of the seventh Korean traditional month and is also linked with mid-year ancestral rites. Farm households pause between the labors of summer and autumn, honor ancestors, and reward hired workers. Buddhist Ullambana feeling and the farming calendar meet on this day.",
-      "ja": "百中は韓国の七月十五日で、百種や中元とも呼ばれます。農家は夏と秋の農繁のあいだに一息つき、祖先を祀り、雇い人をもてなします。仏教の盂蘭盆の気配と農事のリズムが、この日に出会います。",
-      "ko": "백중은 한국 칠월 보름으로, 백종이나 중원이라고도 합니다. 농가는 여름과 가을의 바쁜 일 사이에서 숨을 돌리고, 조상을 제사하며, 머슴에게도 하루를 베풉니다. 불교 우란분의 기운과 농사 리듬이 이날 만납니다.",
+      "ja": "百中は韓国の七月十五日で、百種や中元とも呼ばれます。農家は夏と秋の農繁のあいだに一息つき、祖先を祀り、雇い人をもてなします。仏教の盂蘭盆の気配と農事の巡りが、この日に出会います。",
+      "ko": "백중은 한국 칠월 보름으로, 백종이나 중원이라고도 합니다. 농가는 여름과 가을의 바쁜 일 사이에서 숨을 돌리고, 조상을 제사하며, 머슴에게도 하루를 베풉니다. 불교 우란분의 기운과 농사의 흐름이 이날 만납니다.",
       "vi": "Baekjung nhằm rằm tháng Bảy của Hàn Quốc, còn gọi Bách chủng hay Trung nguyên. Nhà nông nghỉ một nhịp giữa việc hè và thu, cúng tổ tiên, đãi người làm thuê. Hơi thở Vu lan và nhịp nhà nông gặp nhau trong ngày này."
     },
     "flags": {
@@ -316,7 +316,7 @@
       "zh-CN": "秋夕",
       "zh-TW": "秋夕",
       "en": "Chuseok",
-      "ja": "チュソク",
+      "ja": "秋夕",
       "ko": "추석",
       "vi": "Tết Chuseok"
     },
@@ -332,7 +332,7 @@
       "zh-CN": "秋夕是韩国八月十五的丰收节，又称韩嘉惠。家人扫墓祭祖，用新谷做松饼，夜里赏满月。秋收之后的团圆，把一年的辛劳换成感恩与分享。",
       "zh-TW": "秋夕是韓國八月十五的豐收節，又稱韓嘉惠。家人掃墓祭祖，用新穀做松餅，夜裡賞滿月。秋收之後的團圓，把一年的辛勞換成感恩與分享。",
       "en": "Chuseok is the Korean harvest festival on the fifteenth of the eighth traditional month, also called Hangawi. Families tend graves, offer ancestral rites, make songpyeon rice cakes from the new grain, and watch the full moon. Reunion after the harvest turns a year’s labor into thanks and sharing.",
-      "ja": "チュソクは韓国の八月十五日の秋夕で、ハンガウィとも呼ばれます。家族は墓参りと祭祀をし、新穀で松餅を作り、夜は満月を眺めます。収穫のあとの団らんが、一年の労を感謝と分かち合いに変えます。",
+      "ja": "秋夕は韓国の八月十五日の祭りで、収穫を祝います。家族は墓参りと祭祀をし、新穀で松餅を作り、夜は満月を眺めます。収穫のあとの団らんが、一年の労を感謝と分かち合いに変えます。",
       "ko": "추석은 한국 팔월 보름의 한가위입니다. 가족이 성묘하고 차례를 지내며, 햅쌀로 송편을 빚고, 밤에는 보름달을 봅니다. 가을걷이 뒤의 단란이 한 해의 수고를 감사와 나눔으로 바꿉니다.",
       "vi": "Chuseok là Tết mùa gặt của Hàn Quốc, rằm tháng Tám, còn gọi Hangawi. Gia đình tảo mộ, cúng tổ tiên, làm bánh songpyeon từ lúa mới, đêm đến ngắm trăng tròn. Đoàn viên sau mùa gặt đổi nhọc nhằn cả năm thành lòng biết ơn và chia sẻ."
     },

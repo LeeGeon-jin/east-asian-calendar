@@ -132,7 +132,7 @@ export function SettingsSheet() {
         gregorianDate: e.gregorianDate,
       })),
       settings.calendarSystem,
-      { years: 10 },
+      { years: 10, reminderText: locale === "ja" || locale === "ko" || locale === "vi" ? t("event.reminder") : undefined },
     );
     const blob = new Blob([ics], { type: "text/calendar;charset=utf-8" });
     const url = URL.createObjectURL(blob);
@@ -283,16 +283,6 @@ export function SettingsSheet() {
               label={t("settings.festivals.rokuyo")}
               checked={settings.showRokuyo}
               onChange={(v) => toggle("showRokuyo", v)}
-            />
-            <Radio
-              checked={settings.xiaonianDay === 23}
-              label={t("settings.festivals.xiaonian23")}
-              onChange={() => toggle("xiaonianDay", 23)}
-            />
-            <Radio
-              checked={settings.xiaonianDay === 24}
-              label={t("settings.festivals.xiaonian24")}
-              onChange={() => toggle("xiaonianDay", 24)}
             />
             <Toggle
               label={t("settings.festivals.pack.ethnic")}
@@ -477,7 +467,7 @@ export function SettingsSheet() {
                   min={0}
                   max={16}
                   value={settings.backgroundBlur ?? 4}
-                  suffix="px"
+                  suffix={locale === "ja" ? " 画素" : locale === "ko" ? " 화소" : locale === "vi" ? " điểm ảnh" : "px"}
                   onChange={(v) => updateSettings({ backgroundBlur: v })}
                 />
               </div>

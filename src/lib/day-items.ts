@@ -19,11 +19,9 @@ function matchesTraditionalDay(
   entry: FestivalEntry,
   t: ReturnType<typeof toTraditional>,
   system: CalendarSystem,
-  xiaonianDay: 23 | 24,
 ): boolean {
   if (entry.type === "solarTerm") return false;
-  if (entry.id === "cn-xiaonian-23" && xiaonianDay !== 23) return false;
-  if (entry.id === "cn-xiaonian-24" && xiaonianDay !== 24) return false;
+  // Northern (腊月廿三) and Southern (腊月廿四) Xiaonian both always display.
   if (entry.flags?.lastDayOfMonth12) {
     if (t.month !== 12 || t.isLeapMonth) return false;
     const len = getMonthLength(t.year, 12, false, system);
@@ -47,7 +45,7 @@ export function itemsForGregorianDate(
   const items: DayItem[] = [];
 
   for (const f of getBaseFestivals(system)) {
-    if (!matchesTraditionalDay(f, t, system, settings.xiaonianDay)) continue;
+    if (!matchesTraditionalDay(f, t, system)) continue;
     const loc = localizeFestival(f, locale);
     items.push({
       id: f.id,

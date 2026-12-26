@@ -127,7 +127,7 @@ export function ArchiveSheet() {
       </BottomSheet>
 
       <div className="print-only print-archive p-6 text-black">
-        <h1>East Asian Calendar · {from} → {to}</h1>
+        <h1>{locale === "ja" || locale === "ko" || locale === "vi" ? t("appName") : "East Asian Calendar"} · {from} → {to}</h1>
         {days.map((d) => (
           <div key={d.date} className="event-row">
             <strong style={{ color: "#FF3B30" }}>{d.title}</strong>{" "}
