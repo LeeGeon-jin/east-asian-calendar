@@ -27,6 +27,7 @@ import {
   type UserEvent,
 } from "@/lib/db/schema";
 import { defaultSystemForLocale } from "@/lib/calendar-engine";
+import { defaultWeekStartForLocale } from "@/lib/week-start";
 
 export type ViewMode = "month" | "year" | "week";
 export type WeekMode = "timeline" | "list";
@@ -111,11 +112,15 @@ export function AppProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     (async () => {
       const s = await getSettings();
-      // First visit: sync calendar system from detected locale
+      // First visit: sync calendar system / week start from detected locale
       if (s.localeMode === "system") {
         const loc = detectSystemLocale(navigator.language);
         if (s.calendarSystem === "cn" && loc !== "en" && loc !== "zh-CN" && loc !== "zh-TW") {
           s.calendarSystem = defaultSystemForLocale(loc);
+        }
+        // No persisted row yet (shared DEFAULT_SETTINGS singleton) → seed weekStart.
+        if (s === DEFAULT_SETTINGS) {
+          s.weekStart = defaultWeekStartForLocale(loc);
         }
         s.locale = loc;
       }
@@ -143,10 +148,13 @@ export function AppProvider({ children }: { children: ReactNode }) {
   }, [settings.theme, locale, hydrated]);
 
   const updateSettings = useCallback(async (patch: Partial<AppSettings>) => {
-    // Language → auto-link calendar system (still overridable later)
+    // Language → auto-link calendar system + week start (still overridable later)
     if (patch.locale && patch.localeMode === "manual") {
-      const linked = defaultSystemForLocale(patch.locale);
+      const loc = patch.locale;
+      const linked = defaultSystemForLocale(loc);
       if (!patch.calendarSystem) patch = { ...patch, calendarSystem: linked };
+      const linkedWeek = defaultWeekStartForLocale(loc);
+      if (!patch.weekStart) patch = { ...patch, weekStart: linkedWeek };
     }
     const next = await saveSettings(patch);
     setSettings(next);

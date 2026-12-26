@@ -8,6 +8,7 @@ import {
   formatMonthSectionTitle,
   formatTraditionalDayCell,
   formatYearStemBranch,
+  mondayBasedWeekday,
   monthTitleParts,
   todayInSystem,
   toTraditional,
@@ -25,6 +26,11 @@ import {
   traditionalMonthKey,
   type TraditionalMonthKey,
 } from "@/lib/month-scroll";
+import {
+  isWeekendMondayIndex,
+  leadingBlankCount,
+  weekdayOrder,
+} from "@/lib/week-start";
 
 interface MonthViewProps {
   onOpenDay: (ymd: string) => void;
@@ -246,14 +252,16 @@ export function MonthView({
   }, [blocks, syncVisibleFromScroll, expandIfNeeded]);
 
   const sideBySide = settings.hanziSideBySide;
-  const weekdays = [0, 1, 2, 3, 4, 5, 6].map((i) =>
-    weekdayShortParts(
-      i,
-      t(`weekdayShort.${i}` as "weekdayShort.0"),
+  const weekStart = settings.weekStart;
+  const weekdays = weekdayOrder(weekStart).map((dow) => ({
+    dow,
+    ...weekdayShortParts(
+      dow,
+      t(`weekdayShort.${dow}` as "weekdayShort.0"),
       locale,
       sideBySide,
     ),
-  );
+  }));
 
   const headerMonth = monthTitleParts(
     visibleMonth.month,
@@ -276,8 +284,14 @@ export function MonthView({
           ) : null}
         </div>
         <div className="mt-1 grid grid-cols-7 text-center text-[12px] text-[color:var(--foreground-secondary)]">
-          {weekdays.map((w, i) => (
-            <div key={i} className="flex flex-col items-center leading-tight">
+          {weekdays.map((w) => (
+            <div
+              key={w.dow}
+              className={cn(
+                "flex flex-col items-center leading-tight",
+                isWeekendMondayIndex(w.dow) && "text-[color:var(--accent)]",
+              )}
+            >
               <span>{w.primary}</span>
               {w.hanzi ? (
                 <span className="text-[10px] opacity-80">{w.hanzi}</span>
@@ -298,11 +312,7 @@ export function MonthView({
             system,
           );
           if (days.length === 0) return null;
-          const firstDow = (() => {
-            const g = days[0].gregorian;
-            const dt = new Date(Date.UTC(g.year, g.month - 1, g.day));
-            return (dt.getUTCDay() + 6) % 7;
-          })();
+          const firstDow = leadingBlankCount(days[0].gregorian.date, weekStart);
           const monthKey = traditionalMonthKey(block);
           const isFocusBlock = sameTraditionalMonth(block, center);
           return (
@@ -330,6 +340,7 @@ export function MonthView({
                 {days.map(({ gregorian, traditional }) => {
                   const ymd = gregorian.date;
                   const isToday = ymd === today;
+                  const weekend = isWeekendMondayIndex(mondayBasedWeekday(ymd));
                   const allDayItems = itemsForGregorianDate(
                     ymd,
                     system,
@@ -364,7 +375,12 @@ export function MonthView({
                           isToday && "today-circle",
                         )}
                       >
-                        <span className="text-[15px] font-semibold leading-none">
+                        <span
+                          className={cn(
+                            "text-[15px] font-semibold leading-none",
+                            !isToday && weekend && "text-[color:var(--accent)]",
+                          )}
+                        >
                           {formatTraditionalDayCell(traditional.day, locale)}
                         </span>
                         <span
@@ -372,7 +388,9 @@ export function MonthView({
                             "mt-0.5 text-[10px] leading-none",
                             isToday
                               ? "text-white/90"
-                              : "text-[color:var(--foreground-secondary)]",
+                              : weekend
+                                ? "text-[color:var(--accent)]/80"
+                                : "text-[color:var(--foreground-secondary)]",
                             gregorian.day === 1 && "underline-month",
                           )}
                         >

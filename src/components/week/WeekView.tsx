@@ -14,6 +14,11 @@ import {
 import { itemsForGregorianDate } from "@/lib/day-items";
 import { cn } from "@/lib/cn";
 import { SideBySideTitle } from "@/components/ui/SideBySideTitle";
+import {
+  isWeekendMondayIndex,
+  startOfWeek,
+  weekdayOrder,
+} from "@/lib/week-start";
 import { ListMode } from "./ListMode";
 
 interface WeekViewProps {
@@ -30,13 +35,6 @@ function addDays(ymd: string, delta: number): string {
   });
 }
 
-function startOfWeekMonday(ymd: string): string {
-  const g = parseYmd(ymd);
-  const dt = new Date(Date.UTC(g.year, g.month - 1, g.day));
-  const dow = (dt.getUTCDay() + 6) % 7;
-  return addDays(ymd, -dow);
-}
-
 export function WeekView({ onOpenDetail }: WeekViewProps) {
   const {
     settings,
@@ -49,6 +47,7 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
   } = useApp();
   const system = settings.calendarSystem;
   const sideBySide = settings.hanziSideBySide;
+  const weekStartSetting = settings.weekStart;
   const today = todayInSystem(system);
   const [now, setNow] = useState(() => new Date());
 
@@ -57,11 +56,12 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
     return () => clearInterval(id);
   }, []);
 
-  const weekStart = startOfWeekMonday(selectedYmd);
+  const weekStartYmd = startOfWeek(selectedYmd, weekStartSetting);
   const weekDays = useMemo(
-    () => Array.from({ length: 7 }, (_, i) => addDays(weekStart, i)),
-    [weekStart],
+    () => Array.from({ length: 7 }, (_, i) => addDays(weekStartYmd, i)),
+    [weekStartYmd],
   );
+  const headerOrder = weekdayOrder(weekStartSetting);
 
   const trad = toTraditional(selectedYmd, system, locale);
   const weekdayIdx = (() => {
@@ -94,6 +94,7 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
           const tr = toTraditional(ymd, system, locale);
           const isSel = ymd === selectedYmd;
           const isToday = ymd === today;
+          const dow = headerOrder[i];
           return (
             <button
               key={ymd}
@@ -103,13 +104,18 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
             >
               {(() => {
                 const wd = weekdayShortParts(
-                  i,
-                  t(`weekdayShort.${i}` as "weekdayShort.0"),
+                  dow,
+                  t(`weekdayShort.${dow}` as "weekdayShort.0"),
                   locale,
                   sideBySide,
                 );
                 return (
-                  <span className="flex flex-col items-center text-[11px] leading-tight text-[color:var(--foreground-secondary)]">
+                  <span
+                    className={cn(
+                      "flex flex-col items-center text-[11px] leading-tight text-[color:var(--foreground-secondary)]",
+                      isWeekendMondayIndex(dow) && "text-[color:var(--accent)]",
+                    )}
+                  >
                     <span>{wd.primary}</span>
                     {wd.hanzi ? (
                       <span className="text-[10px] opacity-80">{wd.hanzi}</span>
@@ -121,6 +127,10 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
                 className={cn(
                   "flex h-11 w-11 flex-col items-center justify-center rounded-full",
                   (isSel || isToday) && "today-circle",
+                  !isSel &&
+                    !isToday &&
+                    isWeekendMondayIndex(dow) &&
+                    "text-[color:var(--accent)]",
                 )}
               >
                 <span className="text-[15px] font-semibold leading-none">

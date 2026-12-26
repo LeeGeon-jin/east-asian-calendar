@@ -2,6 +2,7 @@ import Dexie, { type Table } from "dexie";
 import { z } from "zod";
 import type { CalendarSystem } from "@/lib/calendar-engine";
 import type { Locale } from "@/i18n";
+import { defaultWeekStartForLocale } from "@/lib/week-start";
 
 export const UserEventSchema = z.object({
   id: z.string(),
@@ -37,6 +38,8 @@ export const SettingsSchema = z.object({
     .default("en"),
   theme: z.enum(["system", "light", "dark"]).default("system"),
   calendarSystem: z.enum(["cn", "kr", "vi", "jp"]).default("cn"),
+  /** First day of the week in calendar grids; locale-linked on language switch. */
+  weekStart: z.enum(["monday", "sunday"]).default("monday"),
   showSolarTerms: z.boolean().default(true),
   showGanZhi: z.boolean().default(false),
   hanziSideBySide: z.boolean().default(true),
@@ -61,6 +64,7 @@ export const DEFAULT_SETTINGS: AppSettings = {
   locale: "en",
   theme: "system",
   calendarSystem: "cn",
+  weekStart: "monday",
   showSolarTerms: true,
   showGanZhi: false,
   hanziSideBySide: true,
@@ -127,7 +131,18 @@ export const db = typeof indexedDB !== "undefined" ? new CalendarDB() : null;
 export async function getSettings(): Promise<AppSettings> {
   if (!db) return DEFAULT_SETTINGS;
   const row = await db.settings.get("app");
-  return row ? SettingsSchema.parse(row) : DEFAULT_SETTINGS;
+  if (!row) return DEFAULT_SETTINGS;
+  const raw = row as Record<string, unknown>;
+  // Old rows omit weekStart — seed from the stored UI locale, not a flat Monday default.
+  if (!("weekStart" in raw)) {
+    const locale =
+      typeof raw.locale === "string" ? raw.locale : DEFAULT_SETTINGS.locale;
+    return SettingsSchema.parse({
+      ...raw,
+      weekStart: defaultWeekStartForLocale(locale),
+    });
+  }
+  return SettingsSchema.parse(row);
 }
 
 export async function saveSettings(patch: Partial<AppSettings>): Promise<AppSettings> {
@@ -234,6 +249,8 @@ export async function importBackupJson(raw: string): Promise<void> {
     if (!("backgroundPresetId" in incoming)) delete patch.backgroundPresetId;
     if (!("backgroundOverlay" in incoming)) delete patch.backgroundOverlay;
     if (!("backgroundBlur" in incoming)) delete patch.backgroundBlur;
+    // Old backups omit weekStart; keep the current local preference.
+    if (!("weekStart" in incoming)) delete patch.weekStart;
     await saveSettings(patch);
   }
   if (data.events && db) {

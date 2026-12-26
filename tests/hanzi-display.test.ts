@@ -221,7 +221,7 @@ describe("festival / solar-term titles", () => {
       hanzi: "日",
     });
     expect(weekdayShortParts(0, "월", "ko", false)).toEqual({ primary: "월" });
-    expect(weekdayShortParts(0, "2", "vi", true)).toEqual({ primary: "2" });
+    expect(weekdayShortParts(0, "T2", "vi", true)).toEqual({ primary: "T2" });
   });
 
   it("Korean Seollal / Daeboreum / Chuseok / Baekjung / Jungyang", () => {
@@ -627,6 +627,15 @@ describe("Settings sheet side-by-side labels", () => {
       formatSettingsLabel("settings.calendarSystem", "역법 체계", "ko", true),
     ).toBe("역법 체계 · 曆法 體系");
     expect(
+      formatSettingsLabel("settings.weekStart", "주 시작 요일", "ko", true),
+    ).toBe("주 시작 요일 · 週 始作 曜日");
+    expect(
+      formatSettingsLabel("settings.weekStart.monday", "월요일", "ko", true),
+    ).toBe("월요일 · 月曜日");
+    expect(
+      formatSettingsLabel("settings.weekStart.sunday", "일요일", "ko", true),
+    ).toBe("일요일 · 日曜日");
+    expect(
       formatSettingsLabel("settings.festivals", "명절과 문화", "ko", true),
     ).toBe("명절과 문화 · 名節과 文化");
     expect(formatSettingsLabel("settings", "설정", "ko", true)).not.toMatch(
@@ -647,6 +656,9 @@ describe("Settings sheet side-by-side labels", () => {
     expect(
       formatSettingsLabel("settings.calendarSystem", "Hệ lịch", "vi", true),
     ).toBe("Hệ lịch · 系曆");
+    expect(
+      formatSettingsLabel("settings.weekStart", "Ngày đầu tuần", "vi", true),
+    ).toBe("Ngày đầu tuần · 𣈜頭旬");
     expect(
       formatSettingsLabel("settings.tab.appearance", "Sắc thái", "vi", true),
     ).toBe("Sắc thái · 色態");
