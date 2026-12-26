@@ -2,7 +2,13 @@
 
 import { useApp } from "@/app/providers";
 import { cn } from "@/lib/cn";
-import { IconGrid, IconList, IconPlus, IconSearch } from "./icons";
+import {
+  IconChevronBack,
+  IconGrid,
+  IconList,
+  IconPlus,
+  IconSearch,
+} from "./icons";
 
 interface TopBarProps {
   backLabel?: string;
@@ -42,16 +48,18 @@ export function TopBar({
           <button
             type="button"
             onClick={onBack}
-            className={`glass-pill inline-flex max-w-full items-center font-medium leading-snug text-[color:var(--accent)] ${backSize}${backNom}`}
+            className={`glass-pill inline-flex max-w-full items-center gap-1.5 font-medium leading-snug text-[color:var(--accent)] ${backSize}${backNom}`}
           >
             {/*
-              Match right action-pill height (h-11 + p-1.5). Never truncate —
-              grow/wrap at · boundaries so labels like `tháng Một · 𣎃𠬠` stay intact.
+              Crisp SVG chevron (shared across locales). Label text size stays
+              locale-specific. Never truncate — grow/wrap at · boundaries so
+              labels like `tháng Một · 𣎃𠬠` stay intact.
             */}
+            <IconChevronBack className="shrink-0" />
             <span className="inline-flex min-w-0 flex-wrap items-baseline gap-x-1.5">
-              <span className="whitespace-nowrap">
-                ‹{backParts[0] ? ` ${backParts[0]}` : ""}
-              </span>
+              {backParts[0] ? (
+                <span className="whitespace-nowrap">{backParts[0]}</span>
+              ) : null}
               {backParts.slice(1).map((part, i) => (
                 <span key={`${i}-${part}`} className="whitespace-nowrap">
                   · {part}
