@@ -277,7 +277,7 @@ export function EventFormSheet() {
         <div
           className={
             locale === "vi"
-              ? "grid grid-cols-[minmax(0,0.88fr)_minmax(0,1.58fr)_minmax(0,1.74fr)] gap-1"
+              ? "grid grid-cols-[minmax(0,0.92fr)_minmax(0,1.58fr)_minmax(0,1.70fr)] gap-1"
               : "grid grid-cols-[minmax(0,1.45fr)_minmax(0,1.05fr)_minmax(0,0.85fr)] gap-1.5"
           }
           data-testid="traditional-date-picker"
