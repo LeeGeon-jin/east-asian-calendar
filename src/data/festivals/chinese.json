@@ -9,7 +9,7 @@
       "zh-CN": "春节",
       "zh-TW": "春節",
       "en": "Chinese New Year",
-      "ja": "春節",
+      "ja": "春節（旧正月）",
       "ko": "춘절",
       "vi": "Tết Nguyên Đán"
     },
@@ -22,12 +22,12 @@
       "vi": "元旦"
     },
     "introductions": {
-      "zh-CN": "春节是中华传统岁首，家人团聚、辞旧迎新，贴春联、放鞭炮、拜年贺岁。",
-      "zh-TW": "春節是中华傳統歲首，家人團聚、辞旧迎新，贴春联、放鞭炮、拜年贺歲。",
-      "en": "Chinese New Year marks the start of the traditional year: family reunions, couplets, and greetings usher in renewal.",
-      "ja": "Chinese New Year marks the start of the traditional year: family reunions, couplets, and greetings usher in renewal.",
-      "ko": "Chinese New Year marks the start of the traditional year: family reunions, couplets, and greetings usher in renewal.",
-      "vi": "Chinese New Year marks the start of the traditional year: family reunions, couplets, and greetings usher in renewal."
+      "zh-CN": "春节是中华传统历法的岁首，正当正月初一。家人团聚守岁之后，贴春联、放鞭炮、拜年贺岁，辞旧迎新。各地还有祭祖、吃饺子或年糕、舞龙舞狮等习俗，把一年的希望寄托在开门的日子里。",
+      "zh-TW": "春節是中華傳統曆法的歲首，正當正月初一。家人團聚守歲之後，貼春聯、放鞭炮、拜年賀歲，辭舊迎新。各地還有祭祖、吃餃子或年糕、舞龍舞獅等習俗，把一年的希望寄託在開門的日子裡。",
+      "en": "Chinese New Year opens the traditional year on the first day of the first month. After the family reunion on New Year's Eve, people hang couplets, exchange greetings, and welcome renewal. Local customs also include ancestor offerings, dumplings or rice cakes, and lion or dragon dances that carry hopes for the year ahead.",
+      "ja": "春節は中国の伝統暦における歳首で、正月一日にあたります。除夜の団らんのあと、春聯を貼り、爆竹を鳴らし、年始の挨拶を交わして新しい年を迎えます。祖先を祀り、餃子や年糕を味わい、獅子舞や龍舞で一年の幸いを願う土地の習わしも各地に残っています。",
+      "ko": "춘절은 중화 전통력의 새해 첫날로, 정월 초하루에 해당합니다. 섣달그믐 밤 가족이 모인 뒤 춘련을 붙이고 폭죽을 울리며 세배를 나누고 새해를 맞이합니다. 조상 제사, 만두나 떡을 나누는 일, 용춤과 사자춤처럼 한 해의 복을 비는 고장의 풍습도 이어집니다.",
+      "vi": "Tết Nguyên Đán mở đầu năm theo lịch truyền thống Trung Hoa, nhằm mùng một tháng Giêng. Sau đêm đoàn viên, người ta dán câu đối, đốt pháo, chúc Tết và đón năm mới. Nhiều nơi còn cúng tổ tiên, ăn sủi cảo hoặc bánh niên cao, múa lân múa rồng để gửi gắm hy vọng cho cả năm."
     },
     "system": "cn",
     "type": "festival",
@@ -57,12 +57,12 @@
       "vi": "元宵"
     },
     "introductions": {
-      "zh-CN": "正月十五元宵节观花灯、吃汤圆，象征团圆与光明。",
-      "zh-TW": "正月十五元宵節觀花燈、吃汤圓，象征團圓與光明。",
-      "en": "On the 15th of the first traditional month, lanterns and sweet rice balls celebrate reunion and light.",
-      "ja": "On the 15th of the first traditional month, lanterns and sweet rice balls celebrate reunion and light.",
-      "ko": "On the 15th of the first traditional month, lanterns and sweet rice balls celebrate reunion and light.",
-      "vi": "On the 15th of the first traditional month, lanterns and sweet rice balls celebrate reunion and light."
+      "zh-CN": "元宵节在正月十五，是春节之后的第一个月圆之夜。人们赏花灯、猜灯谜、吃汤圆或元宵，取团圆美满之意。灯火把街巷照亮，也把新年的喜庆延续到上元之夜。",
+      "zh-TW": "元宵節在正月十五，是春節之後的第一個月圓之夜。人們賞花燈、猜燈謎、吃湯圓或元宵，取團圓美滿之意。燈火把街巷照亮，也把新年的喜慶延續到上元之夜。",
+      "en": "The Lantern Festival falls on the fifteenth of the first traditional month, the first full moon after Chinese New Year. Families watch lanterns, solve riddles, and eat sweet rice balls that stand for reunion. The lights carry the New Year celebration through the night of the first full moon.",
+      "ja": "元宵節は正月十五日で、春節のあとに迎える最初の満月の夜です。花灯を眺め、灯謎を解き、湯円や元宵を食べて団らんを祝います。街を照らす灯火が、新年の祝いを上元の夜までつなぎます。",
+      "ko": "원소절은 정월 대보름으로, 춘절 뒤 처음 맞는 보름밤입니다. 꽃등을 구경하고 등수수께끼를 풀며 탕위안이나 원소를 먹어 단란을 기립니다. 거리의 등불이 새해의 경사를 상원 밤까지 이어 줍니다.",
+      "vi": "Tết Nguyên tiêu nhằm rằm tháng Giêng, đêm trăng tròn đầu tiên sau Tết. Người ta ngắm đèn hoa, đoán câu đố đèn, ăn bánh trôi hoặc nguyên tiêu để cầu đoàn viên. Ánh đèn soi phố phường và kéo dài niềm vui năm mới đến đêm thượng nguyên."
     },
     "system": "cn",
     "type": "festival",
@@ -78,10 +78,10 @@
     "titles": {
       "zh-CN": "龙抬头",
       "zh-TW": "龍抬頭",
-      "en": "Dragon Raises Head",
+      "en": "Dragon Head-Raising Day",
       "ja": "龍抬頭",
-      "ko": "용두절",
-      "vi": "Long đầu"
+      "ko": "용대두",
+      "vi": "Ngày Long đài đầu"
     },
     "hanzi": {
       "zh-CN": "龙抬头",
@@ -92,12 +92,12 @@
       "vi": "龍抬頭"
     },
     "introductions": {
-      "zh-CN": "二月二龙抬头，民间理发祈福，寓意春回地暖、龙德升天。",
-      "zh-TW": "二月二龍抬头，民间理發祈福，寓意春回地暖、龍德升天。",
-      "en": "On the second day of the second traditional month, people celebrate the dragon awakening with spring rites.",
-      "ja": "On the second day of the second traditional month, people celebrate the dragon awakening with spring rites.",
-      "ko": "On the second day of the second traditional month, people celebrate the dragon awakening with spring rites.",
-      "vi": "On the second day of the second traditional month, people celebrate the dragon awakening with spring rites."
+      "zh-CN": "二月二俗称龙抬头，传说此时龙抬头苏醒，春雷将动、雨水渐多。民间多在这天理发，称为剃龙头，并吃春饼、龙须面，祈求一年顺遂。农事上，这也提醒人们春耕将近、土地回暖。",
+      "zh-TW": "二月二俗稱龍抬頭，傳說此時龍抬頭甦醒，春雷將動、雨水漸多。民間多在這天理髮，稱為剃龍頭，並吃春餅、龍鬚麵，祈求一年順遂。農事上，這也提醒人們春耕將近、土地回暖。",
+      "en": "The second day of the second traditional month is known as Dragon Head-Raising Day, when the dragon is said to wake and spring rains draw near. People often get a haircut called “shaving the dragon’s head,” and eat spring pancakes or dragon-whisker noodles for a smooth year. The day also signals that spring plowing is close and the soil is warming.",
+      "ja": "二月二日は龍抬頭と呼ばれ、龍が頭を上げて目覚め、春雷と雨が近づくと伝えられます。この日に髪を整える「剃龍頭」の習わしがあり、春餅や龍鬚麺を食べて一年の順調を願います。農作業では春耕が近いこと、土が温み始めることの目安にもなります。",
+      "ko": "이월 초이는 용이 머리를 든다는 용대두로, 용이 깨어나고 봄비와 우레가 가까워진다고 전합니다. 이날 머리를 다듬는 풍습이 있고, 춘병과 용수면을 먹으며 한 해의 순조를 빕니다. 농사에서는 봄갈이가 가깝고 땅이 풀리기 시작한다는 신호이기도 합니다.",
+      "vi": "Mùng hai tháng Hai gọi là ngày rồng ngẩng đầu, tương truyền rồng thức dậy, sấm xuân và mưa sắp tới. Dân gian thường cắt tóc trong ngày này và ăn bánh xuân, mì râu rồng để cầu năm mới hanh thông. Với nhà nông, đây cũng là lúc xuân canh gần kề, đất bắt đầu ấm lại."
     },
     "system": "cn",
     "type": "festival",
@@ -116,7 +116,7 @@
       "en": "Flower Festival",
       "ja": "花朝節",
       "ko": "화조절",
-      "vi": "Hoa triều"
+      "vi": "Tết Hoa triều"
     },
     "hanzi": {
       "zh-CN": "花朝",
@@ -127,12 +127,12 @@
       "vi": "花朝"
     },
     "introductions": {
-      "zh-CN": "花朝节赏花祈春，文人雅集，庆百花生日。",
-      "zh-TW": "花朝節赏花祈春，文人雅集，慶百花生日。",
-      "en": "The Flower Festival honors blossoms and spring gatherings in classical tradition.",
-      "ja": "The Flower Festival honors blossoms and spring gatherings in classical tradition.",
-      "ko": "The Flower Festival honors blossoms and spring gatherings in classical tradition.",
-      "vi": "The Flower Festival honors blossoms and spring gatherings in classical tradition."
+      "zh-CN": "花朝节多在二月十五，民间视为百花生日。人们赏花、踏青，文人雅集吟诗，也有为花挂红、祭祀花神的习俗。春光正好，这一天把对草木复苏的喜悦写成节日。",
+      "zh-TW": "花朝節多在二月十五，民間視為百花生日。人們賞花、踏青，文人雅集吟詩，也有為花掛紅、祭祀花神的習俗。春光正好，這一天把對草木復甦的喜悅寫成節日。",
+      "en": "The Flower Festival is commonly kept on the fifteenth of the second traditional month and is treated as the birthday of a hundred blossoms. People stroll among flowers, poets gather, and some hang red silk on trees or honor the flower deity. It turns the joy of returning spring growth into a feast day.",
+      "ja": "花朝節は多く二月十五日に行われ、民間では百花の誕生日とされます。花を愛で、野に出て、文人は集って詩を詠み、花に紅を掛けたり花神を祀ったりする習わしもあります。草木がよみがえる春の喜びを、祭りの日として表します。",
+      "ko": "화조절은 흔히 이월 보름에 지내며, 민간에서는 온갖 꽃의 생일로 여깁니다. 꽃을 구경하고 들에 나가며, 문인들은 모여 시를 읊고 꽃에 붉은 비단을 걸거나 꽃의 신에게 제사하기도 합니다. 초목이 다시 살아나는 봄의 기쁨을 명절로 기리는 날입니다.",
+      "vi": "Tết Hoa triều thường nhằm rằm tháng Hai, dân gian xem là sinh nhật trăm hoa. Người ta thưởng hoa, đi chơi xuân, văn nhân họp mặt ngâm thơ, cũng có tục treo lụa đỏ lên cây hoặc tế thần hoa. Ngày này biến niềm vui cây cỏ hồi sinh thành một lễ hội."
     },
     "system": "cn",
     "type": "festival",
@@ -149,9 +149,9 @@
       "zh-CN": "上巳节",
       "zh-TW": "上巳節",
       "en": "Shangsi Festival",
-      "ja": "上巳",
+      "ja": "上巳の節句",
       "ko": "상사절",
-      "vi": "Thượng Tỵ"
+      "vi": "Tết Thượng Tỵ"
     },
     "hanzi": {
       "zh-CN": "上巳",
@@ -162,12 +162,12 @@
       "vi": "上巳"
     },
     "introductions": {
-      "zh-CN": "三月三上巳，古人水边祓禊，春游踏青。",
-      "zh-TW": "三月三上巳，古人水边祓禊，春游踏青。",
-      "en": "Shangsi on the third of the third month was a spring purification and outing day.",
-      "ja": "Shangsi on the third of the third month was a spring purification and outing day.",
-      "ko": "Shangsi on the third of the third month was a spring purification and outing day.",
-      "vi": "Shangsi on the third of the third month was a spring purification and outing day."
+      "zh-CN": "上巳节在三月三，古代在水边举行祓禊，洗濯身体、祓除不祥。后来又与春游踏青、曲水流觞等雅事相连。三月春深，人们借水与郊野迎接清明前后的生机。",
+      "zh-TW": "上巳節在三月三，古代在水邊舉行祓禊，洗濯身體、祓除不祥。後來又與春遊踏青、曲水流觴等雅事相連。三月春深，人們藉水與郊野迎接清明前後的生機。",
+      "en": "The Shangsi Festival falls on the third day of the third traditional month. In antiquity people washed by the river in a purification rite to wash away misfortune. Later it joined spring outings and the refined game of floating wine cups along a winding stream. In deep spring, water and open country welcome the life that gathers around Qingming.",
+      "ja": "上巳の節句は三月三日で、古くは水辺で禊を行い、身を清めて災いを払いました。のちには春の野遊びや曲水の宴とも結びつきます。春が深まる三月、水と郊外の景色とともに、清明のころの生気を迎える日です。",
+      "ko": "상사절은 삼월 삼짇날로, 옛사람들은 물가에서 몸을 씻고 부정을 쫓는 계욕을 했습니다. 뒤에는 봄나들이와 굽은 물에 술잔을 띄우는 풍류와도 이어졌습니다. 봄이 깊어지는 삼월, 물과 들판과 함께 청명 무렵의 생기를 맞이하는 날입니다.",
+      "vi": "Tết Thượng Tỵ nhằm mùng ba tháng Ba. Thời xưa người ta tắm gội bên sông để tẩy uế, trừ điều chẳng lành. Về sau lễ này gắn với đi chơi xuân và cuộc vui thả chén rượu theo dòng nước. Tháng Ba xuân đã sâu, người ta nhờ nước và đồng nội đón sinh khí quanh tiết Thanh minh."
     },
     "system": "cn",
     "type": "festival",
@@ -185,8 +185,8 @@
       "zh-TW": "浴佛節",
       "en": "Buddha Bathing Festival",
       "ja": "灌仏会",
-      "ko": "석가탄신",
-      "vi": "Phật Đản (âm)"
+      "ko": "욕불절",
+      "vi": "Lễ tắm Phật"
     },
     "hanzi": {
       "zh-CN": "浴佛",
@@ -197,12 +197,12 @@
       "vi": "浴佛"
     },
     "introductions": {
-      "zh-CN": "四月八浴佛节纪念释迦牟尼诞辰，寺院浴佛祈福。",
-      "zh-TW": "四月八浴佛節纪念释迦牟尼诞辰，寺院浴佛祈福。",
-      "en": "On the eighth of the fourth traditional month, temples commemorate the Buddha with bathing rites.",
-      "ja": "On the eighth of the fourth traditional month, temples commemorate the Buddha with bathing rites.",
-      "ko": "On the eighth of the fourth traditional month, temples commemorate the Buddha with bathing rites.",
-      "vi": "On the eighth of the fourth traditional month, temples commemorate the Buddha with bathing rites."
+      "zh-CN": "浴佛节在四月初八，纪念释迦牟尼佛诞辰。寺院举行浴佛仪式，信众以香汤灌沐太子像，并有放生、斋僧、供花等善行。这一天提醒人们以清净心对待自己与众生。",
+      "zh-TW": "浴佛節在四月初八，紀念釋迦牟尼佛誕辰。寺院舉行浴佛儀式，信眾以香湯灌沐太子像，並有放生、齋僧、供花等善行。這一天提醒人們以清淨心對待自己與眾生。",
+      "en": "The Buddha Bathing Festival on the eighth of the fourth traditional month commemorates the birth of Shakyamuni. Temples bathe the infant Buddha image with fragrant water, and devotees may free captive animals, offer meals to monastics, or present flowers. The day invites a clear mind toward oneself and other living beings.",
+      "ja": "灌仏会は四月八日で、釈迦牟尼仏の誕生を記念します。寺院では誕生仏に香湯を注ぐ灌仏が行われ、放生や斎僧、献花などの善行も見られます。自分と生きとし生けるものを清らかな心で見つめる日です。",
+      "ko": "욕불절은 사월 초파일로, 석가모니 부처님의 탄생을 기립니다. 사찰에서는 아기 부처상에 향탕을 붓는 욕불 의식을 올리고, 방생과 스님들께 공양하기, 꽃 올리기 같은 선행도 이어집니다. 자신과 뭇 생명을 맑은 마음으로 대하라는 날입니다.",
+      "vi": "Lễ tắm Phật nhằm mùng tám tháng Tư, tưởng niệm ngày đản sinh Đức Phật Thích Ca. Chùa làm lễ tắm tượng Thái tử bằng nước thơm, tín đồ phóng sinh, trai tăng, dâng hoa. Ngày này nhắc người giữ tâm thanh tịnh với mình và muôn loài."
     },
     "system": "cn",
     "type": "festival",
@@ -219,8 +219,8 @@
       "zh-CN": "端午节",
       "zh-TW": "端午節",
       "en": "Dragon Boat Festival",
-      "ja": "端午",
-      "ko": "단오",
+      "ja": "端午節句",
+      "ko": "단오절",
       "vi": "Tết Đoan Ngọ"
     },
     "hanzi": {
@@ -232,12 +232,12 @@
       "vi": "端午"
     },
     "introductions": {
-      "zh-CN": "五月五端午节吃粽子、赛龙舟，纪念屈原并驱邪避瘟。",
-      "zh-TW": "五月五端午節吃粽子、赛龍舟，纪念屈原并驱邪避瘟。",
-      "en": "Dragon Boat Festival features rice dumplings and boat races, recalling Qu Yuan and midsummer protection.",
-      "ja": "Dragon Boat Festival features rice dumplings and boat races, recalling Qu Yuan and midsummer protection.",
-      "ko": "Dragon Boat Festival features rice dumplings and boat races, recalling Qu Yuan and midsummer protection.",
-      "vi": "Dragon Boat Festival features rice dumplings and boat races, recalling Qu Yuan and midsummer protection."
+      "zh-CN": "端午节在五月初五，正值仲夏。人们吃粽子、赛龙舟，纪念屈原，也挂艾草菖蒲、饮雄黄酒或佩香囊，驱邪避瘟。江河上的鼓声与家中的粽香，把忠义与安康的祈愿叠在同一天。",
+      "zh-TW": "端午節在五月初五，正值仲夏。人們吃粽子、賽龍舟，紀念屈原，也掛艾草菖蒲、飲雄黃酒或佩香囊，驅邪避瘟。江河上的鼓聲與家中的粽香，把忠義與安康的祈願疊在同一天。",
+      "en": "The Dragon Boat Festival falls on the fifth of the fifth traditional month, at midsummer. People eat zongzi rice dumplings and race dragon boats in memory of Qu Yuan, and they hang mugwort and calamus or wear scent pouches to ward off illness. Drumbeats on the river and the scent of dumplings at home join loyalty with a wish for health.",
+      "ja": "端午節句は五月五日で、夏の盛りにあたります。粽を食べ、ドラゴンボートを漕いで屈原を偲び、艾や菖蒲を掛け、香袋を身につけて邪気や病を払います。川面の太鼓と家の粽の香りが、忠義と健康への願いを同じ日に重ねます。",
+      "ko": "단오절은 오월 초닷새로, 한여름에 해당합니다. 쭝쯔를 먹고 용선 경기를 하며 굴원을 기리고, 쑥과 창포를 걸거나 향낭을 차서 나쁜 기운과 병을 쫓습니다. 강 위의 북소리와 집 안의 쭝쯔 향이 충의와 건강의 바람을 하루에 포갭니다.",
+      "vi": "Tết Đoan Ngọ nhằm mùng năm tháng Năm, đúng giữa mùa hè. Người ta ăn bánh ú, đua thuyền rồng để nhớ Khuất Nguyên, treo ngải cứu và xương bồ hoặc đeo túi thơm để trừ tà, tránh dịch. Tiếng trống trên sông và hương bánh trong nhà gửi chung lòng trung nghĩa với ước mong bình an."
     },
     "system": "cn",
     "type": "festival",
@@ -256,7 +256,7 @@
       "en": "Tiankuang Festival",
       "ja": "天貺節",
       "ko": "천황절",
-      "vi": "Thiên huống"
+      "vi": "Tiết Thiên huống"
     },
     "hanzi": {
       "zh-CN": "天贶",
@@ -267,12 +267,12 @@
       "vi": "天貺"
     },
     "introductions": {
-      "zh-CN": "六月六天贶节，民间晒衣晒书，祈求晴朗安康。",
-      "zh-TW": "六月六天贶節，民间晒衣晒書，祈求晴朗安康。",
-      "en": "Tiankuang on the sixth of the sixth month is a midsummer day for airing clothes and books.",
-      "ja": "Tiankuang on the sixth of the sixth month is a midsummer day for airing clothes and books.",
-      "ko": "Tiankuang on the sixth of the sixth month is a midsummer day for airing clothes and books.",
-      "vi": "Tiankuang on the sixth of the sixth month is a midsummer day for airing clothes and books."
+      "zh-CN": "天贶节在六月初六，正值盛夏。民间晒衣晒书，借烈日驱潮防蛀，也称为晒伏。有的地方还在这天洗头、祭祀，祈求晴朗安康、衣物书籍得以妥善保存。",
+      "zh-TW": "天貺節在六月初六，正值盛夏。民間曬衣曬書，藉烈日驅潮防蛀，也稱為曬伏。有的地方還在這天洗頭、祭祀，祈求晴朗安康、衣物書籍得以妥善保存。",
+      "en": "The Tiankuang Festival falls on the sixth of the sixth traditional month, in high summer. Households air clothes and books in the strong sun to drive out damp and insects, a custom also called airing in the dog days. Some places wash hair or make offerings, hoping for clear weather, health, and well-kept belongings.",
+      "ja": "天貺節は六月六日で、盛夏にあたります。強い日差しで衣類や書物を干し、湿気や虫を防ぐ習わしがあり、「晒伏」とも呼ばれます。土地によっては髪を洗ったり祭りをしたりして、晴れやかな日和と健やかさ、品々の保存を願います。",
+      "ko": "천황절은 유월 초엿새로, 한여름에 해당합니다. 민간에서는 옷을 말리고 책을 쬐어 습기와 좀을 쫓으며, 이를 쇄복이라고도 합니다. 어떤 고장은 머리를 감거나 제사를 지내 맑은 날씨와 건강, 옷과 책의 보관을 빕니다.",
+      "vi": "Tiết Thiên huống nhằm mùng sáu tháng Sáu, đúng giữa hè. Dân gian phơi áo quần và sách dưới nắng gắt để đuổi ẩm, chống mọt, tục gọi là phơi phục. Có nơi còn gội đầu, cúng tế, cầu trời nắng ráo, người khỏe, đồ đạc được giữ gìn."
     },
     "system": "cn",
     "type": "festival",
@@ -286,8 +286,8 @@
     "color": "#FF2D55",
     "image": "/images/festivals/cn-qixi.svg",
     "titles": {
-      "zh-CN": "七夕",
-      "zh-TW": "七夕",
+      "zh-CN": "七夕节",
+      "zh-TW": "七夕節",
       "en": "Qixi Festival",
       "ja": "七夕",
       "ko": "칠석",
@@ -302,12 +302,12 @@
       "vi": "七夕"
     },
     "introductions": {
-      "zh-CN": "七月七七夕，牛郎织女鹊桥相会，传统乞巧祈愿。",
-      "zh-TW": "七月七七夕，牛郎织女鹊桥相会，傳統乞巧祈愿。",
-      "en": "Qixi celebrates the meeting of the Weaver Girl and Cowherd, with crafts and wishes.",
-      "ja": "Qixi celebrates the meeting of the Weaver Girl and Cowherd, with crafts and wishes.",
-      "ko": "Qixi celebrates the meeting of the Weaver Girl and Cowherd, with crafts and wishes.",
-      "vi": "Qixi celebrates the meeting of the Weaver Girl and Cowherd, with crafts and wishes."
+      "zh-CN": "七夕在七月初七，传说牛郎织女在鹊桥相会。旧时女子陈瓜果、穿针乞巧，向织女祈愿心灵手巧。如今人们仍在这夜仰望星河，寄托对真挚情意的珍重。",
+      "zh-TW": "七夕在七月初七，傳說牛郎織女在鵲橋相會。舊時女子陳瓜果、穿針乞巧，向織女祈願心靈手巧。如今人們仍在這夜仰望星河，寄託對真摯情意的珍重。",
+      "en": "Qixi falls on the seventh of the seventh traditional month, when the Cowherd and the Weaver Girl are said to meet on a bridge of magpies. In older custom, women set out fruit and threaded needles, asking the Weaver for skill. People still look up at the stars that night and honor sincere affection.",
+      "ja": "七夕は七月七日で、牽牛と織女が鵲の橋で会うと伝えられます。かつての女性たちは瓜や果物を供え、針に糸を通して手芸の上達を織女に願いました。今もこの夜に天の川を見上げ、誠実な想いを大切にします。",
+      "ko": "칠석은 칠월 칠석으로, 견우와 직녀가 까치다리에서 만난다고 전합니다. 옛 여인들은 과일을 차리고 바늘에 실을 꿰어 직녀에게 손재주를 빌었습니다. 오늘날에도 이 밤 은하를 올려다보며 진실한 마음을 소중히 여깁니다.",
+      "vi": "Thất tịch nhằm mùng bảy tháng Bảy, tương truyền Ngưu Lang và Chức Nữ gặp nhau trên cầu ô thước. Thuở trước phụ nữ bày hoa quả, xỏ kim cầu khéo với Chức Nữ. Đêm nay người ta vẫn ngước nhìn sông sao và trân trọng tình cảm chân thành."
     },
     "system": "cn",
     "type": "festival",
@@ -324,9 +324,9 @@
       "zh-CN": "中元节",
       "zh-TW": "中元節",
       "en": "Zhongyuan Festival",
-      "ja": "中元",
-      "ko": "중원",
-      "vi": "Trung nguyên"
+      "ja": "中元節",
+      "ko": "중원절",
+      "vi": "Tết Trung nguyên"
     },
     "hanzi": {
       "zh-CN": "中元",
@@ -337,12 +337,12 @@
       "vi": "中元"
     },
     "introductions": {
-      "zh-CN": "七月十五中元，祭祖渡幽，慎终追远。",
-      "zh-TW": "七月十五中元，祭祖渡幽，慎终追远。",
-      "en": "Zhongyuan on the 15th of the seventh month honors ancestors and spirits.",
-      "ja": "Zhongyuan on the 15th of the seventh month honors ancestors and spirits.",
-      "ko": "Zhongyuan on the 15th of the seventh month honors ancestors and spirits.",
-      "vi": "Zhongyuan on the 15th of the seventh month honors ancestors and spirits."
+      "zh-CN": "中元节在七月十五，道教称中元，佛教则与盂兰盆会相通。民间祭祖、放河灯、施食，超荐先人与无主孤魂。慎终追远的心意，在夏末的夜里化作灯火与供品。",
+      "zh-TW": "中元節在七月十五，道教稱中元，佛教則與盂蘭盆會相通。民間祭祖、放河燈、施食，超薦先人與無主孤魂。慎終追遠的心意，在夏末的夜裡化作燈火與供品。",
+      "en": "The Zhongyuan Festival falls on the fifteenth of the seventh traditional month. Daoist tradition calls it Zhongyuan, and Buddhist custom links it with the Ullambana offering. Families honor ancestors, float river lanterns, and make food offerings for the departed and for wandering spirits. Remembrance takes the form of lights and offerings on a late-summer night.",
+      "ja": "中元節は七月十五日で、道教では中元、仏教では盂蘭盆と通じます。民間では祖先を祀り、川に灯籠を流し、施餓鬼をして先祖や無縁の霊を弔います。夏の終わりの夜、追善の心が灯火と供物になります。",
+      "ko": "중원절은 칠월 보름으로, 도교에서는 중원, 불교에서는 우란분과 맞닿아 있습니다. 민간에서는 조상을 제사하고 강에 등을 띄우며 음식을 베풀어 선조와 주인 없는 혼을 위로합니다. 늦여름 밤, 추모의 마음이 등불과 제물로 나타납니다.",
+      "vi": "Tết Trung nguyên nhằm rằm tháng Bảy. Đạo giáo gọi là Trung nguyên, Phật giáo gắn với lễ Vu lan. Dân gian cúng tổ tiên, thả đèn sông, bố thí thực để cầu siêu cho người đã khuất và cô hồn. Lòng nhớ nguồn hóa thành đèn và lễ vật trong đêm cuối hạ."
     },
     "system": "cn",
     "type": "festival",
@@ -359,9 +359,9 @@
       "zh-CN": "中秋节",
       "zh-TW": "中秋節",
       "en": "Mid-Autumn Festival",
-      "ja": "中秋",
-      "ko": "중추",
-      "vi": "Tết Trung Thu"
+      "ja": "中秋節",
+      "ko": "중추절",
+      "vi": "Tết Trung thu"
     },
     "hanzi": {
       "zh-CN": "中秋",
@@ -372,12 +372,12 @@
       "vi": "中秋"
     },
     "introductions": {
-      "zh-CN": "八月十五中秋赏月吃月饼，思念团圆。",
-      "zh-TW": "八月十五中秋赏月吃月饼，思念團圓。",
-      "en": "Mid-Autumn Festival is for moon-gazing, mooncakes, and family reunion.",
-      "ja": "Mid-Autumn Festival is for moon-gazing, mooncakes, and family reunion.",
-      "ko": "Mid-Autumn Festival is for moon-gazing, mooncakes, and family reunion.",
-      "vi": "Mid-Autumn Festival is for moon-gazing, mooncakes, and family reunion."
+      "zh-CN": "中秋节在八月十五，秋月最圆。家人团聚赏月，吃月饼、柚子，寄托团圆与思念。无论身在何处，这一夜的月光常被看作与亲人共有的一轮。",
+      "zh-TW": "中秋節在八月十五，秋月最圓。家人團聚賞月，吃月餅、柚子，寄託團圓與思念。無論身在何處，這一夜的月光常被看作與親人共有的一輪。",
+      "en": "The Mid-Autumn Festival falls on the fifteenth of the eighth traditional month, when the autumn moon is fullest. Families gather to watch the moon and share mooncakes and pomelo, expressing reunion and longing. Wherever people are, that night’s moon is often felt as one circle shared with loved ones.",
+      "ja": "中秋節は八月十五日で、秋の月がいちばん満ちる夜です。家族が集まって月を眺め、月餅や柚子を分け合い、団らんと離れた人への思いを重ねます。どこにいても、この夜の月は親しい人と分かち合う一つの円とされます。",
+      "ko": "중추절은 팔월 보름으로, 가을 달이 가장 둥근 밤입니다. 가족이 모여 달을 보고 월병과 유자를 나누며 단란과 그리움을 담습니다. 어디에 있든 이 밤의 달빛은 사랑하는 이와 함께하는 한 바퀴로 여겨집니다.",
+      "vi": "Tết Trung thu nhằm rằm tháng Tám, khi trăng thu tròn đầy nhất. Gia đình đoàn tụ ngắm trăng, ăn bánh trung thu và bưởi, gửi gắm đoàn viên cùng nỗi nhớ. Dù ở đâu, ánh trăng đêm ấy thường được xem là một vòng tròn chung với người thân."
     },
     "system": "cn",
     "type": "festival",
@@ -394,9 +394,9 @@
       "zh-CN": "重阳节",
       "zh-TW": "重陽節",
       "en": "Double Ninth Festival",
-      "ja": "重陽",
-      "ko": "중양",
-      "vi": "Trùng dương"
+      "ja": "重陽の節句",
+      "ko": "중양절",
+      "vi": "Tết Trùng dương"
     },
     "hanzi": {
       "zh-CN": "重阳",
@@ -407,12 +407,12 @@
       "vi": "重陽"
     },
     "introductions": {
-      "zh-CN": "九月九重阳登高插茱萸，敬老赏秋。",
-      "zh-TW": "九月九重陽登高插茱萸，敬老赏秋。",
-      "en": "Double Ninth encourages climbing high, respecting elders, and autumn outings.",
-      "ja": "Double Ninth encourages climbing high, respecting elders, and autumn outings.",
-      "ko": "Double Ninth encourages climbing high, respecting elders, and autumn outings.",
-      "vi": "Double Ninth encourages climbing high, respecting elders, and autumn outings."
+      "zh-CN": "重阳节在九月初九，九为阳数之极，两九相重，故称重阳。人们登高望远、佩戴茱萸、饮菊花酒，也在这一天敬老。秋高气爽，登高既是健身，也是对长久安康的祝愿。",
+      "zh-TW": "重陽節在九月初九，九為陽數之極，兩九相重，故稱重陽。人們登高望遠、佩戴茱萸、飲菊花酒，也在這一天敬老。秋高氣爽，登高既是健身，也是對長久安康的祝願。",
+      "en": "The Double Ninth Festival falls on the ninth of the ninth traditional month. Nine is the highest yang number, and the doubled nine gives the festival its name. People climb hills, wear dogwood, drink chrysanthemum wine, and honor elders. On a clear autumn day, the climb is both exercise and a wish for lasting health.",
+      "ja": "重陽の節句は九月九日で、九は陽の数の極み、それが重なることから重陽と呼ばれます。高い所に登り、茱萸を身につけ、菊の酒を酌み、年長者を敬います。澄んだ秋空の下、登高は体を養う行いであり、長寿と安寧への願いでもあります。",
+      "ko": "중양절은 구월 초아흐레로, 구는 양의 수가 다한 자리이고 그 구가 겹쳐 중양이라 부릅니다. 높은 곳에 올라 멀리 보고, 수유를 차며 국화주를 마시고, 이날 어른을 공경합니다. 가을 하늘이 맑은 날, 등산은 몸을 돌보는 일이자 오래 평안하기를 비는 마음입니다.",
+      "vi": "Tết Trùng dương nhằm mùng chín tháng Chín. Chín là số dương cùng cực, hai lần chín chồng lên nên gọi là trùng dương. Người ta lên cao nhìn xa, đeo thù du, uống rượu hoa cúc, và kính người già. Trời thu trong, leo núi vừa rèn thân vừa gửi lời chúc bình an lâu dài."
     },
     "system": "cn",
     "type": "festival",
@@ -429,9 +429,9 @@
       "zh-CN": "下元节",
       "zh-TW": "下元節",
       "en": "Xiayuan Festival",
-      "ja": "下元",
-      "ko": "하원",
-      "vi": "Hạ nguyên"
+      "ja": "下元節",
+      "ko": "하원절",
+      "vi": "Tết Hạ nguyên"
     },
     "hanzi": {
       "zh-CN": "下元",
@@ -442,12 +442,12 @@
       "vi": "下元"
     },
     "introductions": {
-      "zh-CN": "十月十五下元，水官解厄，民间祈福斋戒。",
-      "zh-TW": "十月十五下元，水官解厄，民间祈福斋戒。",
-      "en": "Xiayuan on the 15th of the tenth month is a day of prayers for relief and blessing.",
-      "ja": "Xiayuan on the 15th of the tenth month is a day of prayers for relief and blessing.",
-      "ko": "Xiayuan on the 15th of the tenth month is a day of prayers for relief and blessing.",
-      "vi": "Xiayuan on the 15th of the tenth month is a day of prayers for relief and blessing."
+      "zh-CN": "下元节在十月十五，道教尊水官大帝，传说水官此时解厄。民间斋戒祈福，也有祭祖、吃糍粑等习俗。冬月初近，人们以清净与追思为岁末做准备。",
+      "zh-TW": "下元節在十月十五，道教尊水官大帝，傳說水官此時解厄。民間齋戒祈福，也有祭祖、吃糍粑等習俗。冬月初近，人們以清淨與追思為歲末做準備。",
+      "en": "The Xiayuan Festival falls on the fifteenth of the tenth traditional month. Daoist tradition honors the Water Official, who is said to relieve misfortune on this day. Households fast, pray for blessing, honor ancestors, and in some places eat glutinous rice cakes. As winter approaches, quiet devotion and remembrance prepare the year’s end.",
+      "ja": "下元節は十月十五日で、道教では水官大帝を敬い、この日に水官が災いを解くと伝えられます。民間では斎戒して福を祈り、祖先を祀り、土地によっては糍粑を食べます。冬が近づくころ、清らかさと追善の心で歳末に備えます。",
+      "ko": "하원절은 시월 보름으로, 도교에서는 수관대제를 받들며 이날 수관이 액을 풀어 준다고 전합니다. 민간에서는 재계하고 복을 빌며 조상을 제사하고, 어떤 고장은 자바를 먹습니다. 겨울이 가까워질 무렵, 맑은 마음과 추모로 한 해의 끝을 준비합니다.",
+      "vi": "Tết Hạ nguyên nhằm rằm tháng Mười. Đạo giáo tôn Thủy quan đại đế, tương truyền thủy quan giải ách trong ngày này. Dân gian ăn chay cầu phúc, cúng tổ tiên, có nơi ăn bánh từ. Khi đông gần kề, người ta lấy sự thanh tịnh và lòng nhớ nguồn để chuẩn bị cuối năm."
     },
     "system": "cn",
     "type": "festival",
@@ -465,8 +465,8 @@
       "zh-TW": "臘八節",
       "en": "Laba Festival",
       "ja": "臘八",
-      "ko": "납팔",
-      "vi": "Lạp bát"
+      "ko": "납팔절",
+      "vi": "Tết Lạp bát"
     },
     "hanzi": {
       "zh-CN": "腊八",
@@ -477,12 +477,12 @@
       "vi": "臘八"
     },
     "introductions": {
-      "zh-CN": "腊月初八喝腊八粥，迎岁末、敬佛缘。",
-      "zh-TW": "腊月初八喝腊八粥，迎歲末、敬佛缘。",
-      "en": "Laba on the eighth of the twelfth month features Laba congee and year-end devotion.",
-      "ja": "Laba on the eighth of the twelfth month features Laba congee and year-end devotion.",
-      "ko": "Laba on the eighth of the twelfth month features Laba congee and year-end devotion.",
-      "vi": "Laba on the eighth of the twelfth month features Laba congee and year-end devotion."
+      "zh-CN": "腊八节在腊月初八。佛教纪念释迦牟尼成道，民间则煮腊八粥，以谷豆果仁汇成一锅，分享邻里。岁暮将近，一碗热粥既是供佛的余韵，也是团聚过年的前奏。",
+      "zh-TW": "臘八節在臘月初八。佛教紀念釋迦牟尼成道，民間則煮臘八粥，以穀豆果仁匯成一鍋，分享鄰里。歲暮將近，一碗熱粥既是供佛的餘韻，也是團聚過年的前奏。",
+      "en": "The Laba Festival falls on the eighth of the twelfth traditional month. Buddhist tradition marks the Buddha’s awakening, while households cook Laba porridge from grains, beans, and nuts and share it with neighbors. As the year draws to a close, a bowl of hot porridge carries both temple devotion and the first warmth of the coming New Year.",
+      "ja": "臘八は十二月八日です。仏教では釈迦の成道を記念し、民間では穀物や豆、木の実を合わせた臘八粥を煮て近所と分かち合います。歳末が近づくころ、熱い粥は仏への供養の名残であり、新年の団らんへの序章でもあります。",
+      "ko": "납팔절은 섣달 초여드레입니다. 불교에서는 석가의 성도를 기리고, 민간에서는 곡식과 콩, 견과를 넣은 납팔죽을 쑤어 이웃과 나눕니다. 해가 저물 무렵, 뜨거운 죽 한 그릇은 공양의 여운이자 설을 앞둔 단란의 서막입니다.",
+      "vi": "Tết Lạp bát nhằm mùng tám tháng Chạp. Phật giáo tưởng niệm ngày Phật thành đạo; dân gian nấu cháo lạp bát từ ngũ cốc, đậu, hạt và chia với hàng xóm. Khi năm sắp hết, một bát cháo nóng vừa là dư âm lễ Phật vừa là khúc dạo cho ngày đoàn viên."
     },
     "system": "cn",
     "type": "festival",
@@ -496,12 +496,12 @@
     "color": "#FF9500",
     "image": "/images/festivals/cn-xiaonian.svg",
     "titles": {
-      "zh-CN": "小年（廿三）",
-      "zh-TW": "小年（廿三）",
-      "en": "Xiaonian (23rd)",
-      "ja": "小年（23日）",
-      "ko": "소한해(23일)",
-      "vi": "Tiểu niên (23)"
+      "zh-CN": "北方小年",
+      "zh-TW": "北方小年",
+      "en": "Northern Xiaonian",
+      "ja": "北方の小年",
+      "ko": "북방 소연",
+      "vi": "Tiểu niên miền Bắc"
     },
     "hanzi": {
       "zh-CN": "小年",
@@ -512,12 +512,12 @@
       "vi": "小年"
     },
     "introductions": {
-      "zh-CN": "北方多以腊月廿三为小年，祭灶神、扫尘迎年。",
-      "zh-TW": "北方多以腊月廿三為小年，祭灶神、掃尘迎年。",
-      "en": "In northern custom, the 23rd of the twelfth month is Xiaonian: kitchen-god offerings and cleaning.",
-      "ja": "In northern custom, the 23rd of the twelfth month is Xiaonian: kitchen-god offerings and cleaning.",
-      "ko": "In northern custom, the 23rd of the twelfth month is Xiaonian: kitchen-god offerings and cleaning.",
-      "vi": "In northern custom, the 23rd of the twelfth month is Xiaonian: kitchen-god offerings and cleaning."
+      "zh-CN": "北方许多地方以腊月二十三为小年，祭灶神，送灶王上天禀报一家善恶。人们扫尘、吃灶糖或饺子，开始忙年。小年一过，春节的脚步就近了。",
+      "zh-TW": "北方許多地方以臘月二十三為小年，祭灶神，送灶王上天稟報一家善惡。人們掃塵、吃灶糖或餃子，開始忙年。小年一過，春節的腳步就近了。",
+      "en": "In much of northern China, the twenty-third of the twelfth traditional month is Xiaonian, the Little New Year. Families offer sweets to the Kitchen God as he is sent to report the household’s conduct, then sweep the house and eat dumplings or sticky candy. Once Xiaonian passes, Chinese New Year is close.",
+      "ja": "北方の多くの土地では十二月二十三日を小年とし、竈神を祀って一家の善悪を天に報告する竈王を送ります。煤払いをし、竈糖や餃子を食べて年越しの準備に入ります。小年が過ぎると、春節はすぐそこです。",
+      "ko": "북방의 많은 고장은 섣달 스무사흘을 소연으로 삼아 조왕을 제사하고, 한 집의 선악을 하늘에 고하러 가는 조왕을 보냅니다. 먼지를 털고 조당이나 만두를 먹으며 설 준비에 들어갑니다. 소연이 지나면 춘절이 가깝습니다.",
+      "vi": "Nhiều nơi miền Bắc Trung Hoa lấy ngày hai mươi ba tháng Chạp làm Tiểu niên, cúng Táo quân khi tiễn ông Táo lên trời tâu việc thiện ác trong nhà. Người ta quét dọn, ăn kẹo ông Táo hoặc sủi cảo và bắt đầu tất bật đón năm. Qua Tiểu niên, Tết đã gần."
     },
     "system": "cn",
     "type": "festival",
@@ -531,12 +531,12 @@
     "color": "#FF9500",
     "image": "/images/festivals/cn-xiaonian.svg",
     "titles": {
-      "zh-CN": "小年（廿四）",
-      "zh-TW": "小年（廿四）",
-      "en": "Xiaonian (24th)",
-      "ja": "小年（24日）",
-      "ko": "소한해(24일)",
-      "vi": "Tiểu niên (24)"
+      "zh-CN": "南方小年",
+      "zh-TW": "南方小年",
+      "en": "Southern Xiaonian",
+      "ja": "南方の小年",
+      "ko": "남방 소연",
+      "vi": "Tiểu niên miền Nam"
     },
     "hanzi": {
       "zh-CN": "小年",
@@ -547,12 +547,12 @@
       "vi": "小年"
     },
     "introductions": {
-      "zh-CN": "南方多以腊月廿四为小年，祭灶扫尘，准备过年。",
-      "zh-TW": "南方多以腊月廿四為小年，祭灶掃尘，准备过年。",
-      "en": "In southern custom, Xiaonian falls on the 24th of the twelfth month with kitchen rites and cleaning.",
-      "ja": "In southern custom, Xiaonian falls on the 24th of the twelfth month with kitchen rites and cleaning.",
-      "ko": "In southern custom, Xiaonian falls on the 24th of the twelfth month with kitchen rites and cleaning.",
-      "vi": "In southern custom, Xiaonian falls on the 24th of the twelfth month with kitchen rites and cleaning."
+      "zh-CN": "南方许多地方以腊月二十四为小年，同样祭灶、扫尘，准备过年。有的人家在这天掸尘、洗祭器，把屋子收拾干净迎接灶神归来。南北日期不同，心意却都是辞旧迎新。",
+      "zh-TW": "南方許多地方以臘月二十四為小年，同樣祭灶、掃塵，準備過年。有的人家在這天撣塵、洗祭器，把屋子收拾乾淨迎接灶神歸來。南北日期不同，心意卻都是辭舊迎新。",
+      "en": "In much of southern China, Xiaonian falls on the twenty-fourth of the twelfth traditional month, with the same kitchen offerings and year-end cleaning. Some households dust, wash ritual vessels, and set the home in order for the Kitchen God’s return. The date differs from the north, yet the purpose is the same: to leave the old year and welcome the new.",
+      "ja": "南方の多くの土地では十二月二十四日を小年とし、同じく竈を祀り、煤払いをして年越しの準備をします。この日に埃を払い、祭器を洗い、竈神の帰りを迎える家もあります。南北で日付は違っても、旧年を送り新年を迎える心は同じです。",
+      "ko": "남방의 많은 고장은 섣달 스무나흘을 소연으로 삼아 마찬가지로 조왕을 제사하고 먼지를 털며 설을 준비합니다. 이날 먼지를 떨고 제기를 씻어 조왕이 돌아오기를 맞이하는 집도 있습니다. 남북의 날짜는 달라도 묵은해를 보내고 새해를 맞는 마음은 같습니다.",
+      "vi": "Nhiều nơi miền Nam Trung Hoa lấy ngày hai mươi bốn tháng Chạp làm Tiểu niên, cũng cúng Táo và quét nhà đón năm. Có nhà phủi bụi, rửa đồ thờ, dọn sạch để đón Táo quân trở về. Ngày tháng Nam Bắc khác nhau, nhưng lòng tiễn năm cũ đón năm mới thì một."
     },
     "system": "cn",
     "type": "festival",
@@ -568,10 +568,10 @@
     "titles": {
       "zh-CN": "除夕",
       "zh-TW": "除夕",
-      "en": "New Year Eve",
+      "en": "Chinese New Year's Eve",
       "ja": "除夕",
-      "ko": "제석",
-      "vi": "Giao thừa"
+      "ko": "제야",
+      "vi": "Đêm giao thừa"
     },
     "hanzi": {
       "zh-CN": "除夕",
@@ -582,12 +582,12 @@
       "vi": "除夕"
     },
     "introductions": {
-      "zh-CN": "除夕是传统岁末最后一夜，守岁团圆，迎接新年。小月则以廿九为除夕。",
-      "zh-TW": "除夕是傳統歲末最后一夜，守歲團圓，迎接新年。小月则以廿九為除夕。",
-      "en": "New Year Eve is the last night of the traditional year—vigil, reunion, and welcome of the new year. In short months it falls on the 29th.",
-      "ja": "New Year Eve is the last night of the traditional year—vigil, reunion, and welcome of the new year. In short months it falls on the 29th.",
-      "ko": "New Year Eve is the last night of the traditional year—vigil, reunion, and welcome of the new year. In short months it falls on the 29th.",
-      "vi": "New Year Eve is the last night of the traditional year—vigil, reunion, and welcome of the new year. In short months it falls on the 29th."
+      "zh-CN": "除夕是传统历法一年的最后一夜，家人团聚吃年夜饭，守岁迎新。若腊月为小月，则以廿九为除夕。灯火、饺子或年糕、压岁钱，把旧年的辛劳收束在团圆桌上。",
+      "zh-TW": "除夕是傳統曆法一年的最後一夜，家人團聚吃年夜飯，守歲迎新。若臘月為小月，則以廿九為除夕。燈火、餃子或年糕、壓歲錢，把舊年的辛勞收束在團圓桌上。",
+      "en": "Chinese New Year's Eve is the last night of the traditional year, when families share a reunion dinner and stay up to welcome the new year. If the twelfth month is short, the eve falls on the twenty-ninth. Lamps, dumplings or rice cakes, and gift money gather the year’s labor around one table.",
+      "ja": "除夕は伝統暦の一年の最後の夜で、家族が集まり年夜飯を囲み、夜を明かして新年を迎えます。十二月が小の月なら二十九日が除夕になります。灯火、餃子や年糕、お年玉が、一年の労を団らんの卓に集めます。",
+      "ko": "제야는 전통력 한 해의 마지막 밤으로, 가족이 모여 저녁을 나누고 밤을 새워 새해를 맞이합니다. 섣달이 작은달이면 스무아흐레가 제야가 됩니다. 등불과 만두나 떡, 세뱃돈이 한 해의 수고를 단란한 밥상에 모읍니다.",
+      "vi": "Đêm giao thừa là đêm cuối năm theo lịch truyền thống, gia đình sum họp ăn cơm tất niên, thức đón năm mới. Nếu tháng Chạp thiếu, đêm ấy nhằm ngày hai mươi chín. Đèn, sủi cảo hoặc bánh niên cao, tiền mừng tuổi gom nhọc nhằn cả năm về một mâm đoàn viên."
     },
     "flags": {
       "lastDayOfMonth12": true
@@ -603,12 +603,12 @@
     "color": "#64D2FF",
     "image": "/images/festivals/festival-default.svg",
     "titles": {
-      "zh-CN": "寒衣节（参考）",
+      "zh-CN": "寒衣节",
       "zh-TW": "寒衣節",
-      "en": "Cold Clothes Day",
+      "en": "Winter Clothing Festival",
       "ja": "寒衣節",
       "ko": "한의절",
-      "vi": "Hàn y"
+      "vi": "Tết Hàn y"
     },
     "hanzi": {
       "zh-CN": "寒衣",
@@ -619,12 +619,12 @@
       "vi": "寒衣"
     },
     "introductions": {
-      "zh-CN": "十月初一寒衣节送寒衣祭祖（部分地区习俗，此处按常见农历十月初一记）。",
-      "zh-TW": "十月初一寒衣節送寒衣祭祖（部分地区习俗，此处按常见農曆十月初一记）。",
-      "en": "Cold Clothes Day honors ancestors with symbolic winter garments (commonly 10/1; listed as reference).",
-      "ja": "Cold Clothes Day honors ancestors with symbolic winter garments (commonly 10/1; listed as reference).",
-      "ko": "Cold Clothes Day honors ancestors with symbolic winter garments (commonly 10/1; listed as reference).",
-      "vi": "Cold Clothes Day honors ancestors with symbolic winter garments (commonly 10/1; listed as reference)."
+      "zh-CN": "寒衣节在十月初一，时值秋尽冬来。民间焚化纸衣、祭扫先茔，为祖先送上御寒的寒衣，也提醒在世的人添衣保暖。这一天把对亲人的惦念，做成可以寄往幽冥的衣裳。",
+      "zh-TW": "寒衣節在十月初一，時值秋盡冬來。民間焚化紙衣、祭掃先塋，為祖先送上禦寒的寒衣，也提醒在世的人添衣保暖。這一天把對親人的惦念，做成可以寄往幽冥的衣裳。",
+      "en": "The Winter Clothing Festival falls on the first of the tenth traditional month, as autumn gives way to winter. Families burn paper garments and tend graves, sending warm clothes to ancestors and reminding the living to dress for the cold. Care for loved ones becomes clothing that can be sent beyond the visible world.",
+      "ja": "寒衣節は十月一日で、秋が尽き冬が来るころです。紙の衣を焚き、墓参りをして祖先に防寒の衣を送り、生きている人も衣服を足すよう心がけます。身内への思いを、あの世へ届ける衣に託す日です。",
+      "ko": "한의절은 시월 초하루로, 가을이 다하고 겨울이 오는 때입니다. 종이옷을 태우고 산소를 찾아 조상에게 추위를 막을 옷을 보내며, 산 이들도 옷을 더 껴입도록 일깨웁니다. 가족을 생각하는 마음을 저승으로 보내는 옷에 담는 날입니다.",
+      "vi": "Tết Hàn y nhằm mùng một tháng Mười, lúc thu tàn đông tới. Dân gian đốt áo giấy, tảo mộ, gửi áo ấm cho tổ tiên, đồng thời nhắc người sống thêm áo giữ ấm. Ngày này biến nỗi nhớ người thân thành tấm áo gửi sang cõi âm."
     },
     "system": "cn",
     "type": "festival",
@@ -638,12 +638,12 @@
     "color": "#0A84FF",
     "image": "/images/festivals/festival-default.svg",
     "titles": {
-      "zh-CN": "天仓",
-      "zh-TW": "天仓",
-      "en": "Fill Granary",
-      "ja": "天仓",
-      "ko": "天仓",
-      "vi": "天仓"
+      "zh-CN": "天仓节",
+      "zh-TW": "天倉節",
+      "en": "Heavenly Granary Day",
+      "ja": "天倉の日",
+      "ko": "천창절",
+      "vi": "Ngày Thiên thương"
     },
     "hanzi": {
       "zh-CN": "天仓",
@@ -654,12 +654,12 @@
       "vi": "天仓"
     },
     "introductions": {
-      "zh-CN": "祈仓满丰年。",
-      "zh-TW": "祈仓满丰年。",
-      "en": "祈仓满丰年.",
-      "ja": "祈仓满丰年.",
-      "ko": "祈仓满丰年.",
-      "vi": "祈仓满丰年."
+      "zh-CN": "正月初九民间称为天仓节，或填仓、天仓。人们祈愿仓廪充实、五谷丰登，有的地方填仓、祭仓神，把新年的第一场农事愿望安放在粮仓上。春耕未起，先把丰年的盼头立起来。",
+      "zh-TW": "正月初九民間稱為天倉節，或填倉、天倉。人們祈願倉廩充實、五穀豐登，有的地方填倉、祭倉神，把新年的第一場農事願望安放在糧倉上。春耕未起，先把豐年的盼頭立起來。",
+      "en": "The ninth of the first traditional month is kept in folk custom as Heavenly Granary Day, also called filling the granary. People pray that storehouses stay full and the harvest be rich; some fill jars or honor the granary spirit. Before spring plowing begins, the first farming wish of the year is set upon the store of grain.",
+      "ja": "正月九日は民間で天倉の日、あるいは填倉と呼ばれます。倉が満ち五穀が実るよう祈り、土地によっては倉を満たしたり倉の神を祀ったりして、新年最初の農の願いを穀物の蓄えに託します。春耕の前に、豊作への望みを立てる日です。",
+      "ko": "정월 초아흐레는 민간에서 천창절, 또는 창고를 채우는 날로 지냅니다. 곳간이 가득하고 오곡이 풍성하기를 빌며, 어떤 고장은 창고를 채우거나 창고 신에게 제사하여 새해 첫 농사의 바람을 곡식 저장에 둡니다. 봄갈이 전에 풍년의 기대를 먼저 세우는 날입니다.",
+      "vi": "Mùng chín tháng Giêng, dân gian gọi là ngày Thiên thương, hay ngày đổ đầy kho. Người ta cầu kho đầy, ngũ cốc bội thu; có nơi đổ đầy chum vại hoặc tế thần kho, gửi ước nông sự đầu năm vào chỗ chứa lương. Xuân canh chưa khởi, đã dựng sẵn niềm mong năm được mùa."
     },
     "system": "cn",
     "type": "festival",
@@ -673,12 +673,12 @@
     "color": "#0A84FF",
     "image": "/images/festivals/festival-default.svg",
     "titles": {
-      "zh-CN": "石头生日",
-      "zh-TW": "石头生日",
-      "en": "Stone Birthday",
-      "ja": "石头生日",
-      "ko": "石头生日",
-      "vi": "石头生日"
+      "zh-CN": "石头节",
+      "zh-TW": "石頭節",
+      "en": "Stone Festival",
+      "ja": "石の誕生日",
+      "ko": "돌의 생일",
+      "vi": "Ngày vía đá"
     },
     "hanzi": {
       "zh-CN": "石头生日",
@@ -689,12 +689,12 @@
       "vi": "石头生日"
     },
     "introductions": {
-      "zh-CN": "民间石头生日习俗。",
-      "zh-TW": "民间石头生日习俗。",
-      "en": "民间石头生日习俗.",
-      "ja": "民间石头生日习俗.",
-      "ko": "民间石头生日习俗.",
-      "vi": "民间石头生日习俗."
+      "zh-CN": "正月初十俗称石头生日，或十不动、石头节。民间忌搬动石头、磨盘等重物，认为石头有灵，宜敬不宜扰。有的地方还祭石、贴红，祈求家宅稳固、农具平安。",
+      "zh-TW": "正月初十俗稱石頭生日，或十不動、石頭節。民間忌搬動石頭、磨盤等重物，認為石頭有靈，宜敬不宜擾。有的地方還祭石、貼紅，祈求家宅穩固、農具平安。",
+      "en": "The tenth of the first traditional month is popularly called the Stone Festival, or the day when stones should not be moved. Households avoid shifting millstones and other heavy stones, treating them as spirited and worthy of respect. Some places make offerings or paste red paper on stones, praying that the home stay firm and farm tools remain sound.",
+      "ja": "正月十日は石の誕生日、あるいは十不動、石の祭りと呼ばれます。石臼などの重い石を動かさない習わしがあり、石には霊があり敬うべきだとされます。土地によっては石を祀り、赤い紙を貼って家の安定と農具の無事を祈ります。",
+      "ko": "정월 초열흘은 돌의 생일, 또는 돌을 움직이지 않는 날, 돌 명절로 불립니다. 맷돌처럼 무거운 돌을 옮기지 않으며, 돌에 넋이 있어 공경해야 한다고 여깁니다. 어떤 고장은 돌에 제사하고 붉은 종이를 붙여 집안이 굳건하고 농기구가 무사하기를 빕니다.",
+      "vi": "Mùng mười tháng Giêng dân gian gọi là vía đá, hay ngày không động đá. Người ta kiêng xê dịch cối đá và vật nặng, cho rằng đá có linh, nên kính chứ không quấy. Có nơi tế đá, dán giấy đỏ, cầu nhà cửa vững, nông cụ bình an."
     },
     "system": "cn",
     "type": "festival",
@@ -709,11 +709,11 @@
     "image": "/images/festivals/festival-default.svg",
     "titles": {
       "zh-CN": "观音诞",
-      "zh-TW": "觀音诞",
+      "zh-TW": "觀音誕",
       "en": "Guanyin Birthday",
-      "ja": "观音诞",
-      "ko": "观音诞",
-      "vi": "观音诞"
+      "ja": "観音菩薩の誕生日",
+      "ko": "관음보살 탄신",
+      "vi": "Vía Quan Âm"
     },
     "hanzi": {
       "zh-CN": "观音诞",
@@ -724,12 +724,12 @@
       "vi": "觀音诞"
     },
     "introductions": {
-      "zh-CN": "纪念观世音菩萨诞辰。",
-      "zh-TW": "纪念觀世音菩萨诞辰。",
-      "en": "纪念观世音菩萨诞辰.",
-      "ja": "纪念观世音菩萨诞辰.",
-      "ko": "纪念观世音菩萨诞辰.",
-      "vi": "纪念观世音菩萨诞辰."
+      "zh-CN": "二月十九相传为观世音菩萨诞辰。寺院举行法会，信众进香礼拜，祈求慈悲护佑、家宅平安。观音信仰深入民间，这一天也成为许多人行善、放生、吃斋的日子。",
+      "zh-TW": "二月十九相傳為觀世音菩薩誕辰。寺院舉行法會，信眾進香禮拜，祈求慈悲護佑、家宅平安。觀音信仰深入民間，這一天也成為許多人行善、放生、吃齋的日子。",
+      "en": "The nineteenth of the second traditional month is widely kept as the birthday of Guanyin, the Bodhisattva of Compassion. Temples hold services, and devotees offer incense and pray for protection and a peaceful home. Because Guanyin devotion runs deep in everyday life, many people also do good deeds, free captive animals, or keep a vegetarian day.",
+      "ja": "二月十九日は観世音菩薩の誕生日と伝えられます。寺院では法要が行われ、人々は香を供えて礼拝し、慈悲の加護と家の平安を祈ります。観音信仰は暮らしに根ざしており、この日に善行や放生、精進をする人も少なくありません。",
+      "ko": "이월 열아흐레는 관세음보살의 탄신으로 전해집니다. 사찰에서는 법회를 열고, 신도들은 향을 올리며 자비의 가호와 집안의 평안을 빕니다. 관음 신앙이 일상에 깊어, 이날 선행을 하거나 방생하고 채식하는 이도 많습니다.",
+      "vi": "Mười chín tháng Hai tương truyền là ngày vía Bồ Tát Quán Thế Âm. Chùa làm lễ, tín đồ dâng hương lễ bái, cầu từ bi che chở, nhà cửa bình an. Tín ngưỡng Quan Âm thấm vào đời thường, nên nhiều người cũng làm việc thiện, phóng sinh, ăn chay trong ngày này."
     },
     "system": "cn",
     "type": "festival",
@@ -744,11 +744,11 @@
     "image": "/images/festivals/festival-default.svg",
     "titles": {
       "zh-CN": "财神诞",
-      "zh-TW": "财神诞",
-      "en": "God of Wealth",
-      "ja": "财神诞",
-      "ko": "财神诞",
-      "vi": "财神诞"
+      "zh-TW": "財神誕",
+      "en": "Birthday of the God of Wealth",
+      "ja": "財神の誕生日",
+      "ko": "재신 탄신",
+      "vi": "Vía Thần Tài"
     },
     "hanzi": {
       "zh-CN": "财神诞",
@@ -759,12 +759,12 @@
       "vi": "财神诞"
     },
     "introductions": {
-      "zh-CN": "祭财神祈财运。",
-      "zh-TW": "祭财神祈财运。",
-      "en": "祭财神祈财运.",
-      "ja": "祭财神祈财运.",
-      "ko": "祭财神祈财运.",
-      "vi": "祭财神祈财运."
+      "zh-CN": "三月十五民间多祭财神，称为财神诞。商家与住户摆供品、燃香烛，祈愿财源通达、买卖公平。求财之外，传统上也强调勤俭与信义，把兴旺建立在正当经营上。",
+      "zh-TW": "三月十五民間多祭財神，稱為財神誕。商家與住戶擺供品、燃香燭，祈願財源通達、買賣公平。求財之外，傳統上也強調勤儉與信義，把興旺建立在正當經營上。",
+      "en": "The fifteenth of the third traditional month is widely kept as the birthday of the God of Wealth. Shops and homes set offerings and light incense, praying for open livelihood and fair dealing. Alongside the wish for prosperity, tradition also stresses diligence, thrift, and trust, so that flourishing rests on honest work.",
+      "ja": "三月十五日は民間で財神の誕生日として祀られることが多い日です。商家や家庭が供物を並べ香を焚き、財の道が開け取引が公正であるよう願います。富を求めるだけでなく、勤勉と倹約、信義を重んじ、正しい営みの上に繁栄を置くのが習わしです。",
+      "ko": "삼월 보름은 민간에서 흔히 재신의 탄신으로 제사합니다. 가게와 집에서 제물을 차리고 향을 피워 재물이 통하고 거래가 공정하기를 빕니다. 부를 구하는 일과 함께 근검과 신의도 강조하여, 번영을 바른 경영 위에 두려 합니다.",
+      "vi": "Rằm tháng Ba, dân gian thường cúng Thần Tài, gọi là vía Thần Tài. Cửa hàng và nhà dân bày lễ, thắp hương, cầu nguồn lợi hanh thông, mua bán công bằng. Ngoài cầu tài, truyền thống còn nhấn cần kiệm và chữ tín, đặt sự hưng thịnh trên việc làm ăn ngay thẳng."
     },
     "system": "cn",
     "type": "festival",
@@ -779,11 +779,11 @@
     "image": "/images/festivals/festival-default.svg",
     "titles": {
       "zh-CN": "关帝诞",
-      "zh-TW": "關帝诞",
+      "zh-TW": "關帝誕",
       "en": "Guan Yu Birthday",
-      "ja": "关帝诞",
-      "ko": "关帝诞",
-      "vi": "关帝诞"
+      "ja": "関帝の誕生日",
+      "ko": "관제 탄신",
+      "vi": "Vía Quan Thánh"
     },
     "hanzi": {
       "zh-CN": "关帝诞",
@@ -794,12 +794,12 @@
       "vi": "關帝诞"
     },
     "introductions": {
-      "zh-CN": "纪念关公。",
-      "zh-TW": "纪念關公。",
-      "en": "纪念关公.",
-      "ja": "纪念关公.",
-      "ko": "纪念关公.",
-      "vi": "纪念关公."
+      "zh-CN": "五月十三相传为关圣帝君诞辰。关庙举行祭典，信众敬香，感念忠义与信诺。商贾也常在这一天祭关公，把诚信经营看作关帝精神的日常实践。",
+      "zh-TW": "五月十三相傳為關聖帝君誕辰。關廟舉行祭典，信眾敬香，感念忠義與信諾。商賈也常在這一天祭關公，把誠信經營看作關帝精神的日常實踐。",
+      "en": "The thirteenth of the fifth traditional month is widely kept as the birthday of Guan Yu, revered as a divine lord of loyalty. Temples hold rites, and devotees offer incense in honor of faithfulness and keeping one’s word. Merchants often worship Guan Yu on this day, treating honest dealing as a daily practice of that spirit.",
+      "ja": "五月十三日は関聖帝君の誕生日と伝えられます。関帝廟では祭典が行われ、人々は香を供えて忠義と信義を偲びます。商人もこの日に関公を祀り、誠実な商売を関帝の精神の日々の実践とみなします。",
+      "ko": "오월 열사흘은 관성제군의 탄신으로 전해집니다. 관묘에서는 제전을 올리고, 신도들은 향을 피워 충의와 신의를 기립니다. 상인들도 이날 관공을 제사하며, 정직한 장사를 관제의 정신을 일상에서 실천하는 일로 여깁니다.",
+      "vi": "Mười ba tháng Năm tương truyền là vía Quan Thánh Đế Quân. Miếu Quan làm lễ, tín đồ dâng hương, nhớ lòng trung nghĩa và chữ tín. Thương nhân cũng thường cúng Quan Công ngày này, xem buôn bán thành thật là cách sống tinh thần Quan Đế mỗi ngày."
     },
     "system": "cn",
     "type": "festival",
@@ -813,12 +813,12 @@
     "color": "#0A84FF",
     "image": "/images/festivals/festival-default.svg",
     "titles": {
-      "zh-CN": "孔子诞",
-      "zh-TW": "孔子诞",
+      "zh-CN": "孔子诞辰",
+      "zh-TW": "孔子誕辰",
       "en": "Confucius Birthday",
-      "ja": "孔子诞",
-      "ko": "孔子诞",
-      "vi": "孔子诞"
+      "ja": "孔子の誕生日",
+      "ko": "공자 탄신",
+      "vi": "Vía Khổng Tử"
     },
     "hanzi": {
       "zh-CN": "孔子诞",
@@ -829,12 +829,12 @@
       "vi": "孔子诞"
     },
     "introductions": {
-      "zh-CN": "纪念至圣先师。",
-      "zh-TW": "纪念至圣先师。",
-      "en": "纪念至圣先师.",
-      "ja": "纪念至圣先师.",
-      "ko": "纪念至圣先师.",
-      "vi": "纪念至圣先师."
+      "zh-CN": "八月廿七为传统的孔子诞辰。孔庙举行祭孔典礼，学子与士人致敬至圣先师，重温仁义礼乐。这一天提醒人们尊师重道，把修身与教化看作长久的功课。",
+      "zh-TW": "八月廿七為傳統的孔子誕辰。孔廟舉行祭孔典禮，學子與士人致敬至聖先師，重溫仁義禮樂。這一天提醒人們尊師重道，把修身與教化看作長久的功課。",
+      "en": "The twenty-seventh of the eighth traditional month is the traditional birthday of Confucius. Confucian temples hold ceremonies, and students and scholars honor the Supreme Sage while recalling humaneness, righteousness, ritual, and music. The day asks people to respect teachers and the Way, and to treat self-cultivation and education as lifelong work.",
+      "ja": "八月二十七日は伝統的な孔子の誕生日です。孔子廟では祭孔の典礼が行われ、学徒や士人が至聖先師に敬意を表し、仁義礼楽を思い起こします。師を尊び道を重んじ、修養と教化を長い務めとするよう促す日です。",
+      "ko": "팔월 스무이레는 전통적인 공자 탄신입니다. 공묘에서는 석전을 올리고, 학생과 선비들이 지성선사께 예를 올리며 인의예악을 되새깁니다. 스승을 높이고 도를 중히 여기며, 몸을 닦고 가르치는 일을 오래 할 공부로 삼으라는 날입니다.",
+      "vi": "Hai mươi bảy tháng Tám là ngày vía truyền thống của Khổng Tử. Văn miếu làm lễ tế, học trò và sĩ nhân kính bậc Chí thánh tiên sư, ôn lại nhân nghĩa lễ nhạc. Ngày này nhắc người tôn sư trọng đạo, xem tu thân và giáo hóa là việc học lâu dài."
     },
     "system": "cn",
     "type": "festival",

@@ -14,8 +14,8 @@
       "zh-TW": "立春",
       "en": "Start of Spring",
       "ja": "立春",
-      "ko": "立春",
-      "vi": "Start of Spring"
+      "ko": "입춘",
+      "vi": "Lập xuân"
     },
     "hanzi": {
       "zh-CN": "立春",
@@ -26,12 +26,12 @@
       "vi": "立春"
     },
     "introductions": {
-      "zh-CN": "立春是二十四节气之一，标志着自然节律的转换。",
-      "zh-TW": "立春是二十四節气之一，标志着自然節律的转换。",
-      "en": "Start of Spring is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ja": "Start of Spring is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ko": "Start of Spring is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "vi": "Start of Spring is one of the 24 solar terms, marking a shift in the seasonal cycle."
+      "zh-CN": "立春是二十四节气之首，表示春季开始。东风解冻，蛰虫始振，阳气上升，农事从备耕转入春忙。民间有咬春、打春牛等习俗，把一年的生机迎进门。",
+      "zh-TW": "立春是二十四節氣之首，表示春季開始。東風解凍，蟄蟲始振，陽氣上升，農事從備耕轉入春忙。民間有咬春、打春牛等習俗，把一年的生機迎進門。",
+      "en": "Start of Spring is the first of the twenty-four solar terms and marks the beginning of spring. East winds thaw the ground, hibernating creatures stir, and farm work moves from preparation into the spring rush. Folk customs such as biting spring vegetables welcome the year’s first vitality.",
+      "ja": "立春は二十四節気の初めであり、春の始まりを告げます。東風が氷を解き、冬ごもりの虫が動き出し、農作業は準備から春の忙しさへ移ります。咬春や春牛を打つ習わしもあり、一年の生気を家に迎えます。",
+      "ko": "입춘은 이십사절기의 첫머리로, 봄이 시작됨을 알립니다. 동풍이 얼음을 녹이고 겨울잠 자던 벌레가 움직이며, 농사일은 준비에서 봄의 바쁨으로 넘어갑니다. 봄나물을 맛보는 풍습도 있어, 한 해의 생기를 집 안으로 맞이합니다.",
+      "vi": "Lập xuân là tiết đầu trong hai mươi tư tiết khí, báo mùa xuân bắt đầu. Gió đông làm tan băng, sâu nấp đông bắt đầu động, việc nông chuyển từ chuẩn bị sang xuân bận. Tục ăn rau xuân đón sinh khí đầu năm vào nhà."
     },
     "flags": {}
   },
@@ -50,8 +50,8 @@
       "zh-TW": "雨水",
       "en": "Rain Water",
       "ja": "雨水",
-      "ko": "雨水",
-      "vi": "Rain Water"
+      "ko": "우수",
+      "vi": "Vũ thủy"
     },
     "hanzi": {
       "zh-CN": "雨水",
@@ -62,12 +62,12 @@
       "vi": "雨水"
     },
     "introductions": {
-      "zh-CN": "雨水是二十四节气之一，标志着自然节律的转换。",
-      "zh-TW": "雨水是二十四節气之一，标志着自然節律的转换。",
-      "en": "Rain Water is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ja": "Rain Water is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ko": "Rain Water is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "vi": "Rain Water is one of the 24 solar terms, marking a shift in the seasonal cycle."
+      "zh-CN": "雨水时节，降水渐多，冰雪化为雨水。鸿雁北归，草木萌动，田地需要及时整地保墒。春雨贵如油，农人看雨看墒，安排播种。",
+      "zh-TW": "雨水時節，降水漸多，冰雪化為雨水。鴻雁北歸，草木萌動，田地需要及時整地保墒。春雨貴如油，農人看雨看墒，安排播種。",
+      "en": "Rain Water brings more precipitation as ice and snow turn to rain. Wild geese fly north, plants begin to sprout, and fields need timely tilling to keep moisture. Spring rain is precious, so farmers watch both the sky and the soil before sowing.",
+      "ja": "雨水のころは降水が増え、氷雪が雨に変わります。雁が北へ帰り、草木が芽ぐみ、畑は時機を見て耕し、土の湿りを保つ必要があります。春雨は油のように貴いとされ、農家は雨と土を見て種まきを決めます。",
+      "ko": "우수 무렵에는 비가 늘고 얼음과 눈이 비로 바뀝니다. 기러기가 북으로 돌아가고 초목이 싹트며, 밭은 때를 맞춰 갈아 흙의 습기를 지켜야 합니다. 봄비는 기름처럼 귀하다 하여, 농부는 비와 흙을 보고 파종을 정합니다.",
+      "vi": "Vũ thủy là lúc mưa nhiều dần, băng tuyết hóa thành mưa. Nhạn về bắc, cỏ cây nảy mầm, ruộng cần cày kịp để giữ ẩm. Mưa xuân quý như dầu, nhà nông xem mưa xem đất rồi mới gieo."
     },
     "flags": {}
   },
@@ -83,11 +83,11 @@
     "image": "/images/festivals/st-jingzhe.svg",
     "titles": {
       "zh-CN": "惊蛰",
-      "zh-TW": "惊蛰",
+      "zh-TW": "驚蟄",
       "en": "Awakening of Insects",
-      "ja": "惊蛰",
-      "ko": "惊蛰",
-      "vi": "Awakening of Insects"
+      "ja": "啓蟄",
+      "ko": "경칩",
+      "vi": "Kinh trập"
     },
     "hanzi": {
       "zh-CN": "惊蛰",
@@ -98,12 +98,12 @@
       "vi": "惊蛰"
     },
     "introductions": {
-      "zh-CN": "惊蛰是二十四节气之一，标志着自然节律的转换。",
-      "zh-TW": "惊蛰是二十四節气之一，标志着自然節律的转换。",
-      "en": "Awakening of Insects is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ja": "Awakening of Insects is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ko": "Awakening of Insects is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "vi": "Awakening of Insects is one of the 24 solar terms, marking a shift in the seasonal cycle."
+      "zh-CN": "惊蛰时春雷始鸣，蛰伏的昆虫被唤醒。桃始华，仓庚鸣，气温回升，田间害虫也开始活动。农人春耕、治虫，民间或吃梨润燥，迎接万物苏醒。",
+      "zh-TW": "驚蟄時春雷始鳴，蟄伏的昆蟲被喚醒。桃始華，倉庚鳴，氣溫回升，田間害蟲也開始活動。農人春耕、治蟲，民間或吃梨潤燥，迎接萬物甦醒。",
+      "en": "Awakening of Insects is when spring thunder begins and hibernating insects stir. Peach trees blossom, orioles call, temperatures rise, and field pests become active. Farmers plow and tend crops, and some households eat pears to ease dryness as living things wake.",
+      "ja": "啓蟄は春雷が鳴り始め、冬ごもりの虫が目覚めるころです。桃が咲き、鶯が鳴き、気温が上がり、畑の虫も動き出します。農家は春耕と防虫に取りかかり、梨を食べて乾燥をいやす土地もあります。",
+      "ko": "경칩은 봄 우레가 울리기 시작하고 겨울잠 자던 벌레가 깨어나는 때입니다. 복숭아가 피고 꾀꼬리가 울며 기온이 오르고, 밭의 벌레도 움직입니다. 농부는 봄갈이와 벌레 잡기에 나서고, 어떤 고장은 배를 먹어 건조함을 달랩니다.",
+      "vi": "Kinh trập là lúc sấm xuân bắt đầu, sâu nấp đông thức dậy. Đào nở, chim vàng anh kêu, khí ấm lên, sâu hại ruộng cũng động. Nhà nông xuân canh, trừ sâu; có nơi ăn lê để dịu khô, đón muôn loài tỉnh giấc."
     },
     "flags": {}
   },
@@ -122,8 +122,8 @@
       "zh-TW": "春分",
       "en": "Spring Equinox",
       "ja": "春分",
-      "ko": "春分",
-      "vi": "Spring Equinox"
+      "ko": "춘분",
+      "vi": "Xuân phân"
     },
     "hanzi": {
       "zh-CN": "春分",
@@ -134,12 +134,12 @@
       "vi": "春分"
     },
     "introductions": {
-      "zh-CN": "春分是二十四节气之一，标志着自然节律的转换。",
-      "zh-TW": "春分是二十四節气之一，标志着自然節律的转换。",
-      "en": "Spring Equinox is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ja": "Spring Equinox is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ko": "Spring Equinox is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "vi": "Spring Equinox is one of the 24 solar terms, marking a shift in the seasonal cycle."
+      "zh-CN": "春分昼夜平分，此后昼渐长、夜渐短。玄鸟至，雷乃发声，春色中分，南北农事都进入关键期。民间有竖蛋、放风筝等游戏，感受阴阳相半的平衡。",
+      "zh-TW": "春分晝夜平分，此後晝漸長、夜漸短。玄鳥至，雷乃發聲，春色中分，南北農事都進入關鍵期。民間有豎蛋、放風箏等遊戲，感受陰陽相半的平衡。",
+      "en": "Spring Equinox divides day and night equally; afterward days lengthen and nights shorten. Swallows arrive, thunder sounds, and farm work north and south enters a key stretch. Folk games such as balancing eggs or flying kites mark the balance of yin and yang.",
+      "ja": "春分は昼と夜が等しく分かれ、これより昼が長く夜が短くなります。燕が来て雷が鳴り、春の半ばとして南北の農作業が大切な時期に入ります。卵を立てたり凧を揚げたりして、陰陽の釣り合いを楽しむ習わしもあります。",
+      "ko": "춘분은 낮과 밤이 같아지고, 이후 낮은 길어지고 밤은 짧아집니다. 제비가 오고 우레가 울리며, 봄의 한가운데로서 남북의 농사일이 중요한 때에 들어섭니다. 달걀을 세우거나 연을 날리며 음양의 균형을 느끼는 놀이도 있습니다.",
+      "vi": "Xuân phân chia ngày đêm bằng nhau; sau đó ngày dài dần, đêm ngắn dần. Én đến, sấm kêu, việc nông nam bắc vào kỳ then chốt. Tục dựng trứng, thả diều cảm nhận thế cân bằng âm dương."
     },
     "flags": {}
   },
@@ -158,8 +158,8 @@
       "zh-TW": "清明",
       "en": "Clear and Bright",
       "ja": "清明",
-      "ko": "清明",
-      "vi": "Clear and Bright"
+      "ko": "청명",
+      "vi": "Thanh minh"
     },
     "hanzi": {
       "zh-CN": "清明",
@@ -170,12 +170,12 @@
       "vi": "清明"
     },
     "introductions": {
-      "zh-CN": "清明是二十四节气之一，标志着自然节律的转换。",
-      "zh-TW": "清明是二十四節气之一，标志着自然節律的转换。",
-      "en": "Clear and Bright is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ja": "Clear and Bright is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ko": "Clear and Bright is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "vi": "Clear and Bright is one of the 24 solar terms, marking a shift in the seasonal cycle."
+      "zh-CN": "清明时天气清朗、草木繁茂，既是节气也是节日。人们扫墓祭祖、踏青插柳，缅怀先人，也亲近春天。农事上宜播种、植树，珍惜这清明时节的雨与晴。",
+      "zh-TW": "清明時天氣清朗、草木繁茂，既是節氣也是節日。人們掃墓祭祖、踏青插柳，緬懷先人，也親近春天。農事上宜播種、植樹，珍惜這清明時節的雨與晴。",
+      "en": "Clear and Bright brings clear weather and lush growth; it is both a solar term and a festival. People tend graves, honor ancestors, walk in the countryside, and plant willows, remembering the dead while meeting spring. Sowing and tree planting suit the season, and the rain and sun of these days are carefully kept.",
+      "ja": "清明は天候が清く明るく、草木が茂るころで、節気であると同時に祭日でもあります。墓参りと祖先祭祀、野遊びや柳を挿す習わしがあり、故人を偲びつつ春に親しみます。種まきや植樹に適し、この時期の雨と晴れを大切にします。",
+      "ko": "청명은 날씨가 맑고 초목이 무성한 때로, 절기이자 명절입니다. 성묘하고 조상을 제사하며 들에 나가고 버들을 꽂아, 고인을 기리면서 봄을 가까이합니다. 파종과 나무 심기에 알맞고, 이 무렵의 비와 맑음을 아낍니다.",
+      "vi": "Thanh minh trời trong, cỏ cây tốt tươi; vừa là tiết khí vừa là ngày lễ. Người ta tảo mộ, cúng tổ tiên, đi chơi xuân, cắm liễu, nhớ người đã khuất mà vẫn gần mùa xuân. Việc gieo trồng, trồng cây hợp thời, mưa nắng những ngày này được quý."
     },
     "flags": {}
   },
@@ -191,11 +191,11 @@
     "image": "/images/festivals/st-guyu.svg",
     "titles": {
       "zh-CN": "谷雨",
-      "zh-TW": "谷雨",
+      "zh-TW": "穀雨",
       "en": "Grain Rain",
-      "ja": "谷雨",
-      "ko": "谷雨",
-      "vi": "Grain Rain"
+      "ja": "穀雨",
+      "ko": "곡우",
+      "vi": "Cốc vũ"
     },
     "hanzi": {
       "zh-CN": "谷雨",
@@ -206,12 +206,12 @@
       "vi": "谷雨"
     },
     "introductions": {
-      "zh-CN": "谷雨是二十四节气之一，标志着自然节律的转换。",
-      "zh-TW": "谷雨是二十四節气之一，标志着自然節律的转换。",
-      "en": "Grain Rain is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ja": "Grain Rain is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ko": "Grain Rain is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "vi": "Grain Rain is one of the 24 solar terms, marking a shift in the seasonal cycle."
+      "zh-CN": "谷雨是春季最后一个节气，雨生百谷。萍始生，鸣鸠拂羽，秧苗得雨而长。采茶、赏牡丹的习俗也在此时，春将尽而夏将至。",
+      "zh-TW": "穀雨是春季最後一個節氣，雨生百穀。萍始生，鳴鳩拂羽，秧苗得雨而長。採茶、賞牡丹的習俗也在此時，春將盡而夏將至。",
+      "en": "Grain Rain is the last solar term of spring, when rain nourishes the hundred grains. Duckweed appears, cuckoos call, and seedlings grow with the rain. Tea picking and peony viewing also belong to this season, as spring ends and summer approaches.",
+      "ja": "穀雨は春の最後の節気で、雨が百穀を育てます。浮き草が生まれ、鳩が鳴き、苗が雨を得て伸びます。茶摘みや牡丹見物の習わしもあり、春が尽きて夏が近づきます。",
+      "ko": "곡우는 봄의 마지막 절기로, 비가 온갖 곡식을 살립니다. 개구리밥이 돋고 비둘기가 울며, 모가 비를 얻어 자랍니다. 차 따기와 모란 구경의 풍습도 이때이며, 봄이 다하고 여름이 가까워집니다.",
+      "vi": "Cốc vũ là tiết cuối mùa xuân, mưa nuôi trăm giống lúa. Bèo sinh, chim cu gáy, mạ gặp mưa mà lớn. Tục hái chè, thưởng mẫu đơn cũng vào lúc này, khi xuân sắp hết hạ sắp tới."
     },
     "flags": {}
   },
@@ -230,8 +230,8 @@
       "zh-TW": "立夏",
       "en": "Start of Summer",
       "ja": "立夏",
-      "ko": "立夏",
-      "vi": "Start of Summer"
+      "ko": "입하",
+      "vi": "Lập hạ"
     },
     "hanzi": {
       "zh-CN": "立夏",
@@ -242,12 +242,12 @@
       "vi": "立夏"
     },
     "introductions": {
-      "zh-CN": "立夏是二十四节气之一，标志着自然节律的转换。",
-      "zh-TW": "立夏是二十四節气之一，标志着自然節律的转换。",
-      "en": "Start of Summer is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ja": "Start of Summer is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ko": "Start of Summer is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "vi": "Start of Summer is one of the 24 solar terms, marking a shift in the seasonal cycle."
+      "zh-CN": "立夏表示夏季开始。蝼蝈鸣，蚯蚓出，万物至此皆长大。农忙转入田间管理，民间有称人、吃立夏蛋等习俗，盼望孩子与庄稼一同茁壮。",
+      "zh-TW": "立夏表示夏季開始。螻蟈鳴，蚯蚓出，萬物至此皆長大。農忙轉入田間管理，民間有稱人、吃立夏蛋等習俗，盼望孩子與莊稼一同茁壯。",
+      "en": "Start of Summer marks the beginning of summer. Crickets sing, earthworms emerge, and living things enter their season of growth. Farm work turns to field care, and customs such as weighing people or eating summer eggs wish children and crops to thrive together.",
+      "ja": "立夏は夏の始まりを告げます。蛙が鳴き、蚯蚓が現れ、万物がこれから育つ季節に入ります。農作業は畑の管理へ移り、体重を量ったり立夏の卵を食べたりして、子どもと作物の成長を願います。",
+      "ko": "입하는 여름이 시작됨을 알립니다. 개구리가 울고 지렁이가 나오며, 만물이 이제부터 자라는 철에 들어섭니다. 농사일은 밭 관리로 넘어가고, 몸무게를 재거나 입하 달걀을 먹으며 아이와 곡식이 함께 자라기를 빕니다.",
+      "vi": "Lập hạ báo mùa hè bắt đầu. Ếch kêu, giun đất hiện, muôn loài bước vào mùa lớn. Việc nông chuyển sang chăm ruộng; tục cân người, ăn trứng lập hạ cầu trẻ nhỏ và hoa màu cùng lớn."
     },
     "flags": {}
   },
@@ -263,11 +263,11 @@
     "image": "/images/festivals/st-xiaoman.svg",
     "titles": {
       "zh-CN": "小满",
-      "zh-TW": "小满",
+      "zh-TW": "小滿",
       "en": "Grain Buds",
-      "ja": "小满",
-      "ko": "小满",
-      "vi": "Grain Buds"
+      "ja": "小満",
+      "ko": "소만",
+      "vi": "Tiểu mãn"
     },
     "hanzi": {
       "zh-CN": "小满",
@@ -278,12 +278,12 @@
       "vi": "小满"
     },
     "introductions": {
-      "zh-CN": "小满是二十四节气之一，标志着自然节律的转换。",
-      "zh-TW": "小满是二十四節气之一，标志着自然節律的转换。",
-      "en": "Grain Buds is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ja": "Grain Buds is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ko": "Grain Buds is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "vi": "Grain Buds is one of the 24 solar terms, marking a shift in the seasonal cycle."
+      "zh-CN": "小满时麦类等夏熟作物籽粒开始饱满，但尚未成熟，故称小满。苦菜秀，靡草死，江河渐满。农人看麦看水，准备迎接夏收。",
+      "zh-TW": "小滿時麥類等夏熟作物籽粒開始飽滿，但尚未成熟，故稱小滿。苦菜秀，靡草死，江河漸滿。農人看麥看水，準備迎接夏收。",
+      "en": "Grain Buds is when summer grains begin to fill but are not yet ripe, hence the name “small fullness.” Bitter herbs flourish, some grasses fade, and rivers rise. Farmers watch wheat and water as they prepare for the summer harvest.",
+      "ja": "小満は麦など夏に実る作物の粒が満ち始め、まだ熟しきらないころで、「小さな満ち」の意味です。苦菜が茂り、弱い草が枯れ、川の水かさが増します。農家は麦と水を見ながら夏の収穫に備えます。",
+      "ko": "소만은 보리처럼 여름에 익는 곡식의 알이 차기 시작하나 아직 여물지 않은 때라, ‘작은 가득함’이라는 뜻입니다. 씀바귀가 무성하고 약한 풀이 지며 강물이 불어납니다. 농부는 보리와 물을 살피며 여름걷이를 준비합니다.",
+      "vi": "Tiểu mãn là lúc hạt lúa mì và cây chín hè bắt đầu đầy nhưng chưa chín hẳn, nên gọi là đầy nhỏ. Rau đắng tốt, cỏ yếu tàn, sông dần đầy. Nhà nông xem lúa xem nước, chuẩn bị gặt hè."
     },
     "flags": {}
   },
@@ -299,11 +299,11 @@
     "image": "/images/festivals/st-mangzhong.svg",
     "titles": {
       "zh-CN": "芒种",
-      "zh-TW": "芒种",
+      "zh-TW": "芒種",
       "en": "Grain in Ear",
-      "ja": "芒种",
-      "ko": "芒种",
-      "vi": "Grain in Ear"
+      "ja": "芒種",
+      "ko": "망종",
+      "vi": "Mang chủng"
     },
     "hanzi": {
       "zh-CN": "芒种",
@@ -314,12 +314,12 @@
       "vi": "芒种"
     },
     "introductions": {
-      "zh-CN": "芒种是二十四节气之一，标志着自然节律的转换。",
-      "zh-TW": "芒种是二十四節气之一，标志着自然節律的转换。",
-      "en": "Grain in Ear is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ja": "Grain in Ear is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ko": "Grain in Ear is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "vi": "Grain in Ear is one of the 24 solar terms, marking a shift in the seasonal cycle."
+      "zh-CN": "芒种时有芒的麦类可以收割，有芒的稻谷可以播种，是忙种忙收的时节。螳螂生，鵙始鸣，梅雨也将到来。抢收抢种，农时最紧。",
+      "zh-TW": "芒種時有芒的麥類可以收割，有芒的稻穀可以播種，是忙種忙收的時節。螳螂生，鵙始鳴，梅雨也將到來。搶收搶種，農時最緊。",
+      "en": "Grain in Ear is when bearded wheat can be harvested and bearded rice can be sown, a season of busy reaping and planting. Mantises appear, shrikes call, and the plum rains draw near. Harvest and sowing race the calendar, and farm time is at its tightest.",
+      "ja": "芒種は芒のある麦を刈り、芒のある稲を蒔けるころで、刈り入れと種まきが重なる忙しい季節です。蟷螂が生まれ、鵙が鳴き、梅雨も近づきます。取り入れと蒔き付けを急ぎ、農時がいちばん詰まります。",
+      "ko": "망종은 까끄라기 있는 보리를 거두고 벼를 심을 수 있는 때로, 거둠과 심음이 겹치는 바쁜 철입니다. 사마귀가 생기고 때까치가 울며 장마도 가까워집니다. 거두고 심기를 서둘러, 농사 때가 가장 빠듯합니다.",
+      "vi": "Mang chủng là lúc lúa mì có râu có thể gặt, lúa có râu có thể gieo, mùa vừa gặt vừa cấy. Bọ ngựa sinh, chim bách thanh kêu, mưa mai cũng gần. Gặt gấp cấy gấp, thời nông vụ chặt nhất."
     },
     "flags": {}
   },
@@ -338,8 +338,8 @@
       "zh-TW": "夏至",
       "en": "Summer Solstice",
       "ja": "夏至",
-      "ko": "夏至",
-      "vi": "Summer Solstice"
+      "ko": "하지",
+      "vi": "Hạ chí"
     },
     "hanzi": {
       "zh-CN": "夏至",
@@ -350,12 +350,12 @@
       "vi": "夏至"
     },
     "introductions": {
-      "zh-CN": "夏至是二十四节气之一，标志着自然节律的转换。",
-      "zh-TW": "夏至是二十四節气之一，标志着自然節律的转换。",
-      "en": "Summer Solstice is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ja": "Summer Solstice is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ko": "Summer Solstice is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "vi": "Summer Solstice is one of the 24 solar terms, marking a shift in the seasonal cycle."
+      "zh-CN": "夏至白昼最长，此后昼渐短。鹿角解，蝉始鸣，阳极而阴生。民间吃面、祭祖，农事上防汛防旱，田间管理进入盛夏。",
+      "zh-TW": "夏至白晝最長，此後晝漸短。鹿角解，蟬始鳴，陽極而陰生。民間吃麵、祭祖，農事上防汛防旱，田間管理進入盛夏。",
+      "en": "Summer Solstice has the longest day; afterward days shorten. Deer shed their antlers, cicadas begin to sing, and yin starts to grow after yang reaches its height. Folk custom includes noodles and ancestral offerings, while farm work turns to flood and drought care in high summer.",
+      "ja": "夏至は昼がいちばん長く、これより昼が短くなります。鹿の角が落ち、蝉が鳴き始め、陽が極まって陰が生じます。麺を食べ祖先を祀る習わしがあり、農作業は盛夏の水害と干ばつへの備えに入ります。",
+      "ko": "하지는 낮이 가장 길고, 이후 낮이 짧아집니다. 사슴 뿔이 떨어지고 매미가 울기 시작하며, 양이 다한 뒤 음이 돋습니다. 국수를 먹고 조상을 제사하는 풍습이 있고, 농사일은 한여름의 홍수와 가뭄 대비로 들어섭니다.",
+      "vi": "Hạ chí ngày dài nhất; sau đó ngày ngắn dần. Hươu rụng sừng, ve bắt đầu kêu, dương cực thì âm sinh. Tục ăn mì, cúng tổ tiên; việc nông lo lũ lo hạn, chăm ruộng vào giữa hè."
     },
     "flags": {}
   },
@@ -374,8 +374,8 @@
       "zh-TW": "小暑",
       "en": "Minor Heat",
       "ja": "小暑",
-      "ko": "小暑",
-      "vi": "Minor Heat"
+      "ko": "소서",
+      "vi": "Tiểu thử"
     },
     "hanzi": {
       "zh-CN": "小暑",
@@ -386,12 +386,12 @@
       "vi": "小暑"
     },
     "introductions": {
-      "zh-CN": "小暑是二十四节气之一，标志着自然节律的转换。",
-      "zh-TW": "小暑是二十四節气之一，标志着自然節律的转换。",
-      "en": "Minor Heat is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ja": "Minor Heat is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ko": "Minor Heat is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "vi": "Minor Heat is one of the 24 solar terms, marking a shift in the seasonal cycle."
+      "zh-CN": "小暑表示暑热开始，但尚未到最热。温风至，蟋蟀居宇，鹰始鸷。人们防暑降温，田间注意灌溉与病虫，准备度过伏天。",
+      "zh-TW": "小暑表示暑熱開始，但尚未到最熱。溫風至，蟋蟀居宇，鷹始鷙。人們防暑降溫，田間注意灌溉與病蟲，準備度過伏天。",
+      "en": "Minor Heat means summer heat has begun but has not yet peaked. Warm winds arrive, crickets move toward houses, and hawks grow fierce. People seek relief from heat, while fields need irrigation and pest care before the dog days.",
+      "ja": "小暑は暑さが始まり、まだ最も暑いころではないことを示します。温かい風が吹き、蟋蟀が家に近づき、鷹が荒々しくなります。人は暑さを避け、畑では灌漑と病害虫に気を配り、伏日に備えます。",
+      "ko": "소서는 더위가 시작되었으나 아직 가장 덥지는 않은 때입니다. 따뜻한 바람이 불고 귀뚜라미가 집 가까이로 오며 매가 사나워집니다. 사람들은 더위를 피하고, 밭에서는 물대기와 병충해를 살피며 복날을 준비합니다.",
+      "vi": "Tiểu thử báo nắng nóng bắt đầu nhưng chưa tới đỉnh. Gió ấm đến, dế vào gần nhà, chim ưng trở nên dữ. Người tránh nóng; ruộng lo tưới và sâu bệnh, chuẩn bị qua phục thiên."
     },
     "flags": {}
   },
@@ -410,8 +410,8 @@
       "zh-TW": "大暑",
       "en": "Major Heat",
       "ja": "大暑",
-      "ko": "大暑",
-      "vi": "Major Heat"
+      "ko": "대서",
+      "vi": "Đại thử"
     },
     "hanzi": {
       "zh-CN": "大暑",
@@ -422,12 +422,12 @@
       "vi": "大暑"
     },
     "introductions": {
-      "zh-CN": "大暑是二十四节气之一，标志着自然节律的转换。",
-      "zh-TW": "大暑是二十四節气之一，标志着自然節律的转换。",
-      "en": "Major Heat is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ja": "Major Heat is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ko": "Major Heat is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "vi": "Major Heat is one of the 24 solar terms, marking a shift in the seasonal cycle."
+      "zh-CN": "大暑是一年中最热的时段。腐草为萤，土润溽暑，大雨时行。人们饮伏茶、吃仙草，田间抢收抢种，也要防台风暴雨。",
+      "zh-TW": "大暑是一年中最熱的時段。腐草為螢，土潤溽暑，大雨時行。人們飲伏茶、吃仙草，田間搶收搶種，也要防颱風暴雨。",
+      "en": "Major Heat is the hottest stretch of the year. Fireflies rise from rotting grass, the soil is damp and steaming, and heavy rain often falls. People drink summer herbal tea and eat grass jelly, while farmers rush harvest and planting and watch for typhoons.",
+      "ja": "大暑は一年で最も暑いころです。朽ちた草から蛍が生まれ、土は湿って蒸し、大雨が降りやすくなります。伏茶を飲み仙草を食べる習わしがあり、農家は取り入れと蒔き付けを急ぎ、台風や豪雨にも備えます。",
+      "ko": "대서는 한 해에서 가장 더운 때입니다. 썩은 풀에서 반딧불이 일고 흙이 눅눅하게 찌며 큰비가 자주 옵니다. 복차를 마시고 선초를 먹는 풍습이 있고, 농가는 거둠과 심기를 서두르며 태풍과 폭우에도 대비합니다.",
+      "vi": "Đại thử là khoảng nóng nhất trong năm. Đom đóm từ cỏ mục, đất ẩm oi, mưa lớn thường đổ. Người uống trà phục, ăn sương sáo; nhà nông gặt gấp cấy gấp, cũng đề phòng bão lớn."
     },
     "flags": {}
   },
@@ -446,8 +446,8 @@
       "zh-TW": "立秋",
       "en": "Start of Autumn",
       "ja": "立秋",
-      "ko": "立秋",
-      "vi": "Start of Autumn"
+      "ko": "입추",
+      "vi": "Lập thu"
     },
     "hanzi": {
       "zh-CN": "立秋",
@@ -458,12 +458,12 @@
       "vi": "立秋"
     },
     "introductions": {
-      "zh-CN": "立秋是二十四节气之一，标志着自然节律的转换。",
-      "zh-TW": "立秋是二十四節气之一，标志着自然節律的转换。",
-      "en": "Start of Autumn is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ja": "Start of Autumn is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ko": "Start of Autumn is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "vi": "Start of Autumn is one of the 24 solar terms, marking a shift in the seasonal cycle."
+      "zh-CN": "立秋表示秋季开始，暑热未消而凉意渐生。凉风至，白露降，寒蝉鸣。民间贴秋膘、啃秋，农事进入秋收准备，早晚温差开始加大。",
+      "zh-TW": "立秋表示秋季開始，暑熱未消而涼意漸生。涼風至，白露降，寒蟬鳴。民間貼秋膘、啃秋，農事進入秋收準備，早晚溫差開始加大。",
+      "en": "Start of Autumn marks the beginning of autumn, when heat lingers but coolness begins. Cool winds arrive, dew forms, and autumn cicadas sing. Folk customs restore strength after summer, and farm work turns toward harvest as the gap between morning and evening grows.",
+      "ja": "立秋は秋の始まりで、暑さは残るものの涼しさが兆します。涼しい風が吹き、露が降り、寒蝉が鳴きます。夏の疲れを補う習わしがあり、農作業は収穫の準備へ向かい、朝晩の気温差が大きくなります。",
+      "ko": "입추는 가을이 시작됨을 알리며, 더위는 남아 있으나 선선함이 돋습니다. 서늘한 바람이 불고 이슬이 내리며 쓰르라미가 웁니다. 여름 더위로 빠진 기운을 보하는 풍습이 있고, 농사일은 가을걷이 준비로 향하며 아침저녁 기온 차가 커집니다.",
+      "vi": "Lập thu báo mùa thu bắt đầu, nóng chưa tan mà mát đã sinh. Gió mát đến, sương xuống, ve thu kêu. Tục bồi bổ sau hè; việc nông chuyển sang chuẩn bị gặt, chênh lệch sớm tối bắt đầu lớn."
     },
     "flags": {}
   },
@@ -479,11 +479,11 @@
     "image": "/images/festivals/st-chushu.svg",
     "titles": {
       "zh-CN": "处暑",
-      "zh-TW": "处暑",
+      "zh-TW": "處暑",
       "en": "End of Heat",
-      "ja": "处暑",
-      "ko": "处暑",
-      "vi": "End of Heat"
+      "ja": "処暑",
+      "ko": "처서",
+      "vi": "Xử thử"
     },
     "hanzi": {
       "zh-CN": "处暑",
@@ -494,12 +494,12 @@
       "vi": "处暑"
     },
     "introductions": {
-      "zh-CN": "处暑是二十四节气之一，标志着自然节律的转换。",
-      "zh-TW": "处暑是二十四節气之一，标志着自然節律的转换。",
-      "en": "End of Heat is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ja": "End of Heat is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ko": "End of Heat is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "vi": "End of Heat is one of the 24 solar terms, marking a shift in the seasonal cycle."
+      "zh-CN": "处暑表示暑气至此而止。鹰乃祭鸟，天地始肃，禾乃登。秋意渐明，农人收获早秋作物，人们也注意润燥养肺。",
+      "zh-TW": "處暑表示暑氣至此而止。鷹乃祭鳥，天地始肅，禾乃登。秋意漸明，農人收穫早秋作物，人們也注意潤燥養肺。",
+      "en": "End of Heat means summer heat comes to a close. Hawks hunt, the air turns stern, and grain ripens. Autumn becomes clearer, early crops are gathered, and people take care to moisten dryness and ease the lungs.",
+      "ja": "処暑は暑さがここまでで収まることを示します。鷹が鳥を捕らえ、天地が引き締まり、穀物が実ります。秋の気配がはっきりし、早生の作物を取り入れ、乾燥を和らげ肺を養う養生も心がけます。",
+      "ko": "처서는 더위가 여기에서 그친다는 뜻입니다. 매가 새를 잡고 하늘땅이 서늘해지며 곡식이 여뭅니다. 가을 기운이 분명해지고, 이른 가을 작물을 거두며, 건조함을 달래고 폐를 돌보는 일도 챙깁니다.",
+      "vi": "Xử thử nghĩa là nắng nóng dừng lại. Chim ưng săn mồi, trời đất bắt đầu nghiêm, lúa chín. Ý thu rõ dần, nhà nông gặt cây sớm; người cũng lo dưỡng ẩm, giữ phổi."
     },
     "flags": {}
   },
@@ -518,8 +518,8 @@
       "zh-TW": "白露",
       "en": "White Dew",
       "ja": "白露",
-      "ko": "白露",
-      "vi": "White Dew"
+      "ko": "백로",
+      "vi": "Bạch lộ"
     },
     "hanzi": {
       "zh-CN": "白露",
@@ -530,12 +530,12 @@
       "vi": "白露"
     },
     "introductions": {
-      "zh-CN": "白露是二十四节气之一，标志着自然节律的转换。",
-      "zh-TW": "白露是二十四節气之一，标志着自然節律的转换。",
-      "en": "White Dew is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ja": "White Dew is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ko": "White Dew is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "vi": "White Dew is one of the 24 solar terms, marking a shift in the seasonal cycle."
+      "zh-CN": "白露时夜间水汽凝成露珠，色白而凉。鸿雁来，玄鸟归，群鸟养羞。昼夜温差明显，农人忙于秋收秋种，民间也有喝白露茶的习俗。",
+      "zh-TW": "白露時夜間水汽凝成露珠，色白而涼。鴻雁來，玄鳥歸，群鳥養羞。晝夜溫差明顯，農人忙於秋收秋種，民間也有喝白露茶的習俗。",
+      "en": "White Dew is when night moisture condenses into cool white beads. Wild geese arrive, swallows leave, and birds store food. The gap between day and night grows, farmers hurry with harvest and autumn sowing, and some households drink White Dew tea.",
+      "ja": "白露は夜の水気が白い露となるころです。雁が来て燕が帰り、鳥が餌を蓄えます。昼夜の気温差がはっきりし、農家は秋の取り入れと蒔き付けに追われ、白露の茶を飲む土地もあります。",
+      "ko": "백로는 밤 기운이 희고 찬 이슬로 맺히는 때입니다. 기러기가 오고 제비가 돌아가며 새들이 먹이를 모읍니다. 낮밤 기온 차가 뚜렷하고, 농부는 가을걷이와 가을 파종에 바쁘며, 백로 차를 마시는 풍습도 있습니다.",
+      "vi": "Bạch lộ là lúc hơi đêm đọng thành hạt sương trắng mát. Nhạn đến, én về, chim tích lương. Chênh lệch ngày đêm rõ, nhà nông bận gặt thu gieo thu; có nơi uống trà bạch lộ."
     },
     "flags": {}
   },
@@ -554,8 +554,8 @@
       "zh-TW": "秋分",
       "en": "Autumn Equinox",
       "ja": "秋分",
-      "ko": "秋分",
-      "vi": "Autumn Equinox"
+      "ko": "추분",
+      "vi": "Thu phân"
     },
     "hanzi": {
       "zh-CN": "秋分",
@@ -566,12 +566,12 @@
       "vi": "秋分"
     },
     "introductions": {
-      "zh-CN": "秋分是二十四节气之一，标志着自然节律的转换。",
-      "zh-TW": "秋分是二十四節气之一，标志着自然節律的转换。",
-      "en": "Autumn Equinox is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ja": "Autumn Equinox is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ko": "Autumn Equinox is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "vi": "Autumn Equinox is one of the 24 solar terms, marking a shift in the seasonal cycle."
+      "zh-CN": "秋分再次昼夜平分，此后夜渐长、昼渐短。雷始收声，蛰虫坯户，水始涸。秋色平分，秋收秋种进入高峰，民间也有祭月、吃秋菜的习俗。",
+      "zh-TW": "秋分再次晝夜平分，此後夜漸長、晝漸短。雷始收聲，蟄蟲坯戶，水始涸。秋色平分，秋收秋種進入高峰，民間也有祭月、吃秋菜的習俗。",
+      "en": "Autumn Equinox again divides day and night equally; afterward nights lengthen and days shorten. Thunder withdraws, insects seal their holes, and waters begin to dry. Autumn is halfway, harvest and sowing peak, and folk custom includes moon offerings and autumn vegetables.",
+      "ja": "秋分は再び昼と夜が等しく、これより夜が長く昼が短くなります。雷が収まり、虫が穴を塞ぎ、水が枯れ始めます。秋の半ばとして取り入れと蒔き付けが盛りとなり、月を祀ったり秋の野菜を食べたりする習わしもあります。",
+      "ko": "추분은 다시 낮과 밤이 같아지고, 이후 밤은 길어지고 낮은 짧아집니다. 우레가 거두고 벌레가 구멍을 막으며 물이 마르기 시작합니다. 가을의 한가운데로서 가을걷이와 파종이 한창이고, 달을 제사하거나 가을 채소를 먹는 풍습도 있습니다.",
+      "vi": "Thu phân lại chia ngày đêm bằng nhau; sau đó đêm dài dần, ngày ngắn dần. Sấm thu tiếng, sâu bịt hang, nước bắt đầu cạn. Thu đã nửa, gặt và gieo vào cao điểm; tục cúng trăng, ăn rau thu."
     },
     "flags": {}
   },
@@ -590,8 +590,8 @@
       "zh-TW": "寒露",
       "en": "Cold Dew",
       "ja": "寒露",
-      "ko": "寒露",
-      "vi": "Cold Dew"
+      "ko": "한로",
+      "vi": "Hàn lộ"
     },
     "hanzi": {
       "zh-CN": "寒露",
@@ -602,12 +602,12 @@
       "vi": "寒露"
     },
     "introductions": {
-      "zh-CN": "寒露是二十四节气之一，标志着自然节律的转换。",
-      "zh-TW": "寒露是二十四節气之一，标志着自然節律的转换。",
-      "en": "Cold Dew is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ja": "Cold Dew is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ko": "Cold Dew is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "vi": "Cold Dew is one of the 24 solar terms, marking a shift in the seasonal cycle."
+      "zh-CN": "寒露时露水更凉，将要凝霜。鸿雁来宾，雀入大水为蛤，菊有黄华。深秋已至，农人抢收晚稻，人们登高赏菊，注意添衣保暖。",
+      "zh-TW": "寒露時露水更涼，將要凝霜。鴻雁來賓，雀入大水為蛤，菊有黃華。深秋已至，農人搶收晚稻，人們登高賞菊，注意添衣保暖。",
+      "en": "Cold Dew brings cooler dew that is close to frost. Late geese arrive, chrysanthemums yellow, and late autumn has come. Farmers hurry to harvest late rice, while people climb hills, enjoy chrysanthemums, and add clothing against the chill.",
+      "ja": "寒露は露がいっそう冷え、霜に近づくころです。遅れて雁が来て、菊が黄に咲き、晩秋が訪れます。農家は晩稲の取り入れを急ぎ、人は高い所に登って菊を眺め、衣服を足して冷えに備えます。",
+      "ko": "한로는 이슬이 더 차가워져 서리에 가까워지는 때입니다. 늦은 기러기가 오고 국화가 누렇게 피며 늦가을이 옵니다. 농부는 늦벼 거두기를 서두르고, 사람들은 높은 곳에 올라 국화를 보며 옷을 더해 찬 기운을 막습니다.",
+      "vi": "Hàn lộ sương lạnh hơn, sắp thành sương muối. Nhạn muộn đến, cúc vàng nở, cuối thu đã tới. Nhà nông gặt gấp lúa muộn; người lên cao thưởng cúc, thêm áo giữ ấm."
     },
     "flags": {}
   },
@@ -626,8 +626,8 @@
       "zh-TW": "霜降",
       "en": "Frost Descent",
       "ja": "霜降",
-      "ko": "霜降",
-      "vi": "Frost Descent"
+      "ko": "상강",
+      "vi": "Sương giáng"
     },
     "hanzi": {
       "zh-CN": "霜降",
@@ -638,12 +638,12 @@
       "vi": "霜降"
     },
     "introductions": {
-      "zh-CN": "霜降是二十四节气之一，标志着自然节律的转换。",
-      "zh-TW": "霜降是二十四節气之一，标志着自然節律的转换。",
-      "en": "Frost Descent is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ja": "Frost Descent is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ko": "Frost Descent is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "vi": "Frost Descent is one of the 24 solar terms, marking a shift in the seasonal cycle."
+      "zh-CN": "霜降是秋季最后一个节气，天气渐冷、初霜出现。豺乃祭兽，草木黄落，蛰虫咸俯。秋收扫尾，农人储粮备冬，民间有赏菊、吃柿子的习俗。",
+      "zh-TW": "霜降是秋季最後一個節氣，天氣漸冷、初霜出現。豺乃祭獸，草木黃落，蟄蟲咸俯。秋收掃尾，農人儲糧備冬，民間有賞菊、吃柿子的習俗。",
+      "en": "Frost Descent is the last solar term of autumn, when weather cools and the first frost appears. Leaves yellow and fall, and hibernating creatures settle in. Harvest winds down, grain is stored for winter, and folk custom includes chrysanthemums and persimmons.",
+      "ja": "霜降は秋の最後の節気で、冷え込みが進み初霜が見られます。草木は黄ばんで落ち、冬ごもりの虫は潜みます。取り入れが終わりに近づき、冬に備えて穀物を蓄え、菊を愛で柿を食べる習わしもあります。",
+      "ko": "상강은 가을의 마지막 절기로, 날씨가 차가워지고 첫서리가 내립니다. 초목이 누렇게 지고 겨울잠 벌레가 숨습니다. 가을걷이가 마무리되고 겨울을 위해 곡식을 들이며, 국화를 보고 감을 먹는 풍습도 있습니다.",
+      "vi": "Sương giáng là tiết cuối mùa thu, trời lạnh dần, sương muối đầu mùa hiện. Cỏ cây vàng rụng, sâu nấp đông ẩn mình. Gặt thu khép lại, nhà nông trữ lương phòng đông; tục thưởng cúc, ăn hồng."
     },
     "flags": {}
   },
@@ -662,8 +662,8 @@
       "zh-TW": "立冬",
       "en": "Start of Winter",
       "ja": "立冬",
-      "ko": "立冬",
-      "vi": "Start of Winter"
+      "ko": "입동",
+      "vi": "Lập đông"
     },
     "hanzi": {
       "zh-CN": "立冬",
@@ -674,12 +674,12 @@
       "vi": "立冬"
     },
     "introductions": {
-      "zh-CN": "立冬是二十四节气之一，标志着自然节律的转换。",
-      "zh-TW": "立冬是二十四節气之一，标志着自然節律的转换。",
-      "en": "Start of Winter is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ja": "Start of Winter is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ko": "Start of Winter is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "vi": "Start of Winter is one of the 24 solar terms, marking a shift in the seasonal cycle."
+      "zh-CN": "立冬表示冬季开始。水始冰，地始冻，雉入大水为蜃。万物收藏，农人修水利、储蔬菜，民间有补冬、吃饺子或羊肉的习俗。",
+      "zh-TW": "立冬表示冬季開始。水始冰，地始凍，雉入大水為蜃。萬物收藏，農人修水利、儲蔬菜，民間有補冬、吃餃子或羊肉的習俗。",
+      "en": "Start of Winter marks the beginning of winter. Water begins to freeze, the ground hardens, and living things draw inward. Farmers repair waterworks and store vegetables, while folk custom restores strength with dumplings or mutton.",
+      "ja": "立冬は冬の始まりを告げます。水が氷り始め、地が凍り、万物が内へ収まります。農家は水利を整え野菜を蓄え、民間では餃子や羊肉で冬を補う習わしがあります。",
+      "ko": "입동은 겨울이 시작됨을 알립니다. 물이 얼기 시작하고 땅이 얼며, 만물이 안으로 거둡니다. 농부는 물길을 손보고 채소를 들이며, 민간에서는 만두나 양고기로 겨울을 보하는 풍습이 있습니다.",
+      "vi": "Lập đông báo mùa đông bắt đầu. Nước bắt đầu đóng băng, đất bắt đầu cứng, muôn loài thu vào. Nhà nông sửa thủy lợi, trữ rau; tục bồi đông, ăn sủi cảo hoặc thịt dê."
     },
     "flags": {}
   },
@@ -698,8 +698,8 @@
       "zh-TW": "小雪",
       "en": "Minor Snow",
       "ja": "小雪",
-      "ko": "小雪",
-      "vi": "Minor Snow"
+      "ko": "소설",
+      "vi": "Tiểu tuyết"
     },
     "hanzi": {
       "zh-CN": "小雪",
@@ -710,12 +710,12 @@
       "vi": "小雪"
     },
     "introductions": {
-      "zh-CN": "小雪是二十四节气之一，标志着自然节律的转换。",
-      "zh-TW": "小雪是二十四節气之一，标志着自然節律的转换。",
-      "en": "Minor Snow is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ja": "Minor Snow is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ko": "Minor Snow is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "vi": "Minor Snow is one of the 24 solar terms, marking a shift in the seasonal cycle."
+      "zh-CN": "小雪时开始降雪，但雪量还小。虹藏不见，天气上升地气下降，闭塞成冬。北方腌菜、南方晒鱼鲞，人们准备过冬物资。",
+      "zh-TW": "小雪時開始降雪，但雪量還小。虹藏不見，天氣上升地氣下降，閉塞成冬。北方醃菜、南方曬魚鯗，人們準備過冬物資。",
+      "en": "Minor Snow is when snow begins, though falls are still light. Rainbows hide, the air of heaven and earth closes, and winter settles in. Northern households pickle vegetables and southern ones dry fish, laying in stores for the cold months.",
+      "ja": "小雪は雪が降り始めるころですが、まだ量は多くありません。虹は見えなくなり、天地の気が閉じて冬が定まります。北方では野菜を漬け、南方では魚を干し、冬越しの蓄えを整えます。",
+      "ko": "소설은 눈이 내리기 시작하나 아직 양이 적은 때입니다. 무지개가 숨고 하늘땅의 기운이 닫혀 겨울이 자리합니다. 북방에서는 채소를 절이고 남방에서는 생선을 말려, 겨울 양식을 준비합니다.",
+      "vi": "Tiểu tuyết là lúc bắt đầu có tuyết nhưng còn ít. Cầu vồng ẩn, khí trời đất khép, đông đã định. Phương bắc muối rau, phương nam phơi cá, chuẩn bị lương thực qua đông."
     },
     "flags": {}
   },
@@ -734,8 +734,8 @@
       "zh-TW": "大雪",
       "en": "Major Snow",
       "ja": "大雪",
-      "ko": "大雪",
-      "vi": "Major Snow"
+      "ko": "대설",
+      "vi": "Đại tuyết"
     },
     "hanzi": {
       "zh-CN": "大雪",
@@ -746,12 +746,12 @@
       "vi": "大雪"
     },
     "introductions": {
-      "zh-CN": "大雪是二十四节气之一，标志着自然节律的转换。",
-      "zh-TW": "大雪是二十四節气之一，标志着自然節律的转换。",
-      "en": "Major Snow is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ja": "Major Snow is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ko": "Major Snow is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "vi": "Major Snow is one of the 24 solar terms, marking a shift in the seasonal cycle."
+      "zh-CN": "大雪时雪量增大，天气更冷。鹖鴠不鸣，虎始交，荔挺出。瑞雪兆丰年，农人积肥修具，民间腌肉、进补，静待岁末。",
+      "zh-TW": "大雪時雪量增大，天氣更冷。鶡鴠不鳴，虎始交，荔挺出。瑞雪兆豐年，農人積肥修具，民間醃肉、進補，靜待歲末。",
+      "en": "Major Snow brings heavier snow and deeper cold. Birds fall silent, and the year turns toward its close. Auspicious snow is said to promise a good harvest; farmers store manure and mend tools, while households cure meat and rest toward year’s end.",
+      "ja": "大雪は雪が増え、冷えがいっそう厳しくなるころです。鳥の声が途絶え、年の暮れが近づきます。瑞雪は豊年の兆しとされ、農家は肥を積み道具を直し、民間では肉を漬けて養生し、歳末を待ちます。",
+      "ko": "대설은 눈이 많아지고 추위가 더 깊어지는 때입니다. 새소리가 잦아들고 한 해의 끝이 가까워집니다. 상서로운 눈은 풍년을 부른다 하여, 농부는 거름을 모으고 연장을 고치며, 민간에서는 고기를 절이고 몸을 보하며 섣달을 기다립니다.",
+      "vi": "Đại tuyết tuyết nhiều hơn, trời lạnh sâu hơn. Chim bớt tiếng, năm gần cuối. Tuyết lành báo được mùa; nhà nông tích phân sửa đồ nghề, dân gian muối thịt bồi bổ, chờ cuối năm."
     },
     "flags": {}
   },
@@ -770,8 +770,8 @@
       "zh-TW": "冬至",
       "en": "Winter Solstice",
       "ja": "冬至",
-      "ko": "冬至",
-      "vi": "Winter Solstice"
+      "ko": "동지",
+      "vi": "Đông chí"
     },
     "hanzi": {
       "zh-CN": "冬至",
@@ -782,12 +782,12 @@
       "vi": "冬至"
     },
     "introductions": {
-      "zh-CN": "冬至是二十四节气之一，标志着自然节律的转换。",
-      "zh-TW": "冬至是二十四節气之一，标志着自然節律的转换。",
-      "en": "Winter Solstice is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ja": "Winter Solstice is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ko": "Winter Solstice is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "vi": "Winter Solstice is one of the 24 solar terms, marking a shift in the seasonal cycle."
+      "zh-CN": "冬至白昼最短、黑夜最长，此后阳气渐生、昼渐长。蚯蚓结，麋角解，水泉动。民间祭祖、吃饺子或汤圆，有“冬至大如年”的说法，把这一天过成小年。",
+      "zh-TW": "冬至白晝最短、黑夜最長，此後陽氣漸生、晝漸長。蚯蚓結，麋角解，水泉動。民間祭祖、吃餃子或湯圓，有「冬至大如年」的說法，把這一天過成小年。",
+      "en": "Winter Solstice has the shortest day and longest night; afterward yang returns and days lengthen. Folk custom honors ancestors and eats dumplings or sweet rice balls, and a saying holds that the solstice is as great as New Year. The day is kept almost as a lesser new year.",
+      "ja": "冬至は昼がいちばん短く夜がいちばん長く、これより陽が戻り昼が伸びます。民間では祖先を祀り、餃子や湯円を食べ、「冬至は年に匹敵する」といって小さな正月のように過ごします。",
+      "ko": "동지는 낮이 가장 짧고 밤이 가장 길며, 이후 양기가 돌아오고 낮이 길어집니다. 민간에서는 조상을 제사하고 만두나 탕위안을 먹으며, ‘동지가 설만큼 크다’는 말로 작은 설처럼 지냅니다.",
+      "vi": "Đông chí ngày ngắn nhất, đêm dài nhất; sau đó dương khí dần sinh, ngày dài dần. Dân gian cúng tổ tiên, ăn sủi cảo hoặc bánh trôi, có câu đông chí lớn như năm, giữ ngày này như một cái Tết nhỏ."
     },
     "flags": {}
   },
@@ -806,8 +806,8 @@
       "zh-TW": "小寒",
       "en": "Minor Cold",
       "ja": "小寒",
-      "ko": "小寒",
-      "vi": "Minor Cold"
+      "ko": "소한",
+      "vi": "Tiểu hàn"
     },
     "hanzi": {
       "zh-CN": "小寒",
@@ -818,12 +818,12 @@
       "vi": "小寒"
     },
     "introductions": {
-      "zh-CN": "小寒是二十四节气之一，标志着自然节律的转换。",
-      "zh-TW": "小寒是二十四節气之一，标志着自然節律的转换。",
-      "en": "Minor Cold is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ja": "Minor Cold is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ko": "Minor Cold is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "vi": "Minor Cold is one of the 24 solar terms, marking a shift in the seasonal cycle."
+      "zh-CN": "小寒表示寒冷开始加剧，但尚未到最冷。雁北乡，鹊始巢，雉始雊。人们进补御寒，准备年货，田间注意防冻，静候大寒。",
+      "zh-TW": "小寒表示寒冷開始加劇，但尚未到最冷。雁北鄉，鵲始巢，雉始雊。人們進補禦寒，準備年貨，田間注意防凍，靜候大寒。",
+      "en": "Minor Cold means the cold is deepening but has not yet peaked. Geese turn northward, magpies begin to nest, and pheasants call. People eat warming foods, prepare New Year goods, and protect fields from frost while waiting for Major Cold.",
+      "ja": "小寒は寒さが厳しくなり始めるころで、まだ最も寒い時期ではありません。雁が北を向き、鵲が巣を作り始め、雉が鳴きます。人は体を温めて寒さを防ぎ、年越しの品を整え、畑の霜害に気を配りながら大寒を待ちます。",
+      "ko": "소한은 추위가 깊어지기 시작하나 아직 가장 춥지는 않은 때입니다. 기러기가 북쪽을 향하고 까치가 둥지를 틀기 시작하며 꿩이 웁니다. 사람들은 몸을 보해 추위를 막고 설 물품을 준비하며, 밭의 언 피해를 살피며 대한을 기다립니다.",
+      "vi": "Tiểu hàn báo lạnh bắt đầu tăng nhưng chưa tới đỉnh. Nhạn hướng bắc, chim khách bắt đầu làm tổ, chim trĩ kêu. Người bồi bổ chống lạnh, sắm Tết, ruộng phòng đông, chờ đại hàn."
     },
     "flags": {}
   },
@@ -842,8 +842,8 @@
       "zh-TW": "大寒",
       "en": "Major Cold",
       "ja": "大寒",
-      "ko": "大寒",
-      "vi": "Major Cold"
+      "ko": "대한",
+      "vi": "Đại hàn"
     },
     "hanzi": {
       "zh-CN": "大寒",
@@ -854,12 +854,12 @@
       "vi": "大寒"
     },
     "introductions": {
-      "zh-CN": "大寒是二十四节气之一，标志着自然节律的转换。",
-      "zh-TW": "大寒是二十四節气之一，标志着自然節律的转换。",
-      "en": "Major Cold is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ja": "Major Cold is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "ko": "Major Cold is one of the 24 solar terms, marking a shift in the seasonal cycle.",
-      "vi": "Major Cold is one of the 24 solar terms, marking a shift in the seasonal cycle."
+      "zh-CN": "大寒是二十四节气之末，也是一年中最冷的时段。鸡始乳，征鸟厉疾，水泽腹坚。岁末将近，人们扫尘备年、腌制腊味，等待立春回转。寒尽春来，节气又回到起点。",
+      "zh-TW": "大寒是二十四節氣之末，也是一年中最冷的時段。雞始乳，征鳥厲疾，水澤腹堅。歲末將近，人們掃塵備年、醃製臘味，等待立春回轉。寒盡春來，節氣又回到起點。",
+      "en": "Major Cold is the last of the twenty-four solar terms and the coldest stretch of the year. Hens begin to brood, birds of prey hunt fiercely, and lakes freeze hard. As the year ends, people clean house, prepare New Year stores, and cure winter meats while waiting for Start of Spring. When cold ends, spring returns and the cycle begins again.",
+      "ja": "大寒は二十四節気の終わりであり、一年で最も寒いころです。鶏が卵を温め始め、猛禽が激しく狩りをし、湖沼は固く凍ります。歳末が近づき、煤払いと年越しの用意、腊味の仕込みをして立春を待ちます。寒が尽きれば春が戻り、節気はまた始まりへ還ります。",
+      "ko": "대한은 이십사절기의 끝이자 한 해에서 가장 추운 때입니다. 닭이 알을 품기 시작하고 맹금이 사납게 사냥하며 호수가 단단히 업니다. 섣달이 가까워 먼지를 털고 설을 준비하며 고기를 절여 입춘이 돌아오기를 기다립니다. 추위가 다하면 봄이 오고, 절기는 다시 처음으로 돌아갑니다.",
+      "vi": "Đại hàn là tiết cuối trong hai mươi tư tiết khí, cũng là khoảng lạnh nhất năm. Gà bắt đầu ấp, chim săn mồi dữ, hồ ao đóng băng cứng. Cuối năm gần kề, người quét nhà sắm Tết, muối thịt chờ lập xuân trở lại. Hết lạnh thì xuân về, tiết khí lại về điểm đầu."
     },
     "flags": {}
   }

@@ -51,6 +51,19 @@ const en = {
   "settings.icsExport": "Export .ics (10 years)",
   "settings.restoreSuccess": "Restore complete",
   "settings.restoreFail": "Invalid backup file",
+  "settings.background": "Background",
+  "settings.background.none": "None",
+  "settings.background.presets": "Presets",
+  "settings.background.upload": "Upload photo",
+  "settings.background.removeUpload": "Remove uploaded photo",
+  "settings.background.overlay": "Overlay",
+  "settings.background.blur": "Blur",
+  "settings.background.preset.mountains": "Mountains",
+  "settings.background.preset.courtyard": "Courtyard",
+  "settings.background.preset.plum": "Plum blossoms",
+  "settings.background.preset.maple": "Maple",
+  "settings.background.preset.bamboo": "Bamboo",
+  "settings.background.preset.pavilion": "Pavilion",
 
   // Event form
   "event.title": "Title",
@@ -90,6 +103,7 @@ const en = {
   "event.category": "Calendar",
   "event.introduction": "About",
   "event.solarTermTime": "Exact transition",
+  "event.imageCredit": "Photo credit",
 
   // Search
   "search.placeholder": "Search festivals, terms, events…",

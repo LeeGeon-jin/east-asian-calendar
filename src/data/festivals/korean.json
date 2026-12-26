@@ -9,12 +9,12 @@
     "color": "#FF375F",
     "image": "/images/festivals/kr-seollal.svg",
     "titles": {
-      "zh-CN": "春節",
-      "zh-TW": "春節",
+      "zh-CN": "韩国春节",
+      "zh-TW": "韓國春節",
       "en": "Seollal",
-      "ja": "春節",
+      "ja": "ソルラル",
       "ko": "설날",
-      "vi": "Seollal"
+      "vi": "Tết Seollal"
     },
     "hanzi": {
       "zh-CN": "春節",
@@ -25,12 +25,12 @@
       "vi": "春節"
     },
     "introductions": {
-      "zh-CN": "Korean New Year with ancestral rites and new-year bows.",
-      "zh-TW": "Korean New Year with ancestral rites and new-year bows.",
-      "en": "Korean New Year with ancestral rites and new-year bows.",
-      "ja": "Korean New Year with ancestral rites and new-year bows.",
-      "ko": "한국 최대 명절인 설날, 차례와 세배로 새해를 맞이합니다.",
-      "vi": "Korean New Year with ancestral rites and new-year bows."
+      "zh-CN": "韩国春节称为岁首，正当正月初一。家人团聚祭祖行茶礼，晚辈向长辈拜年，并喝年糕汤，表示又添一岁。节日前后扫墓、做松饼，把新年的敬意与团聚放在同一张桌上。",
+      "zh-TW": "韓國春節稱為歲首，正當正月初一。家人團聚祭祖行茶禮，晚輩向長輩拜年，並喝年糕湯，表示又添一歲。節日前後掃墓、做松餅，把新年的敬意與團聚放在同一張桌上。",
+      "en": "Seollal is Korean New Year, the first day of the first traditional month. Families hold ancestral rites, younger people bow to elders, and everyone shares rice-cake soup as a sign of adding a year. Around the holiday people also tend graves and prepare festive foods, joining respect and reunion at one table.",
+      "ja": "ソルラルは韓国の伝統暦の歳首で、正月一日にあたります。家族が集まって茶礼を行い、年少者は目上に新年の挨拶をし、トックを食べて一つ年を重ねたことを祝います。前後には墓参りや祝いの料理もあり、敬意と団らんが一つの膳に集まります。",
+      "ko": "설날은 한국 전통력의 새해 첫날로, 정월 초하루에 지냅니다. 가족이 모여 차례를 올리고, 아랫사람은 웃어른께 세배하며, 떡국을 나누어 나이를 한 살 더합니다. 앞뒤로 성묘를 하고 명절 음식을 마련해, 새해의 공경과 단란을 한상에 모읍니다.",
+      "vi": "Seollal là Tết theo lịch truyền thống Hàn Quốc, nhằm mùng một tháng Giêng. Gia đình làm lễ tổ tiên, người nhỏ tuổi lạy người lớn, cùng ăn canh bánh gạo như dấu hiệu thêm một tuổi. Quanh dịp lễ còn tảo mộ, làm món ngày Tết, đặt lòng kính trọng và đoàn viên trên cùng một mâm."
     },
     "flags": {
       "lastDayOfMonth12": false
@@ -46,12 +46,12 @@
     "color": "#FF375F",
     "image": "/images/festivals/festival-default.svg",
     "titles": {
-      "zh-CN": "上元",
-      "zh-TW": "上元",
+      "zh-CN": "正月大满月",
+      "zh-TW": "正月大滿月",
       "en": "Jeongwol Daeboreum",
-      "ja": "上元",
+      "ja": "正月大満月",
       "ko": "정월대보름",
-      "vi": "Jeongwol Daeboreum"
+      "vi": "Rằm tháng Giêng Hàn Quốc"
     },
     "hanzi": {
       "zh-CN": "上元",
@@ -62,12 +62,12 @@
       "vi": "上元"
     },
     "introductions": {
-      "zh-CN": "First full moon: cracking nuts and five-grain rice.",
-      "zh-TW": "First full moon: cracking nuts and five-grain rice.",
-      "en": "First full moon: cracking nuts and five-grain rice.",
-      "ja": "First full moon: cracking nuts and five-grain rice.",
-      "ko": "보름달을 보며 부럼을 깨고 오곡밥을 먹습니다.",
-      "vi": "First full moon: cracking nuts and five-grain rice."
+      "zh-CN": "正月大满月是韩国正月十五的望日。人们清晨咬坚果，以求一年牙齿健康，并吃五谷饭、喝耳明酒。夜里赏月、燃鼠火戏或拔河，祈求丰年与村落和睦。",
+      "zh-TW": "正月大滿月是韓國正月十五的望日。人們清晨咬堅果，以求一年牙齒健康，並吃五穀飯、喝耳明酒。夜裡賞月、燃鼠火戲或拔河，祈求豐年與村落和睦。",
+      "en": "Jeongwol Daeboreum is the great full moon of the first Korean traditional month. At dawn people crack nuts, a custom called bureom, for healthy teeth, and they eat five-grain rice and drink ear-brightening wine. At night they watch the moon, play fire games, or hold tug-of-war, praying for a good harvest and village harmony.",
+      "ja": "正月大満月は、韓国の正月十五夜の大きな満月です。朝に木の実を噛む「プノム」の習わしで歯の健康を願い、五穀飯を食べ、耳がよくなる酒を酌みます。夜は月を眺め、火遊びや綱引きをして、豊作と村の和を祈ります。",
+      "ko": "정월대보름은 한국 정월 보름의 큰 보름달 밤입니다. 아침에 부럼을 깨물어 한 해 이가 성하기를 빌고, 오곡밥을 먹으며 귀밝이술을 마십니다. 밤에는 달을 보고 쥐불놀이나 줄다리기를 하며 풍년과 마을의 화합을 기원합니다.",
+      "vi": "Rằm tháng Giêng Hàn Quốc là đêm trăng tròn lớn của tháng Giêng. Sáng sớm người ta cắn hạt, tục gọi bureom, cầu răng chắc cả năm, ăn cơm ngũ cốc và uống rượu sáng tai. Đêm đến ngắm trăng, chơi lửa hoặc kéo co, cầu mùa màng và làng xóm hòa thuận."
     },
     "flags": {
       "lastDayOfMonth12": false
@@ -83,12 +83,12 @@
     "color": "#FF375F",
     "image": "/images/festivals/festival-default.svg",
     "titles": {
-      "zh-CN": "上巳",
-      "zh-TW": "上巳",
+      "zh-CN": "韩国三月三",
+      "zh-TW": "韓國三月三",
       "en": "Samjinnal",
-      "ja": "上巳",
+      "ja": "サムジンナル",
       "ko": "삼짇날",
-      "vi": "Samjinnal"
+      "vi": "Tết Samjinnal"
     },
     "hanzi": {
       "zh-CN": "上巳",
@@ -99,12 +99,12 @@
       "vi": "上巳"
     },
     "introductions": {
-      "zh-CN": "Spring outing day with flower rice cakes.",
-      "zh-TW": "Spring outing day with flower rice cakes.",
-      "en": "Spring outing day with flower rice cakes.",
-      "ja": "Spring outing day with flower rice cakes.",
-      "ko": "봄기운을 맞아 화전을 해 먹던 전통 명절입니다.",
-      "vi": "Spring outing day with flower rice cakes."
+      "zh-CN": "韩国三月三，燕子归来、春意渐浓。人们做花煎，到郊外踏青，也有以杜鹃花酿酒赏春的习俗。这一天把冬去春来的喜悦，写成可以品尝的花香。",
+      "zh-TW": "韓國三月三，燕子歸來、春意漸濃。人們做花煎，到郊外踏青，也有以杜鵑花釀酒賞春的習俗。這一天把冬去春來的喜悅，寫成可以品嚐的花香。",
+      "en": "Samjinnal is the Korean third day of the third traditional month, when swallows return and spring deepens. People fry flower pancakes, walk in the countryside, and in some places brew azalea wine. The day turns the joy of winter’s end into a taste of blossoms.",
+      "ja": "サムジンナルは韓国の三月三日で、燕が戻り春が深まるころです。花煎を焼き、郊外へ出て、土地によっては躑躅の酒を酌んで春を愛でます。冬が去り春が来る喜びを、花の香りとして味わう日です。",
+      "ko": "삼짇날은 한국의 삼월 삼짇날로, 제비가 돌아오고 봄기운이 짙어지는 때입니다. 화전을 부쳐 먹고 들에 나가며, 어떤 고장은 진달래술을 빚어 봄을 즐깁니다. 겨울이 가고 봄이 오는 기쁨을 꽃향기로 맛보는 날입니다.",
+      "vi": "Samjinnal là mùng ba tháng Ba của Hàn Quốc, khi én về và xuân đã đậm. Người ta rán bánh hoa, đi chơi đồng, có nơi ủ rượu đỗ quyên để thưởng xuân. Ngày này biến niềm vui hết đông sang xuân thành hương hoa có thể nếm."
     },
     "flags": {
       "lastDayOfMonth12": false
@@ -120,12 +120,12 @@
     "color": "#FF375F",
     "image": "/images/festivals/festival-default.svg",
     "titles": {
-      "zh-CN": "寒食",
-      "zh-TW": "寒食",
+      "zh-CN": "韩国寒食",
+      "zh-TW": "韓國寒食",
       "en": "Hansik",
-      "ja": "寒食",
+      "ja": "韓国の寒食",
       "ko": "한식",
-      "vi": "Hansik"
+      "vi": "Tết Hansik"
     },
     "hanzi": {
       "zh-CN": "寒食",
@@ -136,12 +136,12 @@
       "vi": "寒食"
     },
     "introductions": {
-      "zh-CN": "Cold Food day with ancestral grave visits.",
-      "zh-TW": "Cold Food day with ancestral grave visits.",
-      "en": "Cold Food day with ancestral grave visits.",
-      "ja": "Cold Food day with ancestral grave visits.",
-      "ko": "한식은 불 없이 찬 음식을 먹던 풍습과 성묘가 이어집니다.",
-      "vi": "Cold Food day with ancestral grave visits."
+      "zh-CN": "韩国寒食日约在冬至后一百零五天，常近清明。旧俗禁火吃冷食，今日则以扫墓、修坟、祭祖为主。春草初生，人们在先茔前整理一年的思念。",
+      "zh-TW": "韓國寒食日約在冬至後一百零五天，常近清明。舊俗禁火吃冷食，今日則以掃墓、修墳、祭祖為主。春草初生，人們在先塋前整理一年的思念。",
+      "en": "Hansik is the Korean Cold Food day, about one hundred and five days after the winter solstice and often near Qingming. Older custom avoided fire and ate cold food; today the day centers on grave visits, tomb care, and ancestral rites. As spring grass appears, families gather remembrance at the graves of their forebears.",
+      "ja": "韓国の寒食は冬至からおよそ百五日後で、清明のころに近い日です。かつては火を用いず冷たい食事をとりましたが、今は墓参り、墓の手入れ、祖先祭祀が中心です。春草が芽ぐむころ、先祖の墓前で一年の思いを整えます。",
+      "ko": "한식은 동지로부터 백오 일쯤 되는 날로, 청명과 가깝습니다. 옛 풍습은 불을 쓰지 않고 찬 음식을 들었으나, 오늘날에는 성묘와 벌초, 차례가 중심입니다. 봄풀이 돋을 무렵, 선영 앞에서 한 해의 그리움을 가다듬습니다.",
+      "vi": "Hansik là ngày Hàn thực của Hàn Quốc, khoảng một trăm linh năm ngày sau đông chí, thường gần Thanh minh. Tục cũ kiêng lửa, ăn đồ nguội; nay chủ yếu tảo mộ, sửa phần mộ, cúng tổ tiên. Khi cỏ xuân mới nhú, người ta gom nỗi nhớ trước phần mộ tổ tiên."
     },
     "flags": {
       "lastDayOfMonth12": false
@@ -157,12 +157,12 @@
     "color": "#FF375F",
     "image": "/images/festivals/festival-default.svg",
     "titles": {
-      "zh-CN": "端午",
-      "zh-TW": "端午",
+      "zh-CN": "韩国端午",
+      "zh-TW": "韓國端午",
       "en": "Dano",
-      "ja": "端午",
+      "ja": "韓国の端午",
       "ko": "단오",
-      "vi": "Dano"
+      "vi": "Tết Dano"
     },
     "hanzi": {
       "zh-CN": "端午",
@@ -173,12 +173,12 @@
       "vi": "端午"
     },
     "introductions": {
-      "zh-CN": "Midsummer festival with wrestling and herbal baths.",
-      "zh-TW": "Midsummer festival with wrestling and herbal baths.",
-      "en": "Midsummer festival with wrestling and herbal baths.",
-      "ja": "Midsummer festival with wrestling and herbal baths.",
-      "ko": "창포에 머리 감고 씨름과 그네를 즐기던 명절입니다.",
-      "vi": "Midsummer festival with wrestling and herbal baths."
+      "zh-CN": "韩国端午在五月初五。女子用菖蒲汤洗头、荡秋千，男子则举行摔跤，村落还有祭神与农乐。仲夏时节，人们以洁净身体与热闹竞技迎接盛夏。",
+      "zh-TW": "韓國端午在五月初五。女子用菖蒲湯洗頭、盪鞦韆，男子則舉行摔跤，村落還有祭神與農樂。仲夏時節，人們以潔淨身體與熱鬧競技迎接盛夏。",
+      "en": "Dano is the Korean Dragon Boat season festival on the fifth of the fifth traditional month. Women wash their hair in sweet-flag water and swing, men hold wrestling matches, and villages keep rites and farmers’ music. At midsummer, clean bodies and lively contests welcome the height of the season.",
+      "ja": "韓国の端午は五月五日です。女性は菖蒲湯で髪を洗い、ブランコに乗り、男性はシルムを行い、村では神祭りや農楽も見られます。夏の盛りに、身を清め、にぎやかな競技で盛夏を迎えます。",
+      "ko": "단오는 한국 오월 초닷새의 명절입니다. 여인들은 창포물에 머리를 감고 그네를 뛰며, 남자들은 씨름을 하고, 마을에서는 제사와 농악도 이어집니다. 한여름을 앞두고 몸을 깨끗이 하고 흥겨운 경기로 성하를 맞이합니다.",
+      "vi": "Dano là Tết Đoan Ngọ của Hàn Quốc, mùng năm tháng Năm. Phụ nữ gội đầu bằng nước xương bồ, đánh đu; nam giới đấu vật; làng còn tế thần và nhạc nông. Giữa hè, người ta lấy thân sạch và cuộc vui để đón mùa thịnh."
     },
     "flags": {
       "lastDayOfMonth12": false
@@ -194,12 +194,12 @@
     "color": "#FF375F",
     "image": "/images/festivals/festival-default.svg",
     "titles": {
-      "zh-CN": "流頭",
-      "zh-TW": "流頭",
+      "zh-CN": "流头日",
+      "zh-TW": "流頭日",
       "en": "Yudu",
       "ja": "流頭",
       "ko": "유두",
-      "vi": "Yudu"
+      "vi": "Ngày Yudu"
     },
     "hanzi": {
       "zh-CN": "流頭",
@@ -210,12 +210,12 @@
       "vi": "流頭"
     },
     "introductions": {
-      "zh-CN": "Washing hair in eastern streams to wash away misfortune.",
-      "zh-TW": "Washing hair in eastern streams to wash away misfortune.",
-      "en": "Washing hair in eastern streams to wash away misfortune.",
-      "ja": "Washing hair in eastern streams to wash away misfortune.",
-      "ko": "동쪽으로 흐르는 물에 머리를 감아 액을 씻던 풍습입니다.",
-      "vi": "Washing hair in eastern streams to wash away misfortune."
+      "zh-CN": "流头日在韩国六月十五。人们到东流水中洗头沐浴，称为流头，认为可以洗去暑热与厄运。同时吃流头面、水团等节食，在盛夏求一身清凉与平安。",
+      "zh-TW": "流頭日在韓國六月十五。人們到東流水中洗頭沐浴，稱為流頭，認為可以洗去暑熱與厄運。同時吃流頭麵、水團等節食，在盛夏求一身清涼與平安。",
+      "en": "Yudu falls on the fifteenth of the sixth Korean traditional month. People wash their hair and bathe in east-flowing water, a rite meant to rinse away summer heat and misfortune. They also eat festival noodles and dumplings, seeking coolness and safety in high summer.",
+      "ja": "流頭は韓国の六月十五日です。東へ流れる水で髪を洗い身を清める「流頭」の習わしがあり、暑気と災いを流すとされます。流頭麺や団子などの節句料理も食べ、盛夏に涼しさと無事を願います。",
+      "ko": "유두는 한국 유월 보름입니다. 동쪽으로 흐르는 물에 머리를 감고 목욕하는 유두 풍습이 있어, 더위와 액을 씻는다고 여깁니다. 유두면과 수단 같은 시절 음식을 먹으며 한여름에 시원함과 평안을 구합니다.",
+      "vi": "Yudu nhằm rằm tháng Sáu của Hàn Quốc. Người ta gội đầu tắm ở dòng nước chảy về đông, tục gọi lưu đầu, tin rằng sẽ trôi hết nóng bức và vận rủi. Cũng ăn mì và bánh ngày lễ, cầu mát mẻ bình an giữa mùa thịnh hạ."
     },
     "flags": {
       "lastDayOfMonth12": false
@@ -231,12 +231,12 @@
     "color": "#FF375F",
     "image": "/images/festivals/festival-default.svg",
     "titles": {
-      "zh-CN": "七夕",
-      "zh-TW": "七夕",
+      "zh-CN": "韩国七夕",
+      "zh-TW": "韓國七夕",
       "en": "Chilseok",
-      "ja": "七夕",
+      "ja": "韓国の七夕",
       "ko": "칠석",
-      "vi": "Chilseok"
+      "vi": "Thất tịch Hàn Quốc"
     },
     "hanzi": {
       "zh-CN": "七夕",
@@ -247,12 +247,12 @@
       "vi": "七夕"
     },
     "introductions": {
-      "zh-CN": "Weaver and herder legend with sewing wishes.",
-      "zh-TW": "Weaver and herder legend with sewing wishes.",
-      "en": "Weaver and herder legend with sewing wishes.",
-      "ja": "Weaver and herder legend with sewing wishes.",
-      "ko": "견우직녀 전설과 함께 바느질 솜씨를 기원하는 날입니다.",
-      "vi": "Weaver and herder legend with sewing wishes."
+      "zh-CN": "韩国七夕在七月初七。传说牵牛织女一年一会，民间女子向织女祈愿针线精巧，并晾晒衣物、书籍以防霉。夏夜星河下，巧思与惜物的心意叠在一起。",
+      "zh-TW": "韓國七夕在七月初七。傳說牽牛織女一年一會，民間女子向織女祈願針線精巧，並晾曬衣物、書籍以防霉。夏夜星河下，巧思與惜物的心意疊在一起。",
+      "en": "Chilseok is the Korean seventh night of the seventh traditional month. The Herdboy and Weaver Girl are said to meet once a year; women prayed to the Weaver for skill with the needle, and households aired clothes and books against damp. Under the summer stars, wishes for craft and care for belongings meet.",
+      "ja": "韓国の七夕は七月七日です。牽牛と織女が年に一度会うと伝えられ、女性は織女に針仕事の上達を願い、衣類や書物を干して湿気を防ぎました。夏の夜の星空の下、手芸への願いと品を大切にする心が重なります。",
+      "ko": "칠석은 한국 칠월 칠석입니다. 견우와 직녀가 일 년에 한 번 만난다고 전하며, 여인들은 직녀에게 바느질 솜씨를 빌고, 옷과 책을 볕에 쬐어 곰팡이를 막았습니다. 여름밤 은하 아래, 손재주를 비는 마음과 물건을 아끼는 마음이 포개집니다.",
+      "vi": "Thất tịch Hàn Quốc nhằm mùng bảy tháng Bảy. Tương truyền Ngưu Lang Chức Nữ mỗi năm gặp một lần; phụ nữ cầu Chức Nữ cho khéo tay kim chỉ, nhà cửa phơi áo quần và sách chống ẩm. Dưới sông sao đêm hè, ước khéo léo và lòng quý đồ vật gặp nhau."
     },
     "flags": {
       "lastDayOfMonth12": false
@@ -268,12 +268,12 @@
     "color": "#FF375F",
     "image": "/images/festivals/festival-default.svg",
     "titles": {
-      "zh-CN": "中元",
-      "zh-TW": "中元",
+      "zh-CN": "百中节",
+      "zh-TW": "百中節",
       "en": "Baekjung",
-      "ja": "中元",
+      "ja": "百中",
       "ko": "백중",
-      "vi": "Baekjung"
+      "vi": "Tết Baekjung"
     },
     "hanzi": {
       "zh-CN": "中元",
@@ -284,12 +284,12 @@
       "vi": "中元"
     },
     "introductions": {
-      "zh-CN": "Mid-year ancestral and farm rest day.",
-      "zh-TW": "Mid-year ancestral and farm rest day.",
-      "en": "Mid-year ancestral and farm rest day.",
-      "ja": "Mid-year ancestral and farm rest day.",
-      "ko": "조상을 기리고 농번기 중휴를 갖는 날입니다.",
-      "vi": "Mid-year ancestral and farm rest day."
+      "zh-CN": "百中节在韩国七月十五，又称百种、中元。农家在忙碌的夏秋之间歇一口气，祭祀祖先，雇工也得到犒劳。佛教盂兰盆的气息与农事节奏在这一天相遇。",
+      "zh-TW": "百中節在韓國七月十五，又稱百種、中元。農家在忙碌的夏秋之間歇一口氣，祭祀祖先，僱工也得到犒勞。佛教盂蘭盆的氣息與農事節奏在這一天相遇。",
+      "en": "Baekjung falls on the fifteenth of the seventh Korean traditional month and is also linked with mid-year ancestral rites. Farm households pause between the labors of summer and autumn, honor ancestors, and reward hired workers. Buddhist Ullambana feeling and the farming calendar meet on this day.",
+      "ja": "百中は韓国の七月十五日で、百種や中元とも呼ばれます。農家は夏と秋の農繁のあいだに一息つき、祖先を祀り、雇い人をもてなします。仏教の盂蘭盆の気配と農事のリズムが、この日に出会います。",
+      "ko": "백중은 한국 칠월 보름으로, 백종이나 중원이라고도 합니다. 농가는 여름과 가을의 바쁜 일 사이에서 숨을 돌리고, 조상을 제사하며, 머슴에게도 하루를 베풉니다. 불교 우란분의 기운과 농사 리듬이 이날 만납니다.",
+      "vi": "Baekjung nhằm rằm tháng Bảy của Hàn Quốc, còn gọi Bách chủng hay Trung nguyên. Nhà nông nghỉ một nhịp giữa việc hè và thu, cúng tổ tiên, đãi người làm thuê. Hơi thở Vu lan và nhịp nhà nông gặp nhau trong ngày này."
     },
     "flags": {
       "lastDayOfMonth12": false
@@ -308,9 +308,9 @@
       "zh-CN": "秋夕",
       "zh-TW": "秋夕",
       "en": "Chuseok",
-      "ja": "秋夕",
+      "ja": "チュソク",
       "ko": "추석",
-      "vi": "Chuseok"
+      "vi": "Tết Chuseok"
     },
     "hanzi": {
       "zh-CN": "秋夕",
@@ -321,12 +321,12 @@
       "vi": "秋夕"
     },
     "introductions": {
-      "zh-CN": "Great harvest full moon with songpyeon and grave visits.",
-      "zh-TW": "Great harvest full moon with songpyeon and grave visits.",
-      "en": "Great harvest full moon with songpyeon and grave visits.",
-      "ja": "Great harvest full moon with songpyeon and grave visits.",
-      "ko": "한가위 보름달 아래 송편과 성묘로 감사를 전합니다.",
-      "vi": "Great harvest full moon with songpyeon and grave visits."
+      "zh-CN": "秋夕是韩国八月十五的丰收节，又称韩嘉惠。家人扫墓祭祖，用新谷做松饼，夜里赏满月。秋收之后的团圆，把一年的辛劳换成感恩与分享。",
+      "zh-TW": "秋夕是韓國八月十五的豐收節，又稱韓嘉惠。家人掃墓祭祖，用新穀做松餅，夜裡賞滿月。秋收之後的團圓，把一年的辛勞換成感恩與分享。",
+      "en": "Chuseok is the Korean harvest festival on the fifteenth of the eighth traditional month, also called Hangawi. Families tend graves, offer ancestral rites, make songpyeon rice cakes from the new grain, and watch the full moon. Reunion after the harvest turns a year’s labor into thanks and sharing.",
+      "ja": "チュソクは韓国の八月十五日の秋夕で、ハンガウィとも呼ばれます。家族は墓参りと祭祀をし、新穀で松餅を作り、夜は満月を眺めます。収穫のあとの団らんが、一年の労を感謝と分かち合いに変えます。",
+      "ko": "추석은 한국 팔월 보름의 한가위입니다. 가족이 성묘하고 차례를 지내며, 햅쌀로 송편을 빚고, 밤에는 보름달을 봅니다. 가을걷이 뒤의 단란이 한 해의 수고를 감사와 나눔으로 바꿉니다.",
+      "vi": "Chuseok là Tết mùa gặt của Hàn Quốc, rằm tháng Tám, còn gọi Hangawi. Gia đình tảo mộ, cúng tổ tiên, làm bánh songpyeon từ lúa mới, đêm đến ngắm trăng tròn. Đoàn viên sau mùa gặt đổi nhọc nhằn cả năm thành lòng biết ơn và chia sẻ."
     },
     "flags": {
       "lastDayOfMonth12": false
@@ -342,12 +342,12 @@
     "color": "#FF375F",
     "image": "/images/festivals/festival-default.svg",
     "titles": {
-      "zh-CN": "重陽",
-      "zh-TW": "重陽",
-      "en": "Jungyang",
-      "ja": "重陽",
+      "zh-CN": "韩国重阳",
+      "zh-TW": "韓國重陽",
+      "en": "Jungyangjeol",
+      "ja": "韓国の重陽",
       "ko": "중양절",
-      "vi": "Jungyang"
+      "vi": "Tết Jungyang"
     },
     "hanzi": {
       "zh-CN": "重陽",
@@ -358,12 +358,12 @@
       "vi": "重陽"
     },
     "introductions": {
-      "zh-CN": "Autumn chrysanthemum and climbing day.",
-      "zh-TW": "Autumn chrysanthemum and climbing day.",
-      "en": "Autumn chrysanthemum and climbing day.",
-      "ja": "Autumn chrysanthemum and climbing day.",
-      "ko": "국화와 등산으로 가을을 즐기는 날입니다.",
-      "vi": "Autumn chrysanthemum and climbing day."
+      "zh-CN": "韩国重阳在九月初九。人们赏菊、登高、饮菊花酒，也有吃花煎的习俗。秋色正浓，登高既望远，也寄托对健康与长久的祝愿。",
+      "zh-TW": "韓國重陽在九月初九。人們賞菊、登高、飲菊花酒，也有吃花煎的習俗。秋色正濃，登高既望遠，也寄託對健康與長久的祝願。",
+      "en": "Jungyangjeol is the Korean Double Ninth on the ninth of the ninth traditional month. People enjoy chrysanthemums, climb hills, drink chrysanthemum wine, and sometimes eat flower pancakes. In deep autumn, the climb looks outward and carries a wish for health and long years.",
+      "ja": "韓国の重陽は九月九日です。菊を愛で、高い所に登り、菊酒を酌み、花煎を食べる習わしもあります。秋が深まるころ、登高は遠くを望む行いであり、健康と長寿への願いでもあります。",
+      "ko": "중양절은 한국 구월 초아흐레의 중양입니다. 국화를 구경하고 높은 곳에 오르며 국화주를 마시고, 화전을 먹는 풍습도 있습니다. 가을빛이 짙을 때, 등산은 멀리 보는 일이자 건강과 장수를 비는 마음입니다.",
+      "vi": "Jungyang là Tết Trùng dương của Hàn Quốc, mùng chín tháng Chín. Người ta thưởng cúc, lên cao, uống rượu hoa cúc, có nơi ăn bánh hoa. Khi sắc thu đã đậm, leo núi vừa nhìn xa vừa gửi lời chúc sức khỏe và sống lâu."
     },
     "flags": {
       "lastDayOfMonth12": false
@@ -379,12 +379,12 @@
     "color": "#FF375F",
     "image": "/images/festivals/festival-default.svg",
     "titles": {
-      "zh-CN": "冬至",
-      "zh-TW": "冬至",
+      "zh-CN": "韩国冬至",
+      "zh-TW": "韓國冬至",
       "en": "Dongji",
-      "ja": "冬至",
+      "ja": "韓国の冬至",
       "ko": "동지",
-      "vi": "Dongji"
+      "vi": "Đông chí Hàn Quốc"
     },
     "hanzi": {
       "zh-CN": "冬至",
@@ -395,12 +395,12 @@
       "vi": "冬至"
     },
     "introductions": {
-      "zh-CN": "Winter solstice red-bean porridge for protection.",
-      "zh-TW": "Winter solstice red-bean porridge for protection.",
-      "en": "Winter solstice red-bean porridge for protection.",
-      "ja": "Winter solstice red-bean porridge for protection.",
-      "ko": "동지팥죽으로 액을 막고 새 기운을 맞이합니다.",
-      "vi": "Winter solstice red-bean porridge for protection."
+      "zh-CN": "韩国冬至夜最长、阳气始生。人们煮红豆粥，把粥点在门角，认为可以驱邪迎新。过了冬至，民间也说日子开始变长，寒冬里先迎来一阳。",
+      "zh-TW": "韓國冬至夜最長、陽氣始生。人們煮紅豆粥，把粥點在門角，認為可以驅邪迎新。過了冬至，民間也說日子開始變長，寒冬裡先迎來一陽。",
+      "en": "Dongji is the Korean winter solstice, the longest night, when yang energy is said to return. Households cook red-bean porridge and dab it at door corners to drive out misfortune. After Dongji, folk saying holds that days begin to lengthen, and a first warmth is welcomed in midwinter.",
+      "ja": "韓国の冬至は夜がいちばん長く、陽の気が戻り始める日です。小豆粥を煮て戸口に塗り、邪気を払って新しい気を迎える習わしがあります。冬至を過ぎると日が伸び始めるといわれ、厳しい冬の中で一陽を迎えます。",
+      "ko": "동지는 한국의 동지로, 밤이 가장 길고 양기가 다시 돋는 날입니다. 팥죽을 쑤어 문설주에 바르며 액을 쫓고 새 기운을 맞이합니다. 동지가 지나면 낮이 길어지기 시작한다고 하여, 한겨울에 먼저 한 점 양기를 맞이합니다.",
+      "vi": "Đông chí Hàn Quốc là ngày đêm dài nhất, dương khí bắt đầu sinh. Người ta nấu cháo đậu đỏ, chấm lên góc cửa, tin rằng sẽ đuổi tà đón khí mới. Qua đông chí, tục ngữ nói ngày bắt đầu dài ra, giữa mùa lạnh đã đón một điểm dương."
     },
     "flags": {
       "lastDayOfMonth12": false
@@ -416,12 +416,12 @@
     "color": "#FF375F",
     "image": "/images/festivals/festival-default.svg",
     "titles": {
-      "zh-CN": "除夕",
-      "zh-TW": "除夕",
-      "en": "Seotdal Geumeum",
-      "ja": "除夕",
+      "zh-CN": "韩国除夕",
+      "zh-TW": "韓國除夕",
+      "en": "Korean New Year's Eve",
+      "ja": "韓国の除夜",
       "ko": "섣달그믐",
-      "vi": "Seotdal Geumeum"
+      "vi": "Đêm giao thừa Hàn Quốc"
     },
     "hanzi": {
       "zh-CN": "除夕",
@@ -432,12 +432,12 @@
       "vi": "除夕"
     },
     "introductions": {
-      "zh-CN": "Last day of the traditional year; prepare for the new year.",
-      "zh-TW": "Last day of the traditional year; prepare for the new year.",
-      "en": "Last day of the traditional year; prepare for the new year.",
-      "ja": "Last day of the traditional year; prepare for the new year.",
-      "ko": "한 해의 마지막 날, 묵은세를 보내고 새해를 준비합니다.",
-      "vi": "Last day of the traditional year; prepare for the new year."
+      "zh-CN": "韩国除夕是传统历法一年的最后一天。人们打扫房屋、准备岁餐与祭品，夜里守岁，送走旧年。若腊月为小月，则以廿九为岁末。灯火不熄，是为了把一年守到尽头。",
+      "zh-TW": "韓國除夕是傳統曆法一年的最後一天。人們打掃房屋、準備歲餐與祭品，夜裡守歲，送走舊年。若臘月為小月，則以廿九為歲末。燈火不滅，是為了把一年守到盡頭。",
+      "en": "Korean New Year's Eve is the last day of the Korean traditional year. Households clean, prepare the year-end meal and offerings, and stay up to send the old year away. If the twelfth month is short, the eve falls on the twenty-ninth. Lamps stay lit so the year can be watched through to its end.",
+      "ja": "韓国の除夜は伝統暦の一年の最後の日です。家を清め、歳晩の食事と供物を整え、夜を明かして旧年を送ります。十二月が小の月なら二十九日が歳末になります。灯を絶やさないのは、一年を終わりまで見守るためです。",
+      "ko": "섣달그믐은 한국 전통력 한 해의 마지막 날입니다. 집을 청소하고 세찬과 제수를 마련하며, 밤을 새워 묵은해를 보냅니다. 섣달이 작은달이면 스무아흐레가 그믐이 됩니다. 등불을 끄지 않는 것은 한 해를 끝까지 지키기 위해서입니다.",
+      "vi": "Đêm giao thừa Hàn Quốc là ngày cuối năm theo lịch truyền thống. Người ta dọn nhà, sửa cơm tất niên và lễ vật, thức đêm tiễn năm cũ. Nếu tháng Chạp thiếu, đêm ấy nhằm ngày hai mươi chín. Đèn không tắt để canh năm cho đến hết."
     },
     "flags": {
       "lastDayOfMonth12": true
