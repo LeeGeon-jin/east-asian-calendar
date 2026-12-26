@@ -22,6 +22,7 @@ import {
   weekdayShortParts,
 } from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
+import { dayCircleClass } from "@/lib/day-circle";
 import { cn } from "@/lib/cn";
 import {
   appendTraditionalMonths,
@@ -382,7 +383,10 @@ export function MonthView({
                 {days.map(({ gregorian, traditional }) => {
                   const ymd = gregorian.date;
                   const isToday = ymd === today;
+                  const isSel = ymd === selectedYmd;
                   const weekend = isWeekendMondayIndex(mondayBasedWeekday(ymd));
+                  const circle = dayCircleClass(isSel, isToday);
+                  const contrastOnCircle = isSel;
                   const allDayItems = itemsForGregorianDate(
                     ymd,
                     system,
@@ -415,14 +419,18 @@ export function MonthView({
                     >
                       <div
                         className={cn(
-                          "flex h-[42px] w-[42px] flex-col items-center justify-center",
-                          isToday && "today-circle",
+                          "flex h-[42px] w-[42px] flex-col items-center justify-center rounded-full",
+                          circle,
                         )}
                       >
                         <span
                           className={cn(
                             "text-[15px] font-semibold leading-none",
-                            !isToday && weekend && "text-[color:var(--accent)]",
+                            contrastOnCircle
+                              ? "text-inherit"
+                              : !isToday &&
+                                  weekend &&
+                                  "text-[color:var(--accent)]",
                           )}
                         >
                           {formatTraditionalDayCell(traditional.day, locale)}
@@ -430,11 +438,13 @@ export function MonthView({
                         <span
                           className={cn(
                             "mt-0.5 text-[10px] leading-none",
-                            isToday
-                              ? "text-white/90"
-                              : weekend
-                                ? "text-[color:var(--accent)]/80"
-                                : "text-[color:var(--foreground-secondary)]",
+                            contrastOnCircle
+                              ? "text-inherit opacity-90"
+                              : isToday
+                                ? "text-[color:var(--accent)]"
+                                : weekend
+                                  ? "text-[color:var(--accent)]/80"
+                                  : "text-[color:var(--foreground-secondary)]",
                             gregorian.day === 1 && "underline-month",
                           )}
                         >
