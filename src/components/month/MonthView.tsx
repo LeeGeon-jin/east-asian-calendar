@@ -1,6 +1,12 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import {
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+} from "react";
 import { useApp } from "@/app/providers";
 import {
   daysInTraditionalMonth,
@@ -58,6 +64,13 @@ export function MonthView({
   const focusSectionRef = useRef<HTMLElement | null>(null);
   const programmaticScrollRef = useRef(false);
   const expandingRef = useRef(false);
+  const focusNavGenRef = useRef(0);
+  const scrolledFocusNavGenRef = useRef(0);
+  const pendingPrependRef = useRef<{ prevHeight: number; prevTop: number } | null>(
+    null,
+  );
+  const scrollTokenRef = useRef(scrollToken);
+  scrollTokenRef.current = scrollToken;
   const visibleRef = useRef<TraditionalMonthKey | null>(null);
   const onVisibleMonthChangeRef = useRef(onVisibleMonthChange);
   onVisibleMonthChangeRef.current = onVisibleMonthChange;
@@ -75,6 +88,7 @@ export function MonthView({
 
   // Rebuild the window when intentional navigation changes the focus month.
   useEffect(() => {
+    focusNavGenRef.current += 1;
     setBlocks(
       buildTraditionalMonthWindow(
         {
@@ -140,40 +154,57 @@ export function MonthView({
 
     expandingRef.current = true;
     if (nearTop) {
-      const prevHeight = root.scrollHeight;
-      const prevTop = root.scrollTop;
+      pendingPrependRef.current = {
+        prevHeight: root.scrollHeight,
+        prevTop: root.scrollTop,
+      };
       setBlocks((prev) => {
         const next = prependTraditionalMonths(prev, system, EXPAND_CHUNK);
         if (next === prev || next.length === prev.length) {
+          pendingPrependRef.current = null;
           expandingRef.current = false;
           return prev;
         }
-        requestAnimationFrame(() => {
-          const el = scrollRef.current;
-          if (el) {
-            el.scrollTop = prevTop + (el.scrollHeight - prevHeight);
-          }
-          expandingRef.current = false;
-        });
         return next;
       });
     } else {
       setBlocks((prev) => {
         const next = appendTraditionalMonths(prev, system, EXPAND_CHUNK);
-        requestAnimationFrame(() => {
+        if (next === prev || next.length === prev.length) {
           expandingRef.current = false;
-        });
+          return prev;
+        }
         return next;
       });
     }
   }, [system]);
 
-  // Keep header aligned with navigation target (Today / Year → month).
+  // Preserve scroll position after prepending months (before paint).
+  useLayoutEffect(() => {
+    const pending = pendingPrependRef.current;
+    if (pending) {
+      const el = scrollRef.current;
+      if (el) {
+        el.scrollTop = pending.prevTop + (el.scrollHeight - pending.prevHeight);
+      }
+      pendingPrependRef.current = null;
+    }
+    if (expandingRef.current) {
+      expandingRef.current = false;
+    }
+  }, [blocks]);
+
+  // Scroll to focus only on intentional navigation — never on infinite-scroll expand.
   useEffect(() => {
+    const navGen = focusNavGenRef.current;
+    if (scrolledFocusNavGenRef.current === navGen) return;
+    scrolledFocusNavGenRef.current = navGen;
+
     publishVisible(center);
     programmaticScrollRef.current = true;
     let timeoutId: ReturnType<typeof setTimeout> | undefined;
     let releaseId: ReturnType<typeof setTimeout> | undefined;
+    const token = scrollTokenRef.current;
 
     const frame = requestAnimationFrame(() => {
       const preferToday =
@@ -185,15 +216,15 @@ export function MonthView({
       if (preferToday) {
         todayEl.current?.scrollIntoView({
           block: "center",
-          behavior: scrollToken ? "smooth" : "auto",
+          behavior: token ? "smooth" : "auto",
         });
       } else {
         focusSectionRef.current?.scrollIntoView({
           block: "start",
-          behavior: scrollToken ? "smooth" : "auto",
+          behavior: token ? "smooth" : "auto",
         });
       }
-      const holdMs = scrollToken ? 650 : 120;
+      const holdMs = token ? 650 : 120;
       timeoutId = setTimeout(() => {
         publishVisible(center);
         programmaticScrollRef.current = false;
@@ -206,9 +237,9 @@ export function MonthView({
       if (timeoutId) clearTimeout(timeoutId);
       if (releaseId) clearTimeout(releaseId);
     };
-    // Intentionally keyed to navigation token + focus month, not every render.
+    // Gated by focusNavGenRef; re-run after blocks rebuild from navigation.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [scrollToken, center.year, center.month, center.isLeapMonth, blocks]);
+  }, [blocks]);
 
   useEffect(() => {
     const root = scrollRef.current;
