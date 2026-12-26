@@ -253,7 +253,7 @@ export function SettingsSheet() {
           </Section>
 
           <Section title={t("settings.calendarSystem")}>
-            {(["cn", "kr", "vi", "jp"] as CalendarSystem[]).map((sys) => (
+            {(["cn", "vi", "kr", "jp"] as CalendarSystem[]).map((sys) => (
               <Radio
                 key={sys}
                 checked={settings.calendarSystem === sys}
@@ -502,7 +502,7 @@ function Section({
     <section
       className={`overflow-hidden rounded-2xl py-2 ${
         translucent
-          ? "settings-section-glass mb-3 px-3"
+          ? "settings-section-glass mb-3 px-3 backdrop-blur-md"
           : "mb-5 bg-[color:var(--surface-elevated)] px-4"
       }`}
     >

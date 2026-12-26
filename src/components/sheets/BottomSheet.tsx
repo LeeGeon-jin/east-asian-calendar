@@ -36,7 +36,7 @@ export function BottomSheet({
           header ? "flex flex-col" : ""
         } ${
           translucent
-            ? "settings-sheet-glass"
+            ? "settings-sheet-glass backdrop-blur-xl backdrop-saturate-150"
             : "bg-[color:var(--sheet-bg)]"
         }`}
       >

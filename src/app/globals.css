@@ -11,7 +11,7 @@
   --glass-border: rgba(0, 0, 0, 0.08);
   --event-pill-bg: rgba(0, 0, 0, 0.06);
   --sheet-bg: #f2f2f7;
-  --sheet-bg-translucent: color-mix(in srgb, #f2f2f7 72%, transparent);
+  --sheet-bg-translucent: color-mix(in srgb, #f2f2f7 80%, transparent);
   --segment-track: rgba(118, 118, 128, 0.16);
   --segment-thumb: #ffffff;
   --segment-thumb-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 1px rgba(0, 0, 0, 0.04);
@@ -32,7 +32,7 @@
   --glass-border: rgba(255, 255, 255, 0.12);
   --event-pill-bg: rgba(255, 255, 255, 0.1);
   --sheet-bg: #1c1c1e;
-  --sheet-bg-translucent: color-mix(in srgb, #1c1c1e 72%, transparent);
+  --sheet-bg-translucent: color-mix(in srgb, #1c1c1e 80%, transparent);
   --segment-track: rgba(118, 118, 128, 0.24);
   --segment-thumb: #636366;
   --segment-thumb-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
@@ -49,7 +49,7 @@
     --glass-border: rgba(255, 255, 255, 0.12);
     --event-pill-bg: rgba(255, 255, 255, 0.1);
     --sheet-bg: #1c1c1e;
-    --sheet-bg-translucent: color-mix(in srgb, #1c1c1e 72%, transparent);
+    --sheet-bg-translucent: color-mix(in srgb, #1c1c1e 80%, transparent);
     --segment-track: rgba(118, 118, 128, 0.24);
     --segment-thumb: #636366;
     --segment-thumb-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
@@ -182,8 +182,6 @@ body {
 
 .settings-sheet-glass {
   background: var(--sheet-bg-translucent);
-  backdrop-filter: saturate(140%) blur(6px);
-  -webkit-backdrop-filter: saturate(140%) blur(6px);
 }
 
 .settings-segmented {
@@ -238,8 +236,6 @@ body {
 
 .settings-section-glass {
   background: color-mix(in srgb, var(--surface-elevated) 82%, transparent);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
 }
 
 .event-pill {

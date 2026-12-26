@@ -1,4 +1,4 @@
-export const LOCALES = ["zh-CN", "zh-TW", "en", "ja", "ko", "vi"] as const;
+export const LOCALES = ["zh-CN", "zh-TW", "vi", "ko", "ja", "en"] as const;
 export type Locale = (typeof LOCALES)[number];
 
 export const APP_NAMES: Record<Locale, string> = {
