@@ -23,9 +23,11 @@ const en = {
   overflowMore: "+{n}",
 
   // Settings
+  "settings.tab.general": "General",
+  "settings.tab.appearance": "Appearance",
   "settings.language": "Display language",
   "settings.language.system": "System default",
-  "settings.theme": "Appearance",
+  "settings.theme": "Theme",
   "settings.theme.system": "System",
   "settings.theme.light": "Light",
   "settings.theme.dark": "Dark",

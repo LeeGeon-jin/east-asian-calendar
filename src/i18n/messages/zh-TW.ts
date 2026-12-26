@@ -23,6 +23,8 @@ const zhTW: Record<MessageKey, string> = {
   "noEvents": "無事件",
   "moreEvents": "+{n}",
   "overflowMore": "+{n}",
+  "settings.tab.general": "一般",
+  "settings.tab.appearance": "外觀",
   "settings.language": "顯示語言",
   "settings.language.system": "跟隨系統",
   "settings.theme": "外觀主題",
