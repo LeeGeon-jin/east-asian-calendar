@@ -29,10 +29,12 @@ export function SettingsSheet() {
   const [uploadPreview, setUploadPreview] = useState<string | null>(null);
   const [uploadTick, setUploadTick] = useState(0);
   const [tab, setTab] = useState<SettingsTab>("general");
+  const [wasOpen, setWasOpen] = useState(open);
 
-  useEffect(() => {
+  if (open !== wasOpen) {
+    setWasOpen(open);
     if (open) setTab("general");
-  }, [open]);
+  }
 
   useEffect(() => {
     if (!open) return;
@@ -141,19 +143,52 @@ export function SettingsSheet() {
     URL.revokeObjectURL(url);
   }
 
+  function selectTab(element: HTMLElement, next: SettingsTab) {
+    if (next === tab) return;
+    setTab(next);
+    const sheet = element.closest('[role="tablist"]')?.parentElement?.parentElement;
+    const scroller = sheet?.querySelector(":scope > .scroll-touch");
+    if (scroller) scroller.scrollTop = 0;
+  }
+
   return (
     <BottomSheet
       open={open}
       onClose={closeSheet}
-      translucent
+      translucent={
+        tab === "appearance" && (settings.backgroundMode ?? "none") !== "none"
+      }
       header={
         <>
           <h2 className="mb-3 text-[22px] font-bold">{t("settings")}</h2>
           <div
             role="tablist"
             aria-label={t("settings")}
-            className="grid grid-cols-2 gap-0.5 rounded-[9px] bg-[color:var(--segment-track)] p-0.5"
+            className="settings-segmented"
+            onKeyDown={(e) => {
+              let next: SettingsTab;
+              if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
+                next = tab === "general" ? "appearance" : "general";
+              } else if (e.key === "Home") {
+                next = "general";
+              } else if (e.key === "End") {
+                next = "appearance";
+              } else {
+                return;
+              }
+              e.preventDefault();
+              selectTab(e.currentTarget, next);
+              document.getElementById(`settings-tab-${next}`)?.focus();
+            }}
           >
+            <span
+              aria-hidden="true"
+              className="settings-segmented-thumb"
+              style={{
+                transform:
+                  tab === "appearance" ? "translateX(100%)" : "translateX(0)",
+              }}
+            />
             {(
               [
                 ["general", "settings.tab.general"],
@@ -170,12 +205,8 @@ export function SettingsSheet() {
                   aria-selected={selected}
                   aria-controls={`settings-panel-${id}`}
                   tabIndex={selected ? 0 : -1}
-                  className={`rounded-[7px] px-3 py-1.5 text-[13px] font-semibold transition-[background-color,box-shadow,color] duration-150 ${
-                    selected
-                      ? "bg-[color:var(--segment-thumb)] text-[color:var(--foreground)] shadow-[var(--segment-thumb-shadow)]"
-                      : "bg-transparent text-[color:var(--foreground-secondary)]"
-                  }`}
-                  onClick={() => setTab(id)}
+                  className="settings-segmented-tab"
+                  onClick={(e) => selectTab(e.currentTarget, id)}
                 >
                   {t(labelKey)}
                 </button>
@@ -326,25 +357,43 @@ export function SettingsSheet() {
           aria-labelledby="settings-tab-appearance"
         >
           <Section title={t("settings.theme")} translucent>
-            {(["system", "light", "dark"] as const).map((th) => (
-              <Radio
-                key={th}
-                checked={settings.theme === th}
-                label={t(`settings.theme.${th}`)}
-                onChange={() => {
-                  localStorage.setItem(
-                    "eac-theme-pref",
-                    th === "system" ? "" : th,
-                  );
-                  if (th === "system") localStorage.removeItem("eac-theme-pref");
-                  toggle("theme", th);
-                }}
-              />
-            ))}
+            <div
+              role="radiogroup"
+              aria-label={t("settings.theme")}
+              className="grid grid-cols-3 gap-2 pb-1"
+            >
+              {(["system", "light", "dark"] as const).map((th) => (
+                <label
+                  key={th}
+                  className={`flex min-h-10 cursor-pointer items-center justify-center gap-1.5 rounded-xl border px-1.5 py-2 text-center text-[13px] leading-tight has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-[color:var(--accent)] ${
+                    settings.theme === th
+                      ? "border-[color:var(--accent)] bg-[color:var(--event-pill-bg)] font-semibold"
+                      : "border-[color:var(--separator)]"
+                  }`}
+                >
+                  <input
+                    type="radio"
+                    name="settings-theme"
+                    checked={settings.theme === th}
+                    onChange={() => {
+                      localStorage.setItem(
+                        "eac-theme-pref",
+                        th === "system" ? "" : th,
+                      );
+                      if (th === "system")
+                        localStorage.removeItem("eac-theme-pref");
+                      toggle("theme", th);
+                    }}
+                    className="sr-only"
+                  />
+                  <span>{t(`settings.theme.${th}`)}</span>
+                </label>
+              ))}
+            </div>
           </Section>
 
           <Section title={t("settings.background")} translucent>
-            <div className="flex flex-wrap gap-2 py-2">
+            <div className="grid grid-cols-4 gap-2 py-1">
               <BackgroundChip
                 checked={(settings.backgroundMode ?? "none") === "none"}
                 label={t("settings.background.none")}
@@ -412,7 +461,7 @@ export function SettingsSheet() {
               </div>
             )}
             {(settings.backgroundMode ?? "none") !== "none" && (
-              <div className="space-y-3 border-t border-[color:var(--separator)] py-3">
+              <div className="mt-2 grid grid-cols-2 gap-4 border-t border-[color:var(--separator)] py-2">
                 <SliderRow
                   label={t("settings.background.overlay")}
                   min={30}
@@ -451,10 +500,10 @@ function Section({
 }) {
   return (
     <section
-      className={`mb-5 overflow-hidden rounded-2xl px-4 py-2 ${
+      className={`overflow-hidden rounded-2xl py-2 ${
         translucent
-          ? "settings-section-glass"
-          : "bg-[color:var(--surface-elevated)]"
+          ? "settings-section-glass mb-3 px-3"
+          : "mb-5 bg-[color:var(--surface-elevated)] px-4"
       }`}
     >
       <div className="py-2 text-[13px] font-semibold text-[color:var(--foreground-secondary)]">
@@ -500,9 +549,10 @@ function BackgroundChip({
     <button
       type="button"
       onClick={onChange}
-      className={`flex items-center gap-2 rounded-2xl border px-2 py-1.5 text-left text-[13px] ${
+      aria-pressed={checked}
+      className={`flex min-w-0 flex-col items-center gap-1 rounded-xl border p-1 text-center text-[11px] ${
         checked
-          ? "border-[color:var(--accent)] bg-[color:var(--event-pill-bg)]"
+          ? "border-[color:var(--accent)] bg-[color:var(--event-pill-bg)] ring-1 ring-[color:var(--accent)]"
           : "border-[color:var(--separator)]"
       }`}
     >
@@ -514,11 +564,12 @@ function BackgroundChip({
           width={48}
           height={48}
           referrerPolicy="no-referrer"
-          className="h-12 w-12 rounded-lg object-cover"
+          className="h-11 w-full rounded-lg object-cover"
         />
       ) : (
         <span
-          className={`flex h-12 w-12 items-center justify-center rounded-lg bg-[color:var(--event-pill-bg)] text-[color:var(--foreground-secondary)] ${
+          aria-hidden="true"
+          className={`flex h-11 w-full items-center justify-center rounded-lg bg-[color:var(--event-pill-bg)] text-[color:var(--foreground-secondary)] ${
             placeholder === "+"
               ? "text-[22px] font-light leading-none"
               : "text-[11px]"
@@ -527,7 +578,7 @@ function BackgroundChip({
           {placeholder}
         </span>
       )}
-      <span className="max-w-[5.5rem] leading-tight">{label}</span>
+      <span className="w-full break-words leading-tight">{label}</span>
     </button>
   );
 }

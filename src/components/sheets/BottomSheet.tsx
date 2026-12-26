@@ -7,7 +7,7 @@ interface BottomSheetProps {
   onClose: () => void;
   children: ReactNode;
   title?: string;
-  /** Sticky content below the close row (e.g. title + tabs). */
+  /** Fixed content below the close row (e.g. title + tabs). */
   header?: ReactNode;
   /** Soft glass panel so live backdrop changes show through. */
   translucent?: boolean;
@@ -25,18 +25,22 @@ export function BottomSheet({
     <div className="no-print absolute inset-0 z-50 flex flex-col justify-end">
       <button
         type="button"
-        className="absolute inset-0 bg-black/40"
+        className={`absolute inset-0 transition-colors duration-200 ${
+          translucent ? "bg-black/20" : "bg-black/50"
+        }`}
         aria-label="Close overlay"
         onClick={onClose}
       />
       <div
         className={`relative max-h-[92%] overflow-hidden rounded-t-[28px] shadow-2xl ${
+          header ? "flex flex-col" : ""
+        } ${
           translucent
-            ? "bg-[color:var(--sheet-bg-translucent)] backdrop-blur-2xl backdrop-saturate-150"
+            ? "settings-sheet-glass"
             : "bg-[color:var(--sheet-bg)]"
         }`}
       >
-        <div className="sticky top-0 z-10 flex items-center justify-between px-4 pb-2 pt-4">
+        <div className="sticky top-0 z-10 flex shrink-0 items-center justify-between px-4 pb-2 pt-4">
           <button
             type="button"
             onClick={onClose}
@@ -46,8 +50,12 @@ export function BottomSheet({
             ×
           </button>
         </div>
-        {header ? <div className="px-4 pb-3">{header}</div> : null}
-        <div className="scroll-touch max-h-[calc(92dvh-3rem)] overflow-y-auto px-4 pb-[calc(1.5rem+var(--safe-bottom))]">
+        {header ? <div className="shrink-0 px-4 pb-3">{header}</div> : null}
+        <div
+          className={`scroll-touch max-h-[calc(92dvh-3rem)] overflow-y-auto px-4 pb-[calc(1.5rem+var(--safe-bottom))] ${
+            header ? "min-h-0" : ""
+          }`}
+        >
           {children}
         </div>
       </div>
