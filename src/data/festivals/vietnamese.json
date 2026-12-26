@@ -454,5 +454,119 @@
       "lastDayOfMonth12": false
     },
     "imageCredit": "Chinh Le Duc mero_dnt · CC0 · Wikimedia Commons"
+  },
+  {
+    "id": "vn-thantai",
+    "system": "vi",
+    "type": "festival",
+    "traditionalMonth": 1,
+    "traditionalDay": 10,
+    "isLeapMonth": false,
+    "color": "#30D158",
+    "image": "/festivals/vn-thantai.webp",
+    "titles": {
+      "zh-CN": "财神日",
+      "zh-TW": "財神日",
+      "en": "God of Wealth Day",
+      "ja": "財神の日",
+      "ko": "재신일",
+      "vi": "Ngày vía Thần Tài"
+    },
+    "hanzi": {
+      "zh-CN": "财神日",
+      "zh-TW": "財神日",
+      "en": "財神日",
+      "ja": "財神日",
+      "ko": "財神日",
+      "vi": "𣈜神財"
+    },
+    "introductions": {
+      "zh-CN": "正月初十是越南财神日，民间称为Ngày vía Thần Tài。商家与住户祭拜财神，许多人购买金饰或金条，祈求一年财源通达。新春尚未散尽，求财的心愿已写在香火与金光里。",
+      "zh-TW": "正月初十是越南財神日，民間稱為Ngày vía Thần Tài。商家與住戶祭拜財神，許多人購買金飾或金條，祈求一年財源通達。新春尚未散盡，求財的心願已寫在香火與金光裡。",
+      "en": "The tenth of the first Vietnamese traditional month is God of Wealth Day, Ngày vía Thần Tài. Shops and households honor the God of Wealth, and many people buy gold jewelry or bars to pray for open livelihood through the year. While New Year feeling still lingers, wishes for prosperity are written in incense and gold.",
+      "ja": "正月十日は越南の財神の日です。商家や家庭が財神を祀り、多くの人が金の装身具や延べ板を求めて、一年の財の道が開くよう願います。新年の気がいまだ残るころ、富を願う心が香と金の光に託されます。",
+      "ko": "정월 초열흘은 월남 재신일로, 응아위아 턴따이라 부릅니다. 가게와 집에서 재신을 제사하고, 많은 이가 금붙이나 금덩이를 사며 한 해 재물이 통하기를 빕니다. 설기운이 아직 남을 때, 부귀를 비는 마음이 향과 금빛에 실립니다.",
+      "vi": "Mùng mười tháng Giêng là ngày vía Thần Tài. Cửa hàng và nhà dân cúng Thần Tài; nhiều người mua vàng cầu nguồn lợi hanh thông cả năm. Khi hơi Tết còn chưa tan, lời cầu tài đã gửi vào hương khói và ánh vàng."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    },
+    "imageCredit": "Phương Huy · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "vn-phatdan",
+    "system": "vi",
+    "type": "festival",
+    "traditionalMonth": 4,
+    "traditionalDay": 15,
+    "isLeapMonth": false,
+    "color": "#30D158",
+    "image": "/festivals/vn-phatdan.webp",
+    "titles": {
+      "zh-CN": "佛诞日",
+      "zh-TW": "佛誕日",
+      "en": "Buddha's Birthday",
+      "ja": "仏誕日",
+      "ko": "불탄일",
+      "vi": "Lễ Phật Đản"
+    },
+    "hanzi": {
+      "zh-CN": "佛诞",
+      "zh-TW": "佛誕",
+      "en": "佛誕",
+      "ja": "仏誕",
+      "ko": "佛誕",
+      "vi": "禮佛誕"
+    },
+    "introductions": {
+      "zh-CN": "越南佛诞在传统历四月十五，全国纪念释迦牟尼诞生。寺院诵经、浴佛、放生，信众吃斋行善。与四月初八的常见日期不同，越南把这一望日定为佛诞，月圆之下重温慈悲。",
+      "zh-TW": "越南佛誕在傳統曆四月十五，全國紀念釋迦牟尼誕生。寺院誦經、浴佛、放生，信眾吃齋行善。與四月初八的常見日期不同，越南把這一望日定為佛誕，月圓之下重溫慈悲。",
+      "en": "Vietnamese Buddha's Birthday falls on the fifteenth of the fourth traditional month, a national day commemorating the birth of Shakyamuni. Temples chant, bathe the Buddha image, and free captive animals; devotees keep vegetarian meals and do good deeds. Unlike the common eighth-day date elsewhere, Vietnam keeps this full-moon night as Buddha's Birthday, renewing compassion under the round moon.",
+      "ja": "越南の仏誕は伝統暦の四月十五日で、釈迦牟尼の誕生を国を挙げて記念します。寺院では読経、灌仏、放生が行われ、信者は精進し善行を積みます。四月八日とする土地が多いなか、越南はこの望の日を仏誕とし、満月の下で慈悲を新たにします。",
+      "ko": "월남 불탄일은 전통력 사월 보름으로, 석가모니의 탄생을 나라 전체가 기립니다. 절에서는 독경과 욕불, 방생을 하고, 신도는 채식하며 선행을 쌓습니다. 사월 초파일을 쓰는 곳이 많은 가운데, 월남은 이 보름을 불탄일로 삼아 보름달 아래 자비를 새깁니다.",
+      "vi": "Lễ Phật Đản Việt Nam nhằm rằm tháng Tư lịch truyền thống, cả nước tưởng niệm đản sinh Đức Phật Thích Ca. Chùa tụng kinh, tắm Phật, phóng sinh; tín đồ ăn chay làm việc lành. Khác ngày mùng tám tháng Tư thường gặp ở nơi khác, Việt Nam lấy đêm trăng tròn này làm Phật Đản, ôn lại lòng từ bi dưới trăng rằm."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    },
+    "imageCredit": "Phương Huy · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "vn-trungthap",
+    "system": "vi",
+    "type": "festival",
+    "traditionalMonth": 10,
+    "traditionalDay": 10,
+    "isLeapMonth": false,
+    "color": "#30D158",
+    "image": "/festivals/vn-trungthap.webp",
+    "titles": {
+      "zh-CN": "双十节",
+      "zh-TW": "雙十節",
+      "en": "Double Tenth Festival",
+      "ja": "重十の節",
+      "ko": "중십절",
+      "vi": "Tết Trùng Thập"
+    },
+    "hanzi": {
+      "zh-CN": "双十",
+      "zh-TW": "雙十",
+      "en": "雙十",
+      "ja": "重十",
+      "ko": "重十",
+      "vi": "節重十"
+    },
+    "introductions": {
+      "zh-CN": "十月初十是越南双十节，又称常新节。民间尝新米、祭田神，也有人以草药调养身体，把收获与养生放在同一天。秋粮入仓之际，感恩与保健并肩而行。",
+      "zh-TW": "十月初十是越南雙十節，又稱常新節。民間嘗新米、祭田神，也有人以草藥調養身體，把收穫與養生放在同一天。秋糧入倉之際，感恩與保健並肩而行。",
+      "en": "The tenth of the tenth Vietnamese traditional month is the Double Tenth Festival, also called Thường Tân. People taste new rice, honor the field deity, and some take herbal remedies, joining harvest thanks with care for the body. As autumn grain is stored, gratitude and health walk together.",
+      "ja": "十月十日は越南の重十の節で、常新節とも呼ばれます。新米を味わい田の神を祀り、薬草で体を整える人もあり、収穫と養生を一日に重ねます。秋の穀物が入るころ、感謝と健やかさが並びます。",
+      "ko": "시월 초열흘은 월남 중십절로, 상신절이라고도 합니다. 햅쌀을 맛보고 논밭의 신을 제사하며, 약초로 몸을 다스리는 이도 있어 수확과 양생을 하루에 둡니다. 가을 곡식이 곳간에 들 무렵, 감사와 건강이 나란히 갑니다.",
+      "vi": "Mùng mười tháng Mười là Tết Trùng Thập, còn gọi Tết Thường Tân. Dân gian nếm cơm mới, cúng thần lúa, có người dùng thuốc nam bồi bổ, đặt mùa gặt và dưỡng thân cùng một ngày. Khi thóc thu vào kho, lòng biết ơn và giữ sức khỏe đi cạnh nhau."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    },
+    "imageCredit": "Bùi Thụy Đào Nguyên · CC BY-SA 3.0 · Wikimedia Commons"
   }
 ]
