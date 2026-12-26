@@ -39,6 +39,30 @@ const KO_LOANWORDS = [
   "컬러",
   "네트워크",
   "노트",
+  "리듬",
+  "업로드",
+  "다운로드",
+  "이미지",
+  "앱",
+  "페이지",
+  "링크",
+  "디자인",
+  "이벤트",
+  "체크",
+  "클릭",
+  "팝업",
+  "아이콘",
+  "텍스트",
+  "콘텐츠",
+  "서비스",
+  "프로그램",
+  "인터넷",
+  "온라인",
+  "오프라인",
+  "디폴트",
+  "리셋",
+  "마크다운",
+  "픽셀",
 ] as const;
 
 /**
@@ -46,7 +70,7 @@ const KO_LOANWORDS = [
  * File-format tokens (JSON / PDF / Markdown / .ics / UTC) are allowed.
  */
 const VI_LOANWORD_RE =
-  /\b(file|backup|menu|theme|mode|system|list|timeline|data|photo|upload|reset|default|filter|preset|overlay|blur|archive|reminder|option|button|card|tab|category|Rokuyo)\b/i;
+  /\b(file|backup|menu|theme|mode|system|list|timeline|data|photo|upload|reset|default|filter|preset|overlay|blur|archive|reminder|option|button|card|tab|category|Rokuyo|Markdown|búp bê|app|web|website|internet|online|offline|download|link|icon|popup|check|click|calendar|theme|image|screen|sync|export|import|settings|event|note|notes|calendar|AI)\b/i;
 
 function collectHits(text: string, words: readonly string[]): string[] {
   return words.filter((w) => text.includes(w));

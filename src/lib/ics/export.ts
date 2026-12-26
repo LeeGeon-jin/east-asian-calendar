@@ -65,12 +65,12 @@ function stampUtc(d = new Date()): string {
   return d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
 }
 
-function buildAlarm(minutes: number): string {
+function buildAlarm(minutes: number, reminderText = "Reminder"): string {
   return [
     "BEGIN:VALARM",
     "ACTION:DISPLAY",
     `TRIGGER:-PT${Math.max(0, minutes)}M`,
-    "DESCRIPTION:Reminder",
+    fold(`DESCRIPTION:${escapeText(reminderText)}`),
     "END:VALARM",
   ].join("\r\n");
 }
@@ -84,6 +84,7 @@ function vevent(opts: {
   startTime?: string;
   endTime?: string;
   reminderMinutes?: number;
+  reminderText?: string;
 }): string {
   const lines: string[] = ["BEGIN:VEVENT", `UID:${opts.uid}`, `DTSTAMP:${stampUtc()}`];
   if (opts.allDay) {
@@ -98,7 +99,7 @@ function vevent(opts: {
   lines.push(fold(`SUMMARY:${escapeText(opts.title)}`));
   if (opts.notes) lines.push(fold(`DESCRIPTION:${escapeText(opts.notes)}`));
   if (opts.reminderMinutes != null && opts.reminderMinutes >= 0) {
-    lines.push(buildAlarm(opts.reminderMinutes));
+    lines.push(buildAlarm(opts.reminderMinutes, opts.reminderText));
   }
   lines.push("END:VEVENT");
   return lines.join("\r\n");
@@ -111,7 +112,7 @@ function vevent(opts: {
 export function exportToIcs(
   events: IcsEventInput[],
   system: CalendarSystem,
-  options?: { years?: number; fromYear?: number },
+  options?: { years?: number; fromYear?: number; reminderText?: string },
 ): string {
   const years = options?.years ?? 10;
   const fromYear = options?.fromYear ?? new Date().getFullYear();
@@ -149,6 +150,7 @@ export function exportToIcs(
             startTime: ev.startTime,
             endTime: ev.endTime,
             reminderMinutes: ev.reminderMinutes ?? 15,
+            reminderText: options?.reminderText,
           }),
         );
       });
@@ -189,6 +191,7 @@ export function exportToIcs(
                   startTime: ev.startTime,
                   endTime: ev.endTime,
                   reminderMinutes: ev.reminderMinutes ?? 15,
+                  reminderText: options?.reminderText,
                 }),
               );
             }
@@ -208,6 +211,7 @@ export function exportToIcs(
           startTime: ev.startTime,
           endTime: ev.endTime,
           reminderMinutes: ev.reminderMinutes ?? 15,
+          reminderText: options?.reminderText,
         }),
       );
     }
