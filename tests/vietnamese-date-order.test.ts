@@ -2,6 +2,13 @@ import { describe, expect, it } from "vitest";
 import {
   formatDetailDateLine,
   formatGregorianConversionHint,
+  formatGregorianDayNumber,
+  formatGregorianDayOptionLabel,
+  formatGregorianMonthOptionLabel,
+  formatGregorianYearOptionLabel,
+  formatTraditionalDayCell,
+  formatYearStemBranch,
+  monthTitleParts,
   formatGregorianDate,
   formatGregorianDayMonth,
   formatGregorianMonthLabel,
@@ -275,4 +282,42 @@ describe.each(unchanged)("$locale date ordering remains unchanged", (e) => {
       formatGregorianConversionHint("2026-12-22", locale, "weekday"),
     ).toBe(e.hint);
   });
+});
+
+describe("date picker option labels and calendar cells", () => {
+  it("formats Vietnamese picker options and compact day cells", () => {
+    expect(formatTraditionalDayCell(5, "vi")).toBe("5");
+    expect(formatGregorianDayNumber("2026-01-05")).toBe("05");
+    expect(formatYearOptionLabel(2040, "vi")).toBe("Canh Thân (2040)");
+    expect(formatGregorianYearOptionLabel(2026, "vi")).toBe("năm 2026");
+    expect(formatGregorianMonthOptionLabel(12, "vi")).toBe("tháng 12");
+    expect(formatGregorianDayOptionLabel(23, "vi")).toBe("ngày 23");
+    expect(monthTitleParts(6, true, "vi", true)).toEqual({
+      primary: "tháng Sáu nhuận",
+      hanzi: "𣎃𦒹潤",
+    });
+    expect(formatYearStemBranch(2026, "vi", true)).toBe("Bính Ngọ · 丙午");
+    expect(weekDayHeadingParts({ ...heading, month: 6, day: 10, isLeapMonth: true })).toEqual({
+      primarySegments: ["Thứ Bảy", "mùng 10 tháng Sáu nhuận", "Bính Ngọ"],
+      hanziSegments: ["次𦉱", "曚𨒒 𣎃𦒹潤", "丙午"],
+    });
+  });
+
+  it.each([
+    ["zh-CN", "丙午年（2026）", "2026 年", "12 月", "23 日", "初五", "12月"],
+    ["zh-TW", "丙午年（2026）", "2026 年", "12 月", "23 日", "初五", "12月"],
+    ["ko", "병오년 (2026)", "2026년", "12월", "23일", "5", "12월"],
+    ["ja", "丙午年（2026）", "2026年", "12月", "23日", "5", "12月"],
+    ["en", "Bing-Wu (2026)", "2026", "December", "23", "5", "Dec"],
+  ] as const)(
+    "preserves picker and cell labels for %s",
+    (locale, year, gy, gm, gd, cell, monthLabel) => {
+      expect(formatYearOptionLabel(2026, locale)).toBe(year);
+      expect(formatGregorianYearOptionLabel(2026, locale)).toBe(gy);
+      expect(formatGregorianMonthOptionLabel(12, locale)).toBe(gm);
+      expect(formatGregorianDayOptionLabel(23, locale)).toBe(gd);
+      expect(formatTraditionalDayCell(5, locale)).toBe(cell);
+      expect(formatGregorianMonthLabel(12, locale)).toBe(monthLabel);
+    },
+  );
 });

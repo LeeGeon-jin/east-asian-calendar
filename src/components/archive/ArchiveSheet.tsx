@@ -457,7 +457,7 @@ function DateBound({
       {rangeMode === "traditional" ? (
         <div className={
           locale === "vi"
-            ? "grid grid-cols-1 gap-2 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)_minmax(0,2.1fr)] sm:gap-1"
+            ? "grid grid-cols-1 gap-2 sm:grid-cols-[minmax(0,0.88fr)_minmax(0,1.58fr)_minmax(0,1.74fr)] sm:gap-1"
             : "grid grid-cols-1 gap-2 sm:grid-cols-3"
         }>
           {locale === "vi" ? (

@@ -237,7 +237,7 @@ export function formatMonthTitle(
  * Sticky / section month heading — side-by-side with · only (no parentheses).
  * Year stem is shown only on the first traditional month of a year
  * (`正月` / month 1, non-leap); other months show the month name alone.
- * vi (month 1): `Bính Ngọ · tháng Giêng · 丙午 · 𣎃正`
+ * vi (month 1): `tháng Giêng · Bính Ngọ · 𣎃正 · 丙午`
  * vi (month 10): `tháng Mười · 𣎃𨒒`
  * ko (month 10): `10월 · 十月`
  */
@@ -291,7 +291,7 @@ export function formatTraditionalMonthDay(
 
 /**
  * Detail / week header date line with optional year stem and side-by-side Hanzi.
- * Examples (vi, on): `Bính Ngọ · tháng Mười 14 · 丙午 · 𣎃𨒒` (no parentheses).
+ * Examples (vi, on): `14 tháng Mười · Bính Ngọ · 𨒒𦊚 𣎃𨒒 · 丙午` (no parentheses).
  */
 export function formatTraditionalDateTitle(options: {
   year: number;
@@ -336,7 +336,7 @@ export function formatTraditionalDateTitle(options: {
 }
 
 /**
- * Detail sheet date: `2026 tháng Mười 14 · 22-11-2026` (vi)
+ * Detail sheet date: `14 tháng Mười năm 2026 · 22-11-2026` (vi)
  * / `2026 十月 14 · 2026-11-22` (other locales keep ISO).
  * Built-in traditional festivals omit the leading traditional year;
  * solar terms and user events keep it.
