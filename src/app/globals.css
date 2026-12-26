@@ -135,7 +135,17 @@ body {
 }
 
 .phone-frame.has-calendar-backdrop .calendar-scroll {
-  background: color-mix(in srgb, var(--surface) 28%, transparent);
+  background: color-mix(in srgb, var(--surface) 22%, transparent);
+}
+
+.month-sticky-label {
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.phone-frame.has-calendar-backdrop .month-sticky-label {
+  background: color-mix(in srgb, var(--surface) 38%, transparent);
 }
 
 @media (min-width: 421px) {
