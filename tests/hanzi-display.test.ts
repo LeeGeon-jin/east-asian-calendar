@@ -7,7 +7,9 @@ import {
   formatMonthSectionTitle,
   formatMonthTitle,
   formatTraditionalDateTitle,
+  DAY_NOM_VI,
   formatTraditionalDayHanziKo,
+  formatTraditionalDayNomVi,
   formatTraditionalMonth,
   formatTraditionalMonthDay,
   formatTraditionalMonthHanzi,
@@ -17,6 +19,7 @@ import {
   getYearStemBranchLocalized,
   localeShowsHanziSideBySide,
   MONTH_NOM_VI,
+  vietnameseNomGlyphCorpus,
   weekDayHeadingParts,
   weekdayShortParts,
   WEEKDAY_HANJA_KO,
@@ -229,6 +232,50 @@ describe("festival / solar-term titles", () => {
     expect(weekdayShortParts(0, "T2", "vi", true)).toEqual({ primary: "T2" });
   });
 
+  it("maps Vietnamese lunar days 1–30 to word-for-word Hán-Nôm", () => {
+    const expected = [
+      ,
+      "曚𠬠",
+      "曚𠄩",
+      "曚𠀧",
+      "曚𦊚",
+      "曚𠄼",
+      "曚𦒹",
+      "曚𦉱",
+      "曚𠔭",
+      "曚𠃩",
+      "曚𨒒",
+      "𨒒𠬠",
+      "𨒒𠄩",
+      "𨒒𠀧",
+      "𨒒𦊚",
+      "𨒒𠄻",
+      "𨒒𦒹",
+      "𨒒𦉱",
+      "𨒒𠔭",
+      "𨒒𠃩",
+      "𠄩𨒒",
+      "𠄩𨒒𠬠",
+      "𠄩𨒒𠄩",
+      "𠄩𨒒𠀧",
+      "𠄩𨒒𦊚",
+      "𠄩𨒒𠄻",
+      "𠄩𨒒𦒹",
+      "𠄩𨒒𦉱",
+      "𠄩𨒒𠔭",
+      "𠄩𨒒𠃩",
+      "𠀧𨒒",
+    ] as const;
+    for (let d = 1; d <= 30; d++) {
+      expect(DAY_NOM_VI[d]).toBe(expected[d]);
+      expect(formatTraditionalDayNomVi(d)).toBe(expected[d]!);
+      expect(formatTraditionalDayNomVi(d)).not.toMatch(/[0-9]/);
+    }
+    expect(vietnameseNomGlyphCorpus()).toContain("曚");
+    expect(vietnameseNomGlyphCorpus()).toContain("𦊚");
+    expect(vietnameseNomGlyphCorpus()).toContain("𠄻");
+  });
+
   it("Day/Week heading splits native and Hanja/Nôm into clean segment lines", () => {
     expect(formatTraditionalDayHanziKo(15)).toBe("十五日");
     expect(formatVietnameseDayMonth(11, 18, false)).toBe("18 tháng Một");
@@ -285,7 +332,26 @@ describe("festival / solar-term titles", () => {
       "18 tháng Một",
       "Thứ Bảy",
     ]);
-    expect(viOn.hanziSegments).toEqual(["丙午", "18 𣎃𠬠", "次𦉱"]);
+    expect(viOn.hanziSegments).toEqual(["丙午", "𨒒𠔭 𣎃𠬠", "次𦉱"]);
+    expect(viOn.hanziSegments?.join("")).not.toMatch(/[0-9]/);
+
+    const viMung1 = weekDayHeadingParts({
+      year: 2026,
+      month: 1,
+      day: 1,
+      isLeapMonth: false,
+      weekdayIndex: 1, // Thứ Ba (Monday-first index)
+      weekdayLabel: "Thứ Ba",
+      locale: "vi",
+      sideBySide: true,
+      showYearStem: true,
+    });
+    expect(viMung1.primarySegments).toEqual([
+      getYearStemBranchLocalized(2026, "vi"),
+      "mùng 1 tháng Giêng",
+      "Thứ Ba",
+    ]);
+    expect(viMung1.hanziSegments).toEqual(["丙午", "曚𠬠 𣎃正", "次𠀧"]);
 
     const viNoSide = weekDayHeadingParts({
       year: 2026,

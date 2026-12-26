@@ -294,7 +294,7 @@ export function MonthView({
             >
               <span>{w.primary}</span>
               {w.hanzi ? (
-                <span className="text-[10px] opacity-80">{w.hanzi}</span>
+                <span className="text-[11px] opacity-80">{w.hanzi}</span>
               ) : null}
             </div>
           ))}

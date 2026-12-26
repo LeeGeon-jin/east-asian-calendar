@@ -509,6 +509,51 @@ export const WEEKDAY_NOM_VI = [
   "主日", // Chủ Nhật
 ] as const;
 
+/**
+ * Strict word-for-word Vietnamese Hán-Nôm for lunar day numbers (1–30).
+ * `mùng` = 曚; teens use 𨒒…; twenties use 𠄩𨒒…; 30 = 𠀧𨒒.
+ * Note: day 4/14 use 𦊚 (not month Tư's 四); day 15/25 use 𠄻 (not 𠄼).
+ * All glyphs are covered by `public/fonts/nom-subset.woff2`.
+ */
+export const DAY_NOM_VI = [
+  "",
+  "曚𠬠", // mùng 1
+  "曚𠄩", // mùng 2
+  "曚𠀧", // mùng 3
+  "曚𦊚", // mùng 4
+  "曚𠄼", // mùng 5
+  "曚𦒹", // mùng 6
+  "曚𦉱", // mùng 7
+  "曚𠔭", // mùng 8
+  "曚𠃩", // mùng 9
+  "曚𨒒", // mùng 10
+  "𨒒𠬠", // 11
+  "𨒒𠄩", // 12
+  "𨒒𠀧", // 13
+  "𨒒𦊚", // 14
+  "𨒒𠄻", // 15
+  "𨒒𦒹", // 16
+  "𨒒𦉱", // 17
+  "𨒒𠔭", // 18
+  "𨒒𠃩", // 19
+  "𠄩𨒒", // 20
+  "𠄩𨒒𠬠", // 21
+  "𠄩𨒒𠄩", // 22
+  "𠄩𨒒𠀧", // 23
+  "𠄩𨒒𦊚", // 24
+  "𠄩𨒒𠄻", // 25
+  "𠄩𨒒𦒹", // 26
+  "𠄩𨒒𦉱", // 27
+  "𠄩𨒒𠔭", // 28
+  "𠄩𨒒𠃩", // 29
+  "𠀧𨒒", // 30
+] as const;
+
+/** Vietnamese classical day Nôm (`𨒒𠔭`), matching quốc ngữ `18` / `mùng 1`. */
+export function formatTraditionalDayNomVi(day: number): string {
+  return DAY_NOM_VI[day] ?? String(day);
+}
+
 const DAY_HANJA_KO = [
   "",
   "一日",
@@ -614,7 +659,7 @@ export function weekDayHeadingParts(options: {
       : [monthDay, weekdayLabel];
     if (!sideBySide) return { primarySegments };
     const monthNom = formatTraditionalMonthHanzi(month, isLeapMonth, "vi");
-    const monthDayNom = `${day} ${monthNom}`;
+    const monthDayNom = `${formatTraditionalDayNomVi(day)} ${monthNom}`;
     const weekdayNom = WEEKDAY_NOM_VI[weekdayIndex] ?? "";
     const hanziSegments = showYearStem
       ? [getYearStemBranchHanzi(year), monthDayNom, weekdayNom]
@@ -679,4 +724,13 @@ export function formatSettingsLabel(
   sideBySide: boolean,
 ): string {
   return formatUiSideBySideLabel(key, primary, locale, sideBySide);
+}
+
+/**
+ * Concatenate every Vietnamese Hán-Nôm string that `nom-subset.woff2`
+ * must cover (days, months, weekdays, and UI chrome labels).
+ */
+export function vietnameseNomGlyphCorpus(): string {
+  const ui = Object.values(UI_LABEL_SIDE.vi ?? {}).join("");
+  return [...DAY_NOM_VI, ...MONTH_NOM_VI, ...WEEKDAY_NOM_VI, ui].join("");
 }

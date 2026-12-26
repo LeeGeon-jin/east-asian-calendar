@@ -139,7 +139,7 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
                   >
                     <span>{wd.primary}</span>
                     {wd.hanzi ? (
-                      <span className="text-[10px] opacity-80">{wd.hanzi}</span>
+                      <span className="text-[11px] opacity-80">{wd.hanzi}</span>
                     ) : null}
                   </span>
                 );
@@ -190,7 +190,7 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
                 {heading.hanziSegments ? (
                   <HeadingSegments
                     segments={heading.hanziSegments}
-                    className={`mt-0.5 text-[13px] font-medium text-[color:var(--foreground-secondary)]${
+                    className={`mt-0.5 text-[16px] leading-snug font-medium text-[color:var(--foreground-secondary)]${
                       locale === "vi" ? " font-nom" : ""
                     }`}
                   />
@@ -211,7 +211,7 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
             · {t(`weekday.${weekdayIdx}` as "weekday.0")}
           </div>
         )}
-        <div className="text-[13px] text-[color:var(--foreground-secondary)]">
+        <div className="text-[16px] text-[color:var(--foreground-secondary)]">
           {trad.solarDate}
           {settings.showGanZhi ? ` · ${trad.dayStemBranch}` : ""}
         </div>
