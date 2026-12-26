@@ -499,7 +499,7 @@ const UI_LABEL_SIDE: Partial<
   },
   en: {
     "event.new": "新建事件",
-    "event.edit": "编辑事件",
+    "event.edit": "編輯事件",
     "event.category": "日曆",
     "event.details": "詳細",
     "category.solarTerm": "二十四節氣",

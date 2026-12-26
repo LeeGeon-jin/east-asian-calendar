@@ -871,7 +871,7 @@ describe("Event form side-by-side labels", () => {
       "일정 편집 · 日程 編輯",
     );
     expect(formatEventFormLabel("event.edit", "Edit Event", "en", true)).toBe(
-      "Edit Event · 编辑事件",
+      "Edit Event · 編輯事件",
     );
     expect(formatEventFormLabel("event.edit", "Edit Event", "en", false)).toBe(
       "Edit Event",
