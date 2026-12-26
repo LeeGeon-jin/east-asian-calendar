@@ -1,6 +1,12 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import {
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+} from "react";
 import { useApp } from "@/app/providers";
 import {
   daysInTraditionalMonth,
@@ -53,12 +59,21 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
   const scrollRef = useRef<HTMLDivElement>(null);
   const expandingRef = useRef(false);
   const programmaticScrollRef = useRef(false);
+  // True after mount / Today navigation; cleared only after scrollIntoView runs
+  // (survives Strict Mode effect re-mount).
+  const pendingFocusScrollRef = useRef(true);
+  const pendingPrependRef = useRef<{ prevHeight: number; prevTop: number } | null>(
+    null,
+  );
+  const scrollTokenRef = useRef(scrollToken);
+  scrollTokenRef.current = scrollToken;
 
   const [years, setYears] = useState<number[]>(() =>
     buildYearWindow(todayTrad.year, 1, 1),
   );
 
   useEffect(() => {
+    pendingFocusScrollRef.current = true;
     setYears(buildYearWindow(todayTrad.year, 1, 1));
   }, [scrollToken, todayTrad.year]);
 
@@ -73,48 +88,73 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
 
     expandingRef.current = true;
     if (nearTop) {
-      const prevHeight = root.scrollHeight;
-      const prevTop = root.scrollTop;
+      pendingPrependRef.current = {
+        prevHeight: root.scrollHeight,
+        prevTop: root.scrollTop,
+      };
       setYears((prev) => {
         const next = prependYears(prev, EXPAND_CHUNK);
         if (next === prev || next.length === prev.length) {
+          pendingPrependRef.current = null;
           expandingRef.current = false;
           return prev;
         }
-        requestAnimationFrame(() => {
-          const el = scrollRef.current;
-          if (el) {
-            el.scrollTop = prevTop + (el.scrollHeight - prevHeight);
-          }
-          expandingRef.current = false;
-        });
         return next;
       });
     } else {
       setYears((prev) => {
         const next = appendYears(prev, EXPAND_CHUNK);
-        requestAnimationFrame(() => {
+        if (next === prev || next.length === prev.length) {
           expandingRef.current = false;
-        });
+          return prev;
+        }
         return next;
       });
     }
   }, []);
 
+  // Preserve scroll position after prepending years (before paint).
+  useLayoutEffect(() => {
+    const pending = pendingPrependRef.current;
+    if (pending) {
+      const el = scrollRef.current;
+      if (el) {
+        el.scrollTop = pending.prevTop + (el.scrollHeight - pending.prevHeight);
+      }
+      pendingPrependRef.current = null;
+    }
+    if (expandingRef.current) {
+      expandingRef.current = false;
+    }
+  }, [years]);
+
+  // Scroll to today only on intentional navigation — never on infinite-scroll expand.
   useEffect(() => {
+    if (!pendingFocusScrollRef.current) return;
+
+    let cancelled = false;
+    let timeoutId: ReturnType<typeof setTimeout> | undefined;
     programmaticScrollRef.current = true;
+    const token = scrollTokenRef.current;
     const frame = requestAnimationFrame(() => {
+      if (cancelled) return;
+      pendingFocusScrollRef.current = false;
       todayRef.current?.scrollIntoView({
         block: "center",
-        behavior: scrollToken ? "smooth" : "auto",
+        behavior: token ? "smooth" : "auto",
       });
-      const holdMs = scrollToken ? 650 : 120;
-      setTimeout(() => {
-        programmaticScrollRef.current = false;
+      const holdMs = token ? 650 : 120;
+      timeoutId = setTimeout(() => {
+        if (!cancelled) programmaticScrollRef.current = false;
       }, holdMs);
     });
-    return () => cancelAnimationFrame(frame);
-  }, [scrollToken, years]);
+    return () => {
+      cancelled = true;
+      cancelAnimationFrame(frame);
+      if (timeoutId) clearTimeout(timeoutId);
+      programmaticScrollRef.current = false;
+    };
+  }, [years]);
 
   useEffect(() => {
     const root = scrollRef.current;

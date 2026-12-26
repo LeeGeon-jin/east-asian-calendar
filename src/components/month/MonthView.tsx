@@ -1,6 +1,12 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import {
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+} from "react";
 import { useApp } from "@/app/providers";
 import {
   daysInTraditionalMonth,
@@ -59,6 +65,14 @@ export function MonthView({
   const focusSectionRef = useRef<HTMLElement | null>(null);
   const programmaticScrollRef = useRef(false);
   const expandingRef = useRef(false);
+  // True after mount / Today / center / system navigation; cleared only after
+  // scrollIntoView actually runs (survives Strict Mode effect re-mount).
+  const pendingFocusScrollRef = useRef(true);
+  const pendingPrependRef = useRef<{ prevHeight: number; prevTop: number } | null>(
+    null,
+  );
+  const scrollTokenRef = useRef(scrollToken);
+  scrollTokenRef.current = scrollToken;
   const visibleRef = useRef<TraditionalMonthKey | null>(null);
   const onVisibleMonthChangeRef = useRef(onVisibleMonthChange);
   onVisibleMonthChangeRef.current = onVisibleMonthChange;
@@ -76,6 +90,7 @@ export function MonthView({
 
   // Rebuild the window when intentional navigation changes the focus month.
   useEffect(() => {
+    pendingFocusScrollRef.current = true;
     setBlocks(
       buildTraditionalMonthWindow(
         {
@@ -141,42 +156,63 @@ export function MonthView({
 
     expandingRef.current = true;
     if (nearTop) {
-      const prevHeight = root.scrollHeight;
-      const prevTop = root.scrollTop;
+      pendingPrependRef.current = {
+        prevHeight: root.scrollHeight,
+        prevTop: root.scrollTop,
+      };
       setBlocks((prev) => {
         const next = prependTraditionalMonths(prev, system, EXPAND_CHUNK);
         if (next === prev || next.length === prev.length) {
+          pendingPrependRef.current = null;
           expandingRef.current = false;
           return prev;
         }
-        requestAnimationFrame(() => {
-          const el = scrollRef.current;
-          if (el) {
-            el.scrollTop = prevTop + (el.scrollHeight - prevHeight);
-          }
-          expandingRef.current = false;
-        });
         return next;
       });
     } else {
       setBlocks((prev) => {
         const next = appendTraditionalMonths(prev, system, EXPAND_CHUNK);
-        requestAnimationFrame(() => {
+        if (next === prev || next.length === prev.length) {
           expandingRef.current = false;
-        });
+          return prev;
+        }
         return next;
       });
     }
   }, [system]);
 
-  // Keep header aligned with navigation target (Today / Year → month).
+  // Preserve scroll position after prepending months (before paint).
+  useLayoutEffect(() => {
+    const pending = pendingPrependRef.current;
+    if (pending) {
+      const el = scrollRef.current;
+      if (el) {
+        el.scrollTop = pending.prevTop + (el.scrollHeight - pending.prevHeight);
+      }
+      pendingPrependRef.current = null;
+    }
+    if (expandingRef.current) {
+      expandingRef.current = false;
+    }
+  }, [blocks]);
+
+  // Scroll to focus only on intentional navigation — never on infinite-scroll expand.
   useEffect(() => {
-    publishVisible(center);
-    programmaticScrollRef.current = true;
+    if (!pendingFocusScrollRef.current) return;
+
+    let cancelled = false;
     let timeoutId: ReturnType<typeof setTimeout> | undefined;
     let releaseId: ReturnType<typeof setTimeout> | undefined;
+    programmaticScrollRef.current = true;
+    publishVisible(center);
+    const token = scrollTokenRef.current;
 
     const frame = requestAnimationFrame(() => {
+      if (cancelled) return;
+      // Consume the pending flag only once scroll actually runs so Strict Mode
+      // effect cleanup/remount can retry without getting stuck.
+      pendingFocusScrollRef.current = false;
+
       const preferToday =
         sameTraditionalMonth(center, {
           year: todayTrad.year,
@@ -186,30 +222,35 @@ export function MonthView({
       if (preferToday) {
         todayEl.current?.scrollIntoView({
           block: "center",
-          behavior: scrollToken ? "smooth" : "auto",
+          behavior: token ? "smooth" : "auto",
         });
       } else {
         focusSectionRef.current?.scrollIntoView({
           block: "start",
-          behavior: scrollToken ? "smooth" : "auto",
+          behavior: token ? "smooth" : "auto",
         });
       }
-      const holdMs = scrollToken ? 650 : 120;
+      const holdMs = token ? 650 : 120;
       timeoutId = setTimeout(() => {
+        if (cancelled) return;
         publishVisible(center);
         programmaticScrollRef.current = false;
-        releaseId = setTimeout(() => syncVisibleFromScroll(), 50);
+        releaseId = setTimeout(() => {
+          if (!cancelled) syncVisibleFromScroll();
+        }, 50);
       }, holdMs);
     });
 
     return () => {
+      cancelled = true;
       cancelAnimationFrame(frame);
       if (timeoutId) clearTimeout(timeoutId);
       if (releaseId) clearTimeout(releaseId);
+      programmaticScrollRef.current = false;
     };
-    // Intentionally keyed to navigation token + focus month, not every render.
+    // Gated by pendingFocusScrollRef; re-run after blocks rebuild from navigation.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [scrollToken, center.year, center.month, center.isLeapMonth, blocks]);
+  }, [blocks]);
 
   useEffect(() => {
     const root = scrollRef.current;
