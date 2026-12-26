@@ -4,7 +4,7 @@
     "traditionalMonth": 1,
     "traditionalDay": 1,
     "color": "#34C759",
-    "image": "/images/festivals/cn-chunjie.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Fireworks_-_Chinese_New_Year_%284354952643%29.jpg",
     "titles": {
       "zh-CN": "春节",
       "zh-TW": "春節",
@@ -32,14 +32,15 @@
     "system": "cn",
     "type": "festival",
     "isLeapMonth": false,
-    "flags": {}
+    "flags": {},
+    "imageCredit": "kevinmcgill from Den Bosch, Netherlands · CC BY-SA 2.0 · Wikimedia Commons"
   },
   {
     "id": "cn-yuanxiao",
     "traditionalMonth": 1,
     "traditionalDay": 15,
     "color": "#FF9500",
-    "image": "/images/festivals/cn-yuanxiao.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Yuyuan_Shopping_Center.jpg",
     "titles": {
       "zh-CN": "元宵节",
       "zh-TW": "元宵節",
@@ -67,14 +68,15 @@
     "system": "cn",
     "type": "festival",
     "isLeapMonth": false,
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Yuyuan_Shopping_Center.jpg · Wikimedia · Wikipedia/zh"
   },
   {
     "id": "cn-longtaitou",
     "traditionalMonth": 2,
     "traditionalDay": 2,
     "color": "#007AFF",
-    "image": "/images/festivals/cn-longtaitou.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Album_of_the_Yongzheng_Emperor_in_Costumes_2.jpg",
     "titles": {
       "zh-CN": "龙抬头",
       "zh-TW": "龍抬頭",
@@ -102,14 +104,15 @@
     "system": "cn",
     "type": "festival",
     "isLeapMonth": false,
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Unknown authorUnknown author · Public domain · Wikimedia Commons"
   },
   {
     "id": "cn-huazhao",
     "traditionalMonth": 2,
     "traditionalDay": 15,
     "color": "#FF2D55",
-    "image": "/images/festivals/cn-huazhao.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Peach_blossom.jpg/800px-Peach_blossom.jpg",
     "titles": {
       "zh-CN": "花朝节",
       "zh-TW": "花朝節",
@@ -137,14 +140,15 @@
     "system": "cn",
     "type": "festival",
     "isLeapMonth": false,
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Peach_blossom.jpg · Wikimedia Commons"
   },
   {
     "id": "cn-shangsi",
     "traditionalMonth": 3,
     "traditionalDay": 3,
     "color": "#5AC8FA",
-    "image": "/images/festivals/cn-shangsi.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Krokus2.jpg",
     "titles": {
       "zh-CN": "上巳节",
       "zh-TW": "上巳節",
@@ -172,14 +176,15 @@
     "system": "cn",
     "type": "festival",
     "isLeapMonth": false,
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Martin Zahnd · CC BY-SA 3.0 · Wikimedia Commons"
   },
   {
     "id": "cn-yuefo",
     "traditionalMonth": 4,
     "traditionalDay": 8,
     "color": "#AF52DE",
-    "image": "/images/festivals/cn-yuefo.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Leshan_Giant_Buddha.jpg/800px-Leshan_Giant_Buddha.jpg",
     "titles": {
       "zh-CN": "浴佛节",
       "zh-TW": "浴佛節",
@@ -207,14 +212,15 @@
     "system": "cn",
     "type": "festival",
     "isLeapMonth": false,
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Leshan_Giant_Buddha.jpg · Wikimedia Commons"
   },
   {
     "id": "cn-duanwu",
     "traditionalMonth": 5,
     "traditionalDay": 5,
     "color": "#30D158",
-    "image": "/images/festivals/cn-duanwu.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Qing_Dynasty_Dragon_Boat_Festival.jpg",
     "titles": {
       "zh-CN": "端午节",
       "zh-TW": "端午節",
@@ -242,14 +248,15 @@
     "system": "cn",
     "type": "festival",
     "isLeapMonth": false,
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Wikimedia / Wikipedia · Dragon Boat Festival"
   },
   {
     "id": "cn-tiankuang",
     "traditionalMonth": 6,
     "traditionalDay": 6,
     "color": "#64D2FF",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/I-che-j%C3%BCan%2C_Peking.jpg/800px-I-che-j%C3%BCan%2C_Peking.jpg",
     "titles": {
       "zh-CN": "天贶节",
       "zh-TW": "天貺節",
@@ -277,14 +284,15 @@
     "system": "cn",
     "type": "festival",
     "isLeapMonth": false,
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Yiheyuan.jpg · Wikimedia Commons"
   },
   {
     "id": "cn-qixi",
     "traditionalMonth": 7,
     "traditionalDay": 7,
     "color": "#FF2D55",
-    "image": "/images/festivals/cn-qixi.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/aa/7c_gal.png",
     "titles": {
       "zh-CN": "七夕节",
       "zh-TW": "七夕節",
@@ -312,14 +320,15 @@
     "system": "cn",
     "type": "festival",
     "isLeapMonth": false,
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Bob Tubbs at English Wikipedia · CC BY-SA 3.0 · Wikimedia Commons"
   },
   {
     "id": "cn-zhongyuan",
     "traditionalMonth": 7,
     "traditionalDay": 15,
     "color": "#8E8E93",
-    "image": "/images/festivals/cn-zhongyuan.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Chinese_floating_lotus_lanterns.jpg",
     "titles": {
       "zh-CN": "中元节",
       "zh-TW": "中元節",
@@ -347,14 +356,15 @@
     "system": "cn",
     "type": "festival",
     "isLeapMonth": false,
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Mike · CC BY 2.0 · Wikimedia Commons"
   },
   {
     "id": "cn-zhongqiu",
     "traditionalMonth": 8,
     "traditionalDay": 15,
     "color": "#FFD60A",
-    "image": "/images/festivals/cn-zhongqiu.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Full_moon.jpg",
     "titles": {
       "zh-CN": "中秋节",
       "zh-TW": "中秋節",
@@ -382,14 +392,15 @@
     "system": "cn",
     "type": "festival",
     "isLeapMonth": false,
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Full_moon.jpg · CC BY-SA 3.0 · Wikimedia Commons"
   },
   {
     "id": "cn-chongyang",
     "traditionalMonth": 9,
     "traditionalDay": 9,
     "color": "#FF9F0A",
-    "image": "/images/festivals/cn-chongyang.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Huangshan.jpg",
     "titles": {
       "zh-CN": "重阳节",
       "zh-TW": "重陽節",
@@ -417,14 +428,15 @@
     "system": "cn",
     "type": "festival",
     "isLeapMonth": false,
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Huangshan.jpg · Wikimedia Commons"
   },
   {
     "id": "cn-xiayuan",
     "traditionalMonth": 10,
     "traditionalDay": 15,
     "color": "#5856D6",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Evergreen_Taoist_Temple_%E9%9D%92%E6%9D%BE%E8%A7%80.jpg",
     "titles": {
       "zh-CN": "下元节",
       "zh-TW": "下元節",
@@ -452,14 +464,15 @@
     "system": "cn",
     "type": "festival",
     "isLeapMonth": false,
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Prince Roy · CC BY 2.0 · Wikimedia Commons"
   },
   {
     "id": "cn-laba",
     "traditionalMonth": 12,
     "traditionalDay": 8,
     "color": "#AC8E68",
-    "image": "/images/festivals/cn-laba.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/%E8%85%8A%E5%85%AB%E7%B2%A5.jpg",
     "titles": {
       "zh-CN": "腊八节",
       "zh-TW": "臘八節",
@@ -487,14 +500,15 @@
     "system": "cn",
     "type": "festival",
     "isLeapMonth": false,
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Wikimedia / Wikipedia · Laba Festival"
   },
   {
     "id": "cn-xiaonian-23",
     "traditionalMonth": 12,
     "traditionalDay": 23,
     "color": "#FF9500",
-    "image": "/images/festivals/cn-xiaonian.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Yangjian_taisui%281609%29.jpg",
     "titles": {
       "zh-CN": "北方小年",
       "zh-TW": "北方小年",
@@ -522,14 +536,15 @@
     "system": "cn",
     "type": "festival",
     "isLeapMonth": false,
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Anonymous, fl. 1609 · Public domain · Wikimedia Commons"
   },
   {
     "id": "cn-xiaonian-24",
     "traditionalMonth": 12,
     "traditionalDay": 24,
     "color": "#FF9500",
-    "image": "/images/festivals/cn-xiaonian.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Fire_station_katarina_fire_lamp.jpg",
     "titles": {
       "zh-CN": "南方小年",
       "zh-TW": "南方小年",
@@ -557,14 +572,15 @@
     "system": "cn",
     "type": "festival",
     "isLeapMonth": false,
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Stefan Lindström · CC BY-SA 3.0 · Wikimedia Commons"
   },
   {
     "id": "cn-chuxi",
     "traditionalMonth": 12,
     "traditionalDay": 30,
     "color": "#FF3B30",
-    "image": "/images/festivals/cn-chuxi.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Chinese_New_Year.jpg/800px-Chinese_New_Year.jpg",
     "titles": {
       "zh-CN": "除夕",
       "zh-TW": "除夕",
@@ -594,14 +610,15 @@
     },
     "system": "cn",
     "type": "festival",
-    "isLeapMonth": false
+    "isLeapMonth": false,
+    "imageCredit": "Chinese_New_Year.jpg · Wikimedia Commons"
   },
   {
     "id": "cn-hanyi",
     "traditionalMonth": 10,
     "traditionalDay": 1,
     "color": "#64D2FF",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Salix_babylonica.jpg/800px-Salix_babylonica.jpg",
     "titles": {
       "zh-CN": "寒衣节",
       "zh-TW": "寒衣節",
@@ -629,14 +646,15 @@
     "system": "cn",
     "type": "festival",
     "isLeapMonth": false,
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Salix_babylonica.jpg · Wikimedia Commons"
   },
   {
     "id": "cn-tiancang",
     "traditionalMonth": 1,
     "traditionalDay": 9,
     "color": "#0A84FF",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/COLLECTIE_TROPENMUSEUM_Een_man_bezig_aan_het_vlechtwerk_voor_een_nieuwe_voorraadschuur_TMnr_20010631.jpg",
     "titles": {
       "zh-CN": "天仓节",
       "zh-TW": "天倉節",
@@ -664,14 +682,15 @@
     "system": "cn",
     "type": "festival",
     "isLeapMonth": false,
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Jan Broekhuijse · CC BY-SA 3.0 · Wikimedia Commons"
   },
   {
     "id": "cn-shiyitian",
     "traditionalMonth": 1,
     "traditionalDay": 10,
     "color": "#0A84FF",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Temple_of_Heaven_Beijing.JPG/800px-Temple_of_Heaven_Beijing.JPG",
     "titles": {
       "zh-CN": "石头节",
       "zh-TW": "石頭節",
@@ -699,14 +718,15 @@
     "system": "cn",
     "type": "festival",
     "isLeapMonth": false,
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Temple_of_Heaven_Beijing.JPG · Wikimedia Commons"
   },
   {
     "id": "cn-guanyin",
     "traditionalMonth": 2,
     "traditionalDay": 19,
     "color": "#0A84FF",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Kuan-yan_bodhisattva%2C_Northern_Sung_dynasty%2C_China%2C_c._1025%2C_wood%2C_Honolulu_Academy_of_Arts.jpg",
     "titles": {
       "zh-CN": "观音诞",
       "zh-TW": "觀音誕",
@@ -734,14 +754,15 @@
     "system": "cn",
     "type": "festival",
     "isLeapMonth": false,
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Wikimedia / Wikipedia · Guanyin"
   },
   {
     "id": "cn-caishen",
     "traditionalMonth": 3,
     "traditionalDay": 15,
     "color": "#0A84FF",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/Avila_-_Real_Monasterio_de_Santo_Tomas%2C_Museo_de_Arte_Oriental_12.JPG",
     "titles": {
       "zh-CN": "财神诞",
       "zh-TW": "財神誕",
@@ -769,14 +790,15 @@
     "system": "cn",
     "type": "festival",
     "isLeapMonth": false,
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Zarateman · CC0 · Wikimedia Commons"
   },
   {
     "id": "cn-guanyu",
     "traditionalMonth": 5,
     "traditionalDay": 13,
     "color": "#0A84FF",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/%E8%8F%AF%E8%97%8F%E5%AF%BA%E9%97%9C%E8%81%96%E5%B8%9D%E5%90%9B%E8%AD%B7%E6%B3%95%E4%BA%AD.jpg",
     "titles": {
       "zh-CN": "关帝诞",
       "zh-TW": "關帝誕",
@@ -804,14 +826,15 @@
     "system": "cn",
     "type": "festival",
     "isLeapMonth": false,
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Knightswordblade · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
     "id": "cn-confucius",
     "traditionalMonth": 8,
     "traditionalDay": 27,
     "color": "#0A84FF",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Confucius%2C_fresco_from_a_Western_Han_tomb_of_Dongping_County%2C_Shandong_province%2C_China_%28cropped%29.jpg",
     "titles": {
       "zh-CN": "孔子诞辰",
       "zh-TW": "孔子誕辰",
@@ -839,6 +862,7 @@
     "system": "cn",
     "type": "festival",
     "isLeapMonth": false,
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Wikimedia / Wikipedia · Confucius"
   }
 ]

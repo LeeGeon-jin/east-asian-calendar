@@ -37,6 +37,7 @@ export function localizeFestival(entry: FestivalEntry, locale: Locale) {
     introduction: entry.introductions[locale],
     color: entry.color,
     image: entry.image,
+    imageCredit: entry.imageCredit,
     id: entry.id,
     type: entry.type,
   };

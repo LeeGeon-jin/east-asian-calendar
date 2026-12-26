@@ -38,7 +38,7 @@ export function ListMode({ onOpenDetail }: ListModeProps) {
   }, [selectedYmd]);
 
   return (
-    <div className="scroll-touch min-h-0 flex-1 overflow-y-auto">
+    <div className="calendar-scroll scroll-touch min-h-0 flex-1 overflow-y-auto">
       {days.map((ymd) => {
         const trad = toTraditional(ymd, system, locale);
         const g = parseYmd(ymd);

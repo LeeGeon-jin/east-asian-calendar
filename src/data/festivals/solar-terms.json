@@ -8,7 +8,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 21,
     "color": "#007AFF",
-    "image": "/images/festivals/st-lichun.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Plum_blossoms.jpg/800px-Plum_blossoms.jpg",
     "titles": {
       "zh-CN": "立春",
       "zh-TW": "立春",
@@ -33,7 +33,8 @@
       "ko": "입춘은 이십사절기의 첫머리로, 봄이 시작됨을 알립니다. 동풍이 얼음을 녹이고 겨울잠 자던 벌레가 움직이며, 농사일은 준비에서 봄의 바쁨으로 넘어갑니다. 봄나물을 맛보는 풍습도 있어, 한 해의 생기를 집 안으로 맞이합니다.",
       "vi": "Lập xuân là tiết đầu trong hai mươi tư tiết khí, báo mùa xuân bắt đầu. Gió đông làm tan băng, sâu nấp đông bắt đầu động, việc nông chuyển từ chuẩn bị sang xuân bận. Tục ăn rau xuân đón sinh khí đầu năm vào nhà."
     },
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Plum_blossoms.jpg · Wikimedia Commons"
   },
   {
     "id": "st-yushui",
@@ -44,7 +45,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 22,
     "color": "#007AFF",
-    "image": "/images/festivals/st-yushui.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Rain_%28entertainer%29_in_March_2026.png",
     "titles": {
       "zh-CN": "雨水",
       "zh-TW": "雨水",
@@ -69,7 +70,8 @@
       "ko": "우수 무렵에는 비가 늘고 얼음과 눈이 비로 바뀝니다. 기러기가 북으로 돌아가고 초목이 싹트며, 밭은 때를 맞춰 갈아 흙의 습기를 지켜야 합니다. 봄비는 기름처럼 귀하다 하여, 농부는 비와 흙을 보고 파종을 정합니다.",
       "vi": "Vũ thủy là lúc mưa nhiều dần, băng tuyết hóa thành mưa. Nhạn về bắc, cỏ cây nảy mầm, ruộng cần cày kịp để giữ ẩm. Mưa xuân quý như dầu, nhà nông xem mưa xem đất rồi mới gieo."
     },
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Wikimedia / Wikipedia · Rain"
   },
   {
     "id": "st-jingzhe",
@@ -80,7 +82,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 23,
     "color": "#007AFF",
-    "image": "/images/festivals/st-jingzhe.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/T_papillosa_eggs.jpg",
     "titles": {
       "zh-CN": "惊蛰",
       "zh-TW": "驚蟄",
@@ -105,7 +107,8 @@
       "ko": "경칩은 봄 우레가 울리기 시작하고 겨울잠 자던 벌레가 깨어나는 때입니다. 복숭아가 피고 꾀꼬리가 울며 기온이 오르고, 밭의 벌레도 움직입니다. 농부는 봄갈이와 벌레 잡기에 나서고, 어떤 고장은 배를 먹어 건조함을 달랩니다.",
       "vi": "Kinh trập là lúc sấm xuân bắt đầu, sâu nấp đông thức dậy. Đào nở, chim vàng anh kêu, khí ấm lên, sâu hại ruộng cũng động. Nhà nông xuân canh, trừ sâu; có nơi ăn lê để dịu khô, đón muôn loài tỉnh giấc."
     },
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Chen Jia Hong · CC BY 4.0 · Wikimedia Commons"
   },
   {
     "id": "st-chunfen",
@@ -116,7 +119,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 0,
     "color": "#007AFF",
-    "image": "/images/festivals/st-chunfen.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Yamazakura_inverted.jpg",
     "titles": {
       "zh-CN": "春分",
       "zh-TW": "春分",
@@ -141,7 +144,8 @@
       "ko": "춘분은 낮과 밤이 같아지고, 이후 낮은 길어지고 밤은 짧아집니다. 제비가 오고 우레가 울리며, 봄의 한가운데로서 남북의 농사일이 중요한 때에 들어섭니다. 달걀을 세우거나 연을 날리며 음양의 균형을 느끼는 놀이도 있습니다.",
       "vi": "Xuân phân chia ngày đêm bằng nhau; sau đó ngày dài dần, đêm ngắn dần. Én đến, sấm kêu, việc nông nam bắc vào kỳ then chốt. Tục dựng trứng, thả diều cảm nhận thế cân bằng âm dương."
     },
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Wikimedia / Wikipedia · Sakura"
   },
   {
     "id": "st-qingming",
@@ -152,7 +156,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 1,
     "color": "#007AFF",
-    "image": "/images/festivals/st-qingming.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Salix.jpg",
     "titles": {
       "zh-CN": "清明",
       "zh-TW": "清明",
@@ -177,7 +181,8 @@
       "ko": "청명은 날씨가 맑고 초목이 무성한 때로, 절기이자 명절입니다. 성묘하고 조상을 제사하며 들에 나가고 버들을 꽂아, 고인을 기리면서 봄을 가까이합니다. 파종과 나무 심기에 알맞고, 이 무렵의 비와 맑음을 아낍니다.",
       "vi": "Thanh minh trời trong, cỏ cây tốt tươi; vừa là tiết khí vừa là ngày lễ. Người ta tảo mộ, cúng tổ tiên, đi chơi xuân, cắm liễu, nhớ người đã khuất mà vẫn gần mùa xuân. Việc gieo trồng, trồng cây hợp thời, mưa nắng những ngày này được quý."
     },
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Salix.jpg · Wikimedia Commons"
   },
   {
     "id": "st-guyu",
@@ -188,7 +193,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 2,
     "color": "#007AFF",
-    "image": "/images/festivals/st-guyu.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Wheat_field_-_geograph.org.uk_-_595780.jpg",
     "titles": {
       "zh-CN": "谷雨",
       "zh-TW": "穀雨",
@@ -213,7 +218,8 @@
       "ko": "곡우는 봄의 마지막 절기로, 비가 온갖 곡식을 살립니다. 개구리밥이 돋고 비둘기가 울며, 모가 비를 얻어 자랍니다. 차 따기와 모란 구경의 풍습도 이때이며, 봄이 다하고 여름이 가까워집니다.",
       "vi": "Cốc vũ là tiết cuối mùa xuân, mưa nuôi trăm giống lúa. Bèo sinh, chim cu gáy, mạ gặp mưa mà lớn. Tục hái chè, thưởng mẫu đơn cũng vào lúc này, khi xuân sắp hết hạ sắp tới."
     },
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Alexander P Kapp · CC BY-SA 2.0 · Wikimedia Commons (thematic)"
   },
   {
     "id": "st-lixia",
@@ -224,7 +230,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 3,
     "color": "#007AFF",
-    "image": "/images/festivals/st-lixia.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Lush_vegetation.jpg/800px-Lush_vegetation.jpg",
     "titles": {
       "zh-CN": "立夏",
       "zh-TW": "立夏",
@@ -249,7 +255,8 @@
       "ko": "입하는 여름이 시작됨을 알립니다. 개구리가 울고 지렁이가 나오며, 만물이 이제부터 자라는 철에 들어섭니다. 농사일은 밭 관리로 넘어가고, 몸무게를 재거나 입하 달걀을 먹으며 아이와 곡식이 함께 자라기를 빕니다.",
       "vi": "Lập hạ báo mùa hè bắt đầu. Ếch kêu, giun đất hiện, muôn loài bước vào mùa lớn. Việc nông chuyển sang chăm ruộng; tục cân người, ăn trứng lập hạ cầu trẻ nhỏ và hoa màu cùng lớn."
     },
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Lush_vegetation.jpg · Wikimedia Commons"
   },
   {
     "id": "st-xiaoman",
@@ -260,7 +267,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 4,
     "color": "#007AFF",
-    "image": "/images/festivals/st-xiaoman.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Wheat_field_-_geograph.org.uk_-_595780.jpg",
     "titles": {
       "zh-CN": "小满",
       "zh-TW": "小滿",
@@ -285,7 +292,8 @@
       "ko": "소만은 보리처럼 여름에 익는 곡식의 알이 차기 시작하나 아직 여물지 않은 때라, ‘작은 가득함’이라는 뜻입니다. 씀바귀가 무성하고 약한 풀이 지며 강물이 불어납니다. 농부는 보리와 물을 살피며 여름걷이를 준비합니다.",
       "vi": "Tiểu mãn là lúc hạt lúa mì và cây chín hè bắt đầu đầy nhưng chưa chín hẳn, nên gọi là đầy nhỏ. Rau đắng tốt, cỏ yếu tàn, sông dần đầy. Nhà nông xem lúa xem nước, chuẩn bị gặt hè."
     },
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Alexander P Kapp · CC BY-SA 2.0 · Wikimedia Commons"
   },
   {
     "id": "st-mangzhong",
@@ -296,7 +304,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 5,
     "color": "#007AFF",
-    "image": "/images/festivals/st-mangzhong.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Adrian_Hernik.jpeg",
     "titles": {
       "zh-CN": "芒种",
       "zh-TW": "芒種",
@@ -321,7 +329,8 @@
       "ko": "망종은 까끄라기 있는 보리를 거두고 벼를 심을 수 있는 때로, 거둠과 심음이 겹치는 바쁜 철입니다. 사마귀가 생기고 때까치가 울며 장마도 가까워집니다. 거두고 심기를 서둘러, 농사 때가 가장 빠듯합니다.",
       "vi": "Mang chủng là lúc lúa mì có râu có thể gặt, lúa có râu có thể gieo, mùa vừa gặt vừa cấy. Bọ ngựa sinh, chim bách thanh kêu, mưa mai cũng gần. Gặt gấp cấy gấp, thời nông vụ chặt nhất."
     },
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Zonck · CC BY 3.0 · Wikimedia Commons"
   },
   {
     "id": "st-xiazhi",
@@ -332,7 +341,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 6,
     "color": "#007AFF",
-    "image": "/images/festivals/st-xiazhi.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Qian_Xuan_-_Flower_Vase_with_Pink_Lotus_-_20.1042_-_Rhode_Island_School_of_Design_Museum.jpg",
     "titles": {
       "zh-CN": "夏至",
       "zh-TW": "夏至",
@@ -357,7 +366,8 @@
       "ko": "하지는 낮이 가장 길고, 이후 낮이 짧아집니다. 사슴 뿔이 떨어지고 매미가 울기 시작하며, 양이 다한 뒤 음이 돋습니다. 국수를 먹고 조상을 제사하는 풍습이 있고, 농사일은 한여름의 홍수와 가뭄 대비로 들어섭니다.",
       "vi": "Hạ chí ngày dài nhất; sau đó ngày ngắn dần. Hươu rụng sừng, ve bắt đầu kêu, dương cực thì âm sinh. Tục ăn mì, cúng tổ tiên; việc nông lo lũ lo hạn, chăm ruộng vào giữa hè."
     },
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Qian Xuan · Public domain · Wikimedia Commons"
   },
   {
     "id": "st-xiaoshu",
@@ -368,7 +378,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 7,
     "color": "#007AFF",
-    "image": "/images/festivals/st-xiaoshu.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Pink_lotus_flower.jpg/800px-Pink_lotus_flower.jpg",
     "titles": {
       "zh-CN": "小暑",
       "zh-TW": "小暑",
@@ -393,7 +403,8 @@
       "ko": "소서는 더위가 시작되었으나 아직 가장 덥지는 않은 때입니다. 따뜻한 바람이 불고 귀뚜라미가 집 가까이로 오며 매가 사나워집니다. 사람들은 더위를 피하고, 밭에서는 물대기와 병충해를 살피며 복날을 준비합니다.",
       "vi": "Tiểu thử báo nắng nóng bắt đầu nhưng chưa tới đỉnh. Gió ấm đến, dế vào gần nhà, chim ưng trở nên dữ. Người tránh nóng; ruộng lo tưới và sâu bệnh, chuẩn bị qua phục thiên."
     },
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Pink_lotus_flower.jpg · Wikimedia Commons"
   },
   {
     "id": "st-dashu",
@@ -404,7 +415,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 8,
     "color": "#007AFF",
-    "image": "/images/festivals/st-dashu.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/27294_Oudenaarde_Liedtskasteel_29.jpg",
     "titles": {
       "zh-CN": "大暑",
       "zh-TW": "大暑",
@@ -429,7 +440,8 @@
       "ko": "대서는 한 해에서 가장 더운 때입니다. 썩은 풀에서 반딧불이 일고 흙이 눅눅하게 찌며 큰비가 자주 옵니다. 복차를 마시고 선초를 먹는 풍습이 있고, 농가는 거둠과 심기를 서두르며 태풍과 폭우에도 대비합니다.",
       "vi": "Đại thử là khoảng nóng nhất trong năm. Đom đóm từ cỏ mục, đất ẩm oi, mưa lớn thường đổ. Người uống trà phục, ăn sương sáo; nhà nông gặt gấp cấy gấp, cũng đề phòng bão lớn."
     },
-    "flags": {}
+    "flags": {},
+    "imageCredit": "PMRMaeyaert · CC BY-SA 3.0 · Wikimedia Commons"
   },
   {
     "id": "st-liqiu",
@@ -440,7 +452,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 9,
     "color": "#007AFF",
-    "image": "/images/festivals/st-liqiu.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Autumn_leaves%2C_Upton_Park_-_geograph.org.uk_-_1005081.jpg",
     "titles": {
       "zh-CN": "立秋",
       "zh-TW": "立秋",
@@ -465,7 +477,8 @@
       "ko": "입추는 가을이 시작됨을 알리며, 더위는 남아 있으나 선선함이 돋습니다. 서늘한 바람이 불고 이슬이 내리며 쓰르라미가 웁니다. 여름 더위로 빠진 기운을 보하는 풍습이 있고, 농사일은 가을걷이 준비로 향하며 아침저녁 기온 차가 커집니다.",
       "vi": "Lập thu báo mùa thu bắt đầu, nóng chưa tan mà mát đã sinh. Gió mát đến, sương xuống, ve thu kêu. Tục bồi bổ sau hè; việc nông chuyển sang chuẩn bị gặt, chênh lệch sớm tối bắt đầu lớn."
     },
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Derek Harper · CC BY-SA 2.0 · Wikimedia Commons"
   },
   {
     "id": "st-chushu",
@@ -476,7 +489,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 10,
     "color": "#007AFF",
-    "image": "/images/festivals/st-chushu.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/A_road_between_forest_%28India%2C_2016%29.jpg",
     "titles": {
       "zh-CN": "处暑",
       "zh-TW": "處暑",
@@ -501,7 +514,8 @@
       "ko": "처서는 더위가 여기에서 그친다는 뜻입니다. 매가 새를 잡고 하늘땅이 서늘해지며 곡식이 여뭅니다. 가을 기운이 분명해지고, 이른 가을 작물을 거두며, 건조함을 달래고 폐를 돌보는 일도 챙깁니다.",
       "vi": "Xử thử nghĩa là nắng nóng dừng lại. Chim ưng săn mồi, trời đất bắt đầu nghiêm, lúa chín. Ý thu rõ dần, nhà nông gặt cây sớm; người cũng lo dưỡng ẩm, giữ phổi."
     },
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Anand Muralidharan Sobha · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
     "id": "st-bailu",
@@ -512,7 +526,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 11,
     "color": "#007AFF",
-    "image": "/images/festivals/st-bailu.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Dewdrop.jpg/800px-Dewdrop.jpg",
     "titles": {
       "zh-CN": "白露",
       "zh-TW": "白露",
@@ -537,7 +551,8 @@
       "ko": "백로는 밤 기운이 희고 찬 이슬로 맺히는 때입니다. 기러기가 오고 제비가 돌아가며 새들이 먹이를 모읍니다. 낮밤 기온 차가 뚜렷하고, 농부는 가을걷이와 가을 파종에 바쁘며, 백로 차를 마시는 풍습도 있습니다.",
       "vi": "Bạch lộ là lúc hơi đêm đọng thành hạt sương trắng mát. Nhạn đến, én về, chim tích lương. Chênh lệch ngày đêm rõ, nhà nông bận gặt thu gieo thu; có nơi uống trà bạch lộ."
     },
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Dewdrop.jpg · Wikimedia Commons"
   },
   {
     "id": "st-qiufen",
@@ -548,7 +563,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 12,
     "color": "#007AFF",
-    "image": "/images/festivals/st-qiufen.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/1014149-harvest_co_operative_garden-The_Gambia.jpg",
     "titles": {
       "zh-CN": "秋分",
       "zh-TW": "秋分",
@@ -573,7 +588,8 @@
       "ko": "추분은 다시 낮과 밤이 같아지고, 이후 밤은 길어지고 낮은 짧아집니다. 우레가 거두고 벌레가 구멍을 막으며 물이 마르기 시작합니다. 가을의 한가운데로서 가을걷이와 파종이 한창이고, 달을 제사하거나 가을 채소를 먹는 풍습도 있습니다.",
       "vi": "Thu phân lại chia ngày đêm bằng nhau; sau đó đêm dài dần, ngày ngắn dần. Sấm thu tiếng, sâu bịt hang, nước bắt đầu cạn. Thu đã nửa, gặt và gieo vào cao điểm; tục cúng trăng, ăn rau thu."
     },
-    "flags": {}
+    "flags": {},
+    "imageCredit": "uploader Atamari has eMail-contact with the photograph „sachara“ · CC BY-SA 3.0 · Wikimedia Commons"
   },
   {
     "id": "st-hanlu",
@@ -584,7 +600,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 13,
     "color": "#007AFF",
-    "image": "/images/festivals/st-hanlu.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Acer_palmatum0.jpg",
     "titles": {
       "zh-CN": "寒露",
       "zh-TW": "寒露",
@@ -609,7 +625,8 @@
       "ko": "한로는 이슬이 더 차가워져 서리에 가까워지는 때입니다. 늦은 기러기가 오고 국화가 누렇게 피며 늦가을이 옵니다. 농부는 늦벼 거두기를 서두르고, 사람들은 높은 곳에 올라 국화를 보며 옷을 더해 찬 기운을 막습니다.",
       "vi": "Hàn lộ sương lạnh hơn, sắp thành sương muối. Nhạn muộn đến, cúc vàng nở, cuối thu đã tới. Nhà nông gặt gấp lúa muộn; người lên cao thưởng cúc, thêm áo giữ ấm."
     },
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Wikimedia / Wikipedia · Acer palmatum"
   },
   {
     "id": "st-shuangjiang",
@@ -620,7 +637,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 14,
     "color": "#007AFF",
-    "image": "/images/festivals/st-shuangjiang.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/%22%D0%9E%D0%B9_%D0%BC%D0%BE%D1%80%D0%BE%D0%B7%2C_%D0%BC%D0%BE%D1%80%D0%BE%D0%B7%22_Melodie_und_Harmoniesymbole.png",
     "titles": {
       "zh-CN": "霜降",
       "zh-TW": "霜降",
@@ -645,7 +662,8 @@
       "ko": "상강은 가을의 마지막 절기로, 날씨가 차가워지고 첫서리가 내립니다. 초목이 누렇게 지고 겨울잠 벌레가 숨습니다. 가을걷이가 마무리되고 겨울을 위해 곡식을 들이며, 국화를 보고 감을 먹는 풍습도 있습니다.",
       "vi": "Sương giáng là tiết cuối mùa thu, trời lạnh dần, sương muối đầu mùa hiện. Cỏ cây vàng rụng, sâu nấp đông ẩn mình. Gặt thu khép lại, nhà nông trữ lương phòng đông; tục thưởng cúc, ăn hồng."
     },
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Fritzober · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
     "id": "st-lidong",
@@ -656,7 +674,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 15,
     "color": "#007AFF",
-    "image": "/images/festivals/st-lidong.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Berchem_-_Winter_landscape_with_figures_on_the_ice_near_a_bridge.jpg",
     "titles": {
       "zh-CN": "立冬",
       "zh-TW": "立冬",
@@ -681,7 +699,8 @@
       "ko": "입동은 겨울이 시작됨을 알립니다. 물이 얼기 시작하고 땅이 얼며, 만물이 안으로 거둡니다. 농부는 물길을 손보고 채소를 들이며, 민간에서는 만두나 양고기로 겨울을 보하는 풍습이 있습니다.",
       "vi": "Lập đông báo mùa đông bắt đầu. Nước bắt đầu đóng băng, đất bắt đầu cứng, muôn loài thu vào. Nhà nông sửa thủy lợi, trữ rau; tục bồi đông, ăn sủi cảo hoặc thịt dê."
     },
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Nicolaes Pieterszoon Berchem · Public domain · Wikimedia Commons"
   },
   {
     "id": "st-xiaoxue",
@@ -692,7 +711,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 16,
     "color": "#007AFF",
-    "image": "/images/festivals/st-xiaoxue.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Inshraich_Forest_with_light_snow_-_geograph.org.uk_-_1162120.jpg",
     "titles": {
       "zh-CN": "小雪",
       "zh-TW": "小雪",
@@ -717,7 +736,8 @@
       "ko": "소설은 눈이 내리기 시작하나 아직 양이 적은 때입니다. 무지개가 숨고 하늘땅의 기운이 닫혀 겨울이 자리합니다. 북방에서는 채소를 절이고 남방에서는 생선을 말려, 겨울 양식을 준비합니다.",
       "vi": "Tiểu tuyết là lúc bắt đầu có tuyết nhưng còn ít. Cầu vồng ẩn, khí trời đất khép, đông đã định. Phương bắc muối rau, phương nam phơi cá, chuẩn bị lương thực qua đông."
     },
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Peter Bond · CC BY-SA 2.0 · Wikimedia Commons"
   },
   {
     "id": "st-daxue",
@@ -728,7 +748,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 17,
     "color": "#007AFF",
-    "image": "/images/festivals/st-daxue.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Snowy_mountains.jpg/800px-Snowy_mountains.jpg",
     "titles": {
       "zh-CN": "大雪",
       "zh-TW": "大雪",
@@ -753,7 +773,8 @@
       "ko": "대설은 눈이 많아지고 추위가 더 깊어지는 때입니다. 새소리가 잦아들고 한 해의 끝이 가까워집니다. 상서로운 눈은 풍년을 부른다 하여, 농부는 거름을 모으고 연장을 고치며, 민간에서는 고기를 절이고 몸을 보하며 섣달을 기다립니다.",
       "vi": "Đại tuyết tuyết nhiều hơn, trời lạnh sâu hơn. Chim bớt tiếng, năm gần cuối. Tuyết lành báo được mùa; nhà nông tích phân sửa đồ nghề, dân gian muối thịt bồi bổ, chờ cuối năm."
     },
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Snowy_mountains.jpg · Wikimedia Commons"
   },
   {
     "id": "st-dongzhi",
@@ -764,7 +785,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 18,
     "color": "#007AFF",
-    "image": "/images/festivals/st-dongzhi.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/%E5%8F%B0%E7%81%A3%E5%8D%97%E6%8A%95%E8%8D%89%E5%B1%AF%E6%B0%B4%E9%A4%83Nantou%2C_Taiwan_Caotun_dumplings.jpg",
     "titles": {
       "zh-CN": "冬至",
       "zh-TW": "冬至",
@@ -789,7 +810,8 @@
       "ko": "동지는 낮이 가장 짧고 밤이 가장 길며, 이후 양기가 돌아오고 낮이 길어집니다. 민간에서는 조상을 제사하고 만두나 탕위안을 먹으며, ‘동지가 설만큼 크다’는 말로 작은 설처럼 지냅니다.",
       "vi": "Đông chí ngày ngắn nhất, đêm dài nhất; sau đó dương khí dần sinh, ngày dài dần. Dân gian cúng tổ tiên, ăn sủi cảo hoặc bánh trôi, có câu đông chí lớn như năm, giữ ngày này như một cái Tết nhỏ."
     },
-    "flags": {}
+    "flags": {},
+    "imageCredit": "台灣南投草屯水餃Nantou,_Taiwan_Caotun_dumplings.jpg · Wikimedia · Wikipedia/en"
   },
   {
     "id": "st-xiaohan",
@@ -800,7 +822,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 19,
     "color": "#007AFF",
-    "image": "/images/festivals/st-xiaohan.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/1_%D0%9B%D1%91%D0%B4_%D0%B2%D0%B5%D1%81%D0%BD%D0%BE%D0%B9.JPG",
     "titles": {
       "zh-CN": "小寒",
       "zh-TW": "小寒",
@@ -825,7 +847,8 @@
       "ko": "소한은 추위가 깊어지기 시작하나 아직 가장 춥지는 않은 때입니다. 기러기가 북쪽을 향하고 까치가 둥지를 틀기 시작하며 꿩이 웁니다. 사람들은 몸을 보해 추위를 막고 설 물품을 준비하며, 밭의 언 피해를 살피며 대한을 기다립니다.",
       "vi": "Tiểu hàn báo lạnh bắt đầu tăng nhưng chưa tới đỉnh. Nhạn hướng bắc, chim khách bắt đầu làm tổ, chim trĩ kêu. Người bồi bổ chống lạnh, sắm Tết, ruộng phòng đông, chờ đại hàn."
     },
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Schekinov Alexey Victorovich · CC BY-SA 3.0 · Wikimedia Commons"
   },
   {
     "id": "st-dahan",
@@ -836,7 +859,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 20,
     "color": "#007AFF",
-    "image": "/images/festivals/st-dahan.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Snow%2C_november_2010_024.jpg",
     "titles": {
       "zh-CN": "大寒",
       "zh-TW": "大寒",
@@ -861,6 +884,7 @@
       "ko": "대한은 이십사절기의 끝이자 한 해에서 가장 추운 때입니다. 닭이 알을 품기 시작하고 맹금이 사납게 사냥하며 호수가 단단히 업니다. 섣달이 가까워 먼지를 털고 설을 준비하며 고기를 절여 입춘이 돌아오기를 기다립니다. 추위가 다하면 봄이 오고, 절기는 다시 처음으로 돌아갑니다.",
       "vi": "Đại hàn là tiết cuối trong hai mươi tư tiết khí, cũng là khoảng lạnh nhất năm. Gà bắt đầu ấp, chim săn mồi dữ, hồ ao đóng băng cứng. Cuối năm gần kề, người quét nhà sắm Tết, muối thịt chờ lập xuân trở lại. Hết lạnh thì xuân về, tiết khí lại về điểm đầu."
     },
-    "flags": {}
+    "flags": {},
+    "imageCredit": "Auchinloch1 · CC BY 2.0 · Wikimedia Commons"
   }
 ]

@@ -78,7 +78,7 @@ export function MonthView({ onOpenDay, onOpenDetail, scrollToken }: MonthViewPro
           ))}
         </div>
       </div>
-      <div ref={scrollRef} className="scroll-touch min-h-0 flex-1 overflow-y-auto px-2 pb-4">
+      <div ref={scrollRef} className="calendar-scroll scroll-touch min-h-0 flex-1 overflow-y-auto px-2 pb-4">
         {blocks.map((block) => {
           const days = daysInTraditionalMonth(
             block.year,

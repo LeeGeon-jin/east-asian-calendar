@@ -93,6 +93,51 @@ body {
   overflow: hidden;
 }
 
+.phone-frame.has-calendar-backdrop {
+  background: transparent;
+}
+
+.calendar-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.calendar-backdrop-image {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.calendar-backdrop-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.calendar-backdrop-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, var(--bg-overlay, 0.68));
+}
+
+[data-theme="dark"] .calendar-backdrop-overlay {
+  background: rgba(0, 0, 0, var(--bg-overlay, 0.68));
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .calendar-backdrop-overlay {
+    background: rgba(0, 0, 0, var(--bg-overlay, 0.68));
+  }
+}
+
+.phone-frame.has-calendar-backdrop .calendar-scroll {
+  background: color-mix(in srgb, var(--surface) 42%, transparent);
+}
+
 @media (min-width: 421px) {
   .phone-frame {
     height: calc(100dvh - 2rem);
@@ -146,6 +191,9 @@ body {
 
 @media print {
   .no-print {
+    display: none !important;
+  }
+  .calendar-backdrop {
     display: none !important;
   }
   .phone-frame-host,

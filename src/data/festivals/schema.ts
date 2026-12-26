@@ -19,6 +19,7 @@ export const FestivalEntrySchema = z.object({
   solarTermIndex: z.number().int().min(0).max(23).optional(),
   color: z.string(),
   image: z.string(),
+  imageCredit: z.string().optional(),
   titles: LocaleStringSchema,
   hanzi: LocaleStringSchema,
   introductions: LocaleStringSchema,

@@ -7,7 +7,7 @@
     "traditionalDay": 1,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "/images/festivals/vn-tet.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Candy_Box.jpg",
     "titles": {
       "zh-CN": "越南春节",
       "zh-TW": "越南春節",
@@ -34,7 +34,8 @@
     },
     "flags": {
       "lastDayOfMonth12": false
-    }
+    },
+    "imageCredit": "Denise Chan · CC BY-SA 2.0 · Wikimedia Commons"
   },
   {
     "id": "vn-ramgieng",
@@ -44,7 +45,7 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/ShijiazhuangLanternFestval.jpg",
     "titles": {
       "zh-CN": "越南上元",
       "zh-TW": "越南上元",
@@ -71,7 +72,8 @@
     },
     "flags": {
       "lastDayOfMonth12": false
-    }
+    },
+    "imageCredit": "Wikimedia / Wikipedia · Tết Nguyên tiêu"
   },
   {
     "id": "vn-hungvuong",
@@ -81,7 +83,7 @@
     "traditionalDay": 10,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/One_Pillar_Pagoda_Hanoi.jpg",
     "titles": {
       "zh-CN": "雄王祭祖日",
       "zh-TW": "雄王祭祖日",
@@ -108,7 +110,8 @@
     },
     "flags": {
       "lastDayOfMonth12": false
-    }
+    },
+    "imageCredit": "Staffan Scherz · CC BY 2.0 · Wikimedia Commons (thematic)"
   },
   {
     "id": "vn-doanngo",
@@ -118,7 +121,7 @@
     "traditionalDay": 5,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/%E7%AF%80%E7%AB%AF%E9%99%BD%E6%A2%81%F0%A6%B2%BF%F0%B2%84%8C%E6%9C%B1%F0%A1%A5%B5.png",
     "titles": {
       "zh-CN": "越南端午",
       "zh-TW": "越南端午",
@@ -145,7 +148,8 @@
     },
     "flags": {
       "lastDayOfMonth12": false
-    }
+    },
+    "imageCredit": "Wikimedia / Wikipedia · Tết Đoan Ngọ"
   },
   {
     "id": "vn-trungnguyen",
@@ -155,7 +159,7 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Chinese_floating_lotus_lanterns.jpg",
     "titles": {
       "zh-CN": "越南中元",
       "zh-TW": "越南中元",
@@ -182,7 +186,8 @@
     },
     "flags": {
       "lastDayOfMonth12": false
-    }
+    },
+    "imageCredit": "Mike · CC BY 2.0 · Wikimedia Commons"
   },
   {
     "id": "vn-trungthu",
@@ -192,7 +197,7 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "/images/festivals/vn-trungthu.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Dochoitrungthu01102017.jpg",
     "titles": {
       "zh-CN": "越南中秋",
       "zh-TW": "越南中秋",
@@ -219,7 +224,8 @@
     },
     "flags": {
       "lastDayOfMonth12": false
-    }
+    },
+    "imageCredit": "Wikimedia / Wikipedia · Tết Trung Thu"
   },
   {
     "id": "vn-trungcuu",
@@ -229,7 +235,7 @@
     "traditionalDay": 9,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/-_panoramio_-_georgios_%285%29.jpg",
     "titles": {
       "zh-CN": "越南重阳",
       "zh-TW": "越南重陽",
@@ -256,7 +262,8 @@
     },
     "flags": {
       "lastDayOfMonth12": false
-    }
+    },
+    "imageCredit": "georgios__ · CC BY 3.0 · Wikimedia Commons"
   },
   {
     "id": "vn-taoquan",
@@ -266,7 +273,7 @@
     "traditionalDay": 23,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Tranh_%C4%90%C3%B4ng_H%E1%BB%93_%C3%94ng_T%C3%A1o.jpg",
     "titles": {
       "zh-CN": "越南灶君节",
       "zh-TW": "越南灶君節",
@@ -293,7 +300,8 @@
     },
     "flags": {
       "lastDayOfMonth12": false
-    }
+    },
+    "imageCredit": "Wikimedia / Wikipedia · Ông Táo"
   },
   {
     "id": "vn-giaothua",
@@ -303,7 +311,7 @@
     "traditionalDay": 30,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/150704_fireworks_0867.jpg",
     "titles": {
       "zh-CN": "越南除夕",
       "zh-TW": "越南除夕",
@@ -330,7 +338,8 @@
     },
     "flags": {
       "lastDayOfMonth12": true
-    }
+    },
+    "imageCredit": "Chris Hubble · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
     "id": "vn-hanthuc",
@@ -340,7 +349,7 @@
     "traditionalDay": 3,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Bui_Vi_Hao_vs_Hanoi_FC_%28cropped%29.jpg",
     "titles": {
       "zh-CN": "越南寒食",
       "zh-TW": "越南寒食",
@@ -367,7 +376,8 @@
     },
     "flags": {
       "lastDayOfMonth12": false
-    }
+    },
+    "imageCredit": "Thplam2004 · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
     "id": "vn-thatich",
@@ -377,7 +387,7 @@
     "traditionalDay": 7,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/%22Celestial_Crossing%22_%288441037458%29.jpg",
     "titles": {
       "zh-CN": "越南七夕",
       "zh-TW": "越南七夕",
@@ -404,7 +414,8 @@
     },
     "flags": {
       "lastDayOfMonth12": false
-    }
+    },
+    "imageCredit": "jason jenkins from stockton, california · CC BY-SA 2.0 · Wikimedia Commons"
   },
   {
     "id": "vn-hanguyen",
@@ -414,7 +425,7 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/One_Pillar_Pagoda_Hanoi.jpg",
     "titles": {
       "zh-CN": "越南下元",
       "zh-TW": "越南下元",
@@ -441,6 +452,7 @@
     },
     "flags": {
       "lastDayOfMonth12": false
-    }
+    },
+    "imageCredit": "Staffan Scherz · CC BY 2.0 · Wikimedia Commons"
   }
 ]

@@ -46,4 +46,31 @@ describe("i18n key completeness", () => {
   it("t() interpolates variables", () => {
     expect(t("en", "moreEvents", { n: 2 })).toBe("+2");
   });
+
+  it("background settings keys exist in every locale without English fallback", () => {
+    const bgKeys = [
+      "settings.background",
+      "settings.background.none",
+      "settings.background.presets",
+      "settings.background.upload",
+      "settings.background.removeUpload",
+      "settings.background.overlay",
+      "settings.background.blur",
+      "settings.background.preset.mountains",
+      "settings.background.preset.courtyard",
+      "settings.background.preset.plum",
+      "settings.background.preset.maple",
+      "settings.background.preset.bamboo",
+      "settings.background.preset.pavilion",
+      "event.imageCredit",
+    ] as const;
+    for (const key of bgKeys) {
+      expect(en[key].length).toBeGreaterThan(0);
+      for (const locale of LOCALES) {
+        if (locale === "en") continue;
+        expect(tables[locale][key].length).toBeGreaterThan(0);
+        expect(tables[locale][key]).not.toBe(en[key]);
+      }
+    }
+  });
 });

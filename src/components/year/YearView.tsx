@@ -35,7 +35,7 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
   }, [scrollToken]);
 
   return (
-    <div className="scroll-touch min-h-0 flex-1 overflow-y-auto px-3 pb-6">
+    <div className="calendar-scroll scroll-touch min-h-0 flex-1 overflow-y-auto px-3 pb-6">
       {years.map((year) => {
         const months = monthsInTraditionalYear(year, system);
         return (

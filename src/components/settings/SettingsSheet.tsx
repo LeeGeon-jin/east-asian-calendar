@@ -1,12 +1,17 @@
 "use client";
 
-import { useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useApp } from "@/app/providers";
 import { BottomSheet } from "@/components/sheets/BottomSheet";
+import { BACKGROUND_PRESETS } from "@/data/backgrounds";
 import { LOCALES, type Locale } from "@/i18n";
+import { compressImageFile } from "@/lib/background/compress";
 import {
+  clearUploadedBackground,
   exportBackupJson,
+  getUploadedBackground,
   importBackupJson,
+  saveUploadedBackground,
   type AppSettings,
 } from "@/lib/db/schema";
 import { exportToIcs } from "@/lib/ics/export";
@@ -17,9 +22,56 @@ export function SettingsSheet() {
     useApp();
   const open = sheet === "settings";
   const fileRef = useRef<HTMLInputElement>(null);
+  const bgFileRef = useRef<HTMLInputElement>(null);
+  const [hasUpload, setHasUpload] = useState(false);
+  const [uploadPreview, setUploadPreview] = useState<string | null>(null);
+  const [uploadTick, setUploadTick] = useState(0);
+
+  useEffect(() => {
+    if (!open) return;
+    let objectUrl: string | null = null;
+    let cancelled = false;
+    (async () => {
+      const row = await getUploadedBackground();
+      if (cancelled) return;
+      setHasUpload(Boolean(row));
+      if (row) {
+        objectUrl = URL.createObjectURL(row.data);
+        if (cancelled) {
+          URL.revokeObjectURL(objectUrl);
+          return;
+        }
+        setUploadPreview(objectUrl);
+      } else {
+        setUploadPreview(null);
+      }
+    })();
+    return () => {
+      cancelled = true;
+      if (objectUrl) URL.revokeObjectURL(objectUrl);
+    };
+  }, [open, settings.backgroundMode, uploadTick]);
 
   async function setLocaleManual(loc: Locale) {
     await updateSettings({ localeMode: "manual", locale: loc });
+  }
+
+  async function pickBackgroundFile(file: File) {
+    const blob = await compressImageFile(file);
+    await saveUploadedBackground(blob, blob.type || "image/jpeg");
+    setHasUpload(true);
+    setUploadTick((n) => n + 1);
+    await updateSettings({ backgroundMode: "upload" });
+  }
+
+  async function removeUploadedBackground() {
+    await clearUploadedBackground();
+    setHasUpload(false);
+    setUploadPreview(null);
+    setUploadTick((n) => n + 1);
+    if (settings.backgroundMode === "upload") {
+      await updateSettings({ backgroundMode: "none" });
+    }
   }
 
   async function toggle<K extends keyof AppSettings>(key: K, value: AppSettings[K]) {
@@ -132,6 +184,97 @@ export function SettingsSheet() {
             }}
           />
         ))}
+
+        <div className="border-t border-[color:var(--separator)] py-3">
+          <div className="mb-2 text-[15px]">{t("settings.background")}</div>
+          <div className="flex flex-wrap gap-2">
+            <BackgroundChip
+              checked={(settings.backgroundMode ?? "none") === "none"}
+              label={t("settings.background.none")}
+              onChange={() => updateSettings({ backgroundMode: "none" })}
+            />
+            {BACKGROUND_PRESETS.map((preset) => (
+              <BackgroundChip
+                key={preset.id}
+                checked={
+                  settings.backgroundMode === "preset" &&
+                  settings.backgroundPresetId === preset.id
+                }
+                label={t(preset.labelKey)}
+                thumb={preset.image}
+                onChange={() =>
+                  updateSettings({
+                    backgroundMode: "preset",
+                    backgroundPresetId: preset.id,
+                  })
+                }
+              />
+            ))}
+            <BackgroundChip
+              checked={settings.backgroundMode === "upload"}
+              label={t("settings.background.upload")}
+              thumb={uploadPreview ?? undefined}
+              onChange={() => {
+                if (hasUpload) {
+                  void updateSettings({ backgroundMode: "upload" });
+                } else {
+                  bgFileRef.current?.click();
+                }
+              }}
+            />
+          </div>
+          <input
+            ref={bgFileRef}
+            type="file"
+            accept="image/*"
+            className="hidden"
+            onChange={(e) => {
+              const f = e.target.files?.[0];
+              e.target.value = "";
+              if (f) void pickBackgroundFile(f);
+            }}
+          />
+          {(settings.backgroundMode === "upload" || hasUpload) && (
+            <div className="mt-2 flex flex-wrap gap-2">
+              <button
+                type="button"
+                className="rounded-full bg-[color:var(--event-pill-bg)] px-3 py-1.5 text-[13px]"
+                onClick={() => bgFileRef.current?.click()}
+              >
+                {t("settings.background.upload")}
+              </button>
+              <button
+                type="button"
+                className="rounded-full bg-[color:var(--event-pill-bg)] px-3 py-1.5 text-[13px] text-[color:var(--accent)]"
+                onClick={() => void removeUploadedBackground()}
+              >
+                {t("settings.background.removeUpload")}
+              </button>
+            </div>
+          )}
+          {(settings.backgroundMode ?? "none") !== "none" && (
+            <div className="mt-3 space-y-3">
+              <SliderRow
+                label={t("settings.background.overlay")}
+                min={30}
+                max={90}
+                value={Math.round((settings.backgroundOverlay ?? 0.68) * 100)}
+                suffix="%"
+                onChange={(v) =>
+                  updateSettings({ backgroundOverlay: v / 100 })
+                }
+              />
+              <SliderRow
+                label={t("settings.background.blur")}
+                min={0}
+                max={16}
+                value={settings.backgroundBlur ?? 4}
+                suffix="px"
+                onChange={(v) => updateSettings({ backgroundBlur: v })}
+              />
+            </div>
+          )}
+        </div>
       </Section>
 
       <Section title={t("settings.calendarSystem")}>
@@ -259,6 +402,83 @@ function Radio({
     <label className="flex cursor-pointer items-center justify-between gap-3 border-t border-[color:var(--separator)] py-3 text-[15px]">
       <span>{label}</span>
       <input type="radio" checked={checked} onChange={onChange} />
+    </label>
+  );
+}
+
+function BackgroundChip({
+  checked,
+  label,
+  thumb,
+  onChange,
+}: {
+  checked: boolean;
+  label: string;
+  thumb?: string;
+  onChange: () => void;
+}) {
+  return (
+    <button
+      type="button"
+      onClick={onChange}
+      className={`flex items-center gap-2 rounded-2xl border px-2 py-1.5 text-left text-[13px] ${
+        checked
+          ? "border-[color:var(--accent)] bg-[color:var(--event-pill-bg)]"
+          : "border-[color:var(--separator)]"
+      }`}
+    >
+      {thumb ? (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          src={thumb}
+          alt=""
+          width={48}
+          height={48}
+          referrerPolicy="no-referrer"
+          className="h-12 w-12 rounded-lg object-cover"
+        />
+      ) : (
+        <span className="flex h-12 w-12 items-center justify-center rounded-lg bg-[color:var(--event-pill-bg)] text-[11px] text-[color:var(--foreground-secondary)]">
+          —
+        </span>
+      )}
+      <span className="max-w-[5.5rem] leading-tight">{label}</span>
+    </button>
+  );
+}
+
+function SliderRow({
+  label,
+  min,
+  max,
+  value,
+  suffix,
+  onChange,
+}: {
+  label: string;
+  min: number;
+  max: number;
+  value: number;
+  suffix: string;
+  onChange: (v: number) => void;
+}) {
+  return (
+    <label className="block text-[13px]">
+      <div className="mb-1 flex items-center justify-between text-[color:var(--foreground-secondary)]">
+        <span>{label}</span>
+        <span>
+          {value}
+          {suffix}
+        </span>
+      </div>
+      <input
+        type="range"
+        min={min}
+        max={max}
+        value={value}
+        onChange={(e) => onChange(Number(e.target.value))}
+        className="w-full"
+      />
     </label>
   );
 }

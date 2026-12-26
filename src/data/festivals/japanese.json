@@ -7,7 +7,7 @@
     "traditionalDay": 1,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "/images/festivals/jp-kyuushogatsu.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Kadomatsu_M1181.jpg",
     "titles": {
       "zh-CN": "日本旧正月",
       "zh-TW": "日本舊正月",
@@ -34,7 +34,8 @@
     },
     "flags": {
       "lastDayOfMonth12": false
-    }
+    },
+    "imageCredit": "Wikimedia / Wikipedia · Japanese New Year"
   },
   {
     "id": "jp-koshogatsu",
@@ -44,7 +45,7 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "/images/festivals/jp-kyuushogatsu.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Kagami-mochi.jpg",
     "titles": {
       "zh-CN": "小正月",
       "zh-TW": "小正月",
@@ -71,7 +72,8 @@
     },
     "flags": {
       "lastDayOfMonth12": false
-    }
+    },
+    "imageCredit": "Wikimedia / Wikipedia · Kagami mochi"
   },
   {
     "id": "jp-momo",
@@ -81,7 +83,7 @@
     "traditionalDay": 3,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Hina_matsuri.jpg/800px-Hina_matsuri.jpg",
     "titles": {
       "zh-CN": "桃花节",
       "zh-TW": "桃花節",
@@ -108,7 +110,8 @@
     },
     "flags": {
       "lastDayOfMonth12": false
-    }
+    },
+    "imageCredit": "Hina_matsuri.jpg · Wikimedia Commons"
   },
   {
     "id": "jp-tango",
@@ -118,7 +121,7 @@
     "traditionalDay": 5,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Koinobori.jpg",
     "titles": {
       "zh-CN": "日本端午",
       "zh-TW": "日本端午",
@@ -145,7 +148,8 @@
     },
     "flags": {
       "lastDayOfMonth12": false
-    }
+    },
+    "imageCredit": "Koinobori.jpg · Wikimedia Commons"
   },
   {
     "id": "jp-tanabata",
@@ -155,7 +159,7 @@
     "traditionalDay": 7,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Dmitry_Medvedev_at_the_34th_G8_Summit_7-9_July_2008-14.jpg",
     "titles": {
       "zh-CN": "日本七夕",
       "zh-TW": "日本七夕",
@@ -182,7 +186,8 @@
     },
     "flags": {
       "lastDayOfMonth12": false
-    }
+    },
+    "imageCredit": "Presidential Press and Information Office · CC BY 4.0 · Wikimedia Commons"
   },
   {
     "id": "jp-obon",
@@ -192,7 +197,7 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "/images/festivals/jp-obon.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Obon.jpg",
     "titles": {
       "zh-CN": "盂兰盆",
       "zh-TW": "盂蘭盆",
@@ -219,7 +224,8 @@
     },
     "flags": {
       "lastDayOfMonth12": false
-    }
+    },
+    "imageCredit": "Dabide / www.delariva.tk · CC BY-SA 3.0 · Wikimedia Commons"
   },
   {
     "id": "jp-tsukimi",
@@ -229,7 +235,7 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Tsukimi_dango_by_yomi955.jpg",
     "titles": {
       "zh-CN": "日本赏月",
       "zh-TW": "日本賞月",
@@ -256,7 +262,8 @@
     },
     "flags": {
       "lastDayOfMonth12": false
-    }
+    },
+    "imageCredit": "yomi955 · CC BY 2.0 · Wikimedia Commons"
   },
   {
     "id": "jp-choyo",
@@ -266,7 +273,7 @@
     "traditionalDay": 9,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/The_chysanthemum_show_in_Tokyo%2C_Japan_by_Herbert_Ponting.jpg",
     "titles": {
       "zh-CN": "日本重阳",
       "zh-TW": "日本重陽",
@@ -293,7 +300,8 @@
     },
     "flags": {
       "lastDayOfMonth12": false
-    }
+    },
+    "imageCredit": "The National Archives UK · No restrictions · Wikimedia Commons"
   },
   {
     "id": "jp-joya",
@@ -303,7 +311,7 @@
     "traditionalDay": 30,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Osuzyoyanokane.jpg",
     "titles": {
       "zh-CN": "日本除夜",
       "zh-TW": "日本除夜",
@@ -330,7 +338,8 @@
     },
     "flags": {
       "lastDayOfMonth12": true
-    }
+    },
+    "imageCredit": "Osuzyoyanokane.jpg · Wikimedia · Wikipedia/ja"
   },
   {
     "id": "jp-setsubun-ref",
@@ -340,7 +349,7 @@
     "traditionalDay": 7,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Setsubun.jpg",
     "titles": {
       "zh-CN": "人日",
       "zh-TW": "人日",
@@ -367,7 +376,8 @@
     },
     "flags": {
       "lastDayOfMonth12": false
-    }
+    },
+    "imageCredit": "Wikimedia / Wikipedia · Setsubun"
   },
   {
     "id": "jp-hassaku",
@@ -377,7 +387,7 @@
     "traditionalDay": 1,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Paddy_field_in_Japan%2C_-5_Jun._2012_a.jpg",
     "titles": {
       "zh-CN": "八朔",
       "zh-TW": "八朔",
@@ -404,7 +414,8 @@
     },
     "flags": {
       "lastDayOfMonth12": false
-    }
+    },
+    "imageCredit": "dom_u · CC BY 2.0 · Wikimedia Commons"
   },
   {
     "id": "jp-kanname-ref",
@@ -414,7 +425,7 @@
     "traditionalDay": 11,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "/images/festivals/festival-default.svg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Itsukushima_Torii.jpg/800px-Itsukushima_Torii.jpg",
     "titles": {
       "zh-CN": "神尝祭",
       "zh-TW": "神嘗祭",
@@ -441,6 +452,7 @@
     },
     "flags": {
       "lastDayOfMonth12": false
-    }
+    },
+    "imageCredit": "Itsukushima_Torii.jpg · Wikimedia Commons"
   }
 ]

@@ -120,24 +120,33 @@ export function EventDetailSheet() {
         </div>
       </div>
 
-      <div className="mt-4 rounded-2xl bg-[color:var(--surface-elevated)] p-4">
-        <div className="mb-2 text-[13px] text-[color:var(--foreground-secondary)]">
-          {t("event.details")}
-        </div>
-        <p className="whitespace-pre-wrap text-[15px] leading-relaxed">{intro}</p>
-        {image && (item?.kind === "festival" || item?.kind === "solarTerm" || festival) && (
-          <div className="mt-4 overflow-hidden rounded-xl">
+      {image &&
+        (item?.kind === "festival" ||
+          item?.kind === "solarTerm" ||
+          festival) && (
+          <div className="mt-5 overflow-hidden rounded-2xl bg-[color:var(--surface-elevated)]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={image}
               alt=""
               loading="lazy"
-              className="mx-auto h-auto w-full max-w-[240px]"
-              width={200}
-              height={200}
+              referrerPolicy="no-referrer"
+              className="h-auto w-full object-cover"
+              style={{ maxHeight: 220 }}
             />
+            {festival?.imageCredit && (
+              <div className="px-3 py-2 text-[11px] leading-snug text-[color:var(--foreground-secondary)]">
+                {t("event.imageCredit")}: {festival.imageCredit}
+              </div>
+            )}
           </div>
         )}
+
+      <div className="mt-4 rounded-2xl bg-[color:var(--surface-elevated)] p-4">
+        <div className="mb-2 text-[13px] text-[color:var(--foreground-secondary)]">
+          {t("event.details")}
+        </div>
+        <p className="whitespace-pre-wrap text-[15px] leading-relaxed">{intro}</p>
       </div>
     </BottomSheet>
   );

@@ -158,7 +158,7 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
         </div>
       </div>
 
-      <div className="scroll-touch relative min-h-0 flex-1 overflow-y-auto">
+      <div className="calendar-scroll scroll-touch relative min-h-0 flex-1 overflow-y-auto">
         <div className="relative" style={{ height: 24 * 48 }}>
           {Array.from({ length: 24 }).map((_, h) => (
             <div
