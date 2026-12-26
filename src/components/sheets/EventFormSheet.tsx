@@ -7,6 +7,7 @@ import {
   clampDayForMonth,
   decodeMonthValue,
   encodeMonthValue,
+  formatEventFormLabel,
   formatGregorianConversionHint,
   listDayOptions,
   listMonthOptions,
@@ -21,6 +22,7 @@ import {
   TRADITIONAL_YEAR_MIN,
 } from "@/lib/calendar-engine";
 import type { UserEvent } from "@/lib/db/schema";
+import type { MessageKey } from "@/i18n/messages/en";
 
 export function EventFormSheet() {
   const {
@@ -36,6 +38,9 @@ export function EventFormSheet() {
   } = useApp();
   const open = sheet === "event-form";
   const system = settings.calendarSystem;
+  const sideBySide = settings.hanziSideBySide;
+  const label = (key: MessageKey) =>
+    formatEventFormLabel(key, t(key), locale, sideBySide);
   const base = toTraditional(selectedYmd || todayInSystem(system), system, locale);
 
   const [title, setTitle] = useState("");
@@ -198,10 +203,14 @@ export function EventFormSheet() {
 
   return (
     <BottomSheet open={open} onClose={() => { setEditingEvent(null); closeSheet(); }}>
-      <h2 className="mb-4 text-[22px] font-bold">{t("event.new")}</h2>
+      <h2
+        className={`mb-4 text-[22px] font-bold${locale === "vi" && sideBySide ? " font-nom" : ""}`}
+      >
+        {label("event.new")}
+      </h2>
       <label className="mb-3 block">
         <div className="mb-1 text-[13px] text-[color:var(--foreground-secondary)]">
-          {t("event.title")}
+          {label("event.title")}
         </div>
         <input
           className="w-full rounded-xl bg-[color:var(--surface-elevated)] px-3 py-3 text-[16px] outline-none"
@@ -213,7 +222,7 @@ export function EventFormSheet() {
 
       <div className="mb-3 rounded-xl bg-[color:var(--surface-elevated)] p-3">
         <div className="mb-2 text-[13px] text-[color:var(--foreground-secondary)]">
-          {t("event.date")}
+          {label("event.date")}
         </div>
         <div
           className="grid grid-cols-[minmax(0,1.45fr)_minmax(0,1.05fr)_minmax(0,0.85fr)] gap-1.5"
@@ -267,7 +276,7 @@ export function EventFormSheet() {
       </div>
 
       <label className="mb-3 flex items-center justify-between rounded-xl bg-[color:var(--surface-elevated)] px-3 py-3">
-        <span>{t("allDay")}</span>
+        <span>{label("allDay")}</span>
         <input type="checkbox" checked={allDay} onChange={(e) => setAllDay(e.target.checked)} />
       </label>
       {!allDay && (
@@ -278,22 +287,22 @@ export function EventFormSheet() {
       )}
 
       <label className="mb-3 block">
-        <div className="mb-1 text-[13px] text-[color:var(--foreground-secondary)]">{t("event.repeat")}</div>
+        <div className="mb-1 text-[13px] text-[color:var(--foreground-secondary)]">{label("event.repeat")}</div>
         <select
           className="w-full rounded-xl bg-[color:var(--surface-elevated)] px-3 py-3"
           value={repeat}
           onChange={(e) => setRepeat(e.target.value as UserEvent["repeat"])}
         >
           <option value="none">{t("event.repeat.none")}</option>
-          <option value="yearlyTraditional">{t("event.repeat.yearly")}</option>
-          <option value="monthlyTraditional">{t("event.repeat.monthly")}</option>
+          <option value="yearlyTraditional">{label("event.repeat.yearly")}</option>
+          <option value="monthlyTraditional">{label("event.repeat.monthly")}</option>
         </select>
       </label>
 
       {specialVisible && (
         <div className="mb-3 rounded-xl bg-[color:var(--surface-elevated)] p-3">
           <button type="button" className="mb-2 w-full text-left font-semibold" onClick={() => setShowSpecial((v) => !v)}>
-            {t("event.specialRules")} {showSpecial ? "▾" : "▸"}
+            {label("event.specialRules")} {showSpecial ? "▾" : "▸"}
           </button>
           {showSpecial && (
             <div className="space-y-3 text-[14px]">
@@ -309,7 +318,7 @@ export function EventFormSheet() {
               )}
               {!isLeapMonth && (
                 <label className="block">
-                  <div className="mb-1 text-[color:var(--foreground-secondary)]">{t("event.leapRegular")}</div>
+                  <div className="mb-1 text-[color:var(--foreground-secondary)]">{label("event.leapRegular")}</div>
                   <select className="w-full rounded-lg bg-[color:var(--event-pill-bg)] px-2 py-2" value={leapMonthRegular} onChange={(e) => setLeapMonthRegular(e.target.value as UserEvent["leapMonthRegular"])}>
                     <option value="regularOnly">{t("event.leapRegular.regularOnly")}</option>
                     <option value="leapOnly">{t("event.leapRegular.leapOnly")}</option>
@@ -319,7 +328,7 @@ export function EventFormSheet() {
               )}
               {isLeapMonth && (
                 <label className="block">
-                  <div className="mb-1 text-[color:var(--foreground-secondary)]">{t("event.leapEvent")}</div>
+                  <div className="mb-1 text-[color:var(--foreground-secondary)]">{label("event.leapEvent")}</div>
                   <select className="w-full rounded-lg bg-[color:var(--event-pill-bg)] px-2 py-2" value={leapMonthEvent} onChange={(e) => setLeapMonthEvent(e.target.value as UserEvent["leapMonthEvent"])}>
                     <option value="preferLeap">{t("event.leapEvent.preferLeap")}</option>
                     <option value="leapOnly">{t("event.leapEvent.leapOnly")}</option>
@@ -333,7 +342,7 @@ export function EventFormSheet() {
       )}
 
       <label className="mb-3 block">
-        <div className="mb-1 text-[13px] text-[color:var(--foreground-secondary)]">{t("event.reminder")}</div>
+        <div className="mb-1 text-[13px] text-[color:var(--foreground-secondary)]">{label("event.reminder")}</div>
         <select
           className="w-full rounded-xl bg-[color:var(--surface-elevated)] px-3 py-3"
           value={reminder ?? -1}
@@ -349,7 +358,7 @@ export function EventFormSheet() {
       </label>
 
       <label className="mb-4 block">
-        <div className="mb-1 text-[13px] text-[color:var(--foreground-secondary)]">{t("event.notes")}</div>
+        <div className="mb-1 text-[13px] text-[color:var(--foreground-secondary)]">{label("event.notes")}</div>
         <textarea
           className="min-h-[80px] w-full rounded-xl bg-[color:var(--surface-elevated)] px-3 py-3"
           value={notes}
@@ -362,7 +371,7 @@ export function EventFormSheet() {
         onClick={save}
         className="mb-2 w-full rounded-xl bg-[color:var(--accent)] py-3 text-center text-[17px] font-semibold text-white"
       >
-        {t("save")}
+        {label("save")}
       </button>
     </BottomSheet>
   );

@@ -21,8 +21,8 @@
       "zh-TW": "元旦",
       "en": "元旦",
       "ja": "越南の元旦",
-      "ko": "元旦",
-      "vi": "元旦"
+      "ko": "",
+      "vi": "節元旦"
     },
     "introductions": {
       "zh-CN": "越南春节称为Tết Nguyên Đán，是越南传统历法的岁首。家人扫墓祭祖、包粽、摆五果盘，晚辈向长辈拜年，并领取压岁钱。桃花、金橘与 bánh chưng 的香气，把一年的团圆放在正月的门槛上。",
@@ -59,8 +59,8 @@
       "zh-TW": "元宵",
       "en": "元宵",
       "ja": "元宵",
-      "ko": "元宵",
-      "vi": "元宵"
+      "ko": "越南 正月 대보름",
+      "vi": "𨷈𣎃正"
     },
     "introductions": {
       "zh-CN": "越南正月十五称为Rằm tháng Giêng，是新年后的第一个望日。民间说“拜年一整年，不如拜正月十五”，许多人入寺进香、吃斋，祈求一年平安。月圆之夜，新年的祈愿再次被郑重提起。",
@@ -83,7 +83,7 @@
     "traditionalDay": 10,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/One_Pillar_Pagoda_Hanoi.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "雄王祭祖日",
       "zh-TW": "雄王祭祖日",
@@ -98,7 +98,7 @@
       "en": "雄王",
       "ja": "雄王",
       "ko": "雄王",
-      "vi": "雄王"
+      "vi": "𣐆祖雄王"
     },
     "introductions": {
       "zh-CN": "三月初十是越南雄王祭祖日，纪念传说中建国的雄王。人们前往义庙或各地祠庙上香，饮水思源，铭记“越南子孙不忘祖先”。这一天把民族起源的故事，写成共同的祭礼。",
@@ -111,7 +111,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": "Staffan Scherz · CC BY 2.0 · Wikimedia Commons (thematic)"
+    "imageCredit": ""
   },
   {
     "id": "vn-doanngo",
@@ -135,8 +135,8 @@
       "zh-TW": "端午",
       "en": "端午",
       "ja": "端午",
-      "ko": "端午",
-      "vi": "端午"
+      "ko": "越南 端午",
+      "vi": "節端午"
     },
     "introductions": {
       "zh-CN": "越南端午在五月初五，民间称为杀虫节。清晨吃酒酿、李子或粽子，认为可以清除体内虫豸，并佩香囊、饮雄黄酒一类习俗也有流传。仲夏湿热，人们以节令食物守护身体。",
@@ -173,8 +173,8 @@
       "zh-TW": "中元",
       "en": "中元",
       "ja": "中元",
-      "ko": "中元",
-      "vi": "中元"
+      "ko": "越南 盂蘭盆",
+      "vi": "禮盂蘭"
     },
     "introductions": {
       "zh-CN": "越南七月十五兼有中元与盂兰盆的意义，民间尤重孝亲报恩。寺院举行盂兰盆会，子女佩玫瑰花纪念父母：红玫瑰表示父母健在，白玫瑰表示已经过世。施食孤魂的习俗，也与这一天的慈悲相连。",
@@ -211,8 +211,8 @@
       "zh-TW": "中秋",
       "en": "中秋",
       "ja": "中秋",
-      "ko": "中秋",
-      "vi": "中秋"
+      "ko": "越南 中秋",
+      "vi": "節中秋"
     },
     "introductions": {
       "zh-CN": "越南中秋在八月十五，尤其是儿童的节日。孩子们提灯游行，观看舞狮，分享月饼与水果。满月之下，家庭团聚，也把对孩子的疼爱写成街巷里的灯火。",
@@ -235,7 +235,7 @@
     "traditionalDay": 9,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/-_panoramio_-_georgios_%285%29.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "越南重阳",
       "zh-TW": "越南重陽",
@@ -249,8 +249,8 @@
       "zh-TW": "重陽",
       "en": "重陽",
       "ja": "重陽",
-      "ko": "重陽",
-      "vi": "重陽"
+      "ko": "越南 重陽",
+      "vi": "節重九"
     },
     "introductions": {
       "zh-CN": "越南重阳在九月初九。人们登高、赏菊，也有祭祖与敬老的习俗。秋高气爽，这一天把登高望远与对长辈的敬意放在一起。",
@@ -263,7 +263,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": "georgios__ · CC BY 3.0 · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "vn-taoquan",
@@ -284,11 +284,11 @@
     },
     "hanzi": {
       "zh-CN": "灶君",
-      "zh-TW": "灶君",
-      "en": "灶君",
-      "ja": "灶君",
-      "ko": "灶君",
-      "vi": "灶君"
+      "zh-TW": "竈君",
+      "en": "竈君",
+      "ja": "竈君",
+      "ko": "越南 竈王 傳送",
+      "vi": "翁公翁竈"
     },
     "introductions": {
       "zh-CN": "腊月二十三是越南送灶日，祭祀灶君与土地神，传说他们上天禀报一年家事。许多人家放生鲤鱼，作为灶神升天的坐骑，并准备新年。送灶之后，春节的准备便全面展开。",
@@ -318,15 +318,15 @@
       "en": "Vietnamese New Year's Eve",
       "ja": "越南の除夜",
       "ko": "월남 제야",
-      "vi": "Giao thừa"
+      "vi": "Giao Thừa"
     },
     "hanzi": {
       "zh-CN": "除夕",
       "zh-TW": "除夕",
       "en": "除夕",
       "ja": "除夕",
-      "ko": "除夕",
-      "vi": "除夕"
+      "ko": "越南 除夜",
+      "vi": "交承"
     },
     "introductions": {
       "zh-CN": "越南除夕是传统历法一年的最后一夜，称为Giao thừa。家人祭祖、守岁，子时举行 giao thừa 迎新仪式，辞旧迎新。若腊月为小月，则以廿九为除夕。鞭炮与香火把一年交接到正月。",
@@ -349,7 +349,7 @@
     "traditionalDay": 3,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Bui_Vi_Hao_vs_Hanoi_FC_%28cropped%29.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "越南寒食",
       "zh-TW": "越南寒食",
@@ -363,8 +363,8 @@
       "zh-TW": "寒食",
       "en": "寒食",
       "ja": "寒食",
-      "ko": "寒食",
-      "vi": "寒食"
+      "ko": "越南 寒食",
+      "vi": "節寒食"
     },
     "introductions": {
       "zh-CN": "越南寒食在三月初三，民间制作 bánh trôi、bánh chay，以冷食或甜汤圆祭祀祖先。这一天与上巳相近，人们扫墓、忆旧，也品尝节令点心。春深时节，一碗汤圆把追思与春味放在一起。",
@@ -377,7 +377,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": "Thplam2004 · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "vn-thatich",
@@ -387,21 +387,21 @@
     "traditionalDay": 7,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/%22Celestial_Crossing%22_%288441037458%29.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "越南七夕",
       "zh-TW": "越南七夕",
       "en": "Vietnamese Qixi",
       "ja": "越南の七夕",
       "ko": "월남 칠석",
-      "vi": "Thất tịch"
+      "vi": "Thất Tịch"
     },
     "hanzi": {
       "zh-CN": "七夕",
       "zh-TW": "七夕",
       "en": "七夕",
       "ja": "七夕",
-      "ko": "七夕",
+      "ko": "越南 七夕",
       "vi": "七夕"
     },
     "introductions": {
@@ -415,7 +415,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": "jason jenkins from stockton, california · CC BY-SA 2.0 · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "vn-hanguyen",
@@ -425,22 +425,22 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/One_Pillar_Pagoda_Hanoi.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "越南下元",
       "zh-TW": "越南下元",
       "en": "Vietnamese Lower Origin",
       "ja": "越南の下元",
       "ko": "월남 하원",
-      "vi": "Hạ nguyên"
+      "vi": "Tết Hạ Nguyên"
     },
     "hanzi": {
       "zh-CN": "下元",
       "zh-TW": "下元",
       "en": "下元",
       "ja": "下元",
-      "ko": "下元",
-      "vi": "下元"
+      "ko": "越南 下元",
+      "vi": "節下元"
     },
     "introductions": {
       "zh-CN": "越南下元在十月十五。道教与民间在这一天祭祀、祈福，感谢一年将尽时的护佑，也有扫墓、斋戒的习俗。冬意渐近，人们以清净与感恩收束岁晚。",
@@ -453,6 +453,6 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": "Staffan Scherz · CC BY 2.0 · Wikimedia Commons"
+    "imageCredit": ""
   }
 ]

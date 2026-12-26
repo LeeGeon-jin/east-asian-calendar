@@ -5,12 +5,14 @@ import { useApp } from "@/app/providers";
 import {
   daysInTraditionalMonth,
   formatGregorianMonthLabel,
+  formatMonthSectionTitle,
   formatTraditionalDayCell,
-  formatTraditionalMonth,
-  getYearStemBranch,
+  formatYearStemBranch,
+  monthTitleParts,
   monthsInTraditionalYear,
   todayInSystem,
   toTraditional,
+  weekdayShortParts,
 } from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
 import { cn } from "@/lib/cn";
@@ -201,22 +203,44 @@ export function MonthView({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [blocks]);
 
-  const weekdays = [0, 1, 2, 3, 4, 5, 6].map((i) => t(`weekdayShort.${i}` as "weekdayShort.0"));
+  const sideBySide = settings.hanziSideBySide;
+  const weekdays = [0, 1, 2, 3, 4, 5, 6].map((i) =>
+    weekdayShortParts(
+      i,
+      t(`weekdayShort.${i}` as "weekdayShort.0"),
+      locale,
+      sideBySide,
+    ),
+  );
 
-  const headerMonth = formatTraditionalMonth(
+  const headerMonth = monthTitleParts(
     visibleMonth.month,
     visibleMonth.isLeapMonth,
     locale,
+    sideBySide,
   );
-  const yearLabel = getYearStemBranch(visibleMonth.year, locale);
+  const yearLabel = formatYearStemBranch(visibleMonth.year, locale, sideBySide);
 
   return (
     <div className="flex min-h-0 flex-1 flex-col">
       <div className="px-4 pb-1">
-        <div className="text-[28px] font-bold tracking-tight">{headerMonth}</div>
+        <div className="text-[28px] font-bold tracking-tight">
+          {headerMonth.primary}
+          {headerMonth.hanzi ? (
+            <span className="font-semibold text-[color:var(--foreground-secondary)]">
+              {" "}
+              · {headerMonth.hanzi}
+            </span>
+          ) : null}
+        </div>
         <div className="mt-1 grid grid-cols-7 text-center text-[12px] text-[color:var(--foreground-secondary)]">
           {weekdays.map((w, i) => (
-            <div key={i}>{w}</div>
+            <div key={i} className="flex flex-col items-center leading-tight">
+              <span>{w.primary}</span>
+              {w.hanzi ? (
+                <span className="text-[10px] opacity-80">{w.hanzi}</span>
+              ) : null}
+            </div>
           ))}
         </div>
       </div>
@@ -238,11 +262,6 @@ export function MonthView({
             // Monday=0
             return (dt.getUTCDay() + 6) % 7;
           })();
-          const label = formatTraditionalMonth(
-            block.month,
-            block.isLeapMonth,
-            locale,
-          );
           const monthKey = traditionalMonthKey(block);
           const isFocusBlock = sameTraditionalMonth(block, center);
           return (
@@ -254,7 +273,13 @@ export function MonthView({
             >
               <div className="month-sticky-label sticky top-0 z-10 mb-1 px-2 py-1.5">
                 <div className="text-[15px] font-bold text-[color:var(--accent)]">
-                  {getYearStemBranch(block.year, locale)} · {label}
+                  {formatMonthSectionTitle(
+                    block.year,
+                    block.month,
+                    block.isLeapMonth,
+                    locale,
+                    sideBySide,
+                  )}
                 </div>
               </div>
               <div className="grid grid-cols-7 gap-y-1">

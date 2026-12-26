@@ -3,16 +3,17 @@
 import { useEffect, useMemo, useState } from "react";
 import { useApp } from "@/app/providers";
 import {
+  formatTraditionalDateTitle,
   formatTraditionalDay,
-  formatTraditionalMonth,
-  getYearStemBranch,
   todayInSystem,
   toTraditional,
   formatYmd,
   parseYmd,
+  weekdayShortParts,
 } from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
 import { cn } from "@/lib/cn";
+import { SideBySideTitle } from "@/components/ui/SideBySideTitle";
 import { ListMode } from "./ListMode";
 
 interface WeekViewProps {
@@ -47,6 +48,7 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
     weekMode,
   } = useApp();
   const system = settings.calendarSystem;
+  const sideBySide = settings.hanziSideBySide;
   const today = todayInSystem(system);
   const [now, setNow] = useState(() => new Date());
 
@@ -99,9 +101,22 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
               onClick={() => setSelectedYmd(ymd)}
               className="flex flex-col items-center gap-1 py-1"
             >
-              <span className="text-[11px] text-[color:var(--foreground-secondary)]">
-                {t(`weekdayShort.${i}` as "weekdayShort.0")}
-              </span>
+              {(() => {
+                const wd = weekdayShortParts(
+                  i,
+                  t(`weekdayShort.${i}` as "weekdayShort.0"),
+                  locale,
+                  sideBySide,
+                );
+                return (
+                  <span className="flex flex-col items-center text-[11px] leading-tight text-[color:var(--foreground-secondary)]">
+                    <span>{wd.primary}</span>
+                    {wd.hanzi ? (
+                      <span className="text-[10px] opacity-80">{wd.hanzi}</span>
+                    ) : null}
+                  </span>
+                );
+              })()}
               <span
                 className={cn(
                   "flex h-11 w-11 flex-col items-center justify-center rounded-full",
@@ -122,10 +137,15 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
 
       <div className="border-b border-[color:var(--separator)] px-4 pb-2">
         <div className="text-[18px] font-semibold">
-          {getYearStemBranch(trad.year, locale)}
-          {formatTraditionalMonth(trad.month, trad.isLeapMonth, locale)}
-          {formatTraditionalDay(trad.day, locale)} ·{" "}
-          {t(`weekday.${weekdayIdx}` as "weekday.0")}
+          {formatTraditionalDateTitle({
+            year: trad.year,
+            month: trad.month,
+            day: trad.day,
+            isLeapMonth: trad.isLeapMonth,
+            locale,
+            sideBySide,
+          })}{" "}
+          · {t(`weekday.${weekdayIdx}` as "weekday.0")}
         </div>
         <div className="text-[13px] text-[color:var(--foreground-secondary)]">
           {trad.solarDate}
@@ -148,11 +168,17 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
               key={item.id}
               type="button"
               onClick={() => onOpenDetail(item.id)}
-              className="event-pill max-w-full py-1.5 text-left text-[13px]"
+              className="event-pill max-w-full py-1.5 text-left text-[13px] !whitespace-normal !overflow-visible"
               style={{ borderLeft: `4px solid ${item.color}` }}
             >
               <span style={{ color: item.color }}>●</span>
-              <span className="truncate font-medium">{item.title}</span>
+              <SideBySideTitle
+                className="font-medium"
+                title={item.title}
+                hanzi={item.kind === "user" ? undefined : item.hanzi}
+                enabled={sideBySide}
+                locale={locale}
+              />
             </button>
           ))}
         </div>
@@ -187,7 +213,12 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
                   zIndex: 2 + idx,
                 }}
               >
-                {item.title}
+                <SideBySideTitle
+                  title={item.title}
+                  hanzi={item.kind === "user" ? undefined : item.hanzi}
+                  enabled={sideBySide}
+                  locale={locale}
+                />
               </button>
             );
           })}

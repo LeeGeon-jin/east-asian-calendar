@@ -14,8 +14,8 @@ import { SearchSheet } from "@/components/search/SearchSheet";
 import { ArchiveSheet } from "@/components/archive/ArchiveSheet";
 import { SettingsSheet } from "@/components/settings/SettingsSheet";
 import {
-  formatTraditionalMonth,
-  getYearStemBranch,
+  formatMonthTitle,
+  formatYearStemBranch,
   todayInSystem,
   toTraditional,
 } from "@/lib/calendar-engine";
@@ -96,18 +96,19 @@ export default function HomePage() {
     openSheet("event-detail");
   }
 
+  const sideBySide = settings.hanziSideBySide;
   const monthChromeYear =
     visibleMonth?.year ?? focusTraditional?.year ?? todayTrad.year;
-
   const backLabel =
     view === "week"
-      ? formatTraditionalMonth(
+      ? formatMonthTitle(
           focusTraditional?.month ?? selectedTrad.month,
           focusTraditional?.isLeapMonth ?? selectedTrad.isLeapMonth,
           locale,
+          sideBySide,
         )
       : view === "month"
-        ? getYearStemBranch(monthChromeYear, locale)
+        ? formatYearStemBranch(monthChromeYear, locale, sideBySide)
         : undefined;
 
   return (

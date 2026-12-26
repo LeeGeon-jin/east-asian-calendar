@@ -45,7 +45,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 22,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Rain_%28entertainer%29_in_March_2026.png",
+    "image": "",
     "titles": {
       "zh-CN": "雨水",
       "zh-TW": "雨水",
@@ -71,7 +71,7 @@
       "vi": "Vũ thủy là lúc mưa nhiều dần, băng tuyết hóa thành mưa. Nhạn về bắc, cỏ cây nảy mầm, ruộng cần cày kịp để giữ ẩm. Mưa xuân quý như dầu, nhà nông xem mưa xem đất rồi mới gieo."
     },
     "flags": {},
-    "imageCredit": "Wikimedia / Wikipedia · Rain"
+    "imageCredit": ""
   },
   {
     "id": "st-jingzhe",
@@ -93,11 +93,11 @@
     },
     "hanzi": {
       "zh-CN": "惊蛰",
-      "zh-TW": "惊蛰",
-      "en": "惊蛰",
-      "ja": "惊蛰",
-      "ko": "惊蛰",
-      "vi": "惊蛰"
+      "zh-TW": "驚蟄",
+      "en": "驚蟄",
+      "ja": "驚蟄",
+      "ko": "驚蟄",
+      "vi": "驚蟄"
     },
     "introductions": {
       "zh-CN": "惊蛰时春雷始鸣，蛰伏的昆虫被唤醒。桃始华，仓庚鸣，气温回升，田间害虫也开始活动。农人春耕、治虫，民间或吃梨润燥，迎接万物苏醒。",
@@ -119,7 +119,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 0,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Yamazakura_inverted.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "春分",
       "zh-TW": "春分",
@@ -145,7 +145,7 @@
       "vi": "Xuân phân chia ngày đêm bằng nhau; sau đó ngày dài dần, đêm ngắn dần. Én đến, sấm kêu, việc nông nam bắc vào kỳ then chốt. Tục dựng trứng, thả diều cảm nhận thế cân bằng âm dương."
     },
     "flags": {},
-    "imageCredit": "Wikimedia / Wikipedia · Sakura"
+    "imageCredit": ""
   },
   {
     "id": "st-qingming",
@@ -204,11 +204,11 @@
     },
     "hanzi": {
       "zh-CN": "谷雨",
-      "zh-TW": "谷雨",
-      "en": "谷雨",
-      "ja": "谷雨",
-      "ko": "谷雨",
-      "vi": "谷雨"
+      "zh-TW": "穀雨",
+      "en": "穀雨",
+      "ja": "穀雨",
+      "ko": "穀雨",
+      "vi": "穀雨"
     },
     "introductions": {
       "zh-CN": "谷雨是春季最后一个节气，雨生百谷。萍始生，鸣鸠拂羽，秧苗得雨而长。采茶、赏牡丹的习俗也在此时，春将尽而夏将至。",
@@ -230,7 +230,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 3,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Lush_vegetation.jpg/800px-Lush_vegetation.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "立夏",
       "zh-TW": "立夏",
@@ -256,7 +256,7 @@
       "vi": "Lập hạ báo mùa hè bắt đầu. Ếch kêu, giun đất hiện, muôn loài bước vào mùa lớn. Việc nông chuyển sang chăm ruộng; tục cân người, ăn trứng lập hạ cầu trẻ nhỏ và hoa màu cùng lớn."
     },
     "flags": {},
-    "imageCredit": "Lush_vegetation.jpg · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "st-xiaoman",
@@ -278,11 +278,11 @@
     },
     "hanzi": {
       "zh-CN": "小满",
-      "zh-TW": "小满",
-      "en": "小满",
-      "ja": "小满",
-      "ko": "小满",
-      "vi": "小满"
+      "zh-TW": "小滿",
+      "en": "小滿",
+      "ja": "小滿",
+      "ko": "小滿",
+      "vi": "小滿"
     },
     "introductions": {
       "zh-CN": "小满时麦类等夏熟作物籽粒开始饱满，但尚未成熟，故称小满。苦菜秀，靡草死，江河渐满。农人看麦看水，准备迎接夏收。",
@@ -304,7 +304,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 5,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Adrian_Hernik.jpeg",
+    "image": "",
     "titles": {
       "zh-CN": "芒种",
       "zh-TW": "芒種",
@@ -315,11 +315,11 @@
     },
     "hanzi": {
       "zh-CN": "芒种",
-      "zh-TW": "芒种",
-      "en": "芒种",
-      "ja": "芒种",
-      "ko": "芒种",
-      "vi": "芒种"
+      "zh-TW": "芒種",
+      "en": "芒種",
+      "ja": "芒種",
+      "ko": "芒種",
+      "vi": "芒種"
     },
     "introductions": {
       "zh-CN": "芒种时有芒的麦类可以收割，有芒的稻谷可以播种，是忙种忙收的时节。螳螂生，鵙始鸣，梅雨也将到来。抢收抢种，农时最紧。",
@@ -330,7 +330,7 @@
       "vi": "Mang chủng là lúc lúa mì có râu có thể gặt, lúa có râu có thể gieo, mùa vừa gặt vừa cấy. Bọ ngựa sinh, chim bách thanh kêu, mưa mai cũng gần. Gặt gấp cấy gấp, thời nông vụ chặt nhất."
     },
     "flags": {},
-    "imageCredit": "Zonck · CC BY 3.0 · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "st-xiazhi",
@@ -415,7 +415,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 8,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/27294_Oudenaarde_Liedtskasteel_29.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "大暑",
       "zh-TW": "大暑",
@@ -441,7 +441,7 @@
       "vi": "Đại thử là khoảng nóng nhất trong năm. Đom đóm từ cỏ mục, đất ẩm oi, mưa lớn thường đổ. Người uống trà phục, ăn sương sáo; nhà nông gặt gấp cấy gấp, cũng đề phòng bão lớn."
     },
     "flags": {},
-    "imageCredit": "PMRMaeyaert · CC BY-SA 3.0 · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "st-liqiu",
@@ -489,7 +489,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 10,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/A_road_between_forest_%28India%2C_2016%29.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "处暑",
       "zh-TW": "處暑",
@@ -500,11 +500,11 @@
     },
     "hanzi": {
       "zh-CN": "处暑",
-      "zh-TW": "处暑",
-      "en": "处暑",
-      "ja": "处暑",
-      "ko": "处暑",
-      "vi": "处暑"
+      "zh-TW": "處暑",
+      "en": "處暑",
+      "ja": "處暑",
+      "ko": "處暑",
+      "vi": "處暑"
     },
     "introductions": {
       "zh-CN": "处暑表示暑气至此而止。鹰乃祭鸟，天地始肃，禾乃登。秋意渐明，农人收获早秋作物，人们也注意润燥养肺。",
@@ -515,7 +515,7 @@
       "vi": "Xử thử nghĩa là nắng nóng dừng lại. Chim ưng săn mồi, trời đất bắt đầu nghiêm, lúa chín. Ý thu rõ dần, nhà nông gặt cây sớm; người cũng lo dưỡng ẩm, giữ phổi."
     },
     "flags": {},
-    "imageCredit": "Anand Muralidharan Sobha · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "st-bailu",
@@ -600,7 +600,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 13,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Acer_palmatum0.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "寒露",
       "zh-TW": "寒露",
@@ -626,7 +626,7 @@
       "vi": "Hàn lộ sương lạnh hơn, sắp thành sương muối. Nhạn muộn đến, cúc vàng nở, cuối thu đã tới. Nhà nông gặt gấp lúa muộn; người lên cao thưởng cúc, thêm áo giữ ấm."
     },
     "flags": {},
-    "imageCredit": "Wikimedia / Wikipedia · Acer palmatum"
+    "imageCredit": ""
   },
   {
     "id": "st-shuangjiang",
@@ -637,7 +637,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 14,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/%22%D0%9E%D0%B9_%D0%BC%D0%BE%D1%80%D0%BE%D0%B7%2C_%D0%BC%D0%BE%D1%80%D0%BE%D0%B7%22_Melodie_und_Harmoniesymbole.png",
+    "image": "",
     "titles": {
       "zh-CN": "霜降",
       "zh-TW": "霜降",
@@ -663,7 +663,7 @@
       "vi": "Sương giáng là tiết cuối mùa thu, trời lạnh dần, sương muối đầu mùa hiện. Cỏ cây vàng rụng, sâu nấp đông ẩn mình. Gặt thu khép lại, nhà nông trữ lương phòng đông; tục thưởng cúc, ăn hồng."
     },
     "flags": {},
-    "imageCredit": "Fritzober · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "st-lidong",

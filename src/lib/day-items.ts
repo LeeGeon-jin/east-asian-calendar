@@ -6,10 +6,12 @@ import {
   type FestivalEntry,
 } from "@/data/festivals";
 import {
+  addGregorianDays,
   getMonthLength,
   getSolarTerms,
   toTraditional,
   type CalendarSystem,
+  type SolarTermMoment,
 } from "@/lib/calendar-engine";
 import type { Locale } from "@/i18n";
 import type { AppSettings, UserEvent } from "@/lib/db/schema";
@@ -21,6 +23,10 @@ function matchesTraditionalDay(
   system: CalendarSystem,
 ): boolean {
   if (entry.type === "solarTerm") return false;
+  // Festivals pinned to a solar-term instant (e.g. Korean 동지) are matched
+  // by Gregorian solar-term date, not lunar month/day.
+  if (entry.solarTermIndex != null) return false;
+  if (entry.flags?.daysAfterPrevWinterSolstice != null) return false;
   // Northern (腊月廿三) and Southern (腊月廿四) Xiaonian both always display.
   if (entry.flags?.lastDayOfMonth12) {
     if (t.month !== 12 || t.isLeapMonth) return false;
@@ -34,6 +40,48 @@ function matchesTraditionalDay(
   );
 }
 
+function solarTermsAroundYear(
+  year: number,
+  system: CalendarSystem,
+  locale: Locale,
+): SolarTermMoment[] {
+  // Strictly the active calendar system's timezone (cn UTC+8 / vi UTC+7 /
+  // kr·jp UTC+9) — never mixes other systems' solar-term civil dates.
+  return [
+    ...getSolarTerms(year - 1, system, locale),
+    ...getSolarTerms(year, system, locale),
+  ];
+}
+
+/** Festival entries that track a solar-term index (e.g. kr-dongji → 冬至). */
+function matchesSolarTermLinkedFestival(
+  entry: FestivalEntry,
+  ymd: string,
+  terms: SolarTermMoment[],
+): boolean {
+  if (entry.type === "solarTerm" || entry.solarTermIndex == null) return false;
+  return terms.some(
+    (term) => term.index === entry.solarTermIndex && term.date === ymd,
+  );
+}
+
+/** Korean Hansik: previous Winter Solstice (active system TZ) + N days. */
+function matchesDaysAfterPrevWinterSolstice(
+  entry: FestivalEntry,
+  ymd: string,
+  year: number,
+  terms: SolarTermMoment[],
+): boolean {
+  const days = entry.flags?.daysAfterPrevWinterSolstice;
+  if (days == null) return false;
+  const prevYear = String(year - 1);
+  const prevSolstice = terms.find(
+    (term) => term.index === 18 && term.date.startsWith(prevYear),
+  );
+  if (!prevSolstice) return false;
+  return addGregorianDays(prevSolstice.date, days) === ymd;
+}
+
 export function itemsForGregorianDate(
   ymd: string,
   system: CalendarSystem,
@@ -43,9 +91,17 @@ export function itemsForGregorianDate(
 ): DayItem[] {
   const t = toTraditional(ymd, system, locale);
   const items: DayItem[] = [];
+  const year = Number(ymd.slice(0, 4));
+  const termsAround = solarTermsAroundYear(year, system, locale);
 
   for (const f of getBaseFestivals(system)) {
-    if (!matchesTraditionalDay(f, t, system)) continue;
+    const hit =
+      f.flags?.daysAfterPrevWinterSolstice != null
+        ? matchesDaysAfterPrevWinterSolstice(f, ymd, year, termsAround)
+        : f.solarTermIndex != null
+          ? matchesSolarTermLinkedFestival(f, ymd, termsAround)
+          : matchesTraditionalDay(f, t, system);
+    if (!hit) continue;
     const loc = localizeFestival(f, locale);
     items.push({
       id: f.id,
@@ -61,11 +117,7 @@ export function itemsForGregorianDate(
   }
 
   if (settings.showSolarTerms) {
-    const year = Number(ymd.slice(0, 4));
-    const terms = getSolarTerms(year, system, locale);
-    // also check previous year for early January terms (小寒/大寒 may fall in prior Gregorian year listing)
-    const prev = getSolarTerms(year - 1, system, locale);
-    for (const term of [...prev, ...terms]) {
+    for (const term of termsAround) {
       if (term.date !== ymd) continue;
       const meta = SOLAR_TERM_FESTIVALS.find(
         (s) => s.solarTermIndex === term.index,

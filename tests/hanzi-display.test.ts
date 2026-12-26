@@ -1,0 +1,623 @@
+import { describe, expect, it } from "vitest";
+import {
+  formatDetailDateLine,
+  formatEventFormLabel,
+  formatSettingsLabel,
+  formatFestivalTitle,
+  formatMonthSectionTitle,
+  formatMonthTitle,
+  formatTraditionalDateTitle,
+  formatTraditionalMonth,
+  formatTraditionalMonthDay,
+  formatTraditionalMonthHanzi,
+  formatYearStemBranch,
+  formatYearViewTitle,
+  getYearStemBranchLocalized,
+  localeShowsHanziSideBySide,
+  MONTH_NOM_VI,
+  weekdayShortParts,
+  WEEKDAY_HANJA_KO,
+} from "@/lib/calendar-engine";
+import {
+  localizeFestival,
+  SOLAR_TERM_FESTIVALS,
+  VIETNAMESE_FESTIVALS,
+  KOREAN_FESTIVALS,
+} from "@/data/festivals";
+import { DEFAULT_SETTINGS } from "@/lib/db/schema";
+import { itemsForGregorianDate } from "@/lib/day-items";
+
+describe("localeShowsHanziSideBySide", () => {
+  it("is on for vi/ko/en and off for Chinese locales", () => {
+    expect(localeShowsHanziSideBySide("vi")).toBe(true);
+    expect(localeShowsHanziSideBySide("ko")).toBe(true);
+    expect(localeShowsHanziSideBySide("en")).toBe(true);
+    expect(localeShowsHanziSideBySide("zh-CN")).toBe(false);
+    expect(localeShowsHanziSideBySide("zh-TW")).toBe(false);
+    expect(localeShowsHanziSideBySide("ja")).toBe(false);
+  });
+});
+
+describe("Vietnamese word-for-word Hán-Nôm months", () => {
+  const expected = [
+    [,],
+    ["tháng Giêng", "𣎃正"],
+    ["tháng Hai", "𣎃𠄩"],
+    ["tháng Ba", "𣎃𠀧"],
+    ["tháng Tư", "𣎃四"],
+    ["tháng Năm", "𣎃𠄼"],
+    ["tháng Sáu", "𣎃𦒹"],
+    ["tháng Bảy", "𣎃𦉱"],
+    ["tháng Tám", "𣎃𠔭"],
+    ["tháng Chín", "𣎃𠃩"],
+    ["tháng Mười", "𣎃𨒒"],
+    ["tháng Một", "𣎃𠬠"],
+    ["tháng Chạp", "𣎃臘"],
+  ] as const;
+
+  it("maps all 12 months to exact Nom (never 冬月/十月/臘月)", () => {
+    for (let m = 1; m <= 12; m++) {
+      expect(MONTH_NOM_VI[m]).toBe(expected[m][1]);
+      expect(formatTraditionalMonth(m, false, "vi")).toBe(expected[m][0]);
+      expect(formatTraditionalMonthHanzi(m, false, "vi")).toBe(expected[m][1]);
+      expect(formatMonthTitle(m, false, "vi", true)).toBe(
+        `${expected[m][0]} · ${expected[m][1]}`,
+      );
+      expect(formatMonthTitle(m, false, "vi", true)).not.toMatch(
+        /冬月|十月|臘月/,
+      );
+    }
+  });
+
+  it("leap month uses `tháng X nhuận` ↔ `𣎃…潤`", () => {
+    expect(formatTraditionalMonth(6, true, "vi")).toBe("tháng Sáu nhuận");
+    expect(formatTraditionalMonthHanzi(6, true, "vi")).toBe("𣎃𦒹潤");
+    expect(formatMonthTitle(6, true, "vi", true)).toBe(
+      "tháng Sáu nhuận · 𣎃𦒹潤",
+    );
+  });
+});
+
+describe("year / month titles with hanziSideBySide", () => {
+  it("Vietnamese year and month titles", () => {
+    expect(getYearStemBranchLocalized(2026, "vi")).toBe("Bính Ngọ");
+    expect(formatYearStemBranch(2026, "vi", true)).toBe("Bính Ngọ · 丙午");
+    expect(formatYearStemBranch(2026, "vi", false)).toBe("Bính Ngọ");
+
+    expect(formatMonthTitle(10, false, "vi", true)).toBe("tháng Mười · 𣎃𨒒");
+    expect(formatMonthTitle(10, false, "vi", false)).toBe("tháng Mười");
+    expect(formatMonthTitle(11, false, "vi", true)).toBe("tháng Một · 𣎃𠬠");
+    expect(formatMonthTitle(12, false, "vi", true)).toBe("tháng Chạp · 𣎃臘");
+
+    expect(formatMonthSectionTitle(2026, 10, false, "vi", true)).toBe(
+      "Bính Ngọ · tháng Mười · 丙午 · 𣎃𨒒",
+    );
+    expect(formatMonthSectionTitle(2026, 10, false, "vi", false)).toBe(
+      "Bính Ngọ · tháng Mười",
+    );
+    expect(formatMonthSectionTitle(2026, 10, false, "vi", true)).not.toMatch(
+      /[（）()]/,
+    );
+  });
+
+  it("Korean year and month titles use 一月–十二月 Hanja", () => {
+    expect(getYearStemBranchLocalized(2026, "ko")).toBe("병오");
+    expect(formatYearStemBranch(2026, "ko", true)).toBe("병오 · 丙午");
+    expect(formatYearStemBranch(2026, "ko", false)).toBe("병오");
+
+    expect(formatMonthTitle(1, false, "ko", true)).toBe("1월 · 一月");
+    expect(formatMonthTitle(10, false, "ko", true)).toBe("10월 · 十月");
+    expect(formatMonthTitle(10, false, "ko", false)).toBe("10월");
+    expect(formatMonthTitle(11, false, "ko", true)).toBe("11월 · 十一月");
+    expect(formatMonthTitle(12, false, "ko", true)).toBe("12월 · 十二月");
+    expect(formatMonthTitle(11, true, "ko", true)).toBe("윤11월 · 閏十一月");
+
+    expect(formatMonthSectionTitle(2026, 10, false, "ko", true)).toBe(
+      "병오 · 10월 · 丙午 · 十月",
+    );
+    expect(formatMonthTitle(1, false, "ko", true)).not.toMatch(/正月|冬月|臘月/);
+    expect(formatMonthTitle(11, false, "ko", true)).not.toMatch(/正月|冬月|臘月/);
+    expect(formatMonthTitle(12, false, "ko", true)).not.toMatch(/正月|冬月|臘月/);
+  });
+
+  it("English year and month titles", () => {
+    expect(getYearStemBranchLocalized(2026, "en")).toBe("Bing-Wu");
+    expect(formatYearStemBranch(2026, "en", true)).toBe("Bing-Wu · 丙午");
+    expect(formatYearStemBranch(2026, "en", false)).toBe("Bing-Wu");
+
+    expect(formatMonthTitle(10, false, "en", true)).toBe("Month 10 · 十月");
+    expect(formatMonthSectionTitle(2026, 10, false, "en", true)).toBe(
+      "Bing-Wu · Month 10 · 丙午 · 十月",
+    );
+  });
+
+  it("Year view titles include stem · hanzi · gregorian year", () => {
+    expect(formatYearViewTitle(2027, "vi", true)).toBe("Đinh Mùi · 丁未 · 2027");
+    expect(formatYearViewTitle(2027, "ko", true)).toBe("정미 · 丁未 · 2027");
+    expect(formatYearViewTitle(2027, "en", true)).toBe("Ding-Wei · 丁未 · 2027");
+    expect(formatYearViewTitle(2027, "vi", false)).toBe("Đinh Mùi · 2027");
+    expect(formatMonthTitle(1, false, "vi", true)).toBe("tháng Giêng · 𣎃正");
+    expect(formatMonthTitle(12, false, "vi", true)).toBe("tháng Chạp · 𣎃臘");
+  });
+
+  it("Chinese locales do not duplicate Hanzi", () => {
+    expect(formatYearStemBranch(2026, "zh-CN", true)).toBe("丙午");
+    expect(formatMonthTitle(10, false, "zh-CN", true)).toBe("十月");
+    expect(formatMonthSectionTitle(2026, 10, false, "zh-TW", true)).toBe(
+      "丙午 · 十月",
+    );
+  });
+});
+
+describe("festival / solar-term titles", () => {
+  it("Vietnamese Minor Snow side-by-side", () => {
+    const term = SOLAR_TERM_FESTIVALS.find((s) => s.id === "st-xiaoxue")!;
+    const loc = localizeFestival(term, "vi");
+    expect(loc.title).toBe("Tiểu tuyết");
+    expect(loc.hanzi).toBe("小雪");
+    expect(formatFestivalTitle(loc.title, loc.hanzi, true, "vi")).toBe(
+      "Tiểu tuyết · 小雪",
+    );
+    expect(formatFestivalTitle(loc.title, loc.hanzi, false, "vi")).toBe(
+      "Tiểu tuyết",
+    );
+  });
+
+  it("Vietnamese festivals use word-for-word Hán-Nôm / Hán-Việt", () => {
+    const tet = localizeFestival(
+      VIETNAMESE_FESTIVALS.find((f) => f.id === "vn-tet")!,
+      "vi",
+    );
+    expect(formatFestivalTitle(tet.title, tet.hanzi, true, "vi")).toBe(
+      "Tết Nguyên Đán · 節元旦",
+    );
+
+    const ram = localizeFestival(
+      VIETNAMESE_FESTIVALS.find((f) => f.id === "vn-ramgieng")!,
+      "vi",
+    );
+    expect(formatFestivalTitle(ram.title, ram.hanzi, true, "vi")).toBe(
+      "Rằm tháng Giêng · 𨷈𣎃正",
+    );
+
+    const vulan = localizeFestival(
+      VIETNAMESE_FESTIVALS.find((f) => f.id === "vn-trungnguyen")!,
+      "vi",
+    );
+    expect(formatFestivalTitle(vulan.title, vulan.hanzi, true, "vi")).toBe(
+      "Lễ Vu Lan · 禮盂蘭",
+    );
+
+    const hung = localizeFestival(
+      VIETNAMESE_FESTIVALS.find((f) => f.id === "vn-hungvuong")!,
+      "vi",
+    );
+    expect(formatFestivalTitle(hung.title, hung.hanzi, true, "vi")).toBe(
+      "Giỗ Tổ Hùng Vương · 𣐆祖雄王",
+    );
+  });
+
+  it("Korean weekday headers stack Hanja under Hangul when enabled", () => {
+    expect(WEEKDAY_HANJA_KO.join("")).toBe("月火水木金土日");
+    expect(weekdayShortParts(0, "월", "ko", true)).toEqual({
+      primary: "월",
+      hanzi: "月",
+    });
+    expect(weekdayShortParts(6, "일", "ko", true)).toEqual({
+      primary: "일",
+      hanzi: "日",
+    });
+    expect(weekdayShortParts(0, "월", "ko", false)).toEqual({ primary: "월" });
+    expect(weekdayShortParts(0, "2", "vi", true)).toEqual({ primary: "2" });
+  });
+
+  it("Korean Seollal / Daeboreum / Chuseok / Baekjung / Jungyang", () => {
+    const seollal = localizeFestival(
+      KOREAN_FESTIVALS.find((f) => f.id === "kr-seollal")!,
+      "ko",
+    );
+    // Pure native Korean — no Hanja
+    expect(formatFestivalTitle(seollal.title, seollal.hanzi, true, "ko")).toBe(
+      "설날",
+    );
+
+    const daeboreum = localizeFestival(
+      KOREAN_FESTIVALS.find((f) => f.id === "kr-daeboreum")!,
+      "ko",
+    );
+    expect(
+      formatFestivalTitle(daeboreum.title, daeboreum.hanzi, true, "ko"),
+    ).toBe("정월대보름 · 正月 대보름");
+
+    const chuseok = localizeFestival(
+      KOREAN_FESTIVALS.find((f) => f.id === "kr-chuseok")!,
+      "ko",
+    );
+    expect(formatFestivalTitle(chuseok.title, chuseok.hanzi, true, "ko")).toBe(
+      "추석 · 秋夕",
+    );
+
+    const baekjung = localizeFestival(
+      KOREAN_FESTIVALS.find((f) => f.id === "kr-baekjung")!,
+      "ko",
+    );
+    expect(
+      formatFestivalTitle(baekjung.title, baekjung.hanzi, true, "ko"),
+    ).toBe("백중 · 百中");
+
+    const jungyang = localizeFestival(
+      KOREAN_FESTIVALS.find((f) => f.id === "kr-jungyang")!,
+      "ko",
+    );
+    expect(
+      formatFestivalTitle(jungyang.title, jungyang.hanzi, true, "ko"),
+    ).toBe("중양절 · 重陽節");
+  });
+
+  it("all 24 solar terms have traditional Hanzi for vi and ko", () => {
+    const expectedVi: Record<string, [string, string]> = {
+      "st-lichun": ["Lập xuân", "立春"],
+      "st-yushui": ["Vũ thủy", "雨水"],
+      "st-jingzhe": ["Kinh trập", "驚蟄"],
+      "st-chunfen": ["Xuân phân", "春分"],
+      "st-qingming": ["Thanh minh", "清明"],
+      "st-guyu": ["Cốc vũ", "穀雨"],
+      "st-lixia": ["Lập hạ", "立夏"],
+      "st-xiaoman": ["Tiểu mãn", "小滿"],
+      "st-mangzhong": ["Mang chủng", "芒種"],
+      "st-xiazhi": ["Hạ chí", "夏至"],
+      "st-xiaoshu": ["Tiểu thử", "小暑"],
+      "st-dashu": ["Đại thử", "大暑"],
+      "st-liqiu": ["Lập thu", "立秋"],
+      "st-chushu": ["Xử thử", "處暑"],
+      "st-bailu": ["Bạch lộ", "白露"],
+      "st-qiufen": ["Thu phân", "秋分"],
+      "st-hanlu": ["Hàn lộ", "寒露"],
+      "st-shuangjiang": ["Sương giáng", "霜降"],
+      "st-lidong": ["Lập đông", "立冬"],
+      "st-xiaoxue": ["Tiểu tuyết", "小雪"],
+      "st-daxue": ["Đại tuyết", "大雪"],
+      "st-dongzhi": ["Đông chí", "冬至"],
+      "st-xiaohan": ["Tiểu hàn", "小寒"],
+      "st-dahan": ["Đại hàn", "大寒"],
+    };
+    const expectedKo: Record<string, [string, string]> = {
+      "st-lichun": ["입춘", "立春"],
+      "st-yushui": ["우수", "雨水"],
+      "st-jingzhe": ["경칩", "驚蟄"],
+      "st-chunfen": ["춘분", "春分"],
+      "st-qingming": ["청명", "清明"],
+      "st-guyu": ["곡우", "穀雨"],
+      "st-lixia": ["입하", "立夏"],
+      "st-xiaoman": ["소만", "小滿"],
+      "st-mangzhong": ["망종", "芒種"],
+      "st-xiazhi": ["하지", "夏至"],
+      "st-xiaoshu": ["소서", "小暑"],
+      "st-dashu": ["대서", "大暑"],
+      "st-liqiu": ["입추", "立秋"],
+      "st-chushu": ["처서", "處暑"],
+      "st-bailu": ["백로", "白露"],
+      "st-qiufen": ["추분", "秋分"],
+      "st-hanlu": ["한로", "寒露"],
+      "st-shuangjiang": ["상강", "霜降"],
+      "st-lidong": ["입동", "立冬"],
+      "st-xiaoxue": ["소설", "小雪"],
+      "st-daxue": ["대설", "大雪"],
+      "st-dongzhi": ["동지", "冬至"],
+      "st-xiaohan": ["소한", "小寒"],
+      "st-dahan": ["대한", "大寒"],
+    };
+    expect(SOLAR_TERM_FESTIVALS).toHaveLength(24);
+    for (const term of SOLAR_TERM_FESTIVALS) {
+      const [viTitle, viHanzi] = expectedVi[term.id]!;
+      const [koTitle, koHanzi] = expectedKo[term.id]!;
+      const vi = localizeFestival(term, "vi");
+      const ko = localizeFestival(term, "ko");
+      expect(formatFestivalTitle(vi.title, vi.hanzi, true, "vi")).toBe(
+        `${viTitle} · ${viHanzi}`,
+      );
+      expect(formatFestivalTitle(ko.title, ko.hanzi, true, "ko")).toBe(
+        `${koTitle} · ${koHanzi}`,
+      );
+      expect(viHanzi).not.toMatch(/[满惊蛰处谷灶]/);
+      expect(koHanzi).not.toMatch(/[满惊蛰处谷灶]/);
+    }
+  });
+
+  it("Vietnamese Kitchen Gods uses traditional 竈", () => {
+    const tao = localizeFestival(
+      VIETNAMESE_FESTIVALS.find((f) => f.id === "vn-taoquan")!,
+      "vi",
+    );
+    expect(formatFestivalTitle(tao.title, tao.hanzi, true, "vi")).toBe(
+      "Ông Công Ông Táo · 翁公翁竈",
+    );
+  });
+
+  it("English Minor Snow side-by-side", () => {
+    const term = localizeFestival(
+      SOLAR_TERM_FESTIVALS.find((s) => s.id === "st-xiaoxue")!,
+      "en",
+    );
+    expect(formatFestivalTitle(term.title, term.hanzi, true, "en")).toBe(
+      "Minor Snow · 小雪",
+    );
+  });
+
+  it("itemsForGregorianDate attaches/omits hanzi from setting", () => {
+    const on = itemsForGregorianDate(
+      "2026-11-22",
+      "vi",
+      "vi",
+      { ...DEFAULT_SETTINGS, calendarSystem: "vi", hanziSideBySide: true },
+      [],
+    );
+    const snow = on.find((i) => i.id === "st-xiaoxue");
+    expect(snow?.title).toBe("Tiểu tuyết");
+    expect(snow?.hanzi).toBe("小雪");
+
+    const off = itemsForGregorianDate(
+      "2026-11-22",
+      "vi",
+      "vi",
+      { ...DEFAULT_SETTINGS, calendarSystem: "vi", hanziSideBySide: false },
+      [],
+    );
+    expect(off.find((i) => i.id === "st-xiaoxue")?.hanzi).toBeUndefined();
+  });
+});
+
+describe("Vietnamese date spacing", () => {
+  it("puts a space between month name and day number", () => {
+    expect(formatTraditionalMonthDay(10, 14, false, "vi")).toBe(
+      "tháng Mười 14",
+    );
+    expect(formatTraditionalMonthDay(11, 14, false, "vi")).toBe(
+      "tháng Một 14",
+    );
+    expect(formatTraditionalMonthDay(12, 23, false, "vi")).toBe(
+      "tháng Chạp 23",
+    );
+    expect(formatTraditionalMonthDay(1, 28, false, "vi")).toBe(
+      "tháng Giêng 28",
+    );
+    expect(
+      formatDetailDateLine({
+        year: 2026,
+        month: 10,
+        day: 14,
+        isLeapMonth: false,
+        locale: "vi",
+        gregorianYmd: "2026-11-22",
+      }),
+    ).toBe("2026 tháng Mười 14 · 2026-11-22");
+    expect(
+      formatDetailDateLine({
+        year: 2026,
+        month: 11,
+        day: 14,
+        isLeapMonth: false,
+        locale: "vi",
+        gregorianYmd: "2026-12-22",
+      }),
+    ).toBe("2026 tháng Một 14 · 2026-12-22");
+    expect(
+      formatDetailDateLine({
+        year: 2026,
+        month: 12,
+        day: 23,
+        isLeapMonth: false,
+        locale: "vi",
+        gregorianYmd: "2027-01-30",
+      }),
+    ).toBe("2026 tháng Chạp 23 · 2027-01-30");
+  });
+
+  it("user events never receive hanzi from itemsForGregorianDate", () => {
+    const items = itemsForGregorianDate(
+      "2026-12-26",
+      "vi",
+      "vi",
+      { ...DEFAULT_SETTINGS, calendarSystem: "vi", hanziSideBySide: true },
+      [
+        {
+          id: "ev-user-1",
+          title: "My custom note",
+          notes: "",
+          traditionalYear: 2026,
+          traditionalMonth: 11,
+          traditionalDay: 18,
+          isLeapMonth: false,
+          gregorianDate: "2026-12-26",
+          allDay: true,
+          repeat: "none",
+          reminderMinutes: null,
+          missingDay30: "advance29",
+          leapMonthRegular: "regularOnly",
+          leapMonthEvent: "preferLeap",
+          color: "#AF52DE",
+          createdAt: 1,
+          updatedAt: 1,
+        },
+      ],
+    );
+    const user = items.find((i) => i.id === "ev-user-1");
+    expect(user?.kind).toBe("user");
+    expect(user?.title).toBe("My custom note");
+    expect(user?.hanzi).toBeUndefined();
+  });
+
+  it("spaces Korean month and day", () => {
+    expect(formatTraditionalMonthDay(10, 14, false, "ko")).toBe("10월 14일");
+  });
+});
+
+describe("no parentheses in side-by-side titles", () => {
+  it("section and date titles use · only", () => {
+    const section = formatMonthSectionTitle(2026, 11, false, "vi", true);
+    expect(section).toBe("Bính Ngọ · tháng Một · 丙午 · 𣎃𠬠");
+    expect(section).not.toMatch(/[（）()]/);
+
+    const dateTitle = formatTraditionalDateTitle({
+      year: 2026,
+      month: 10,
+      day: 14,
+      isLeapMonth: false,
+      locale: "vi",
+      sideBySide: true,
+    });
+    expect(dateTitle).toBe("Bính Ngọ · tháng Mười 14 · 丙午 · 𣎃𨒒");
+    expect(dateTitle).not.toMatch(/[（）()]/);
+
+    expect(
+      formatMonthSectionTitle(2026, 10, false, "en", true),
+    ).not.toMatch(/[（）()]/);
+  });
+});
+
+describe("Event form side-by-side labels", () => {
+  it("Vietnamese New Event title uses word-for-word 事件𡤓", () => {
+    expect(
+      formatEventFormLabel("event.new", "Sự kiện mới", "vi", true),
+    ).toBe("Sự kiện mới · 事件𡤓");
+    expect(
+      formatEventFormLabel("event.new", "Sự kiện mới", "vi", true),
+    ).toContain("\u{21913}");
+    expect(
+      formatEventFormLabel("event.new", "Sự kiện mới", "vi", false),
+    ).toBe("Sự kiện mới");
+  });
+
+  it("Vietnamese New Event form labels use word-for-word Hán-Nôm", () => {
+    expect(formatEventFormLabel("event.title", "Tiêu đề", "vi", true)).toBe(
+      "Tiêu đề · 標題",
+    );
+    expect(
+      formatEventFormLabel("event.date", "Ngày âm lịch", "vi", true),
+    ).toBe("Ngày âm lịch · 𣈜陰曆");
+    expect(formatEventFormLabel("allDay", "Cả ngày", "vi", true)).toBe(
+      "Cả ngày · 哿𣈜",
+    );
+    expect(formatEventFormLabel("event.repeat", "Lặp lại", "vi", true)).toBe(
+      "Lặp lại · 立吏",
+    );
+    expect(
+      formatEventFormLabel("event.reminder", "Nhắc nhở", "vi", true),
+    ).toBe("Nhắc nhở · 𢩮𠲤");
+    expect(formatEventFormLabel("event.notes", "Ghi chú", "vi", true)).toBe(
+      "Ghi chú · 記註",
+    );
+    expect(formatEventFormLabel("save", "Lưu", "vi", true)).toBe("Lưu · 留");
+  });
+
+  it("Vietnamese / Korean Event Detail subheadings", () => {
+    expect(formatEventFormLabel("allDay", "Cả ngày", "vi", true)).toBe(
+      "Cả ngày · 哿𣈜",
+    );
+    expect(formatEventFormLabel("event.category", "Lịch", "vi", true)).toBe(
+      "Lịch · 曆",
+    );
+    expect(formatEventFormLabel("event.details", "Chi tiết", "vi", true)).toBe(
+      "Chi tiết · 細節",
+    );
+    expect(formatEventFormLabel("allDay", "종일", "ko", true)).toBe(
+      "종일 · 終日",
+    );
+    expect(
+      formatEventFormLabel("event.details", "상세 정보", "ko", true),
+    ).toBe("상세 정보 · 詳細 情報");
+  });
+
+  it("Korean form labels use authentic Hanja without forcing native words", () => {
+    expect(formatEventFormLabel("event.new", "새 일정", "ko", true)).toBe(
+      "새 일정 · 새 日程",
+    );
+    expect(formatEventFormLabel("event.title", "제목", "ko", true)).toBe(
+      "제목 · 題目",
+    );
+    expect(formatEventFormLabel("event.date", "음력 날짜", "ko", true)).toBe(
+      "음력 날짜 · 陰曆 날짜",
+    );
+    expect(formatEventFormLabel("event.repeat", "반복", "ko", true)).toBe(
+      "반복 · 反復",
+    );
+    expect(formatEventFormLabel("event.notes", "기록", "ko", true)).toBe(
+      "기록 · 記錄",
+    );
+    expect(formatEventFormLabel("save", "저장", "ko", true)).toBe(
+      "저장 · 貯藏",
+    );
+    // Pure native — no Hanja forced onto 알림
+    expect(formatEventFormLabel("event.reminder", "알림", "ko", true)).toBe(
+      "알림",
+    );
+    expect(formatEventFormLabel("event.new", "새 일정", "ko", true)).not.toMatch(
+      /[（）()]/,
+    );
+  });
+
+  it("English New Event title side-by-side", () => {
+    expect(formatEventFormLabel("event.new", "New Event", "en", true)).toBe(
+      "New Event · 新建事件",
+    );
+    expect(formatEventFormLabel("event.new", "New Event", "en", false)).toBe(
+      "New Event",
+    );
+  });
+});
+
+describe("Settings sheet side-by-side labels", () => {
+  it("Korean settings title, tabs, and sections", () => {
+    expect(formatSettingsLabel("settings", "설정", "ko", true)).toBe(
+      "설정 · 設定",
+    );
+    expect(
+      formatSettingsLabel("settings.tab.general", "일반", "ko", true),
+    ).toBe("일반 · 一般");
+    expect(
+      formatSettingsLabel("settings.tab.appearance", "화면", "ko", true),
+    ).toBe("화면 · 畫面");
+    expect(
+      formatSettingsLabel("settings.language", "표시 언어", "ko", true),
+    ).toBe("표시 언어 · 表示 言語");
+    expect(
+      formatSettingsLabel("settings.calendarSystem", "역법 체계", "ko", true),
+    ).toBe("역법 체계 · 曆法 體系");
+    expect(
+      formatSettingsLabel("settings.festivals", "명절과 문화", "ko", true),
+    ).toBe("명절과 문화 · 名節과 文化");
+    expect(formatSettingsLabel("settings", "설정", "ko", true)).not.toMatch(
+      /[（）()]/,
+    );
+  });
+
+  it("Vietnamese settings title uses verified 掑達", () => {
+    expect(formatSettingsLabel("settings", "Cài đặt", "vi", true)).toBe(
+      "Cài đặt · 掑達",
+    );
+    expect(
+      formatSettingsLabel("settings.tab.general", "Chung", "vi", true),
+    ).toBe("Chung · 終");
+    expect(
+      formatSettingsLabel("settings.language", "Ngôn ngữ hiển thị", "vi", true),
+    ).toBe("Ngôn ngữ hiển thị · 言語顯示");
+    expect(
+      formatSettingsLabel("settings.calendarSystem", "Hệ lịch", "vi", true),
+    ).toBe("Hệ lịch · 系曆");
+    expect(
+      formatSettingsLabel("settings.tab.appearance", "Sắc thái", "vi", true),
+    ).toBe("Sắc thái · 色態");
+    expect(
+      formatSettingsLabel("settings.theme", "Sắc thái giao diện", "vi", true),
+    ).toBe("Sắc thái giao diện · 色態交面");
+    expect(
+      formatSettingsLabel("settings.background", "Hình nền", "vi", true),
+    ).toBe("Hình nền · 形𡋂");
+  });
+
+  it("English settings title side-by-side", () => {
+    expect(formatSettingsLabel("settings", "Settings", "en", true)).toBe(
+      "Settings · 設定",
+    );
+  });
+});

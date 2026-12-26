@@ -7,7 +7,7 @@
     "traditionalDay": 1,
     "isLeapMonth": false,
     "color": "#FF375F",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Korean_New_Year.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "韩国春节",
       "zh-TW": "韓國春節",
@@ -17,12 +17,12 @@
       "vi": "Tết Seollal"
     },
     "hanzi": {
-      "zh-CN": "春節",
-      "zh-TW": "春節",
-      "en": "春節",
-      "ja": "春節",
-      "ko": "春節",
-      "vi": "春節"
+      "zh-CN": "元旦",
+      "zh-TW": "元旦",
+      "en": "元旦",
+      "ja": "元旦",
+      "ko": "",
+      "vi": "節Seollal"
     },
     "introductions": {
       "zh-CN": "韩国春节称为岁首，正当正月初一。家人团聚祭祖行茶礼，晚辈向长辈拜年，并喝年糕汤，表示又添一岁。节日前后扫墓、做松饼，把新年的敬意与团聚放在同一张桌上。",
@@ -35,7 +35,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": "Tochiprecious · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "kr-daeboreum",
@@ -59,8 +59,8 @@
       "zh-TW": "上元",
       "en": "上元",
       "ja": "上元",
-      "ko": "上元",
-      "vi": "上元"
+      "ko": "正月 대보름",
+      "vi": "𨷈𣎃正韓國"
     },
     "introductions": {
       "zh-CN": "正月大满月是韩国正月十五的望日。人们清晨咬坚果，以求一年牙齿健康，并吃五谷饭、喝耳明酒。夜里赏月、燃鼠火戏或拔河，祈求丰年与村落和睦。",
@@ -97,8 +97,8 @@
       "zh-TW": "上巳",
       "en": "上巳",
       "ja": "上巳",
-      "ko": "上巳",
-      "vi": "上巳"
+      "ko": "",
+      "vi": "節Samjinnal"
     },
     "introductions": {
       "zh-CN": "韩国三月三，燕子归来、春意渐浓。人们做花煎，到郊外踏青，也有以杜鹃花酿酒赏春的习俗。这一天把冬去春来的喜悦，写成可以品尝的花香。",
@@ -117,8 +117,8 @@
     "id": "kr-hansik",
     "system": "kr",
     "type": "festival",
-    "traditionalMonth": 3,
-    "traditionalDay": 5,
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
     "isLeapMonth": false,
     "color": "#FF375F",
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Korean.culture-Jesa-01.jpg",
@@ -136,7 +136,7 @@
       "en": "寒食",
       "ja": "寒食",
       "ko": "寒食",
-      "vi": "寒食"
+      "vi": "節Hansik"
     },
     "introductions": {
       "zh-CN": "韩国寒食日约在冬至后一百零五天，常近清明。旧俗禁火吃冷食，今日则以扫墓、修坟、祭祖为主。春草初生，人们在先茔前整理一年的思念。",
@@ -147,7 +147,8 @@
       "vi": "Hansik là ngày Hàn thực của Hàn Quốc, khoảng một trăm linh năm ngày sau đông chí, thường gần Thanh minh. Tục cũ kiêng lửa, ăn đồ nguội; nay chủ yếu tảo mộ, sửa phần mộ, cúng tổ tiên. Khi cỏ xuân mới nhú, người ta gom nỗi nhớ trước phần mộ tổ tiên."
     },
     "flags": {
-      "lastDayOfMonth12": false
+      "lastDayOfMonth12": false,
+      "daysAfterPrevWinterSolstice": 105
     },
     "imageCredit": "Wikimedia / Wikipedia · Jesa"
   },
@@ -174,7 +175,7 @@
       "en": "端午",
       "ja": "端午",
       "ko": "端午",
-      "vi": "端午"
+      "vi": "節Dano"
     },
     "introductions": {
       "zh-CN": "韩国端午在五月初五。女子用菖蒲汤洗头、荡秋千，男子则举行摔跤，村落还有祭神与农乐。仲夏时节，人们以洁净身体与热闹竞技迎接盛夏。",
@@ -197,7 +198,7 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#FF375F",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Hanok.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "流头日",
       "zh-TW": "流頭日",
@@ -212,7 +213,7 @@
       "en": "流頭",
       "ja": "流頭",
       "ko": "流頭",
-      "vi": "流頭"
+      "vi": "𣈜Yudu"
     },
     "introductions": {
       "zh-CN": "流头日在韩国六月十五。人们到东流水中洗头沐浴，称为流头，认为可以洗去暑热与厄运。同时吃流头面、水团等节食，在盛夏求一身清凉与平安。",
@@ -225,7 +226,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": "Korea's Tourism Organization · Copyrighted free use · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "kr-chilseok",
@@ -235,7 +236,7 @@
     "traditionalDay": 7,
     "isLeapMonth": false,
     "color": "#FF375F",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/aa/7c_gal.png",
+    "image": "",
     "titles": {
       "zh-CN": "韩国七夕",
       "zh-TW": "韓國七夕",
@@ -250,7 +251,7 @@
       "en": "七夕",
       "ja": "七夕",
       "ko": "七夕",
-      "vi": "七夕"
+      "vi": "七夕韓國"
     },
     "introductions": {
       "zh-CN": "韩国七夕在七月初七。传说牵牛织女一年一会，民间女子向织女祈愿针线精巧，并晾晒衣物、书籍以防霉。夏夜星河下，巧思与惜物的心意叠在一起。",
@@ -263,7 +264,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": "Bob Tubbs at English Wikipedia · CC BY-SA 3.0 · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "kr-baekjung",
@@ -273,7 +274,7 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#FF375F",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/1921_%EC%84%A0%ED%95%99%EC%9B%90_%EC%A4%91%EC%95%99%EC%84%A0%EC%9B%90.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "百中节",
       "zh-TW": "百中節",
@@ -287,8 +288,8 @@
       "zh-TW": "中元",
       "en": "中元",
       "ja": "中元",
-      "ko": "中元",
-      "vi": "中元"
+      "ko": "百中",
+      "vi": "節Baekjung"
     },
     "introductions": {
       "zh-CN": "百中节在韩国七月十五，又称百种、中元。农家在忙碌的夏秋之间歇一口气，祭祀祖先，雇工也得到犒劳。佛教盂兰盆的气息与农事节奏在这一天相遇。",
@@ -301,7 +302,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": "Unknown authorUnknown author · Public domain · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "kr-chuseok",
@@ -326,7 +327,7 @@
       "en": "秋夕",
       "ja": "秋夕",
       "ko": "秋夕",
-      "vi": "秋夕"
+      "vi": "節Chuseok"
     },
     "introductions": {
       "zh-CN": "秋夕是韩国八月十五的丰收节，又称韩嘉惠。家人扫墓祭祖，用新谷做松饼，夜里赏满月。秋收之后的团圆，把一年的辛劳换成感恩与分享。",
@@ -363,8 +364,8 @@
       "zh-TW": "重陽",
       "en": "重陽",
       "ja": "重陽",
-      "ko": "重陽",
-      "vi": "重陽"
+      "ko": "重陽節",
+      "vi": "節Jungyang"
     },
     "introductions": {
       "zh-CN": "韩国重阳在九月初九。人们赏菊、登高、饮菊花酒，也有吃花煎的习俗。秋色正浓，登高既望远，也寄托对健康与长久的祝愿。",
@@ -383,11 +384,12 @@
     "id": "kr-dongji",
     "system": "kr",
     "type": "festival",
-    "traditionalMonth": 11,
-    "traditionalDay": 15,
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
     "isLeapMonth": false,
+    "solarTermIndex": 18,
     "color": "#FF375F",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Cuisine_of_North_Korea_03.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "韩国冬至",
       "zh-TW": "韓國冬至",
@@ -402,7 +404,7 @@
       "en": "冬至",
       "ja": "冬至",
       "ko": "冬至",
-      "vi": "冬至"
+      "vi": "冬至韓國"
     },
     "introductions": {
       "zh-CN": "韩国冬至夜最长、阳气始生。人们煮红豆粥，把粥点在门角，认为可以驱邪迎新。过了冬至，民间也说日子开始变长，寒冬里先迎来一阳。",
@@ -415,7 +417,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": "Suez (sophia) · CC BY-SA 3.0 · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "kr-seotdal",
@@ -425,7 +427,7 @@
     "traditionalDay": 30,
     "isLeapMonth": false,
     "color": "#FF375F",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/2000%EB%85%84%EB%8C%80_%EC%B4%88%EB%B0%98_%EC%84%9C%EC%9A%B8%EC%86%8C%EB%B0%A9_%EC%86%8C%EB%B0%A9%EA%B3%B5%EB%AC%B4%EC%9B%90%28%EC%86%8C%EB%B0%A9%EA%B4%80%29_%ED%99%9C%EB%8F%99_%EC%82%AC%EC%A7%84_%EC%84%B1%EB%B6%818.JPG",
+    "image": "",
     "titles": {
       "zh-CN": "韩国除夕",
       "zh-TW": "韓國除夕",
@@ -439,8 +441,8 @@
       "zh-TW": "除夕",
       "en": "除夕",
       "ja": "除夕",
-      "ko": "除夕",
-      "vi": "除夕"
+      "ko": "",
+      "vi": "𣇞交承韓國"
     },
     "introductions": {
       "zh-CN": "韩国除夕是传统历法一年的最后一天。人们打扫房屋、准备岁餐与祭品，夜里守岁，送走旧年。若腊月为小月，则以廿九为岁末。灯火不熄，是为了把一年守到尽头。",
@@ -453,6 +455,6 @@
     "flags": {
       "lastDayOfMonth12": true
     },
-    "imageCredit": "서울특별시 소방재난본부 · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": ""
   }
 ]

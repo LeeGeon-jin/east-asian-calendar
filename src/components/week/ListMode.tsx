@@ -3,8 +3,7 @@
 import { useMemo } from "react";
 import { useApp } from "@/app/providers";
 import {
-  formatTraditionalDay,
-  formatTraditionalMonth,
+  formatTraditionalMonthDay,
   formatYmd,
   parseYmd,
   todayInSystem,
@@ -12,6 +11,7 @@ import {
 } from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
 import { cn } from "@/lib/cn";
+import { SideBySideTitle } from "@/components/ui/SideBySideTitle";
 
 interface ListModeProps {
   onOpenDetail: (id: string) => void;
@@ -30,6 +30,7 @@ function addDays(ymd: string, delta: number): string {
 export function ListMode({ onOpenDetail }: ListModeProps) {
   const { settings, locale, t, events, selectedYmd } = useApp();
   const system = settings.calendarSystem;
+  const sideBySide = settings.hanziSideBySide;
   const today = todayInSystem(system);
 
   const days = useMemo(() => {
@@ -61,9 +62,13 @@ export function ListMode({ onOpenDetail }: ListModeProps) {
                   isToday && "text-[color:var(--accent)]",
                 )}
               >
-                {formatTraditionalMonth(trad.month, trad.isLeapMonth, locale)}
-                {formatTraditionalDay(trad.day, locale)} ·{" "}
-                {t(`weekday.${dow}` as "weekday.0")}
+                {formatTraditionalMonthDay(
+                  trad.month,
+                  trad.day,
+                  trad.isLeapMonth,
+                  locale,
+                )}{" "}
+                · {t(`weekday.${dow}` as "weekday.0")}
               </div>
               <div className="text-[13px] text-[color:var(--foreground-secondary)]">
                 {ymd}
@@ -87,15 +92,13 @@ export function ListMode({ onOpenDetail }: ListModeProps) {
                   >
                     {item.kind === "solarTerm" ? "节" : item.kind === "user" ? "◦" : "★"}
                   </span>
-                  <span className="min-w-0 flex-1 truncate font-medium">
-                    {item.title}
-                    {item.hanzi && item.hanzi !== item.title ? (
-                      <span className="text-[color:var(--foreground-secondary)]">
-                        {" "}
-                        · {item.hanzi}
-                      </span>
-                    ) : null}
-                  </span>
+                  <SideBySideTitle
+                    className="min-w-0 flex-1 font-medium"
+                    title={item.title}
+                    hanzi={item.kind === "user" ? undefined : item.hanzi}
+                    enabled={sideBySide}
+                    locale={locale}
+                  />
                   <span className="text-[13px] text-[color:var(--foreground-secondary)]">
                     {item.allDay ? t("allDay") : item.startTime}
                   </span>

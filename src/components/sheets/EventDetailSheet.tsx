@@ -8,11 +8,12 @@ import {
   localizeFestival,
 } from "@/data/festivals";
 import {
-  formatTraditionalDay,
-  formatTraditionalMonth,
+  formatDetailDateLine,
+  formatEventFormLabel,
   toTraditional,
 } from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
+import { SideBySideTitle } from "@/components/ui/SideBySideTitle";
 
 export function EventDetailSheet() {
   const {
@@ -31,6 +32,7 @@ export function EventDetailSheet() {
   const open = sheet === "event-detail" && Boolean(detailId);
 
   const system = settings.calendarSystem;
+  const sideBySide = settings.hanziSideBySide;
   const items = itemsForGregorianDate(
     selectedYmd,
     system,
@@ -44,15 +46,20 @@ export function EventDetailSheet() {
     getBaseFestivals(system).find((f) => f.id === detailId) ||
     SOLAR_TERM_FESTIVALS.find((f) => f.id === detailId);
 
-  const title =
-    item?.title ||
-    user?.title ||
-    (festival ? localizeFestival(festival, locale).title : "");
+  const localized = festival ? localizeFestival(festival, locale) : null;
+  const rawTitle =
+    item?.title || user?.title || localized?.title || "";
+  // User events never carry hanzi — only built-in festival / solar-term rows do.
+  const rawHanzi =
+    item?.kind === "user"
+      ? undefined
+      : (item?.hanzi ?? (sideBySide ? localized?.hanzi : undefined));
   const color = item?.color || user?.color || festival?.color || "#007AFF";
   const intro =
     item?.introduction ||
     user?.notes ||
-    (festival ? localizeFestival(festival, locale).introduction : "");
+    localized?.introduction ||
+    "";
   const image = item?.image || festival?.image;
   const trad = toTraditional(selectedYmd, system, locale);
 
@@ -62,7 +69,14 @@ export function EventDetailSheet() {
         <div className="w-1.5 shrink-0 rounded-full" style={{ background: color }} />
         <div className="min-w-0 flex-1">
           <div className="flex items-start justify-between gap-2">
-            <h2 className="text-[28px] font-bold leading-tight">{title}</h2>
+            <SideBySideTitle
+              as="h2"
+              className="text-[28px] font-bold leading-tight"
+              title={rawTitle}
+              hanzi={rawHanzi}
+              enabled={sideBySide}
+              locale={locale}
+            />
             {user && (
               <div className="flex gap-2">
                 <button
@@ -89,21 +103,35 @@ export function EventDetailSheet() {
             )}
           </div>
           <div className="mt-1 text-[15px]">
-            {trad.year}{" "}
-            {formatTraditionalMonth(trad.month, trad.isLeapMonth, locale)}
-            {formatTraditionalDay(trad.day, locale)} · {selectedYmd}
+            {formatDetailDateLine({
+              year: trad.year,
+              month: trad.month,
+              day: trad.day,
+              isLeapMonth: trad.isLeapMonth,
+              locale,
+              gregorianYmd: selectedYmd,
+            })}
           </div>
-          <div className="text-[14px] text-[color:var(--foreground-secondary)]">
+          <div
+            className={`text-[14px] text-[color:var(--foreground-secondary)]${locale === "vi" && sideBySide ? " font-nom" : ""}`}
+          >
             {user && !user.allDay
               ? `${user.startTime ?? ""} – ${user.endTime ?? ""}`
-              : t("allDay")}
+              : formatEventFormLabel("allDay", t("allDay"), locale, sideBySide)}
           </div>
         </div>
       </div>
 
       <div className="mt-5 rounded-2xl bg-[color:var(--surface-elevated)] p-4">
-        <div className="mb-1 text-[13px] text-[color:var(--foreground-secondary)]">
-          {t("event.category")}
+        <div
+          className={`mb-1 text-[13px] text-[color:var(--foreground-secondary)]${locale === "vi" && sideBySide ? " font-nom" : ""}`}
+        >
+          {formatEventFormLabel(
+            "event.category",
+            t("event.category"),
+            locale,
+            sideBySide,
+          )}
         </div>
         <div className="flex items-center gap-2">
           <span
@@ -143,8 +171,15 @@ export function EventDetailSheet() {
         )}
 
       <div className="mt-4 rounded-2xl bg-[color:var(--surface-elevated)] p-4">
-        <div className="mb-2 text-[13px] text-[color:var(--foreground-secondary)]">
-          {t("event.details")}
+        <div
+          className={`mb-2 text-[13px] text-[color:var(--foreground-secondary)]${locale === "vi" && sideBySide ? " font-nom" : ""}`}
+        >
+          {formatEventFormLabel(
+            "event.details",
+            t("event.details"),
+            locale,
+            sideBySide,
+          )}
         </div>
         <p className="whitespace-pre-wrap text-[15px] leading-relaxed">{intro}</p>
       </div>

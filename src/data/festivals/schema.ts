@@ -26,6 +26,11 @@ export const FestivalEntrySchema = z.object({
   flags: z
     .object({
       lastDayOfMonth12: z.boolean().optional(),
+      /**
+       * Korean Hansik rule: Gregorian date = previous Winter Solstice
+       * (solar-term index 18) in this calendar's timezone + N days.
+       */
+      daysAfterPrevWinterSolstice: z.number().int().positive().optional(),
     })
     .default({}),
 });

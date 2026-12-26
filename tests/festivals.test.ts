@@ -51,8 +51,13 @@ describe("festival packs", () => {
     }
   });
 
-  it("uses Wikimedia Commons photo URLs (not local SVGs)", () => {
+  it("uses Wikimedia Commons photo URLs or intentionally empty images (not local SVGs)", () => {
     for (const f of ALL) {
+      if (!f.image) {
+        expect(f.image).toBe("");
+        expect(f.imageCredit ?? "").toBe("");
+        continue;
+      }
       expect(f.image).toMatch(/^https:\/\/upload\.wikimedia\.org\//);
       expect(f.image).not.toMatch(/\.svg(\?|$)/i);
       expect(f.imageCredit?.length ?? 0).toBeGreaterThan(0);
