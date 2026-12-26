@@ -1,14 +1,24 @@
 import { describe, expect, it } from "vitest";
 import { SANFU_SHUJIU_MARKERS } from "@/data/festivals";
 import {
+  defaultShowSanfuShujiu,
   findNthGengDayOnOrAfter,
   getSanfuForYear,
   getShujiuStartsForSolsticeYear,
   getSolarTerms,
   sanfuShujiuOnDate,
+  type CalendarSystem,
 } from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
-import { DEFAULT_SETTINGS, SettingsSchema } from "@/lib/db/schema";
+import {
+  DEFAULT_SETTINGS,
+  SettingsSchema,
+  type AppSettings,
+} from "@/lib/db/schema";
+import {
+  resolveShowSanfuShujiu,
+  withLinkedSanfuShujiu,
+} from "@/lib/sanfu-shujiu-setting";
 import en from "@/i18n/messages/en";
 import zhCN from "@/i18n/messages/zh-CN";
 import zhTW from "@/i18n/messages/zh-TW";
@@ -128,9 +138,14 @@ describe("calendar display & toggle", () => {
     expect(items.map((i) => i.id)).not.toContain("ss-chufu");
   });
 
-  it("defaults showSanfuShujiu to true", () => {
+  it("defaults showSanfuShujiu on for cn (schema / DEFAULT_SETTINGS)", () => {
+    expect(DEFAULT_SETTINGS.calendarSystem).toBe("cn");
     expect(DEFAULT_SETTINGS.showSanfuShujiu).toBe(true);
+    expect(DEFAULT_SETTINGS.showSanfuShujiuManual).toBe(false);
     expect(SettingsSchema.parse({ id: "app" }).showSanfuShujiu).toBe(true);
+    expect(SettingsSchema.parse({ id: "app" }).showSanfuShujiuManual).toBe(
+      false,
+    );
   });
 
   it("settings labels and order keys match product copy", () => {
@@ -163,5 +178,150 @@ describe("calendar display & toggle", () => {
     expect(chufu.hanzi.ko).toBe("初伏");
     expect(chufu.titles.vi).toBe("Sơ phục");
     expect(chufu.hanzi.vi).toBe("初伏");
+  });
+});
+
+describe("showSanfuShujiu system defaults & linking", () => {
+  it.each([
+    ["cn", true],
+    ["vi", true],
+    ["kr", true],
+    ["jp", false],
+  ] as const)(
+    "defaultShowSanfuShujiu(%s) → %s",
+    (system: CalendarSystem, expected: boolean) => {
+      expect(defaultShowSanfuShujiu(system)).toBe(expected);
+    },
+  );
+
+  it("resolveShowSanfuShujiu follows system when not manually overridden", () => {
+    for (const system of ["cn", "vi", "kr", "jp"] as const) {
+      expect(
+        resolveShowSanfuShujiu({
+          calendarSystem: system,
+          showSanfuShujiu: !defaultShowSanfuShujiu(system),
+          showSanfuShujiuManual: false,
+        }),
+      ).toBe(defaultShowSanfuShujiu(system));
+    }
+  });
+
+  it("resolveShowSanfuShujiu keeps the manual value under any system", () => {
+    expect(
+      resolveShowSanfuShujiu({
+        calendarSystem: "jp",
+        showSanfuShujiu: true,
+        showSanfuShujiuManual: true,
+      }),
+    ).toBe(true);
+    expect(
+      resolveShowSanfuShujiu({
+        calendarSystem: "cn",
+        showSanfuShujiu: false,
+        showSanfuShujiuManual: true,
+      }),
+    ).toBe(false);
+  });
+
+  it("switching calendar system without override adopts the target default", () => {
+    const base: AppSettings = {
+      ...DEFAULT_SETTINGS,
+      calendarSystem: "cn",
+      showSanfuShujiu: true,
+      showSanfuShujiuManual: false,
+    };
+    expect(withLinkedSanfuShujiu(base, { calendarSystem: "jp" })).toEqual({
+      calendarSystem: "jp",
+      showSanfuShujiu: false,
+    });
+    expect(
+      withLinkedSanfuShujiu(
+        { ...base, calendarSystem: "jp", showSanfuShujiu: false },
+        { calendarSystem: "kr" },
+      ),
+    ).toEqual({
+      calendarSystem: "kr",
+      showSanfuShujiu: true,
+    });
+    expect(
+      withLinkedSanfuShujiu(
+        { ...base, calendarSystem: "jp", showSanfuShujiu: false },
+        { calendarSystem: "vi" },
+      ),
+    ).toEqual({
+      calendarSystem: "vi",
+      showSanfuShujiu: true,
+    });
+  });
+
+  it("switching calendar system with a manual override leaves the toggle alone", () => {
+    const manualOnJp: AppSettings = {
+      ...DEFAULT_SETTINGS,
+      calendarSystem: "jp",
+      showSanfuShujiu: true,
+      showSanfuShujiuManual: true,
+    };
+    expect(
+      withLinkedSanfuShujiu(manualOnJp, { calendarSystem: "cn" }),
+    ).toEqual({ calendarSystem: "cn" });
+
+    const manualOffCn: AppSettings = {
+      ...DEFAULT_SETTINGS,
+      calendarSystem: "cn",
+      showSanfuShujiu: false,
+      showSanfuShujiuManual: true,
+    };
+    expect(
+      withLinkedSanfuShujiu(manualOffCn, { calendarSystem: "jp" }),
+    ).toEqual({ calendarSystem: "jp" });
+  });
+
+  it("manual toggle marks showSanfuShujiuManual and persists the choice", () => {
+    const base: AppSettings = {
+      ...DEFAULT_SETTINGS,
+      calendarSystem: "jp",
+      showSanfuShujiu: false,
+      showSanfuShujiuManual: false,
+    };
+    const toggled = withLinkedSanfuShujiu(base, { showSanfuShujiu: true });
+    expect(toggled).toEqual({
+      showSanfuShujiu: true,
+      showSanfuShujiuManual: true,
+    });
+
+    const afterToggle: AppSettings = {
+      ...base,
+      showSanfuShujiu: true,
+      showSanfuShujiuManual: true,
+    };
+    const afterSystemSwitch = withLinkedSanfuShujiu(afterToggle, {
+      calendarSystem: "cn",
+    });
+    expect(afterSystemSwitch).toEqual({ calendarSystem: "cn" });
+    expect(
+      resolveShowSanfuShujiu({
+        calendarSystem: "cn",
+        showSanfuShujiu: true,
+        showSanfuShujiuManual: true,
+      }),
+    ).toBe(true);
+  });
+
+  it("language-linked calendarSystem change still updates when not overridden", () => {
+    // Mirrors providers: locale switch injects calendarSystem, then link 数伏/数九.
+    const current: AppSettings = {
+      ...DEFAULT_SETTINGS,
+      calendarSystem: "cn",
+      showSanfuShujiu: true,
+      showSanfuShujiuManual: false,
+    };
+    const patch = withLinkedSanfuShujiu(current, {
+      localeMode: "manual",
+      locale: "ja",
+      calendarSystem: "jp",
+    });
+    expect(patch.showSanfuShujiu).toBe(false);
+    expect(patch.calendarSystem).toBe("jp");
+    expect(patch.showSanfuShujiuManual).toBeUndefined();
   });
 });
