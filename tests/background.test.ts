@@ -55,9 +55,9 @@ describe("background presets and compress helper", () => {
       "bamboo",
       "pavilion",
       "wave",
-      "doorgods",
+      "luckygods",
       "papercut",
-      "nianhua",
+      "cranes",
     ]);
     expect(BACKGROUND_PRESETS.filter((p) => p.style === "photo")).toHaveLength(
       6,

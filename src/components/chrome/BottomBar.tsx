@@ -19,11 +19,11 @@ export function BottomBar({ onToday }: BottomBarProps) {
       >
         {t("today")}
       </button>
-      <div className="glass-pill flex items-center gap-0.5 p-1.5">
+      <div className="glass-pill flex items-center gap-1 p-1.5">
         <button
           type="button"
           onClick={() => openSheet("archive")}
-          className="flex h-10 w-10 items-center justify-center rounded-full text-[color:var(--foreground)]"
+          className="flex h-11 w-11 items-center justify-center rounded-full text-[color:var(--foreground)]"
           aria-label={t("archive")}
           title={t("archive")}
         >
@@ -32,7 +32,7 @@ export function BottomBar({ onToday }: BottomBarProps) {
         <button
           type="button"
           onClick={() => openSheet("settings")}
-          className="flex h-10 w-10 items-center justify-center rounded-full text-[color:var(--foreground)]"
+          className="flex h-11 w-11 items-center justify-center rounded-full text-[color:var(--foreground)]"
           aria-label={t("settings")}
           title={t("settings")}
         >

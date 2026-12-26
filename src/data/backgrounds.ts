@@ -6,9 +6,9 @@ export const BACKGROUND_PRESET_IDS = [
   "bamboo",
   "pavilion",
   "wave",
-  "doorgods",
+  "luckygods",
   "papercut",
-  "nianhua",
+  "cranes",
 ] as const;
 
 export type BackgroundPresetId = (typeof BACKGROUND_PRESET_IDS)[number];
@@ -23,9 +23,9 @@ export interface BackgroundPreset {
     | "settings.background.preset.bamboo"
     | "settings.background.preset.pavilion"
     | "settings.background.preset.wave"
-    | "settings.background.preset.doorgods"
+    | "settings.background.preset.luckygods"
     | "settings.background.preset.papercut"
-    | "settings.background.preset.nianhua";
+    | "settings.background.preset.cranes";
   image: string;
   /** Real photo vs illustrated / folk-art style. */
   style: "photo" | "illustration";
@@ -82,10 +82,11 @@ export const BACKGROUND_PRESETS: BackgroundPreset[] = [
       "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/The_Great_Wave_off_Kanagawa.jpg/960px-The_Great_Wave_off_Kanagawa.jpg",
   },
   {
-    id: "doorgods",
-    labelKey: "settings.background.preset.doorgods",
+    id: "luckygods",
+    labelKey: "settings.background.preset.luckygods",
     style: "illustration",
-    image: "https://upload.wikimedia.org/wikipedia/commons/e/ec/Door_god.jpg",
+    image:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Yoshitoshi_The_Seven_Lucky_Gods.jpg/960px-Yoshitoshi_The_Seven_Lucky_Gods.jpg",
   },
   {
     id: "papercut",
@@ -95,11 +96,11 @@ export const BACKGROUND_PRESETS: BackgroundPreset[] = [
       "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/DogYearPaperCutting.jpg/960px-DogYearPaperCutting.jpg",
   },
   {
-    id: "nianhua",
-    labelKey: "settings.background.preset.nianhua",
+    id: "cranes",
+    labelKey: "settings.background.preset.cranes",
     style: "illustration",
     image:
-      "https://upload.wikimedia.org/wikipedia/commons/3/32/Brooklyn_Museum_-_Charm.jpg",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Bian_Jingzhao-Snow_Plum_and_Twin_Cranes.jpg/960px-Bian_Jingzhao-Snow_Plum_and_Twin_Cranes.jpg",
   },
 ];
 

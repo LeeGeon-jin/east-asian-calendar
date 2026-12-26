@@ -41,13 +41,13 @@ export function TopBar({
           </h1>
         ) : null}
       </div>
-      <div className="glass-pill flex items-center gap-0.5 p-1.5">
+      <div className="glass-pill flex items-center gap-1 p-1.5">
         {showViewToggle && (
           <button
             type="button"
             onClick={onToggleWeekMode}
             className={cn(
-              "flex h-10 w-10 items-center justify-center rounded-full text-[color:var(--foreground)]",
+              "flex h-11 w-11 items-center justify-center rounded-full text-[color:var(--foreground)]",
               weekMode === "list" && "bg-[color:var(--event-pill-bg)]",
             )}
             aria-label="Toggle timeline/list"
@@ -62,7 +62,7 @@ export function TopBar({
         <button
           type="button"
           onClick={onSearch}
-          className="flex h-10 w-10 items-center justify-center rounded-full text-[color:var(--foreground)]"
+          className="flex h-11 w-11 items-center justify-center rounded-full text-[color:var(--foreground)]"
           aria-label="Search"
         >
           <IconSearch size={22} />
@@ -70,7 +70,7 @@ export function TopBar({
         <button
           type="button"
           onClick={onAdd}
-          className="flex h-10 w-10 items-center justify-center rounded-full text-[color:var(--foreground)]"
+          className="flex h-11 w-11 items-center justify-center rounded-full text-[color:var(--foreground)]"
           aria-label="Add"
         >
           <IconPlus size={22} />
