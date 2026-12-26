@@ -1,0 +1,49 @@
+import { describe, expect, it } from "vitest";
+import { LOCALES, messageKeys, t, appNameFor } from "@/i18n";
+import en from "@/i18n/messages/en";
+import zhCN from "@/i18n/messages/zh-CN";
+import zhTW from "@/i18n/messages/zh-TW";
+import ja from "@/i18n/messages/ja";
+import ko from "@/i18n/messages/ko";
+import vi from "@/i18n/messages/vi";
+
+const tables = { en, "zh-CN": zhCN, "zh-TW": zhTW, ja, ko, vi } as const;
+
+describe("i18n key completeness", () => {
+  const keys = messageKeys();
+
+  it("has the same key set across all 6 locales", () => {
+    for (const locale of LOCALES) {
+      const tableKeys = Object.keys(tables[locale]).sort();
+      expect(tableKeys).toEqual([...keys].sort());
+    }
+  });
+
+  it("has no empty strings", () => {
+    for (const locale of LOCALES) {
+      for (const key of keys) {
+        expect(tables[locale][key].length).toBeGreaterThan(0);
+      }
+    }
+  });
+
+  it("localized app names match spec", () => {
+    expect(appNameFor("zh-CN")).toBe("农历宝");
+    expect(appNameFor("zh-TW")).toBe("農曆寶");
+    expect(appNameFor("en")).toBe("Chinese Calendar");
+    expect(appNameFor("ja")).toBe("旧暦こよみ");
+    expect(appNameFor("ko")).toBe("음력달력");
+    expect(appNameFor("vi")).toBe("Lịch Âm Bảo");
+  });
+
+  it("English copy never uses forbidden Lunar terminology", () => {
+    const blob = Object.values(en).join("\n");
+    expect(blob).not.toMatch(/\bLunar\b/);
+    expect(blob).not.toMatch(/Lunar Calendar/);
+    expect(blob).not.toMatch(/Lunar New Year/);
+  });
+
+  it("t() interpolates variables", () => {
+    expect(t("en", "moreEvents", { n: 2 })).toBe("+2");
+  });
+});
