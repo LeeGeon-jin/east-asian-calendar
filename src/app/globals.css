@@ -1,5 +1,18 @@
 @import "tailwindcss";
 
+/*
+ * NomNaTong subset — MIT, Vietnamese Nôm Preservation Foundation
+ * (nomfoundation/font v5.20). Covers Chữ Nôm / CJK Ext-B glyphs used by
+ * Vietnamese hanziSideBySide month labels (𣎃, 𠬠, 𨒒, …).
+ */
+@font-face {
+  font-family: "NomNaTongSubset";
+  src: url("/fonts/nom-subset.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
 :root {
   --accent: #ff3b30;
   --surface: #f2f2f7;
@@ -19,7 +32,8 @@
   --safe-bottom: env(safe-area-inset-bottom, 0px);
   --phone-width: 390px;
   --font-system: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display",
-    "Segoe UI", "PingFang SC", "Hiragino Sans", "Noto Sans CJK", system-ui, sans-serif;
+    "Segoe UI", "PingFang SC", "Hiragino Sans", "Noto Sans CJK", "NomNaTongSubset",
+    system-ui, sans-serif;
 }
 
 [data-theme="dark"] {

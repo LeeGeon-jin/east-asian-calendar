@@ -6,7 +6,7 @@ import {
   daysInTraditionalMonth,
   formatMonthTitle,
   formatTraditionalDay,
-  formatYearStemBranch,
+  formatYearViewTitle,
   monthsInTraditionalYear,
   todayInSystem,
   toTraditional,
@@ -42,15 +42,15 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
         return (
           <section key={year} className="mb-8">
             <div className="mb-1 text-center">
-              <h2 className="text-[32px] font-bold text-[color:var(--accent)]">
-                {formatYearStemBranch(year, locale, sideBySide)} · {year}
+              <h2 className="text-[28px] font-bold leading-tight tracking-tight text-[color:var(--accent)] sm:text-[32px]">
+                {formatYearViewTitle(year, locale, sideBySide)}
               </h2>
               <div className="mt-1 text-[12px] text-[color:var(--foreground-secondary)]">
                 — {formatMonthTitle(1, false, locale, sideBySide)} ·{" "}
                 {months.length === 13 ? "13" : "12"} —
               </div>
             </div>
-            <div className="grid grid-cols-2 gap-4">
+            <div className="grid grid-cols-2 gap-3">
               {months.map((m) => {
                 const days = daysInTraditionalMonth(
                   year,
@@ -76,7 +76,7 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
                     onClick={() => onOpenMonth(year, m.month, m.isLeapMonth)}
                     className="rounded-xl p-2 text-left hover:bg-[color:var(--event-pill-bg)]"
                   >
-                    <div className="mb-1 truncate whitespace-nowrap text-[14px] font-semibold">
+                    <div className="mb-1 truncate whitespace-nowrap text-[12px] font-semibold leading-tight sm:text-[13px]">
                       {formatMonthTitle(m.month, m.isLeapMonth, locale, sideBySide)}
                     </div>
                     <div className="grid grid-cols-7 gap-px text-center text-[9px] text-[color:var(--foreground-secondary)]">

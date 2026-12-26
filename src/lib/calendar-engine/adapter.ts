@@ -290,19 +290,6 @@ export function formatTraditionalMonth(
   isLeapMonth: boolean,
   locale: AppLocale,
 ): string {
-  const leapPrefix =
-    locale === "zh-CN"
-      ? "闰"
-      : locale === "zh-TW"
-        ? "閏"
-        : locale === "ja"
-          ? "閏"
-          : locale === "ko"
-            ? "윤"
-            : locale === "vi"
-              ? "nhuận "
-              : "Leap ";
-
   let base: string;
   if (locale === "zh-CN") base = MONTH_ZH[month] ?? `${month}月`;
   else if (locale === "zh-TW") base = MONTH_ZH_TW[month] ?? `${month}月`;
@@ -324,12 +311,23 @@ export function formatTraditionalMonth(
       "Một",
       "Chạp",
     ];
+    // Word order matches Hán-Nôm: `tháng Sáu nhuận` ↔ `𣎃𦒹潤`
     base = `tháng ${names[month] ?? month}`;
+    return isLeapMonth ? `${base} nhuận` : base;
   } else {
     base = MONTH_ZH_TW[month] ?? `M${month}`;
   }
 
-  return isLeapMonth ? `${leapPrefix}${base}` : base;
+  if (!isLeapMonth) return base;
+  const leapPrefix =
+    locale === "zh-CN"
+      ? "闰"
+      : locale === "zh-TW" || locale === "ja"
+        ? "閏"
+        : locale === "ko"
+          ? "윤"
+          : "Leap ";
+  return `${leapPrefix}${base}`;
 }
 
 /** Gregorian month label for the 1st-of-month small text (with underline in UI) */

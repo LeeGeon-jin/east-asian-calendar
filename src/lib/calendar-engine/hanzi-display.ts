@@ -23,6 +23,7 @@ const BRANCH_KO = [
   "해",
 ] as const;
 
+/** Traditional Chinese month names (ko / en side-by-side). */
 const MONTH_HANZI = [
   "",
   "正月",
@@ -39,6 +40,27 @@ const MONTH_HANZI = [
   "臘月",
 ] as const;
 
+/**
+ * Strict word-for-word Vietnamese Hán-Nôm for `tháng …`.
+ * `tháng` = 𣎃 (U+23383); leap suffix `nhuận` = 潤.
+ * Never substitute Chinese month synonyms like 冬月 / 十月 / 臘月.
+ */
+export const MONTH_NOM_VI = [
+  "",
+  "𣎃正", // tháng Giêng
+  "𣎃𠄩", // tháng Hai
+  "𣎃𠀧", // tháng Ba
+  "𣎃四", // tháng Tư
+  "𣎃𠄼", // tháng Năm
+  "𣎃𦒹", // tháng Sáu
+  "𣎃𦉱", // tháng Bảy
+  "𣎃𠔭", // tháng Tám
+  "𣎃𠃩", // tháng Chín
+  "𣎃𨒒", // tháng Mười
+  "𣎃𠬠", // tháng Một
+  "𣎃臘", // tháng Chạp
+] as const;
+
 /** Localized year stem-branch for the active UI language (no forced Hanzi). */
 export function getYearStemBranchLocalized(
   traditionalYear: number,
@@ -49,11 +71,8 @@ export function getYearStemBranchLocalized(
     return `${STEM_KO[p.stemIndex]}${BRANCH_KO[p.branchIndex]}`;
   }
   if (locale === "en") {
-    // "Bing Wu" → "Bingwu" (compact pinyin for titles)
-    return yearPillar(traditionalYear, { lang: "en" })
-      .label.split(/\s+/)
-      .map((part, i) => (i === 0 ? part : part.toLowerCase()))
-      .join("");
+    // "Ding Wei" → "Ding-Wei"
+    return yearPillar(traditionalYear, { lang: "en" }).label.replace(/\s+/g, "-");
   }
   if (locale === "vi") {
     return yearPillar(traditionalYear, { lang: "vi" }).label;
@@ -66,11 +85,19 @@ export function getYearStemBranchHanzi(traditionalYear: number): string {
   return yearPillar(traditionalYear, { lang: "zh", terms: "han" }).label;
 }
 
-/** Traditional Chinese month name (閏 for leap). */
+/**
+ * Side-by-side month characters for the active locale.
+ * Vietnamese → word-for-word Chữ Hán-Nôm; others → traditional Chinese.
+ */
 export function formatTraditionalMonthHanzi(
   month: number,
   isLeapMonth: boolean,
+  locale: AppLocale = "zh-TW",
 ): string {
+  if (locale === "vi") {
+    const base = MONTH_NOM_VI[month] ?? `𣎃${month}`;
+    return isLeapMonth ? `${base}潤` : base;
+  }
   const base = MONTH_HANZI[month] ?? `${month}月`;
   return isLeapMonth ? `閏${base}` : base;
 }
@@ -132,7 +159,24 @@ export function formatYearStemBranch(
   return joinWithHanzi(primary, hanzi);
 }
 
-/** Big / mini month title parts (primary + optional Hanzi). */
+/**
+ * Year-view big title: `Đinh Mùi · 丁未 · 2027` / `정미 · 丁未 · 2027` / `Ding-Wei · 丁未 · 2027`.
+ */
+export function formatYearViewTitle(
+  traditionalYear: number,
+  locale: AppLocale,
+  sideBySide: boolean,
+): string {
+  const primary = getYearStemBranchLocalized(traditionalYear, locale);
+  if (!sideBySide || !localeShowsHanziSideBySide(locale)) {
+    return `${primary} · ${traditionalYear}`;
+  }
+  const hanzi = getYearStemBranchHanzi(traditionalYear);
+  if (hanzi === primary) return `${primary} · ${traditionalYear}`;
+  return `${primary} · ${hanzi} · ${traditionalYear}`;
+}
+
+/** Big / mini month title parts (primary + optional Hanzi / Hán-Nôm). */
 export function monthTitleParts(
   month: number,
   isLeapMonth: boolean,
@@ -142,13 +186,13 @@ export function monthTitleParts(
   const primary = formatMonthPrimary(month, isLeapMonth, locale, sideBySide);
   return sideBySideParts(
     primary,
-    formatTraditionalMonthHanzi(month, isLeapMonth),
+    formatTraditionalMonthHanzi(month, isLeapMonth, locale),
     sideBySide,
     locale,
   );
 }
 
-/** Big / mini month title, optionally with Hanzi. */
+/** Big / mini month title, optionally with Hanzi / Hán-Nôm. */
 export function formatMonthTitle(
   month: number,
   isLeapMonth: boolean,
@@ -161,9 +205,9 @@ export function formatMonthTitle(
 
 /**
  * Sticky / section month heading:
- * vi `Bính Ngọ · tháng Mười（丙午 · 十月）`
+ * vi `Bính Ngọ · tháng Mười（丙午 · 𣎃𨒒）`
  * ko `병오 · 10월（丙午 · 十月）`
- * en `Bingwu · Month 10 (丙午 · 十月)`
+ * en `Bing-Wu · Month 10 (丙午 · 十月)`
  */
 export function formatMonthSectionTitle(
   year: number,
@@ -177,7 +221,7 @@ export function formatMonthSectionTitle(
   const primary = `${yearPrimary} · ${monthPrimary}`;
   if (!sideBySide || !localeShowsHanziSideBySide(locale)) return primary;
   const yearHanzi = getYearStemBranchHanzi(year);
-  const monthHanzi = formatTraditionalMonthHanzi(month, isLeapMonth);
+  const monthHanzi = formatTraditionalMonthHanzi(month, isLeapMonth, locale);
   if (locale === "en") {
     return `${primary} (${yearHanzi} · ${monthHanzi})`;
   }
@@ -202,7 +246,7 @@ export function formatTraditionalMonthDay(
 
 /**
  * Detail / week header date line with optional year stem and side-by-side Hanzi.
- * Examples (vi, on): `Bính Ngọ · tháng Mười 14（丙午 · 十月）`
+ * Examples (vi, on): `Bính Ngọ · tháng Mười 14（丙午 · 𣎃𨒒）`
  */
 export function formatTraditionalDateTitle(options: {
   year: number;
@@ -229,7 +273,7 @@ export function formatTraditionalDateTitle(options: {
   if (!sideBySide || !localeShowsHanziSideBySide(locale)) return primary;
 
   const yearHanzi = getYearStemBranchHanzi(year);
-  const monthHanzi = formatTraditionalMonthHanzi(month, isLeapMonth);
+  const monthHanzi = formatTraditionalMonthHanzi(month, isLeapMonth, locale);
   const hanzi = includeYearStem
     ? `${yearHanzi} · ${monthHanzi}`
     : monthHanzi;
