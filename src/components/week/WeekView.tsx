@@ -3,8 +3,8 @@
 import { useEffect, useMemo, useState } from "react";
 import { useApp } from "@/app/providers";
 import {
-  formatGregorianDate,
   formatGregorianDayNumber,
+  formatSolarDateWithDayStem,
   formatTraditionalDateTitle,
   formatTraditionalDay,
   formatTraditionalDayCell,
@@ -214,8 +214,10 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
           </div>
         )}
         <div className="text-[16px] text-[color:var(--foreground-secondary)]">
-          {formatGregorianDate(trad.solarDate, locale)}
-          {settings.showGanZhi ? ` · ${trad.dayStemBranch}` : ""}
+          {formatSolarDateWithDayStem(trad.solarDate, locale, {
+            showGanZhi: settings.showGanZhi,
+            sideBySide,
+          })}
         </div>
       </div>
 
