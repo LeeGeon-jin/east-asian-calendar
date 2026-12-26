@@ -29,3 +29,11 @@ export function defaultSystemForLocale(
   // zh-CN, zh-TW, en → Chinese system
   return "cn";
 }
+
+/**
+ * Default for the 数伏/数九 (`showSanfuShujiu`) toggle by calendar system.
+ * On for Chinese / Vietnamese / Korean; off for Japanese.
+ */
+export function defaultShowSanfuShujiu(system: CalendarSystem): boolean {
+  return system !== "jp";
+}

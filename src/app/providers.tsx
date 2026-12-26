@@ -26,7 +26,11 @@ import {
   type AppSettings,
   type UserEvent,
 } from "@/lib/db/schema";
-import { defaultSystemForLocale } from "@/lib/calendar-engine";
+import {
+  defaultShowSanfuShujiu,
+  defaultSystemForLocale,
+} from "@/lib/calendar-engine";
+import { withLinkedSanfuShujiu } from "@/lib/sanfu-shujiu-setting";
 import { defaultWeekStartForLocale } from "@/lib/week-start";
 
 export type ViewMode = "month" | "year" | "week";
@@ -118,9 +122,13 @@ export function AppProvider({ children }: { children: ReactNode }) {
         if (s.calendarSystem === "cn" && loc !== "en" && loc !== "zh-CN" && loc !== "zh-TW") {
           s.calendarSystem = defaultSystemForLocale(loc);
         }
-        // No persisted row yet (shared DEFAULT_SETTINGS singleton) → seed weekStart.
+        // No persisted row yet (shared DEFAULT_SETTINGS singleton) → seed weekStart
+        // and 数伏/数九 from the linked calendar system.
         if (s === DEFAULT_SETTINGS) {
           s.weekStart = defaultWeekStartForLocale(loc);
+          if (!s.showSanfuShujiuManual) {
+            s.showSanfuShujiu = defaultShowSanfuShujiu(s.calendarSystem);
+          }
         }
         s.locale = loc;
       }
@@ -156,9 +164,11 @@ export function AppProvider({ children }: { children: ReactNode }) {
       const linkedWeek = defaultWeekStartForLocale(loc);
       if (!patch.weekStart) patch = { ...patch, weekStart: linkedWeek };
     }
+    // Calendar system → 数伏/数九 default unless the user manually overrode it
+    patch = withLinkedSanfuShujiu(settings, patch);
     const next = await saveSettings(patch);
     setSettings(next);
-  }, []);
+  }, [settings]);
 
   const refreshEvents = useCallback(async () => {
     setEvents(await listEvents());

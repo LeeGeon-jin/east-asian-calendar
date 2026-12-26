@@ -2,6 +2,7 @@ import Dexie, { type Table } from "dexie";
 import { z } from "zod";
 import type { CalendarSystem } from "@/lib/calendar-engine";
 import type { Locale } from "@/i18n";
+import { resolveShowSanfuShujiu } from "@/lib/sanfu-shujiu-setting";
 import { defaultWeekStartForLocale } from "@/lib/week-start";
 
 export const UserEventSchema = z.object({
@@ -46,6 +47,11 @@ export const SettingsSchema = z.object({
   hanziSideBySide: z.boolean().default(true),
   /** Sanfu (三伏) & Shujiu (数九) seasonal first-day markers. */
   showSanfuShujiu: z.boolean().default(true),
+  /**
+   * When false, `showSanfuShujiu` follows the calendar-system default
+   * (on for cn/vi/kr, off for jp). Set true when the user toggles it.
+   */
+  showSanfuShujiuManual: z.boolean().default(false),
   showRokuyo: z.boolean().default(false),
   /** Kept for old backup JSON compatibility; both Xiaonian days always display. */
   xiaonianDay: z.union([z.literal(23), z.literal(24)]).default(23),
@@ -72,6 +78,7 @@ export const DEFAULT_SETTINGS: AppSettings = {
   showGanZhi: false,
   hanziSideBySide: true,
   showSanfuShujiu: true,
+  showSanfuShujiuManual: false,
   showRokuyo: false,
   xiaonianDay: 23,
   packEthnic: false,
@@ -132,6 +139,17 @@ export class CalendarDB extends Dexie {
 
 export const db = typeof indexedDB !== "undefined" ? new CalendarDB() : null;
 
+function finalizeSettings(parsed: AppSettings): AppSettings {
+  // No manual override → keep the effective toggle aligned with calendar system.
+  if (!parsed.showSanfuShujiuManual) {
+    const linked = resolveShowSanfuShujiu(parsed);
+    if (linked !== parsed.showSanfuShujiu) {
+      return { ...parsed, showSanfuShujiu: linked };
+    }
+  }
+  return parsed;
+}
+
 export async function getSettings(): Promise<AppSettings> {
   if (!db) return DEFAULT_SETTINGS;
   const row = await db.settings.get("app");
@@ -141,17 +159,21 @@ export async function getSettings(): Promise<AppSettings> {
   if (!("weekStart" in raw)) {
     const locale =
       typeof raw.locale === "string" ? raw.locale : DEFAULT_SETTINGS.locale;
-    return SettingsSchema.parse({
-      ...raw,
-      weekStart: defaultWeekStartForLocale(locale),
-    });
+    return finalizeSettings(
+      SettingsSchema.parse({
+        ...raw,
+        weekStart: defaultWeekStartForLocale(locale),
+      }),
+    );
   }
-  return SettingsSchema.parse(row);
+  return finalizeSettings(SettingsSchema.parse(row));
 }
 
 export async function saveSettings(patch: Partial<AppSettings>): Promise<AppSettings> {
   const current = await getSettings();
-  const next = SettingsSchema.parse({ ...current, ...patch, id: "app" });
+  const next = finalizeSettings(
+    SettingsSchema.parse({ ...current, ...patch, id: "app" }),
+  );
   if (db) await db.settings.put(next);
   return next;
 }
