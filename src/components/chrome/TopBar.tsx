@@ -1,5 +1,6 @@
 "use client";
 
+import { useApp } from "@/app/providers";
 import { cn } from "@/lib/cn";
 import { IconGrid, IconList, IconPlus, IconSearch } from "./icons";
 
@@ -24,6 +25,7 @@ export function TopBar({
   onSearch,
   onAdd,
 }: TopBarProps) {
+  const { t } = useApp();
   return (
     <header className="no-print z-30 flex items-center justify-between gap-2 px-3 pb-2 pt-[calc(0.5rem+var(--safe-top))]">
       <div className="min-w-0 flex-1">
@@ -50,7 +52,7 @@ export function TopBar({
               "flex h-11 w-11 items-center justify-center rounded-full text-[color:var(--foreground)]",
               weekMode === "list" && "bg-[color:var(--event-pill-bg)]",
             )}
-            aria-label="Toggle timeline/list"
+            aria-label={`${t("timeline")} / ${t("list")}`}
           >
             {weekMode === "list" ? (
               <IconList size={22} />
@@ -63,7 +65,7 @@ export function TopBar({
           type="button"
           onClick={onSearch}
           className="flex h-11 w-11 items-center justify-center rounded-full text-[color:var(--foreground)]"
-          aria-label="Search"
+          aria-label={t("search")}
         >
           <IconSearch size={22} />
         </button>
@@ -71,7 +73,7 @@ export function TopBar({
           type="button"
           onClick={onAdd}
           className="flex h-11 w-11 items-center justify-center rounded-full text-[color:var(--foreground)]"
-          aria-label="Add"
+          aria-label={t("add")}
         >
           <IconPlus size={22} />
         </button>

@@ -88,9 +88,9 @@ describe("i18n key completeness", () => {
     expect(ja["settings.tab.general"]).toBe("一般");
     expect(ja["settings.tab.appearance"]).toBe("外観");
     expect(ko["settings.tab.general"]).toBe("일반");
-    expect(ko["settings.tab.appearance"]).toBe("모양");
+    expect(ko["settings.tab.appearance"]).toBe("화면");
     expect(vi["settings.tab.general"]).toBe("Chung");
-    expect(vi["settings.tab.appearance"]).toBe("Giao diện");
+    expect(vi["settings.tab.appearance"]).toBe("Sắc thái");
 
     for (const locale of LOCALES) {
       if (locale === "en") continue;

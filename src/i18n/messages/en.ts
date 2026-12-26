@@ -41,8 +41,6 @@ const en = {
   "settings.festivals.ganZhi": "Stem-Branch (Gan-Zhi)",
   "settings.festivals.hanziSideBySide": "Show traditional Hanzi / Han-Nom side-by-side",
   "settings.festivals.rokuyo": "Japanese Rokuyo",
-  "settings.festivals.xiaonian23": "Chinese Xiaonian on 23rd",
-  "settings.festivals.xiaonian24": "Chinese Xiaonian on 24th",
   "settings.festivals.pack.ethnic": "Ethnic minority festivals (coming in Step 2)",
   "settings.festivals.pack.regional": "Regional folk festivals (coming in Step 2)",
   "settings.festivals.pack.daoist": "Daoist festivals (coming in Step 2)",

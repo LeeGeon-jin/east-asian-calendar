@@ -106,7 +106,7 @@
       "en": "The Peach Festival, also called Hinamatsuri, falls on the third of the third month in the Japanese old calendar. Families display hina dolls and offer diamond-shaped rice cakes, sweet white sake, and peach blossoms, praying for girls’ healthy growth. In peach-blossom season, an old purification festival joins a blessing for children.",
       "ja": "桃の節句は旧暦の三月三日で、雛祭り、上巳とも呼ばれます。雛人形を飾り、菱餅や白酒、桃の花を供えて、女の子の健やかな成長を願います。桃の花が咲くころ、祓えの古い意味と子どもへの祝福が重なります。",
       "ko": "복숭아 명절은 일본 구력 삼월 삼짇날로, 히나마쓰리·상사라고도 합니다. 집에 히나 인형을 진열하고 히시모치와 흰 술, 복숭아꽃을 올리며 여자아이의 건강한 성장을 빕니다. 복숭아꽃이 필 무렵, 부정을 씻던 옛뜻과 아이에 대한 축복이 포개집니다.",
-      "vi": "Tết hoa đào, còn gọi Hinamatsuri, nhằm mùng ba tháng Ba lịch cũ Nhật Bản. Nhà bày búp bê hina, dâng bánh hishimochi, rượu trắng ngọt và hoa đào, cầu bé gái lớn khỏe. Mùa hoa đào nở, lễ tẩy uế xưa gặp lời chúc cho trẻ thơ."
+      "vi": "Tết hoa đào, còn gọi Hinamatsuri, nhằm mùng ba tháng Ba lịch cũ Nhật Bản. Nhà bày tượng hình nhân Hina, dâng bánh hishimochi, rượu trắng ngọt và hoa đào, cầu bé gái lớn khỏe. Mùa hoa đào nở, lễ tẩy uế xưa gặp lời chúc cho trẻ thơ."
     },
     "flags": {
       "lastDayOfMonth12": false
@@ -144,7 +144,7 @@
       "en": "The Japanese Boys’ Festival, Tango no Sekku, falls on the fifth of the fifth month in the old calendar and is also called the Iris Festival. Households fly carp streamers, display warrior dolls, bathe with iris leaves, and eat kashiwa rice cakes or chimaki, praying that boys grow strong. The day later became Children’s Day, a blessing for every child.",
       "ja": "端午の節句は旧暦の五月五日で、菖蒲の節句とも呼ばれます。鯉のぼりを揚げ、武者人形を飾り、菖蒲湯に入り、柏餅や粽を食べて、男の子の健やかな成長を願います。のちにこどもの日ともなり、すべての子どもの幸せを祝う日になりました。",
       "ko": "일본 단오는 구력 오월 초닷새로, 창포 명절이라고도 합니다. 잉어 깃발을 달고 무사 인형을 진열하며, 창포탕에 들고 떡갈잎 떡이나 대나무잎에 싼 떡을 먹어 남자아이의 건강한 성장을 빕니다. 뒤에는 어린이날이 되어 모든 아이의 건강을 축복하는 날이 되었습니다.",
-      "vi": "Tết Đoan Ngọ Nhật Bản nhằm mùng năm tháng Năm lịch cũ, còn gọi Tết xương bồ. Nhà treo cờ cá chép, bày búp bê võ sĩ, tắm lá xương bồ, ăn bánh kashiwa hoặc chimaki, cầu bé trai lớn mạnh. Về sau ngày này cũng thành Ngày Thiếu nhi, chúc mọi trẻ em khỏe mạnh."
+      "vi": "Tết Đoan Ngọ Nhật Bản nhằm mùng năm tháng Năm lịch cũ, còn gọi Tết xương bồ. Nhà treo cờ cá chép, bày tượng hình nhân võ sĩ, tắm lá xương bồ, ăn bánh kashiwa hoặc chimaki, cầu bé trai lớn mạnh. Về sau ngày này cũng thành Ngày Thiếu nhi, chúc mọi trẻ em khỏe mạnh."
     },
     "flags": {
       "lastDayOfMonth12": false
@@ -256,7 +256,7 @@
       "zh-CN": "日本月见在旧历八月十五，又称十五夜、中秋名月。人们供奉团子、芒草与芋头，在廊下或庭中赏月，感谢秋收。满月清辉下，季节的馈赠被安静地领受。",
       "zh-TW": "日本月見在舊曆八月十五，又稱十五夜、中秋名月。人們供奉糰子、芒草與芋頭，在廊下或庭中賞月，感謝秋收。滿月清輝下，季節的饋贈被安靜地領受。",
       "en": "Japanese moon viewing falls on the fifteenth of the eighth month in the old calendar and is also called the harvest moon night. People offer rice dumplings, susuki grass, and taro, then watch the moon from a veranda or garden in thanks for the harvest. Under the full moon, the season’s gifts are received in quiet.",
-      "ja": "月見は旧暦の八月十五日で、十五夜、中秋の名月とも呼ばれます。団子やススキ、里芋を供え、縁側や庭で月を眺め、収穫に感謝します。満月の光の下で、季節の恵みを静かに受け取ります。",
+      "ja": "月見は旧暦の八月十五日で、十五夜、中秋の名月とも呼ばれます。団子や芒、里芋を供え、縁側や庭で月を眺め、収穫に感謝します。満月の光の下で、季節の恵みを静かに受け取ります。",
       "ko": "일본 달맞이는 구력 팔월 보름으로, 보름밤·중추명월이라고도 합니다. 경단과 억새, 토란을 올리고 툇마루나 뜰에서 달을 보며 가을걷이에 감사합니다. 보름달 빛 아래 계절의 선물을 고요히 받습니다.",
       "vi": "Ngắm trăng Nhật Bản nhằm rằm tháng Tám lịch cũ, còn gọi đêm rằm, trăng trung thu. Người ta dâng bánh dango, cỏ susuki và khoai sọ, ngồi hiên hoặc sân ngắm trăng, tạ ơn mùa gặt. Dưới trăng rằm, quà của mùa được đón nhận trong yên lặng."
     },

@@ -1,6 +1,7 @@
 "use client";
 
 import type { ReactNode } from "react";
+import { useApp } from "@/app/providers";
 
 interface BottomSheetProps {
   open: boolean;
@@ -20,6 +21,7 @@ export function BottomSheet({
   header,
   translucent = false,
 }: BottomSheetProps) {
+  const { t } = useApp();
   if (!open) return null;
   return (
     <div className="no-print absolute inset-0 z-50 flex flex-col justify-end">
@@ -28,7 +30,7 @@ export function BottomSheet({
         className={`absolute inset-0 transition-colors duration-200 ${
           translucent ? "bg-black/20" : "bg-black/50"
         }`}
-        aria-label="Close overlay"
+        aria-label={t("close")}
         onClick={onClose}
       />
       <div
@@ -45,7 +47,7 @@ export function BottomSheet({
             type="button"
             onClick={onClose}
             className="flex h-9 w-9 items-center justify-center rounded-full bg-[color:var(--event-pill-bg)] text-[20px]"
-            aria-label="Close"
+            aria-label={t("close")}
           >
             ×
           </button>
