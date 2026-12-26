@@ -1,5 +1,9 @@
 import type { CalendarSystem, TraditionalDate } from "@/lib/calendar-engine";
 import { expandYearlyRange } from "@/lib/events/repeat-rules";
+import {
+  buildAlarmTrigger,
+  exportReminderMinutes,
+} from "@/lib/events/reminders";
 import type {
   LeapMonthEventRule,
   LeapMonthRegularRule,
@@ -17,7 +21,7 @@ export interface IcsEventInput {
   /** Base traditional date */
   traditional: TraditionalDate;
   repeat: "none" | "yearlyTraditional" | "monthlyTraditional";
-  reminderMinutes?: number;
+  reminderMinutes?: number | null;
   missingDay30?: MissingDay30Rule;
   leapMonthRegular?: LeapMonthRegularRule;
   leapMonthEvent?: LeapMonthEventRule;
@@ -65,11 +69,15 @@ function stampUtc(d = new Date()): string {
   return d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
 }
 
-function buildAlarm(minutes: number, reminderText = "Reminder"): string {
+function buildAlarm(
+  minutes: number,
+  allDay: boolean,
+  reminderText = "Reminder",
+): string {
   return [
     "BEGIN:VALARM",
     "ACTION:DISPLAY",
-    `TRIGGER:-PT${Math.max(0, minutes)}M`,
+    buildAlarmTrigger(minutes, allDay),
     fold(`DESCRIPTION:${escapeText(reminderText)}`),
     "END:VALARM",
   ].join("\r\n");
@@ -83,7 +91,7 @@ function vevent(opts: {
   allDay: boolean;
   startTime?: string;
   endTime?: string;
-  reminderMinutes?: number;
+  reminderMinutes?: number | null;
   reminderText?: string;
 }): string {
   const lines: string[] = ["BEGIN:VEVENT", `UID:${opts.uid}`, `DTSTAMP:${stampUtc()}`];
@@ -98,8 +106,9 @@ function vevent(opts: {
   }
   lines.push(fold(`SUMMARY:${escapeText(opts.title)}`));
   if (opts.notes) lines.push(fold(`DESCRIPTION:${escapeText(opts.notes)}`));
-  if (opts.reminderMinutes != null && opts.reminderMinutes >= 0) {
-    lines.push(buildAlarm(opts.reminderMinutes, opts.reminderText));
+  const reminder = exportReminderMinutes(opts.reminderMinutes, opts.allDay);
+  if (reminder != null) {
+    lines.push(buildAlarm(reminder, opts.allDay, opts.reminderText));
   }
   lines.push("END:VEVENT");
   return lines.join("\r\n");
@@ -149,7 +158,7 @@ export function exportToIcs(
             allDay: ev.allDay,
             startTime: ev.startTime,
             endTime: ev.endTime,
-            reminderMinutes: ev.reminderMinutes ?? 15,
+            reminderMinutes: ev.reminderMinutes,
             reminderText: options?.reminderText,
           }),
         );
@@ -190,7 +199,7 @@ export function exportToIcs(
                   allDay: ev.allDay,
                   startTime: ev.startTime,
                   endTime: ev.endTime,
-                  reminderMinutes: ev.reminderMinutes ?? 15,
+                  reminderMinutes: ev.reminderMinutes,
                   reminderText: options?.reminderText,
                 }),
               );
@@ -210,7 +219,7 @@ export function exportToIcs(
           allDay: ev.allDay,
           startTime: ev.startTime,
           endTime: ev.endTime,
-          reminderMinutes: ev.reminderMinutes ?? 15,
+          reminderMinutes: ev.reminderMinutes,
           reminderText: options?.reminderText,
         }),
       );

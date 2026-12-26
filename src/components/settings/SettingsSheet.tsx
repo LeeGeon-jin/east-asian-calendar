@@ -135,7 +135,7 @@ export function SettingsSheet() {
           isLeapMonth: e.isLeapMonth,
         },
         repeat: e.repeat,
-        reminderMinutes: e.reminderMinutes ?? 15,
+        reminderMinutes: e.reminderMinutes,
         missingDay30: e.missingDay30,
         leapMonthRegular: e.leapMonthRegular,
         leapMonthEvent: e.leapMonthEvent,
