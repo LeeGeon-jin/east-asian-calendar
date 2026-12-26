@@ -62,6 +62,10 @@ describe("i18n key completeness", () => {
       "settings.background.preset.maple",
       "settings.background.preset.bamboo",
       "settings.background.preset.pavilion",
+      "settings.background.preset.wave",
+      "settings.background.preset.doorgods",
+      "settings.background.preset.papercut",
+      "settings.background.preset.nianhua",
       "event.imageCredit",
     ] as const;
     for (const key of bgKeys) {

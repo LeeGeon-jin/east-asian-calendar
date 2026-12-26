@@ -46,7 +46,7 @@ describe("background settings schema", () => {
 });
 
 describe("background presets and compress helper", () => {
-  it("exports six named presets", () => {
+  it("exports ten named presets (6 photo + 4 illustration)", () => {
     expect(BACKGROUND_PRESETS.map((p) => p.id)).toEqual([
       "mountains",
       "courtyard",
@@ -54,7 +54,17 @@ describe("background presets and compress helper", () => {
       "maple",
       "bamboo",
       "pavilion",
+      "wave",
+      "doorgods",
+      "papercut",
+      "nianhua",
     ]);
+    expect(BACKGROUND_PRESETS.filter((p) => p.style === "photo")).toHaveLength(
+      6,
+    );
+    expect(
+      BACKGROUND_PRESETS.filter((p) => p.style === "illustration"),
+    ).toHaveLength(4);
     for (const preset of BACKGROUND_PRESETS) {
       expect(preset.image.startsWith("https://")).toBe(true);
     }

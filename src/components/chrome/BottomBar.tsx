@@ -1,6 +1,7 @@
 "use client";
 
 import { useApp } from "@/app/providers";
+import { IconArchive, IconSettings } from "./icons";
 
 interface BottomBarProps {
   onToday: () => void;
@@ -14,28 +15,28 @@ export function BottomBar({ onToday }: BottomBarProps) {
       <button
         type="button"
         onClick={onToday}
-        className="glass-pill px-4 py-2 text-[15px] font-semibold"
+        className="glass-pill px-4 py-2.5 text-[15px] font-semibold"
       >
         {t("today")}
       </button>
-      <div className="glass-pill flex items-center p-1">
+      <div className="glass-pill flex items-center gap-0.5 p-1.5">
         <button
           type="button"
           onClick={() => openSheet("archive")}
-          className="flex h-9 w-9 items-center justify-center rounded-full text-[16px]"
+          className="flex h-10 w-10 items-center justify-center rounded-full text-[color:var(--foreground)]"
           aria-label={t("archive")}
           title={t("archive")}
         >
-          ▤
+          <IconArchive size={22} />
         </button>
         <button
           type="button"
           onClick={() => openSheet("settings")}
-          className="flex h-9 w-9 items-center justify-center rounded-full text-[16px]"
+          className="flex h-10 w-10 items-center justify-center rounded-full text-[color:var(--foreground)]"
           aria-label={t("settings")}
           title={t("settings")}
         >
-          ⚙
+          <IconSettings size={22} />
         </button>
       </div>
     </footer>

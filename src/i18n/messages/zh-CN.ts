@@ -65,6 +65,10 @@ const zhCN: Record<MessageKey, string> = {
   "settings.background.preset.maple": "枫叶",
   "settings.background.preset.bamboo": "竹林",
   "settings.background.preset.pavilion": "亭台",
+  "settings.background.preset.wave": "浮世绘浪",
+  "settings.background.preset.doorgods": "门神",
+  "settings.background.preset.papercut": "剪纸",
+  "settings.background.preset.nianhua": "年画",
 
   "event.title": "标题",
   "event.titlePlaceholder": "事件标题",

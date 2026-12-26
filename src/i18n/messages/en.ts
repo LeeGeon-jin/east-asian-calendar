@@ -64,6 +64,10 @@ const en = {
   "settings.background.preset.maple": "Maple",
   "settings.background.preset.bamboo": "Bamboo",
   "settings.background.preset.pavilion": "Pavilion",
+  "settings.background.preset.wave": "Great Wave",
+  "settings.background.preset.doorgods": "Door Gods",
+  "settings.background.preset.papercut": "Paper Cut",
+  "settings.background.preset.nianhua": "New Year Print",
 
   // Event form
   "event.title": "Title",

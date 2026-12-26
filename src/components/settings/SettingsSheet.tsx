@@ -168,6 +168,17 @@ export function SettingsSheet() {
         </div>
       </Section>
 
+      <Section title={t("settings.calendarSystem")}>
+        {(["cn", "kr", "vi", "jp"] as CalendarSystem[]).map((sys) => (
+          <Radio
+            key={sys}
+            checked={settings.calendarSystem === sys}
+            label={t(`settings.system.${sys}`)}
+            onChange={() => toggle("calendarSystem", sys)}
+          />
+        ))}
+      </Section>
+
       <Section title={t("settings.theme")}>
         {(["system", "light", "dark"] as const).map((th) => (
           <Radio
@@ -191,6 +202,7 @@ export function SettingsSheet() {
             <BackgroundChip
               checked={(settings.backgroundMode ?? "none") === "none"}
               label={t("settings.background.none")}
+              placeholder="—"
               onChange={() => updateSettings({ backgroundMode: "none" })}
             />
             {BACKGROUND_PRESETS.map((preset) => (
@@ -214,6 +226,7 @@ export function SettingsSheet() {
               checked={settings.backgroundMode === "upload"}
               label={t("settings.background.upload")}
               thumb={uploadPreview ?? undefined}
+              placeholder="+"
               onChange={() => {
                 if (hasUpload) {
                   void updateSettings({ backgroundMode: "upload" });
@@ -275,17 +288,6 @@ export function SettingsSheet() {
             </div>
           )}
         </div>
-      </Section>
-
-      <Section title={t("settings.calendarSystem")}>
-        {(["cn", "kr", "vi", "jp"] as CalendarSystem[]).map((sys) => (
-          <Radio
-            key={sys}
-            checked={settings.calendarSystem === sys}
-            label={t(`settings.system.${sys}`)}
-            onChange={() => toggle("calendarSystem", sys)}
-          />
-        ))}
       </Section>
 
       <Section title={t("settings.festivals")}>
@@ -410,11 +412,14 @@ function BackgroundChip({
   checked,
   label,
   thumb,
+  placeholder = "—",
   onChange,
 }: {
   checked: boolean;
   label: string;
   thumb?: string;
+  /** Shown in the icon box when there is no thumbnail. */
+  placeholder?: string;
   onChange: () => void;
 }) {
   return (
@@ -438,8 +443,14 @@ function BackgroundChip({
           className="h-12 w-12 rounded-lg object-cover"
         />
       ) : (
-        <span className="flex h-12 w-12 items-center justify-center rounded-lg bg-[color:var(--event-pill-bg)] text-[11px] text-[color:var(--foreground-secondary)]">
-          —
+        <span
+          className={`flex h-12 w-12 items-center justify-center rounded-lg bg-[color:var(--event-pill-bg)] text-[color:var(--foreground-secondary)] ${
+            placeholder === "+"
+              ? "text-[22px] font-light leading-none"
+              : "text-[11px]"
+          }`}
+        >
+          {placeholder}
         </span>
       )}
       <span className="max-w-[5.5rem] leading-tight">{label}</span>
