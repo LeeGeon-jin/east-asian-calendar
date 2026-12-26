@@ -1,0 +1,200 @@
+"use client";
+
+import { useEffect, useMemo, useRef } from "react";
+import { useApp } from "@/app/providers";
+import {
+  daysInTraditionalMonth,
+  formatGregorianMonthLabel,
+  formatTraditionalDay,
+  formatTraditionalMonth,
+  getYearStemBranch,
+  monthsInTraditionalYear,
+  todayInSystem,
+  toTraditional,
+} from "@/lib/calendar-engine";
+import { itemsForGregorianDate } from "@/lib/day-items";
+import { cn } from "@/lib/cn";
+
+interface MonthViewProps {
+  onOpenDay: (ymd: string) => void;
+  onOpenDetail: (ymd: string, id: string) => void;
+  scrollToken?: number;
+}
+
+export function MonthView({ onOpenDay, onOpenDetail, scrollToken }: MonthViewProps) {
+  const { settings, locale, t, events, selectedYmd, focusTraditional, setFocusTraditional } =
+    useApp();
+  const system = settings.calendarSystem;
+  const today = todayInSystem(system);
+  const todayTrad = toTraditional(today, system, locale);
+  const scrollRef = useRef<HTMLDivElement>(null);
+  const todayEl = useRef<HTMLButtonElement>(null);
+
+  const center = focusTraditional ?? {
+    year: todayTrad.year,
+    month: todayTrad.month,
+    isLeapMonth: todayTrad.isLeapMonth,
+  };
+
+  const blocks = useMemo(() => {
+    // previous 2, current, next 3 traditional months
+    const allYears = [center.year - 1, center.year, center.year + 1];
+    const flat: Array<{ year: number; month: number; isLeapMonth: boolean }> = [];
+    for (const y of allYears) {
+      for (const m of monthsInTraditionalYear(y, system)) {
+        flat.push({ year: y, ...m });
+      }
+    }
+    const idx = flat.findIndex(
+      (m) =>
+        m.year === center.year &&
+        m.month === center.month &&
+        m.isLeapMonth === center.isLeapMonth,
+    );
+    const start = Math.max(0, idx - 2);
+    return flat.slice(start, start + 6);
+  }, [center.year, center.month, center.isLeapMonth, system]);
+
+  useEffect(() => {
+    todayEl.current?.scrollIntoView({ block: "center", behavior: "smooth" });
+  }, [scrollToken]);
+
+  const weekdays = [0, 1, 2, 3, 4, 5, 6].map((i) => t(`weekdayShort.${i}` as "weekdayShort.0"));
+
+  const headerMonth = formatTraditionalMonth(
+    center.month,
+    center.isLeapMonth,
+    locale,
+  );
+  const yearLabel = getYearStemBranch(center.year, locale);
+
+  return (
+    <div className="flex min-h-0 flex-1 flex-col">
+      <div className="px-4 pb-1">
+        <div className="text-[28px] font-bold tracking-tight">{headerMonth}</div>
+        <div className="mt-1 grid grid-cols-7 text-center text-[12px] text-[color:var(--foreground-secondary)]">
+          {weekdays.map((w, i) => (
+            <div key={i}>{w}</div>
+          ))}
+        </div>
+      </div>
+      <div ref={scrollRef} className="calendar-scroll scroll-touch min-h-0 flex-1 overflow-y-auto px-2 pb-4">
+        {blocks.map((block) => {
+          const days = daysInTraditionalMonth(
+            block.year,
+            block.month,
+            block.isLeapMonth,
+            system,
+          );
+          if (days.length === 0) return null;
+          const firstDow = (() => {
+            const g = days[0].gregorian;
+            const dt = new Date(Date.UTC(g.year, g.month - 1, g.day));
+            // Monday=0
+            return (dt.getUTCDay() + 6) % 7;
+          })();
+          const label = formatTraditionalMonth(
+            block.month,
+            block.isLeapMonth,
+            locale,
+          );
+          return (
+            <section key={`${block.year}-${block.month}-${block.isLeapMonth}`} className="mb-3">
+              <div className="month-sticky-label sticky top-0 z-10 mb-1 px-2 py-1.5">
+                <div className="text-[15px] font-bold text-[color:var(--accent)]">
+                  {getYearStemBranch(block.year, locale)} · {label}
+                </div>
+              </div>
+              <div className="grid grid-cols-7 gap-y-1">
+                {Array.from({ length: firstDow }).map((_, i) => (
+                  <div key={`pad-${i}`} />
+                ))}
+                {days.map(({ gregorian, traditional }) => {
+                  const ymd = gregorian.date;
+                  const isToday = ymd === today;
+                  const allDayItems = itemsForGregorianDate(
+                    ymd,
+                    system,
+                    locale,
+                    settings,
+                    events,
+                  );
+                  const dayItems = allDayItems.slice(0, 3);
+                  const overflow = allDayItems.length - 3;
+                  const gLabel =
+                    gregorian.day === 1
+                      ? formatGregorianMonthLabel(gregorian.month, locale)
+                      : String(gregorian.day);
+                  return (
+                    <button
+                      key={ymd}
+                      ref={isToday ? todayEl : undefined}
+                      type="button"
+                      onClick={() => {
+                        setFocusTraditional({
+                          year: traditional.year,
+                          month: traditional.month,
+                          isLeapMonth: traditional.isLeapMonth,
+                        });
+                        onOpenDay(ymd);
+                      }}
+                      className="flex min-h-[88px] flex-col items-center px-0.5 py-1 text-center"
+                    >
+                      <div
+                        className={cn(
+                          "flex h-[42px] w-[42px] flex-col items-center justify-center",
+                          isToday && "today-circle",
+                        )}
+                      >
+                        <span className="text-[15px] font-semibold leading-none">
+                          {formatTraditionalDay(traditional.day, locale)}
+                        </span>
+                        <span
+                          className={cn(
+                            "mt-0.5 text-[10px] leading-none",
+                            isToday
+                              ? "text-white/90"
+                              : "text-[color:var(--foreground-secondary)]",
+                            gregorian.day === 1 && "underline-month",
+                          )}
+                        >
+                          {gLabel}
+                        </span>
+                      </div>
+                      <div className="mt-0.5 flex w-full flex-col gap-0.5">
+                        {dayItems.map((item) => (
+                          <div
+                            key={item.id}
+                            className="event-pill"
+                            style={{ borderLeft: `3px solid ${item.color}` }}
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              onOpenDetail(ymd, item.id);
+                            }}
+                          >
+                            <span style={{ color: item.color }}>●</span>
+                            <span className="truncate">{item.title}</span>
+                          </div>
+                        ))}
+                        {overflow > 0 && (
+                          <div className="text-[10px] text-[color:var(--foreground-secondary)]">
+                            +{overflow}
+                          </div>
+                        )}
+                      </div>
+                    </button>
+                  );
+                })}
+              </div>
+            </section>
+          );
+        })}
+        <div className="px-2 py-4 text-center text-[12px] text-[color:var(--foreground-secondary)]">
+          {yearLabel}
+        </div>
+      </div>
+      {/* keep selectedYmd referenced for future highlight */}
+      <span className="hidden">{selectedYmd}</span>
+    </div>
+  );
+}

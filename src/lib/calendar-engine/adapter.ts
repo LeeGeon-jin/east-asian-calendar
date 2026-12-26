@@ -1,0 +1,455 @@
+import {
+  toLunar,
+  toSolar,
+  solarTerms,
+  solarTermOn,
+  yearPillar,
+  dayPillar,
+} from "@nhatnguyet/am-lich";
+import type {
+  AppLocale,
+  CalendarSystem,
+  GregorianDate,
+  SolarTermMoment,
+  TraditionalDate,
+  TraditionalDateInfo,
+} from "./types";
+import { systemCountry, SYSTEMS } from "./systems";
+
+function pad(n: number): string {
+  return String(n).padStart(2, "0");
+}
+
+export function formatYmd(d: GregorianDate): string {
+  return `${d.year}-${pad(d.month)}-${pad(d.day)}`;
+}
+
+export function parseYmd(s: string): GregorianDate {
+  const [y, m, d] = s.split("-").map(Number);
+  return { year: y, month: m, day: d };
+}
+
+function amLang(locale: AppLocale): "zh" | "en" | "vi" {
+  if (locale.startsWith("zh")) return "zh";
+  if (locale === "vi") return "vi";
+  return "en";
+}
+
+/** Convert Gregorian → traditional date for a calendar system */
+export function toTraditional(
+  date: string | GregorianDate,
+  system: CalendarSystem,
+  locale: AppLocale = "en",
+): TraditionalDateInfo {
+  const solarDate = typeof date === "string" ? date : formatYmd(date);
+  const country = systemCountry(system);
+  const r = toLunar(solarDate, {
+    country,
+    lang: amLang(locale),
+    terms: "han",
+  });
+
+  let zodiac = r.zodiac;
+  // Vietnam: prefer Water Buffalo wording over Ox when English
+  if (system === "vi" && locale === "en") {
+    if (zodiac === "Ox") zodiac = "Water Buffalo";
+  }
+  if (system === "vi" && (locale === "zh-CN" || locale === "zh-TW")) {
+    if (zodiac === "牛" || zodiac === "Ox") zodiac = locale === "zh-TW" ? "水牛" : "水牛";
+  }
+
+  return {
+    year: r.year,
+    month: r.month,
+    day: r.day,
+    isLeapMonth: Boolean(r.leap),
+    solarDate: r.solarDate,
+    yearStemBranch: r.yearName,
+    monthStemBranch: r.monthName,
+    dayStemBranch: r.dayName,
+    zodiac,
+    solarTerm: r.solarTerm || null,
+    country: r.country,
+    timeZone: r.timeZone,
+  };
+}
+
+/** Convert traditional → Gregorian; throws if date does not exist */
+export function toGregorian(
+  traditional: TraditionalDate,
+  system: CalendarSystem,
+): GregorianDate & { date: string } {
+  const country = systemCountry(system);
+  const r = toSolar(
+    {
+      year: traditional.year,
+      month: traditional.month,
+      day: traditional.day,
+      leap: traditional.isLeapMonth || false,
+    },
+    { country },
+  );
+  return { year: r.year, month: r.month, day: r.day, date: r.date };
+}
+
+/** Whether a traditional date exists in the given system */
+export function traditionalDateExists(
+  traditional: TraditionalDate,
+  system: CalendarSystem,
+): boolean {
+  try {
+    toGregorian(traditional, system);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+export function hasDay30(
+  year: number,
+  month: number,
+  isLeapMonth: boolean,
+  system: CalendarSystem,
+): boolean {
+  return traditionalDateExists(
+    { year, month, day: 30, isLeapMonth },
+    system,
+  );
+}
+
+export function getMonthLength(
+  year: number,
+  month: number,
+  isLeapMonth: boolean,
+  system: CalendarSystem,
+): 29 | 30 {
+  return hasDay30(year, month, isLeapMonth, system) ? 30 : 29;
+}
+
+/** Leap month number (1-12) for a traditional year, or null */
+export function getLeapMonth(
+  year: number,
+  system: CalendarSystem,
+): number | null {
+  // Probe months 1-12 for a leap occurrence by scanning ~13 months of Gregorian
+  const start = toGregorian(
+    { year, month: 1, day: 1, isLeapMonth: false },
+    system,
+  );
+  const cursor = new Date(Date.UTC(start.year, start.month - 1, start.day));
+  for (let i = 0; i < 400; i++) {
+    const ymd = formatYmd({
+      year: cursor.getUTCFullYear(),
+      month: cursor.getUTCMonth() + 1,
+      day: cursor.getUTCDate(),
+    });
+    const t = toTraditional(ymd, system);
+    if (t.year > year) break;
+    if (t.year === year && t.isLeapMonth) return t.month;
+    cursor.setUTCDate(cursor.getUTCDate() + 1);
+  }
+  return null;
+}
+
+export function getSolarTerms(
+  year: number,
+  system: CalendarSystem,
+  locale: AppLocale = "en",
+): SolarTermMoment[] {
+  const country = systemCountry(system);
+  const terms = solarTerms(year, { country, lang: amLang(locale) });
+  return terms.map((t) => ({
+    index: t.index,
+    name: t.name,
+    nameVi: t.nameVi,
+    kind: t.kind,
+    date: t.date,
+    time: t.time,
+    timeZone: t.timeZone,
+    longitude: t.longitude,
+  }));
+}
+
+export function getSolarTermOn(
+  date: string | GregorianDate,
+  system: CalendarSystem,
+  locale: AppLocale = "en",
+): { current: SolarTermMoment; next: SolarTermMoment } {
+  const solarDate = typeof date === "string" ? date : formatYmd(date);
+  const country = systemCountry(system);
+  const r = solarTermOn(solarDate, { country, lang: amLang(locale) });
+  const map = (t: typeof r.current): SolarTermMoment => ({
+    index: t.index,
+    name: t.name,
+    nameVi: t.nameVi,
+    kind: t.kind,
+    date: t.date,
+    time: t.time,
+    timeZone: t.timeZone,
+    longitude: t.longitude,
+  });
+  return { current: map(r.current), next: map(r.next) };
+}
+
+export function getNewYearGregorian(
+  traditionalYear: number,
+  system: CalendarSystem,
+): GregorianDate & { date: string } {
+  return toGregorian(
+    { year: traditionalYear, month: 1, day: 1, isLeapMonth: false },
+    system,
+  );
+}
+
+const DAY_ZH = [
+  "",
+  "初一",
+  "初二",
+  "初三",
+  "初四",
+  "初五",
+  "初六",
+  "初七",
+  "初八",
+  "初九",
+  "初十",
+  "十一",
+  "十二",
+  "十三",
+  "十四",
+  "十五",
+  "十六",
+  "十七",
+  "十八",
+  "十九",
+  "二十",
+  "廿一",
+  "廿二",
+  "廿三",
+  "廿四",
+  "廿五",
+  "廿六",
+  "廿七",
+  "廿八",
+  "廿九",
+  "三十",
+];
+
+const MONTH_ZH = [
+  "",
+  "正月",
+  "二月",
+  "三月",
+  "四月",
+  "五月",
+  "六月",
+  "七月",
+  "八月",
+  "九月",
+  "十月",
+  "冬月",
+  "腊月",
+];
+
+const MONTH_ZH_TW = [
+  "",
+  "正月",
+  "二月",
+  "三月",
+  "四月",
+  "五月",
+  "六月",
+  "七月",
+  "八月",
+  "九月",
+  "十月",
+  "冬月",
+  "臘月",
+];
+
+/** Format traditional day number for display */
+export function formatTraditionalDay(day: number, locale: AppLocale): string {
+  if (locale === "zh-CN" || locale === "zh-TW" || locale === "ja") {
+    return DAY_ZH[day] ?? String(day);
+  }
+  if (locale === "ko") {
+    return `${day}일`;
+  }
+  if (locale === "vi") {
+    if (day === 1) return "mùng 1";
+    if (day <= 10) return `mùng ${day}`;
+    return String(day);
+  }
+  // en: use Chinese characters for authenticity in East Asian calendar context
+  return DAY_ZH[day] ?? String(day);
+}
+
+/** Format traditional month name */
+export function formatTraditionalMonth(
+  month: number,
+  isLeapMonth: boolean,
+  locale: AppLocale,
+): string {
+  const leapPrefix =
+    locale === "zh-CN"
+      ? "闰"
+      : locale === "zh-TW"
+        ? "閏"
+        : locale === "ja"
+          ? "閏"
+          : locale === "ko"
+            ? "윤"
+            : locale === "vi"
+              ? "nhuận "
+              : "Leap ";
+
+  let base: string;
+  if (locale === "zh-CN") base = MONTH_ZH[month] ?? `${month}月`;
+  else if (locale === "zh-TW") base = MONTH_ZH_TW[month] ?? `${month}月`;
+  else if (locale === "ja") base = MONTH_ZH_TW[month] ?? `${month}月`;
+  else if (locale === "ko") base = `${month}월`;
+  else if (locale === "vi") {
+    const names = [
+      "",
+      "Giêng",
+      "Hai",
+      "Ba",
+      "Tư",
+      "Năm",
+      "Sáu",
+      "Bảy",
+      "Tám",
+      "Chín",
+      "Mười",
+      "Một",
+      "Chạp",
+    ];
+    base = `tháng ${names[month] ?? month}`;
+  } else {
+    base = MONTH_ZH_TW[month] ?? `M${month}`;
+  }
+
+  return isLeapMonth ? `${leapPrefix}${base}` : base;
+}
+
+/** Gregorian month label for the 1st-of-month small text (with underline in UI) */
+export function formatGregorianMonthLabel(
+  month: number,
+  locale: AppLocale,
+): string {
+  if (locale === "en") {
+    const names = [
+      "",
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec",
+    ];
+    return names[month] ?? String(month);
+  }
+  if (locale === "ko") return `${month}월`;
+  if (locale === "vi") return `Thg ${month}`;
+  if (locale === "ja") return `${month}月`;
+  return `${month}月`;
+}
+
+/**
+ * Japanese Rokuyo (六曜) for a Gregorian date.
+ * Cycle of 6 starting from a known epoch near traditional New Year reckoning.
+ */
+export function getRokuyo(
+  date: string | GregorianDate,
+  locale: AppLocale = "ja",
+): { index: number; name: string } {
+  const namesJa = ["大安", "赤口", "先勝", "友引", "先負", "仏滅"];
+  const namesEn = [
+    "Taian",
+    "Sekkgu",
+    "Sensho",
+    "Tomobiki",
+    "Sembu",
+    "Butsumetsu",
+  ];
+  const ymd = typeof date === "string" ? parseYmd(date) : date;
+  // Simple continuous cycle from a fixed epoch (1900-01-01 → index 0)
+  const utc = Date.UTC(ymd.year, ymd.month - 1, ymd.day);
+  const epoch = Date.UTC(1900, 0, 1);
+  const days = Math.floor((utc - epoch) / 86400000);
+  const index = ((days % 6) + 6) % 6;
+  const name = locale === "en" ? namesEn[index] : namesJa[index];
+  return { index, name };
+}
+
+export function getYearStemBranch(
+  traditionalYear: number,
+  locale: AppLocale = "zh-CN",
+): string {
+  const p = yearPillar(traditionalYear, {
+    lang: amLang(locale),
+    terms: "han",
+  });
+  return p.label;
+}
+
+export function getDayStemBranch(
+  date: string | GregorianDate,
+  locale: AppLocale = "zh-CN",
+): string {
+  const solarDate = typeof date === "string" ? date : formatYmd(date);
+  const p = dayPillar(solarDate, { lang: amLang(locale), terms: "han" });
+  return p.label;
+}
+
+export function todayYmd(timeZoneHours = 8): string {
+  const now = new Date();
+  const utc = now.getTime() + now.getTimezoneOffset() * 60000;
+  const local = new Date(utc + timeZoneHours * 3600000);
+  return formatYmd({
+    year: local.getFullYear(),
+    month: local.getMonth() + 1,
+    day: local.getDate(),
+  });
+}
+
+export function todayInSystem(system: CalendarSystem): string {
+  return todayYmd(SYSTEMS[system].timeZoneHours);
+}
+
+/** Iterate all Gregorian days in a traditional month */
+export function daysInTraditionalMonth(
+  year: number,
+  month: number,
+  isLeapMonth: boolean,
+  system: CalendarSystem,
+): Array<{ gregorian: GregorianDate & { date: string }; traditional: TraditionalDateInfo }> {
+  const length = getMonthLength(year, month, isLeapMonth, system);
+  const result = [];
+  for (let day = 1; day <= length; day++) {
+    const g = toGregorian({ year, month, day, isLeapMonth }, system);
+    const t = toTraditional(g.date, system);
+    result.push({ gregorian: g, traditional: t });
+  }
+  return result;
+}
+
+/** List traditional months in a traditional year (12 or 13 with leap) */
+export function monthsInTraditionalYear(
+  year: number,
+  system: CalendarSystem,
+): Array<{ month: number; isLeapMonth: boolean }> {
+  const leap = getLeapMonth(year, system);
+  const months: Array<{ month: number; isLeapMonth: boolean }> = [];
+  for (let m = 1; m <= 12; m++) {
+    months.push({ month: m, isLeapMonth: false });
+    if (leap === m) months.push({ month: m, isLeapMonth: true });
+  }
+  return months;
+}

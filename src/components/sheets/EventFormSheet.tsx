@@ -1,0 +1,285 @@
+"use client";
+
+import { useEffect, useMemo, useState } from "react";
+import { useApp } from "@/app/providers";
+import { BottomSheet } from "./BottomSheet";
+import {
+  getLeapMonth,
+  toGregorian,
+  toTraditional,
+  todayInSystem,
+} from "@/lib/calendar-engine";
+import type { UserEvent } from "@/lib/db/schema";
+
+export function EventFormSheet() {
+  const {
+    sheet,
+    closeSheet,
+    t,
+    settings,
+    locale,
+    selectedYmd,
+    upsertEvent,
+    editingEvent,
+    setEditingEvent,
+  } = useApp();
+  const open = sheet === "event-form";
+  const system = settings.calendarSystem;
+  const base = toTraditional(selectedYmd || todayInSystem(system), system, locale);
+
+  const [title, setTitle] = useState("");
+  const [year, setYear] = useState(base.year);
+  const [month, setMonth] = useState(base.month);
+  const [day, setDay] = useState(base.day);
+  const [isLeapMonth, setIsLeapMonth] = useState(base.isLeapMonth);
+  const [allDay, setAllDay] = useState(true);
+  const [startTime, setStartTime] = useState("09:00");
+  const [endTime, setEndTime] = useState("10:00");
+  const [repeat, setRepeat] = useState<UserEvent["repeat"]>("none");
+  const [reminder, setReminder] = useState<number | null>(15);
+  const [notes, setNotes] = useState("");
+  const [missingDay30, setMissingDay30] =
+    useState<UserEvent["missingDay30"]>("advance29");
+  const [leapMonthRegular, setLeapMonthRegular] =
+    useState<UserEvent["leapMonthRegular"]>("regularOnly");
+  const [leapMonthEvent, setLeapMonthEvent] =
+    useState<UserEvent["leapMonthEvent"]>("preferLeap");
+  const [showSpecial, setShowSpecial] = useState(false);
+
+  useEffect(() => {
+    if (!open) return;
+    if (editingEvent) {
+      setTitle(editingEvent.title);
+      setYear(editingEvent.traditionalYear);
+      setMonth(editingEvent.traditionalMonth);
+      setDay(editingEvent.traditionalDay);
+      setIsLeapMonth(editingEvent.isLeapMonth);
+      setAllDay(editingEvent.allDay);
+      setStartTime(editingEvent.startTime ?? "09:00");
+      setEndTime(editingEvent.endTime ?? "10:00");
+      setRepeat(editingEvent.repeat);
+      setReminder(editingEvent.reminderMinutes ?? null);
+      setNotes(editingEvent.notes ?? "");
+      setMissingDay30(editingEvent.missingDay30);
+      setLeapMonthRegular(editingEvent.leapMonthRegular);
+      setLeapMonthEvent(editingEvent.leapMonthEvent);
+    } else {
+      const b = toTraditional(selectedYmd, system, locale);
+      setTitle("");
+      setYear(b.year);
+      setMonth(b.month);
+      setDay(b.day);
+      setIsLeapMonth(b.isLeapMonth);
+      setAllDay(true);
+      setRepeat("none");
+      setNotes("");
+    }
+  }, [open, editingEvent, selectedYmd, system, locale]);
+
+  const leap = useMemo(() => getLeapMonth(year, system), [year, system]);
+  const specialVisible =
+    repeat === "yearlyTraditional" && (day === 30 || isLeapMonth || leap === month);
+
+  useEffect(() => {
+    setShowSpecial(specialVisible);
+  }, [specialVisible]);
+
+  async function save() {
+    if (!title.trim()) return;
+    let gregorianDate = selectedYmd;
+    try {
+      gregorianDate = toGregorian(
+        { year, month, day, isLeapMonth },
+        system,
+      ).date;
+    } catch {
+      // keep selected
+    }
+    const now = Date.now();
+    const event: UserEvent = {
+      id: editingEvent?.id ?? `ev-${now}`,
+      title: title.trim(),
+      notes,
+      traditionalYear: year,
+      traditionalMonth: month,
+      traditionalDay: day,
+      isLeapMonth,
+      gregorianDate,
+      allDay,
+      startTime: allDay ? undefined : startTime,
+      endTime: allDay ? undefined : endTime,
+      repeat,
+      reminderMinutes: reminder,
+      missingDay30,
+      leapMonthRegular,
+      leapMonthEvent,
+      color: "#AF52DE",
+      createdAt: editingEvent?.createdAt ?? now,
+      updatedAt: now,
+    };
+    await upsertEvent(event);
+    setEditingEvent(null);
+    closeSheet();
+  }
+
+  return (
+    <BottomSheet open={open} onClose={() => { setEditingEvent(null); closeSheet(); }}>
+      <h2 className="mb-4 text-[22px] font-bold">{t("event.new")}</h2>
+      <label className="mb-3 block">
+        <div className="mb-1 text-[13px] text-[color:var(--foreground-secondary)]">
+          {t("event.title")}
+        </div>
+        <input
+          className="w-full rounded-xl bg-[color:var(--surface-elevated)] px-3 py-3 text-[16px] outline-none"
+          value={title}
+          onChange={(e) => setTitle(e.target.value)}
+          placeholder={t("event.titlePlaceholder")}
+        />
+      </label>
+
+      <div className="mb-3 rounded-xl bg-[color:var(--surface-elevated)] p-3">
+        <div className="mb-2 text-[13px] text-[color:var(--foreground-secondary)]">
+          {t("event.date")}
+        </div>
+        <div className="flex flex-wrap gap-2">
+          <input
+            type="number"
+            className="w-20 rounded-lg bg-[color:var(--event-pill-bg)] px-2 py-2"
+            value={year}
+            onChange={(e) => setYear(Number(e.target.value))}
+          />
+          <select
+            className="rounded-lg bg-[color:var(--event-pill-bg)] px-2 py-2"
+            value={month}
+            onChange={(e) => setMonth(Number(e.target.value))}
+          >
+            {Array.from({ length: 12 }, (_, i) => i + 1).map((m) => (
+              <option key={m} value={m}>
+                {m}
+              </option>
+            ))}
+          </select>
+          <select
+            className="rounded-lg bg-[color:var(--event-pill-bg)] px-2 py-2"
+            value={day}
+            onChange={(e) => setDay(Number(e.target.value))}
+          >
+            {Array.from({ length: 30 }, (_, i) => i + 1).map((d) => (
+              <option key={d} value={d}>
+                {d}
+              </option>
+            ))}
+          </select>
+          <label className="flex items-center gap-2 text-[14px]">
+            <input
+              type="checkbox"
+              checked={isLeapMonth}
+              disabled={leap !== month}
+              onChange={(e) => setIsLeapMonth(e.target.checked)}
+            />
+            {t("event.leapMonth")}
+          </label>
+        </div>
+      </div>
+
+      <label className="mb-3 flex items-center justify-between rounded-xl bg-[color:var(--surface-elevated)] px-3 py-3">
+        <span>{t("allDay")}</span>
+        <input type="checkbox" checked={allDay} onChange={(e) => setAllDay(e.target.checked)} />
+      </label>
+      {!allDay && (
+        <div className="mb-3 flex gap-2">
+          <input type="time" value={startTime} onChange={(e) => setStartTime(e.target.value)} className="flex-1 rounded-xl bg-[color:var(--surface-elevated)] px-3 py-3" />
+          <input type="time" value={endTime} onChange={(e) => setEndTime(e.target.value)} className="flex-1 rounded-xl bg-[color:var(--surface-elevated)] px-3 py-3" />
+        </div>
+      )}
+
+      <label className="mb-3 block">
+        <div className="mb-1 text-[13px] text-[color:var(--foreground-secondary)]">{t("event.repeat")}</div>
+        <select
+          className="w-full rounded-xl bg-[color:var(--surface-elevated)] px-3 py-3"
+          value={repeat}
+          onChange={(e) => setRepeat(e.target.value as UserEvent["repeat"])}
+        >
+          <option value="none">{t("event.repeat.none")}</option>
+          <option value="yearlyTraditional">{t("event.repeat.yearly")}</option>
+          <option value="monthlyTraditional">{t("event.repeat.monthly")}</option>
+        </select>
+      </label>
+
+      {specialVisible && (
+        <div className="mb-3 rounded-xl bg-[color:var(--surface-elevated)] p-3">
+          <button type="button" className="mb-2 w-full text-left font-semibold" onClick={() => setShowSpecial((v) => !v)}>
+            {t("event.specialRules")} {showSpecial ? "▾" : "▸"}
+          </button>
+          {showSpecial && (
+            <div className="space-y-3 text-[14px]">
+              {day === 30 && (
+                <label className="block">
+                  <div className="mb-1 text-[color:var(--foreground-secondary)]">{t("event.missingDay30")}</div>
+                  <select className="w-full rounded-lg bg-[color:var(--event-pill-bg)] px-2 py-2" value={missingDay30} onChange={(e) => setMissingDay30(e.target.value as UserEvent["missingDay30"])}>
+                    <option value="advance29">{t("event.missingDay30.advance29")}</option>
+                    <option value="defer1">{t("event.missingDay30.defer1")}</option>
+                    <option value="skip">{t("event.missingDay30.skip")}</option>
+                  </select>
+                </label>
+              )}
+              {!isLeapMonth && (
+                <label className="block">
+                  <div className="mb-1 text-[color:var(--foreground-secondary)]">{t("event.leapRegular")}</div>
+                  <select className="w-full rounded-lg bg-[color:var(--event-pill-bg)] px-2 py-2" value={leapMonthRegular} onChange={(e) => setLeapMonthRegular(e.target.value as UserEvent["leapMonthRegular"])}>
+                    <option value="regularOnly">{t("event.leapRegular.regularOnly")}</option>
+                    <option value="leapOnly">{t("event.leapRegular.leapOnly")}</option>
+                    <option value="both">{t("event.leapRegular.both")}</option>
+                  </select>
+                </label>
+              )}
+              {isLeapMonth && (
+                <label className="block">
+                  <div className="mb-1 text-[color:var(--foreground-secondary)]">{t("event.leapEvent")}</div>
+                  <select className="w-full rounded-lg bg-[color:var(--event-pill-bg)] px-2 py-2" value={leapMonthEvent} onChange={(e) => setLeapMonthEvent(e.target.value as UserEvent["leapMonthEvent"])}>
+                    <option value="preferLeap">{t("event.leapEvent.preferLeap")}</option>
+                    <option value="leapOnly">{t("event.leapEvent.leapOnly")}</option>
+                    <option value="bothInLeapYear">{t("event.leapEvent.bothInLeapYear")}</option>
+                  </select>
+                </label>
+              )}
+            </div>
+          )}
+        </div>
+      )}
+
+      <label className="mb-3 block">
+        <div className="mb-1 text-[13px] text-[color:var(--foreground-secondary)]">{t("event.reminder")}</div>
+        <select
+          className="w-full rounded-xl bg-[color:var(--surface-elevated)] px-3 py-3"
+          value={reminder ?? -1}
+          onChange={(e) => setReminder(Number(e.target.value) < 0 ? null : Number(e.target.value))}
+        >
+          <option value={-1}>{t("event.reminder.none")}</option>
+          <option value={0}>{t("event.reminder.0")}</option>
+          <option value={5}>{t("event.reminder.5")}</option>
+          <option value={15}>{t("event.reminder.15")}</option>
+          <option value={60}>{t("event.reminder.60")}</option>
+          <option value={1440}>{t("event.reminder.1440")}</option>
+        </select>
+      </label>
+
+      <label className="mb-4 block">
+        <div className="mb-1 text-[13px] text-[color:var(--foreground-secondary)]">{t("event.notes")}</div>
+        <textarea
+          className="min-h-[80px] w-full rounded-xl bg-[color:var(--surface-elevated)] px-3 py-3"
+          value={notes}
+          onChange={(e) => setNotes(e.target.value)}
+        />
+      </label>
+
+      <button
+        type="button"
+        onClick={save}
+        className="mb-2 w-full rounded-xl bg-[color:var(--accent)] py-3 text-center text-[17px] font-semibold text-white"
+      >
+        {t("save")}
+      </button>
+    </BottomSheet>
+  );
+}

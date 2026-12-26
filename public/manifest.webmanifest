@@ -1,0 +1,11 @@
+{
+  "name": "Chinese Calendar",
+  "short_name": "Calendar",
+  "description": "East Asian traditional calendar Web App",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "lang": "en",
+  "icons": []
+}

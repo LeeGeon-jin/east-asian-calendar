@@ -1,0 +1,59 @@
+import type { CalendarSystem } from "@/lib/calendar-engine";
+import type { Locale } from "@/i18n";
+import { FestivalEntrySchema, type FestivalEntry } from "./schema";
+import chinese from "./chinese.json";
+import korean from "./korean.json";
+import vietnamese from "./vietnamese.json";
+import japanese from "./japanese.json";
+import solarTerms from "./solar-terms.json";
+
+function parseAll(raw: unknown[]): FestivalEntry[] {
+  return raw.map((r) => FestivalEntrySchema.parse(r));
+}
+
+export const CHINESE_FESTIVALS = parseAll(chinese as unknown[]);
+export const KOREAN_FESTIVALS = parseAll(korean as unknown[]);
+export const VIETNAMESE_FESTIVALS = parseAll(vietnamese as unknown[]);
+export const JAPANESE_FESTIVALS = parseAll(japanese as unknown[]);
+export const SOLAR_TERM_FESTIVALS = parseAll(solarTerms as unknown[]);
+
+export function getBaseFestivals(system: CalendarSystem): FestivalEntry[] {
+  switch (system) {
+    case "cn":
+      return CHINESE_FESTIVALS;
+    case "kr":
+      return KOREAN_FESTIVALS;
+    case "vi":
+      return VIETNAMESE_FESTIVALS;
+    case "jp":
+      return JAPANESE_FESTIVALS;
+  }
+}
+
+export function localizeFestival(entry: FestivalEntry, locale: Locale) {
+  return {
+    title: entry.titles[locale],
+    hanzi: entry.hanzi[locale],
+    introduction: entry.introductions[locale],
+    color: entry.color,
+    image: entry.image,
+    imageCredit: entry.imageCredit,
+    id: entry.id,
+    type: entry.type,
+  };
+}
+
+export type DayItem = {
+  id: string;
+  title: string;
+  hanzi?: string;
+  color: string;
+  image?: string;
+  kind: "festival" | "solarTerm" | "user";
+  allDay: boolean;
+  startTime?: string;
+  introduction?: string;
+  source: FestivalEntry | { type: "user"; id: string };
+};
+
+export type { FestivalEntry };
