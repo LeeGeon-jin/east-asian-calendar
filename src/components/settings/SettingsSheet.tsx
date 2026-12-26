@@ -277,17 +277,6 @@ export function SettingsSheet() {
             ))}
           </Section>
 
-          <Section title={label("settings.weekStart")}>
-            {(["monday", "sunday"] as const).map((day) => (
-              <Radio
-                key={day}
-                checked={settings.weekStart === day}
-                label={label(`settings.weekStart.${day}`)}
-                onChange={() => toggle("weekStart", day)}
-              />
-            ))}
-          </Section>
-
           <Section title={label("settings.festivals")}>
             <Toggle
               label={label("settings.festivals.hanziSideBySide")}
@@ -334,6 +323,17 @@ export function SettingsSheet() {
               checked={settings.showRokuyo}
               onChange={(v) => toggle("showRokuyo", v)}
             />
+          </Section>
+
+          <Section title={label("settings.weekStart")}>
+            {(["monday", "sunday"] as const).map((day) => (
+              <Radio
+                key={day}
+                checked={settings.weekStart === day}
+                label={label(`settings.weekStart.${day}`)}
+                onChange={() => toggle("weekStart", day)}
+              />
+            ))}
           </Section>
 
           <Section title={label("settings.data")}>
