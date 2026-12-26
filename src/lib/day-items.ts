@@ -1,5 +1,6 @@
 import {
   getBaseFestivals,
+  SANFU_SHUJIU_MARKERS,
   SOLAR_TERM_FESTIVALS,
   localizeFestival,
   type DayItem,
@@ -9,6 +10,7 @@ import {
   addGregorianDays,
   getMonthLength,
   getSolarTerms,
+  sanfuShujiuOnDate,
   toTraditional,
   type CalendarSystem,
   type SolarTermMoment,
@@ -22,7 +24,7 @@ function matchesTraditionalDay(
   t: ReturnType<typeof toTraditional>,
   system: CalendarSystem,
 ): boolean {
-  if (entry.type === "solarTerm") return false;
+  if (entry.type === "solarTerm" || entry.type === "seasonalMarker") return false;
   // Festivals pinned to a solar-term instant (e.g. Korean 동지) are matched
   // by Gregorian solar-term date, not lunar month/day.
   if (entry.solarTermIndex != null) return false;
@@ -133,6 +135,25 @@ export function itemsForGregorianDate(
         kind: "solarTerm",
         allDay: true,
         introduction: `${loc.introduction}\n${term.time} (UTC+${term.timeZone})`,
+        source: meta,
+      });
+    }
+  }
+
+  if (settings.showSanfuShujiu) {
+    for (const hit of sanfuShujiuOnDate(ymd, system)) {
+      const meta = SANFU_SHUJIU_MARKERS.find((m) => m.id === hit.id);
+      if (!meta) continue;
+      const loc = localizeFestival(meta, locale);
+      items.push({
+        id: meta.id,
+        title: loc.title,
+        hanzi: settings.hanziSideBySide ? loc.hanzi : undefined,
+        color: meta.color,
+        image: meta.image || undefined,
+        kind: "seasonalMarker",
+        allDay: true,
+        introduction: loc.introduction,
         source: meta,
       });
     }

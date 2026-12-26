@@ -12,7 +12,7 @@ export const LocaleStringSchema = z.object({
 export const FestivalEntrySchema = z.object({
   id: z.string(),
   system: z.enum(["cn", "kr", "vi", "jp", "all"]),
-  type: z.enum(["festival", "solarTerm"]),
+  type: z.enum(["festival", "solarTerm", "seasonalMarker"]),
   traditionalMonth: z.number().int().min(0).max(12),
   traditionalDay: z.number().int().min(0).max(30),
   isLeapMonth: z.boolean().default(false),

@@ -42,8 +42,9 @@ const zhCN: Record<MessageKey, string> = {
   "settings.weekStart.sunday": "周日",
   "settings.festivals": "节日与传统文化",
   "settings.festivals.solarTerms": "二十四节气",
-  "settings.festivals.ganZhi": "干支",
+  "settings.festivals.ganZhi": "日干支",
   "settings.festivals.hanziSideBySide": "并列显示传统汉字 / 汉喃字",
+  "settings.festivals.sanfuShujiu": "数伏、数九",
   "settings.festivals.rokuyo": "日本六曜",
   "settings.festivals.pack.ethnic": "少数民族节日（第二步完善）",
   "settings.festivals.pack.regional": "地方民俗节日（第二步完善）",
@@ -157,6 +158,7 @@ const zhCN: Record<MessageKey, string> = {
 
   "category.festival": "传统节日",
   "category.solarTerm": "二十四节气",
+  "category.sanfuShujiu": "数伏、数九",
   "category.user": "我的事件",
   "category.cn": "中华传统",
   "category.kr": "韩国传统",

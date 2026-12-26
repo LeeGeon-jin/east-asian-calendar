@@ -1,0 +1,422 @@
+[
+  {
+    "id": "ss-chufu",
+    "system": "all",
+    "type": "seasonalMarker",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "color": "#E67E22",
+    "image": "",
+    "titles": {
+      "zh-CN": "初伏",
+      "zh-TW": "初伏",
+      "en": "First Fu",
+      "ja": "初伏",
+      "ko": "초복",
+      "vi": "Sơ phục"
+    },
+    "hanzi": {
+      "zh-CN": "初伏",
+      "zh-TW": "初伏",
+      "en": "初伏",
+      "ja": "初伏",
+      "ko": "初伏",
+      "vi": "初伏"
+    },
+    "introductions": {
+      "zh-CN": "初伏是三伏之始，为夏至后的第三个庚日，为期十日。三伏是一年中阳气最盛、暑热最甚之时；民间有食伏面、饮伏茶、贴伏贴、午休避暑等习俗。初伏起宜清淡饮食、防暑降温，勿过度贪凉。",
+      "zh-TW": "初伏是三伏之始，為夏至後的第三個庚日，為期十日。三伏是一年中陽氣最盛、暑熱最甚之時；民間有食伏麵、飲伏茶、貼伏貼、午休避暑等習俗。初伏起宜清淡飲食、防暑降溫，勿過度貪涼。",
+      "en": "First Fu opens the Sanfu dog days: the third Geng day on or after the Summer Solstice, lasting ten days. These are the hottest stretches of the year. Customs include cooling noodles and tea, medicinal patches, and midday rest. Eat lightly, stay cool, and avoid overdoing iced drinks.",
+      "ja": "初伏は三伏の始まりで、夏至以降の三番目の庚の日、十日続きます。一年で陽気が最も盛んで暑さが厳しい時期です。伏の麺や茶、伏貼、昼寝などで暑さをしのぐ習わしがあります。薄味で過ごし、冷たい物の摂り過ぎに注意しましょう。",
+      "ko": "초복은 삼복의 시작으로, 하지 이후 세 번째 경일(庚日)이며 열흘간 이어집니다. 한해 중 양이 가장 성하고 더위가 심한 때입니다. 복날 음식·차, 복첩, 낮잠으로 더위를 견디는 풍습이 있고, 한국에서는 삼계탕을 먹는 전통이 이어집니다. 담백하게 드시고 과도한 냉음은 피하세요.",
+      "vi": "Sơ phục mở đầu Tam phục: ngày Canh thứ ba kể từ Hạ chí trở đi, kéo dài mười ngày. Đây là lúc dương khí thịnh nhất, nóng bức nhất trong năm. Tục ăn mì phục, uống trà phục, dán phục thiếp, nghỉ trưa tránh nắng. Nên ăn thanh đạm, chống nóng, tránh quá lạnh."
+    },
+    "flags": {}
+  },
+  {
+    "id": "ss-zhongfu",
+    "system": "all",
+    "type": "seasonalMarker",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "color": "#E67E22",
+    "image": "",
+    "titles": {
+      "zh-CN": "中伏",
+      "zh-TW": "中伏",
+      "en": "Middle Fu",
+      "ja": "中伏",
+      "ko": "중복",
+      "vi": "Trung phục"
+    },
+    "hanzi": {
+      "zh-CN": "中伏",
+      "zh-TW": "中伏",
+      "en": "中伏",
+      "ja": "中伏",
+      "ko": "中伏",
+      "vi": "中伏"
+    },
+    "introductions": {
+      "zh-CN": "中伏是夏至后的第四个庚日，为三伏之中。中伏或为十日，或为二十日：若立秋后的第一个庚日距中伏起日满二十日，则为“加长中伏”。暑热常在中伏达峰，宜养阴清热、劳逸结合。",
+      "zh-TW": "中伏是夏至後的第四個庚日，為三伏之中。中伏或為十日，或為二十日：若立秋後的第一個庚日距中伏起日滿二十日，則為「加長中伏」。暑熱常在中伏達峰，宜養陰清熱、勞逸結合。",
+      "en": "Middle Fu is the fourth Geng day on or after the Summer Solstice. It lasts ten or twenty days: when the first Geng day on or after Beginning of Autumn falls twenty days after Middle Fu begins, the Almanac counts a long Middle Fu. Heat often peaks here—rest, clear heat, and pace outdoor work.",
+      "ja": "中伏は夏至以降の四番目の庚の日で、三伏の真ん中です。十日の年もあれば二十日の年もあり、立秋以降の最初の庚の日が中伏開始から二十日後になるときは「長い中伏」になります。暑さのピークになりやすく、陰を養い熱を清めて無理を避けましょう。",
+      "ko": "중복은 하지 이후 네 번째 경일로, 삼복의 한가운데입니다. 열흘이거나 스무 날인데, 입추 이후 첫 경일이 중복 시작에서 스무 날째이면 ‘긴 중복’이 됩니다. 더위가 정점에 닿기 쉬우니 음기를 기르고 열을 식히며 무리하지 마세요. 한국에서는 중복에도 보양식을 나누는 풍습이 있습니다.",
+      "vi": "Trung phục là ngày Canh thứ tư kể từ Hạ chí, nằm giữa Tam phục. Có năm mười ngày, có năm hai mươi ngày: nếu ngày Canh đầu tiên từ Lập thu trở đi cách ngày đầu Trung phục đúng hai mươi ngày thì là ‘Trung phục kéo dài’. Nóng thường đạt đỉnh lúc này — nên dưỡng âm, thanh nhiệt, làm việc vừa sức."
+    },
+    "flags": {}
+  },
+  {
+    "id": "ss-mofu",
+    "system": "all",
+    "type": "seasonalMarker",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "color": "#E67E22",
+    "image": "",
+    "titles": {
+      "zh-CN": "末伏",
+      "zh-TW": "末伏",
+      "en": "Last Fu",
+      "ja": "末伏",
+      "ko": "말복",
+      "vi": "Mạt phục"
+    },
+    "hanzi": {
+      "zh-CN": "末伏",
+      "zh-TW": "末伏",
+      "en": "末伏",
+      "ja": "末伏",
+      "ko": "末伏",
+      "vi": "末伏"
+    },
+    "introductions": {
+      "zh-CN": "末伏是立秋后的第一个庚日，为期十日，三伏至此收束。虽入秋气，暑湿仍重，民间仍重清补与调理脾胃。出伏之后天气渐转，但仍宜谨慎贪凉，徐徐入秋。",
+      "zh-TW": "末伏是立秋後的第一個庚日，為期十日，三伏至此收束。雖入秋氣，暑濕仍重，民間仍重清補與調理脾胃。出伏之後天氣漸轉，但仍宜謹慎貪涼，徐徐入秋。",
+      "en": "Last Fu is the first Geng day on or after Beginning of Autumn and lasts ten days, closing the Sanfu season. Autumn qi has begun, yet heat and damp often linger—light nourishing food and gentle care of digestion remain common. After Fu ends, cool weather returns slowly; ease in rather than chase the cold.",
+      "ja": "末伏は立秋以降の最初の庚の日で十日続き、三伏の締めくくりです。秋の気に入っても残暑と湿り気が残りやすく、清らかな滋養と脾胃の整えが重んじられます。出伏のあと気候は緩やかに移るので、急に冷えを取りすぎないようにしましょう。",
+      "ko": "말복은 입추 이후 첫 경일로 열흘간 이어지며 삼복을 마감합니다. 가을 기운이 들어도 더위와 습기가 남기 쉬워, 담백한 보양과 비위 조리가 이어집니다. 한국에서는 말복에도 삼계탕·보양식을 나누는 풍습이 있습니다. 복이 끝난 뒤에도 갑자기 찬 것을 찾기보다 천천히 가을로 들어가세요.",
+      "vi": "Mạt phục là ngày Canh đầu tiên kể từ Lập thu, kéo dài mười ngày, khép lại Tam phục. Dù đã vào khí thu, nóng ẩm vẫn nặng; tục vẫn chuộng thanh bổ và điều hòa tỳ vị. Sau khi ra phục thời tiết chuyển dần — vẫn nên thận trọng với đồ lạnh, từ từ vào thu."
+    },
+    "flags": {}
+  },
+  {
+    "id": "ss-yijiu",
+    "system": "all",
+    "type": "seasonalMarker",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "color": "#5B8DEF",
+    "image": "",
+    "titles": {
+      "zh-CN": "一九",
+      "zh-TW": "一九",
+      "en": "First Nine",
+      "ja": "一九",
+      "ko": "일구",
+      "vi": "Nhất cửu"
+    },
+    "hanzi": {
+      "zh-CN": "一九",
+      "zh-TW": "一九",
+      "en": "一九",
+      "ja": "一九",
+      "ko": "一九",
+      "vi": "一九"
+    },
+    "introductions": {
+      "zh-CN": "一九从冬至当日算起，为数九寒天的第一段，各九日一段，共九九八十一日。谚语云：「一九二九不出手」。冬至一阳生，数九提醒人们添衣藏精、温补调养，静候春回。",
+      "zh-TW": "一九從冬至當日算起，為數九寒天的第一段，各九日一段，共九九八十一日。諺語云：「一九二九不出手」。冬至一陽生，數九提醒人們添衣藏精、溫補調養，靜候春回。",
+      "en": "First Nine begins on Winter Solstice day itself—the first of nine nine-day spans (eighty-one days in all). The cold-counting song says: “In the first and second Nines, hands stay tucked away.” Yang begins to return at the solstice; Shujiu reminds us to dress warmly, conserve energy, and wait for spring.",
+      "ja": "一九は冬至の当日から始まり、数九寒天の第一段です。各九日間で九段、合わせて八十一日。諺に「一九二九は手を出さず」。冬至に一陽が生じ、数九は厚着と養生で春を待つ目安になります。",
+      "ko": "일구는 동지 당일부터 시작되며, 수구(數九) 한파의 첫 구간입니다. 아흐레씩 아홉 구간, 모두 여든하루입니다. 속담에 「일구·이구에는 손을 내지 않는다」. 동지에 양이 다시 돋으니, 수구는 옷차림을 두둑히 하고 몸을 보살피며 봄을 기다리는 이정표입니다.",
+      "vi": "Nhất cửu bắt đầu đúng ngày Đông chí — đoạn đầu của Sổ cửu giá rét, mỗi đoạn chín ngày, cả thảy chín cửu tám mươi mốt ngày. Tục ngữ: «Nhất cửu nhị cửu không thò tay». Đông chí một dương sinh; Sổ cửu nhắc thêm áo, dưỡng thân, chờ xuân về."
+    },
+    "flags": {}
+  },
+  {
+    "id": "ss-erjiu",
+    "system": "all",
+    "type": "seasonalMarker",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "color": "#5B8DEF",
+    "image": "",
+    "titles": {
+      "zh-CN": "二九",
+      "zh-TW": "二九",
+      "en": "Second Nine",
+      "ja": "二九",
+      "ko": "이구",
+      "vi": "Nhị cửu"
+    },
+    "hanzi": {
+      "zh-CN": "二九",
+      "zh-TW": "二九",
+      "en": "二九",
+      "ja": "二九",
+      "ko": "二九",
+      "vi": "二九"
+    },
+    "introductions": {
+      "zh-CN": "二九接在一九之后，仍属深寒：「一九二九不出手」。户外宜少露肌肤，注意保暖与室内通风平衡，饮食温热，少食生冷。",
+      "zh-TW": "二九接在一九之後，仍屬深寒：「一九二九不出手」。戶外宜少露肌膚，注意保暖與室內通風平衡，飲食溫熱，少食生冷。",
+      "en": "Second Nine follows First Nine in deep cold: “In the first and second Nines, hands stay tucked away.” Cover up outdoors, balance warmth with fresh air indoors, and prefer warm food over raw or iced dishes.",
+      "ja": "二九は一九のあとで、なお厳しい寒さです。「一九二九は手を出さず」。肌の露出を控え、室内の保温と換気のバランスをとり、温かい食事を心がけましょう。",
+      "ko": "이구는 일구 다음에 이어지며 여전히 깊은 추위입니다. 「일구·이구에는 손을 내지 않는다」. 바깥에서는 피부를 가리고, 실내 보온과 환기를 맞추며, 따뜻한 음식을 드세요.",
+      "vi": "Nhị cửu nối sau Nhất cửu, vẫn giá sâu: «Nhất cửu nhị cửu không thò tay». Ít lộ da ngoài trời, giữ ấm mà vẫn thông gió trong nhà, ăn nóng ấm, hạn chế đồ sống lạnh."
+    },
+    "flags": {}
+  },
+  {
+    "id": "ss-sanjiu",
+    "system": "all",
+    "type": "seasonalMarker",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "color": "#5B8DEF",
+    "image": "",
+    "titles": {
+      "zh-CN": "三九",
+      "zh-TW": "三九",
+      "en": "Third Nine",
+      "ja": "三九",
+      "ko": "삼구",
+      "vi": "Tam cửu"
+    },
+    "hanzi": {
+      "zh-CN": "三九",
+      "zh-TW": "三九",
+      "en": "三九",
+      "ja": "三九",
+      "ko": "三九",
+      "vi": "三九"
+    },
+    "introductions": {
+      "zh-CN": "三九常与四九并称一年最冷时节：「三九四九冰上走」。河湖封冻、寒风刺骨，正是数九歌里的严冬高峰。宜固护阳气，适度运动，勿大汗后受风。",
+      "zh-TW": "三九常與四九並稱一年最冷時節：「三九四九冰上走」。河湖封凍、寒風刺骨，正是數九歌裡的嚴冬高峰。宜固護陽氣，適度運動，勿大汗後受風。",
+      "en": "Third Nine, with Fourth Nine, often marks the coldest stretch: “In the third and fourth Nines, walk on ice.” Rivers freeze and winds cut sharp—the peak of the Nine-Nine song. Guard yang qi, move gently, and avoid catching wind after a heavy sweat.",
+      "ja": "三九は四九とともに一年でいちばん寒い頃とされ、「三九四九は氷の上を歩く」と歌われます。川が凍り風が刺す、数九の厳冬のピークです。陽気を守り、ほどよく体を動かし、大汗のあとの冷えに注意しましょう。",
+      "ko": "삼구는 사구와 함께 한해 가장 추운 때로 꼽히며, 「삼구·사구에는 얼음 위를 걷는다」고 합니다. 강이 얼고 바람이 매서운, 수구 노래의 한겨울 절정입니다. 양기를 지키며 가볍게 움직이고, 땀을 많이 흘린 뒤 찬바람을 피하세요.",
+      "vi": "Tam cửu thường cùng Tứ cửu là lúc lạnh nhất năm: «Tam cửu tứ cửu đi trên băng». Sông hồ đóng băng, gió cắt da — đỉnh giá của bài ca Sổ cửu. Nên giữ dương khí, vận động vừa phải, tránh trúng gió sau khi ra nhiều mồ hôi."
+    },
+    "flags": {}
+  },
+  {
+    "id": "ss-sijiu",
+    "system": "all",
+    "type": "seasonalMarker",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "color": "#5B8DEF",
+    "image": "",
+    "titles": {
+      "zh-CN": "四九",
+      "zh-TW": "四九",
+      "en": "Fourth Nine",
+      "ja": "四九",
+      "ko": "사구",
+      "vi": "Tứ cửu"
+    },
+    "hanzi": {
+      "zh-CN": "四九",
+      "zh-TW": "四九",
+      "en": "四九",
+      "ja": "四九",
+      "ko": "四九",
+      "vi": "四九"
+    },
+    "introductions": {
+      "zh-CN": "四九仍处严寒：「三九四九冰上走」。虽已过冬至月余，地气仍冷。注意关节与呼吸道保养，室内勿过度干燥，饮食可稍增温补。",
+      "zh-TW": "四九仍處嚴寒：「三九四九冰上走」。雖已過冬至月餘，地氣仍冷。注意關節與呼吸道保養，室內勿過度乾燥，飲食可稍增溫補。",
+      "en": "Fourth Nine stays bitter cold: “In the third and fourth Nines, walk on ice.” More than a month past the solstice, the ground is still icy. Care for joints and breathing, avoid bone-dry rooms, and add a little warming food.",
+      "ja": "四九もなお厳寒で、「三九四九は氷の上を歩く」と続きます。冬至から一月余りたっても地の気は冷たいままです。関節と呼吸器をいたわり、室内の過乾燥を避け、温補を少し足しましょう。",
+      "ko": "사구도 여전히 혹한으로, 「삼구·사구에는 얼음 위를 걷는다」가 이어집니다. 동지에서 한 달여가 지나도 땅기운은 차갑습니다. 관절과 호흡기를 챙기고 실내가 너무 마르지 않게 하며, 따뜻한 보양을 조금 더하세요.",
+      "vi": "Tứ cửu vẫn giá rét: «Tam cửu tứ cửu đi trên băng». Dù đã hơn một tháng sau Đông chí, khí đất còn lạnh. Chăm khớp và đường hô hấp, tránh nhà quá khô, có thể thêm chút đồ ấm bổ."
+    },
+    "flags": {}
+  },
+  {
+    "id": "ss-wujiu",
+    "system": "all",
+    "type": "seasonalMarker",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "color": "#5B8DEF",
+    "image": "",
+    "titles": {
+      "zh-CN": "五九",
+      "zh-TW": "五九",
+      "en": "Fifth Nine",
+      "ja": "五九",
+      "ko": "오구",
+      "vi": "Ngũ cửu"
+    },
+    "hanzi": {
+      "zh-CN": "五九",
+      "zh-TW": "五九",
+      "en": "五九",
+      "ja": "五九",
+      "ko": "五九",
+      "vi": "五九"
+    },
+    "introductions": {
+      "zh-CN": "五九起寒意略缓，民谣有「五九六九，沿河看柳」。冰雪渐融的征兆初现，但仍可能反复。宜动静结合，勿因偶暖而骤减衣。",
+      "zh-TW": "五九起寒意略緩，民謠有「五九六九，沿河看柳」。冰雪漸融的徵兆初現，但仍可能反覆。宜動靜結合，勿因偶暖而驟減衣。",
+      "en": "From Fifth Nine the chill eases a little: “In the fifth and sixth Nines, watch willows along the river.” Early hints of thaw appear, yet cold snaps return. Mix movement with rest, and do not strip layers at the first mild day.",
+      "ja": "五九から寒さがやや和らぎ、「五九六九、川沿いで柳を見る」と歌われます。雪解けの兆しが見え始めても寒の戻りがあります。動と静を合わせ、一時の暖かさで急に薄着にしないように。",
+      "ko": "오구부터 추위가 조금 누그러지며, 「오구·육구에는 강가를 따라 버들을 본다」는 노래가 있습니다. 눈이 녹는 조짐이 보여도 한파가 되돌아오기 쉽습니다. 움직임과 휴식을 맞추고, 잠깐 따뜻하다고 옷을 갑자기 줄이지 마세요.",
+      "vi": "Từ Ngũ cửu giá hơi dịu: «Ngũ cửu lục cửu, theo sông xem liễu». Dấu hiệu băng tan dần hiện, nhưng lạnh vẫn có thể trở lại. Nên kết hợp động tĩnh, chớ vì ấm thoáng mà cởi áo vội."
+    },
+    "flags": {}
+  },
+  {
+    "id": "ss-liujiu",
+    "system": "all",
+    "type": "seasonalMarker",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "color": "#5B8DEF",
+    "image": "",
+    "titles": {
+      "zh-CN": "六九",
+      "zh-TW": "六九",
+      "en": "Sixth Nine",
+      "ja": "六九",
+      "ko": "육구",
+      "vi": "Lục cửu"
+    },
+    "hanzi": {
+      "zh-CN": "六九",
+      "zh-TW": "六九",
+      "en": "六九",
+      "ja": "六九",
+      "ko": "六九",
+      "vi": "六九"
+    },
+    "introductions": {
+      "zh-CN": "六九与五九相连：「五九六九，沿河看柳」。柳色将萌，河岸渐活。春机暗动，仍需防风寒与倒春寒，起居有常。",
+      "zh-TW": "六九與五九相連：「五九六九，沿河看柳」。柳色將萌，河岸漸活。春機暗動，仍需防風寒與倒春寒，起居有常。",
+      "en": "Sixth Nine pairs with Fifth Nine: “Watch willows along the river.” Buds near, riverbanks stir. Spring is waking underground—still guard against wind, chill, and false springs, and keep a steady routine.",
+      "ja": "六九は五九と続き、「五九六九、川沿いで柳を見る」。柳の色が動き、岸辺が生き返り始めます。春の気配が潜んでも、風寒と寒の戻りに備え、生活のリズムを保ちましょう。",
+      "ko": "육구는 오구와 이어지며 「오구·육구에는 강가를 따라 버들을 본다」. 버들빛이 움직이고 강변이 살아납니다. 봄기운이 숨어도 바람·한기와 가짜 봄을 막고, 규칙적으로 지내세요.",
+      "vi": "Lục cửu nối Ngũ cửu: «Ngũ cửu lục cửu, theo sông xem liễu». Sắc liễu sắp nảy, bờ sông dần sống. Xuân khí ngầm động — vẫn phòng phong hàn và rét giả xuân, sinh hoạt đều đặn."
+    },
+    "flags": {}
+  },
+  {
+    "id": "ss-qijiu",
+    "system": "all",
+    "type": "seasonalMarker",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "color": "#5B8DEF",
+    "image": "",
+    "titles": {
+      "zh-CN": "七九",
+      "zh-TW": "七九",
+      "en": "Seventh Nine",
+      "ja": "七九",
+      "ko": "칠구",
+      "vi": "Thất cửu"
+    },
+    "hanzi": {
+      "zh-CN": "七九",
+      "zh-TW": "七九",
+      "en": "七九",
+      "ja": "七九",
+      "ko": "七九",
+      "vi": "七九"
+    },
+    "introductions": {
+      "zh-CN": "七九进入回暖更明显的阶段，歌曰「七九河开，八九燕来」。冰河渐裂，生机外现。可渐增户外活动，仍勿忽视早晚温差。",
+      "zh-TW": "七九進入回暖更明顯的階段，歌曰「七九河開，八九燕來」。冰河漸裂，生機外現。可漸增戶外活動，仍勿忽視早晚溫差。",
+      "en": "Seventh Nine warms more clearly: “In the seventh Nine rivers open; in the eighth, swallows return.” Ice breaks and life shows outdoors. Add outdoor time gradually, and mind the swing between morning and evening cold.",
+      "ja": "七九は一段と暖かくなり、「七九で川が開き、八九で燕が来る」と歌われます。氷が裂け、生気が外に現れます。戸外の時間を増やしつつ、朝晩の寒暖差に注意しましょう。",
+      "ko": "칠구는 풀림이 더 분명해지며, 「칠구에 강이 열리고, 팔구에 제비가 온다」고 합니다. 얼음이 갈라지고 생기가 겉으로 드러납니다. 바깥 활동을 늘리되 아침저녁 일교차를 놓치지 마세요.",
+      "vi": "Thất cửu ấm rõ hơn: «Thất cửu sông mở, Bát cửu én về». Băng dần nứt, sinh khí lộ ra. Có thể thêm hoạt động ngoài trời, vẫn đừng quên chênh lệch sáng tối."
+    },
+    "flags": {}
+  },
+  {
+    "id": "ss-bajiu",
+    "system": "all",
+    "type": "seasonalMarker",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "color": "#5B8DEF",
+    "image": "",
+    "titles": {
+      "zh-CN": "八九",
+      "zh-TW": "八九",
+      "en": "Eighth Nine",
+      "ja": "八九",
+      "ko": "팔구",
+      "vi": "Bát cửu"
+    },
+    "hanzi": {
+      "zh-CN": "八九",
+      "zh-TW": "八九",
+      "en": "八九",
+      "ja": "八九",
+      "ko": "八九",
+      "vi": "八九"
+    },
+    "introductions": {
+      "zh-CN": "八九春意更浓：「七九河开，八九燕来」。燕子北归、草木萌动。养生上由冬藏转向春生，宜疏肝理气，仍防倒春寒。",
+      "zh-TW": "八九春意更濃：「七九河開，八九燕來」。燕子北歸、草木萌動。養生上由冬藏轉向春生，宜疏肝理氣，仍防倒春寒。",
+      "en": "Eighth Nine deepens spring: “Rivers open in the seventh Nine; swallows return in the eighth.” Swallows head north and plants stir. Care shifts from winter storage to spring growth—ease the liver qi, and still watch for false-spring cold.",
+      "ja": "八九は春がいっそう濃く、「七九で川が開き、八九で燕が来る」。燕が北へ戻り、草木が動きます。養生は冬の蔵から春の生へ移り、肝気を巡らせつつ寒の戻りに備えましょう。",
+      "ko": "팔구는 봄빛이 더 짙어 「칠구에 강이 열리고, 팔구에 제비가 온다」. 제비가 북으로 돌아오고 초목이 움틉니다. 양생은 겨울의 감춤에서 봄의 생장으로 옮겨, 간기를 풀되 가짜 봄 한기를 막으세요.",
+      "vi": "Bát cửu xuân đậm hơn: «Thất cửu sông mở, Bát cửu én về». Én bay về Bắc, cây cỏ nảy. Dưỡng sinh từ đông tàng sang xuân sinh — nên sơ can lý khí, vẫn phòng rét giả xuân."
+    },
+    "flags": {}
+  },
+  {
+    "id": "ss-jiujiu",
+    "system": "all",
+    "type": "seasonalMarker",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "color": "#5B8DEF",
+    "image": "",
+    "titles": {
+      "zh-CN": "九九",
+      "zh-TW": "九九",
+      "en": "Ninth Nine",
+      "ja": "九九",
+      "ko": "구구",
+      "vi": "Cửu cửu"
+    },
+    "hanzi": {
+      "zh-CN": "九九",
+      "zh-TW": "九九",
+      "en": "九九",
+      "ja": "九九",
+      "ko": "九九",
+      "vi": "九九"
+    },
+    "introductions": {
+      "zh-CN": "九九收束数九寒天：「九九加一九，耕牛遍地走」。八十一日将尽，田野解冻、农事将兴。冬藏结束，迎向春耕与万物复苏。",
+      "zh-TW": "九九收束數九寒天：「九九加一九，耕牛遍地走」。八十一日將盡，田野解凍、農事將興。冬藏結束，迎向春耕與萬物復甦。",
+      "en": "Ninth Nine closes Shujiu: “After the ninth Nine plus one more, plow oxen walk the fields.” Eighty-one days end; frozen ground thaws and farm work nears. Winter storage gives way to spring plowing and renewal.",
+      "ja": "九九で数九寒天が閉じ、「九九にさらに一九、耕牛が野に満ちる」と歌われます。八十一日が尽き、田が解け農事が動き出します。冬の蔵が終わり、春耕と万物の再生へ。",
+      "ko": "구구로 수구 한파가 끝나며, 「구구에 일구를 더하면 밭가는 소가 들에 가득하다」고 합니다. 여든하루가 다하고 땅이 풀리며 농사가 일어납니다. 겨울의 감춤이 끝나고 봄갈이와 만물의 소생을 맞이합니다.",
+      "vi": "Cửu cửu khép Sổ cửu: «Cửu cửu thêm nhất cửu, trâu cày khắp đồng». Tám mươi mốt ngày sắp hết, đồng ruộng tan băng, việc nông sắp dậy. Đông tàng kết thúc — đón xuân canh và vạn vật hồi sinh."
+    },
+    "flags": {}
+  }
+]

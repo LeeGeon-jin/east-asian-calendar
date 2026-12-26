@@ -5,6 +5,7 @@ import { useApp } from "@/app/providers";
 import { BottomSheet } from "@/components/sheets/BottomSheet";
 import {
   getBaseFestivals,
+  SANFU_SHUJIU_MARKERS,
   SOLAR_TERM_FESTIVALS,
   localizeFestival,
 } from "@/data/festivals";
@@ -125,6 +126,7 @@ export function SearchSheet() {
     for (const f of [
       ...getBaseFestivals(settings.calendarSystem),
       ...(settings.showSolarTerms ? SOLAR_TERM_FESTIVALS : []),
+      ...(settings.showSanfuShujiu ? SANFU_SHUJIU_MARKERS : []),
     ]) {
       const loc = localizeFestival(f, locale);
       const blob = `${loc.title} ${loc.hanzi} ${loc.introduction}`.toLowerCase();
@@ -133,7 +135,12 @@ export function SearchSheet() {
           id: f.id,
           title: loc.title,
           hanzi: settings.hanziSideBySide ? loc.hanzi : undefined,
-          subtitle: f.type === "solarTerm" ? t("category.solarTerm") : t("category.festival"),
+          subtitle:
+            f.type === "solarTerm"
+              ? t("category.solarTerm")
+              : f.type === "seasonalMarker"
+                ? t("category.sanfuShujiu")
+                : t("category.festival"),
         });
       }
     }
