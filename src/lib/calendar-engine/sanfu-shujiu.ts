@@ -121,7 +121,7 @@ export function sanfuShujiuOnDate(
   const out: SanfuShujiuOccurrence[] = [];
 
   if (month >= 6 && month <= 9) {
-    const s = getSanfuForYear(year, system);
+    const s = cachedSanfu(year, system);
     const pairs: Array<[SanfuId, string]> = [
       ["ss-chufu", s.chufu],
       ["ss-zhongfu", s.zhongfu],
@@ -134,7 +134,7 @@ export function sanfuShujiuOnDate(
 
   if (month === 12 || month <= 3) {
     const solsticeYear = month === 12 ? year : year - 1;
-    const starts = getShujiuStartsForSolsticeYear(solsticeYear, system);
+    const starts = cachedShujiu(solsticeYear, system);
     starts.forEach((date, i) => {
       if (date === ymd) {
         out.push({ id: SHUJIU_IDS[i]!, date });
@@ -146,3 +146,53 @@ export function sanfuShujiuOnDate(
 }
 
 export { SANFU_IDS, SHUJIU_IDS };
+
+const sanfuCache = new Map<string, SanfuSeason>();
+const shujiuCache = new Map<string, string[]>();
+
+function cached<T>(
+  cache: Map<string, T>,
+  key: string,
+  compute: () => T,
+): T {
+  const hit = cache.get(key);
+  if (hit) return hit;
+  const value = compute();
+  if (cache.size >= 64) {
+    const oldest = cache.keys().next().value;
+    if (oldest !== undefined) cache.delete(oldest);
+  }
+  cache.set(key, value);
+  return value;
+}
+
+function cachedSanfu(year: number, system: CalendarSystem): SanfuSeason {
+  return cached(sanfuCache, `${system}:${year}`, () => getSanfuForYear(year, system));
+}
+
+function cachedShujiu(year: number, system: CalendarSystem): string[] {
+  return cached(shujiuCache, `${system}:${year}`, () =>
+    getShujiuStartsForSolsticeYear(year, system),
+  );
+}
+
+/** Next occurrence of a seasonal marker on or after the given date. */
+export function nextSanfuShujiuDate(
+  id: string,
+  fromYmd: string,
+  system: CalendarSystem,
+): string | null {
+  const year = Number(fromYmd.slice(0, 4));
+  const dates: string[] = [];
+  const fu = (SANFU_IDS as readonly string[]).indexOf(id);
+  const jiu = (SHUJIU_IDS as readonly string[]).indexOf(id);
+  for (const y of [year - 1, year, year + 1]) {
+    if (fu >= 0) {
+      const s = cachedSanfu(y, system);
+      dates.push([s.chufu, s.zhongfu, s.mofu][fu]!);
+    } else if (jiu >= 0) {
+      dates.push(cachedShujiu(y, system)[jiu]!);
+    }
+  }
+  return dates.filter((d) => d >= fromYmd).sort()[0] ?? null;
+}

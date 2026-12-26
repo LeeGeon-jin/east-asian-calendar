@@ -10,6 +10,7 @@ import {
   localizeFestival,
 } from "@/data/festivals";
 import {
+  formatEventFormLabel,
   formatGregorianDate,
   formatVietnameseDayMonth,
   parseYmd,
@@ -129,7 +130,20 @@ export function SearchSheet() {
       ...(settings.showSanfuShujiu ? SANFU_SHUJIU_MARKERS : []),
     ]) {
       const loc = localizeFestival(f, locale);
-      const blob = `${loc.title} ${loc.hanzi} ${loc.introduction}`.toLowerCase();
+      let seasonalAliases = "";
+      if (f.type === "seasonalMarker") {
+        const isFu = ["ss-chufu", "ss-zhongfu", "ss-mofu"].includes(f.id);
+        const group = isFu
+          ? "数伏 數伏 三伏 삼복 三伏 Sanfu Tam phục"
+          : "数九 數九 九九 수구 九九 Shujiu Sổ cửu";
+        seasonalAliases = `${t("category.sanfuShujiu")} ${formatEventFormLabel(
+          "category.sanfuShujiu",
+          t("category.sanfuShujiu"),
+          locale,
+          true,
+        )} ${group}`;
+      }
+      const blob = `${loc.title} ${loc.hanzi} ${loc.introduction} ${seasonalAliases}`.toLowerCase();
       if (blob.includes(query)) {
         out.push({
           id: f.id,
@@ -139,7 +153,12 @@ export function SearchSheet() {
             f.type === "solarTerm"
               ? t("category.solarTerm")
               : f.type === "seasonalMarker"
-                ? t("category.sanfuShujiu")
+                ? formatEventFormLabel(
+                    "category.sanfuShujiu",
+                    t("category.sanfuShujiu"),
+                    locale,
+                    settings.hanziSideBySide,
+                  )
                 : t("category.festival"),
         });
       }

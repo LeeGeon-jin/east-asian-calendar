@@ -1,9 +1,12 @@
+import { readFileSync } from "node:fs";
+import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { SANFU_SHUJIU_MARKERS } from "@/data/festivals";
 import {
   findNthGengDayOnOrAfter,
   getSanfuForYear,
   getShujiuStartsForSolsticeYear,
+  nextSanfuShujiuDate,
   getSolarTerms,
   sanfuShujiuOnDate,
 } from "@/lib/calendar-engine";
@@ -149,7 +152,7 @@ describe("calendar display & toggle", () => {
     expect(en["settings.festivals.ganZhi"]).toBe("Day Stem-Branch");
   });
 
-  it("English Sanfu/Shujiu copy never uses Lunar", () => {
+  it("English Sanfu/Shujiu copy follows the traditional calendar terminology", () => {
     for (const m of SANFU_SHUJIU_MARKERS) {
       const blob = `${m.titles.en}\n${m.introductions.en}`;
       expect(blob).not.toMatch(/\bLunar\b/);
@@ -163,5 +166,39 @@ describe("calendar display & toggle", () => {
     expect(chufu.hanzi.ko).toBe("初伏");
     expect(chufu.titles.vi).toBe("Sơ phục");
     expect(chufu.hanzi.vi).toBe("初伏");
+  });
+});
+
+describe("Settings order and search occurrence dates", () => {
+  it("renders the festival culture toggles in the requested order", () => {
+    const source = readFileSync(
+      path.resolve(__dirname, "../src/components/settings/SettingsSheet.tsx"),
+      "utf8",
+    );
+    const start = source.indexOf('<Section title={label("settings.festivals")}>');
+    const end = source.indexOf("</Section>", start);
+    const section = source.slice(start, end);
+    const keys = Array.from(
+      section.matchAll(/onChange=\{\(v\) => toggle\("([^"]+)", v\)\}/g),
+      (m) => m[1],
+    );
+    expect(keys).toEqual([
+      "hanziSideBySide",
+      "showGanZhi",
+      "showSolarTerms",
+      "showSanfuShujiu",
+      "packEthnic",
+      "packRegional",
+      "packDaoist",
+      "packBuddhist",
+      "showRokuyo",
+    ]);
+  });
+
+  it("finds the next seasonal occurrence for details opened from search", () => {
+    expect(nextSanfuShujiuDate("ss-zhongfu", "2026-12-26", "cn")).toBe("2027-07-30");
+    expect(nextSanfuShujiuDate("ss-sanjiu", "2026-12-26", "cn")).toBe("2027-01-09");
+    expect(nextSanfuShujiuDate("ss-yijiu", "2026-12-22", "cn")).toBe("2026-12-22");
+    expect(nextSanfuShujiuDate("ss-jiujiu", "2026-03-04", "cn")).toBe("2027-03-04");
   });
 });
