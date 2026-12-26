@@ -1,5 +1,4 @@
 import {
-  getBaseFestivals,
   SOLAR_TERM_FESTIVALS,
   localizeFestival,
   type DayItem,
@@ -16,6 +15,7 @@ import {
 import type { Locale } from "@/i18n";
 import type { AppSettings, UserEvent } from "@/lib/db/schema";
 import { expandYearlyRange } from "@/lib/events/repeat-rules";
+import { getFestivalsForSettings } from "@/lib/festivals";
 
 function matchesTraditionalDay(
   entry: FestivalEntry,
@@ -24,7 +24,7 @@ function matchesTraditionalDay(
 ): boolean {
   if (entry.type === "solarTerm") return false;
   // Festivals pinned to a solar-term instant (e.g. Korean 동지) are matched
-  // by Gregorian solar-term date, not lunar month/day.
+  // by Gregorian solar-term date, not traditional month/day.
   if (entry.solarTermIndex != null) return false;
   if (entry.flags?.daysAfterPrevWinterSolstice != null) return false;
   // Northern (腊月廿三) and Southern (腊月廿四) Xiaonian both always display.
@@ -32,6 +32,16 @@ function matchesTraditionalDay(
     if (t.month !== 12 || t.isLeapMonth) return false;
     const len = getMonthLength(t.year, 12, false, system);
     return t.day === len;
+  }
+  // Ksitigarbha birthday (7/30): when month 7 has 29 days, observe on day 29.
+  if (
+    entry.flags?.advance29IfMissing &&
+    entry.traditionalDay === 30 &&
+    entry.traditionalMonth === t.month &&
+    Boolean(entry.isLeapMonth) === t.isLeapMonth
+  ) {
+    const len = getMonthLength(t.year, t.month, t.isLeapMonth, system);
+    return t.day === (len >= 30 ? 30 : len);
   }
   return (
     entry.traditionalMonth === t.month &&
@@ -94,7 +104,7 @@ export function itemsForGregorianDate(
   const year = Number(ymd.slice(0, 4));
   const termsAround = solarTermsAroundYear(year, system, locale);
 
-  for (const f of getBaseFestivals(system)) {
+  for (const f of getFestivalsForSettings(system, settings)) {
     const hit =
       f.flags?.daysAfterPrevWinterSolstice != null
         ? matchesDaysAfterPrevWinterSolstice(f, ymd, year, termsAround)
@@ -108,8 +118,9 @@ export function itemsForGregorianDate(
       title: loc.title,
       hanzi: settings.hanziSideBySide ? loc.hanzi : undefined,
       color: f.color,
-      image: f.image,
+      image: f.image || undefined,
       kind: "festival",
+      pack: f.pack,
       allDay: true,
       introduction: loc.introduction,
       source: f,

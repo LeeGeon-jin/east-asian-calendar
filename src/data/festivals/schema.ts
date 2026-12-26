@@ -9,6 +9,15 @@ export const LocaleStringSchema = z.object({
   vi: z.string(),
 });
 
+export const FestivalPackSchema = z.enum([
+  "ethnic",
+  "regional",
+  "daoist",
+  "buddhist",
+]);
+
+export type FestivalPackId = z.infer<typeof FestivalPackSchema>;
+
 export const FestivalEntrySchema = z.object({
   id: z.string(),
   system: z.enum(["cn", "kr", "vi", "jp", "all"]),
@@ -17,6 +26,8 @@ export const FestivalEntrySchema = z.object({
   traditionalDay: z.number().int().min(0).max(30),
   isLeapMonth: z.boolean().default(false),
   solarTermIndex: z.number().int().min(0).max(23).optional(),
+  /** Optional expansion pack; base festivals omit this. */
+  pack: FestivalPackSchema.optional(),
   color: z.string(),
   image: z.string(),
   imageCredit: z.string().optional(),
@@ -31,6 +42,11 @@ export const FestivalEntrySchema = z.object({
        * (solar-term index 18) in this calendar's timezone + N days.
        */
       daysAfterPrevWinterSolstice: z.number().int().positive().optional(),
+      /**
+       * When the traditional month has only 29 days, treat day 30 as day 29
+       * (e.g. Ksitigarbha birthday on month 7 day 30).
+       */
+      advance29IfMissing: z.boolean().optional(),
     })
     .default({}),
 });

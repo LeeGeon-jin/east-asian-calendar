@@ -3,18 +3,45 @@
 import { useEffect, useState } from "react";
 import { useApp } from "@/app/providers";
 import { BottomSheet } from "./BottomSheet";
-import {
-  getBaseFestivals,
-  SOLAR_TERM_FESTIVALS,
-  localizeFestival,
-} from "@/data/festivals";
+import { localizeFestival } from "@/data/festivals";
 import {
   formatDetailDateLine,
   formatEventFormLabel,
   toTraditional,
 } from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
+import {
+  findBuiltInFestival,
+  packCategoryMessageKey,
+} from "@/lib/festivals";
+import type { FestivalPackId } from "@/data/festivals/schema";
 import { SideBySideTitle } from "@/components/ui/SideBySideTitle";
+
+const PACK_VISUAL: Record<
+  FestivalPackId,
+  { gradient: string; pattern: string }
+> = {
+  ethnic: {
+    gradient: "linear-gradient(135deg, #C45C26 0%, #8B3A12 55%, #5C2A0E 100%)",
+    pattern:
+      "radial-gradient(circle at 20% 30%, rgba(255,255,255,0.18) 0 2px, transparent 3px), radial-gradient(circle at 70% 60%, rgba(255,255,255,0.12) 0 3px, transparent 4px)",
+  },
+  regional: {
+    gradient: "linear-gradient(135deg, #2F6FED 0%, #1B4FBF 55%, #123A8C 100%)",
+    pattern:
+      "repeating-linear-gradient(45deg, rgba(255,255,255,0.08) 0 8px, transparent 8px 16px)",
+  },
+  daoist: {
+    gradient: "linear-gradient(135deg, #0F8A6B 0%, #0A6B53 55%, #064F3D 100%)",
+    pattern:
+      "radial-gradient(circle at 50% 40%, rgba(255,255,255,0.16) 0 18%, transparent 19%), radial-gradient(circle at 50% 40%, rgba(255,255,255,0.08) 0 34%, transparent 35%)",
+  },
+  buddhist: {
+    gradient: "linear-gradient(135deg, #8B5CF6 0%, #6D3CCE 55%, #4C1D95 100%)",
+    pattern:
+      "radial-gradient(circle at 30% 35%, rgba(255,255,255,0.2) 0 10%, transparent 11%), radial-gradient(circle at 70% 65%, rgba(255,255,255,0.12) 0 8%, transparent 9%)",
+  },
+};
 
 export function EventDetailSheet() {
   const {
@@ -43,9 +70,9 @@ export function EventDetailSheet() {
   );
   const item = items.find((i) => i.id === detailId);
   const user = events.find((e) => e.id === detailId);
-  const festival =
-    getBaseFestivals(system).find((f) => f.id === detailId) ||
-    SOLAR_TERM_FESTIVALS.find((f) => f.id === detailId);
+  const festival = detailId
+    ? findBuiltInFestival(detailId, system, settings)
+    : undefined;
 
   const localized = festival ? localizeFestival(festival, locale) : null;
   const rawTitle =
@@ -61,7 +88,8 @@ export function EventDetailSheet() {
     user?.notes ||
     localized?.introduction ||
     "";
-  const image = item?.image || festival?.image;
+  const image = item?.image || festival?.image || "";
+  const pack = item?.pack ?? festival?.pack;
   const trad = toTraditional(selectedYmd, system, locale);
   const [imageFailed, setImageFailed] = useState(false);
 
@@ -76,6 +104,11 @@ export function EventDetailSheet() {
     (item?.kind === "festival" ||
       item?.kind === "solarTerm" ||
       Boolean(festival));
+  const showPackVisual =
+    Boolean(pack) &&
+    !showImage &&
+    (item?.kind === "festival" || Boolean(festival));
+  const packVisual = pack ? PACK_VISUAL[pack] : null;
 
   return (
     <BottomSheet open={open} onClose={closeSheet}>
@@ -174,12 +207,19 @@ export function EventDetailSheet() {
                     locale,
                     sideBySide,
                   )
-                : formatEventFormLabel(
-                    `category.${system}`,
-                    t(`category.${system}` as "category.cn"),
-                    locale,
-                    sideBySide,
-                  )}
+                : pack
+                  ? formatEventFormLabel(
+                      packCategoryMessageKey(pack),
+                      t(packCategoryMessageKey(pack)),
+                      locale,
+                      sideBySide,
+                    )
+                  : formatEventFormLabel(
+                      `category.${system}`,
+                      t(`category.${system}` as "category.cn"),
+                      locale,
+                      sideBySide,
+                    )}
           </span>
         </div>
       </div>
@@ -201,6 +241,27 @@ export function EventDetailSheet() {
                 {t("event.imageCredit")}: {festival.imageCredit}
               </div>
             )}
+          </div>
+        ) : showPackVisual && packVisual ? (
+          <div className="mt-5 overflow-hidden rounded-2xl">
+            <div
+              className="relative flex h-[140px] items-end px-4 py-3"
+              style={{ backgroundImage: packVisual.gradient }}
+              aria-hidden
+            >
+              <div
+                className="pointer-events-none absolute inset-0 opacity-90"
+                style={{ backgroundImage: packVisual.pattern }}
+              />
+              <div className="relative text-[15px] font-semibold text-white/95">
+                {formatEventFormLabel(
+                  packCategoryMessageKey(pack!),
+                  t(packCategoryMessageKey(pack!)),
+                  locale,
+                  sideBySide,
+                )}
+              </div>
+            </div>
           </div>
         ) : null}
 

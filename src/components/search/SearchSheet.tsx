@@ -4,7 +4,6 @@ import { useMemo, useState } from "react";
 import { useApp } from "@/app/providers";
 import { BottomSheet } from "@/components/sheets/BottomSheet";
 import {
-  getBaseFestivals,
   SOLAR_TERM_FESTIVALS,
   localizeFestival,
 } from "@/data/festivals";
@@ -13,6 +12,10 @@ import {
   toTraditional,
   traditionalDateExists,
 } from "@/lib/calendar-engine";
+import {
+  getFestivalsForSettings,
+  packCategoryMessageKey,
+} from "@/lib/festivals";
 import { SideBySideTitle } from "@/components/ui/SideBySideTitle";
 
 export function SearchSheet() {
@@ -73,7 +76,7 @@ export function SearchSheet() {
     }
 
     for (const f of [
-      ...getBaseFestivals(settings.calendarSystem),
+      ...getFestivalsForSettings(settings.calendarSystem, settings),
       ...(settings.showSolarTerms ? SOLAR_TERM_FESTIVALS : []),
     ]) {
       const loc = localizeFestival(f, locale);
@@ -83,7 +86,12 @@ export function SearchSheet() {
           id: f.id,
           title: loc.title,
           hanzi: settings.hanziSideBySide ? loc.hanzi : undefined,
-          subtitle: f.type === "solarTerm" ? t("category.solarTerm") : t("category.festival"),
+          subtitle:
+            f.type === "solarTerm"
+              ? t("category.solarTerm")
+              : f.pack
+                ? t(packCategoryMessageKey(f.pack))
+                : t("category.festival"),
         });
       }
     }

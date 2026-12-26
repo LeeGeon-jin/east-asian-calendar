@@ -6,6 +6,7 @@ import {
   JAPANESE_FESTIVALS,
   SOLAR_TERM_FESTIVALS,
 } from "@/data/festivals";
+import { ALL_EXPANSION_FESTIVALS } from "@/lib/festivals";
 
 const ALL = [
   ...CHINESE_FESTIVALS,
@@ -13,6 +14,7 @@ const ALL = [
   ...VIETNAMESE_FESTIVALS,
   ...JAPANESE_FESTIVALS,
   ...SOLAR_TERM_FESTIVALS,
+  ...ALL_EXPANSION_FESTIVALS,
 ];
 
 const LOCALES = ["zh-CN", "zh-TW", "en", "ja", "ko", "vi"] as const;
@@ -51,15 +53,24 @@ describe("festival packs", () => {
     }
   });
 
-  it("uses local /festivals/<id>.webp images or intentionally empty (cn-hanyi)", () => {
+  it("uses local /festivals/*.webp images, reuse, or intentionally empty", () => {
     for (const f of ALL) {
       if (!f.image) {
-        expect(f.id).toBe("cn-hanyi");
+        // Base exception + expansion packs that use category visual fallbacks.
+        expect(
+          f.id === "cn-hanyi" || Boolean(f.pack),
+          `${f.id} empty image without pack`,
+        ).toBe(true);
         expect(f.image).toBe("");
         expect(f.imageCredit ?? "").toBe("");
         continue;
       }
-      expect(f.image).toBe(`/festivals/${f.id}.webp`);
+      if (f.pack) {
+        // Expansion packs may reuse a verified base asset path.
+        expect(f.image).toMatch(/^\/festivals\/[a-z0-9-]+\.webp$/);
+      } else {
+        expect(f.image).toBe(`/festivals/${f.id}.webp`);
+      }
       expect(f.image).not.toMatch(/upload\.wikimedia\.org/);
       expect(f.imageCredit?.length ?? 0).toBeGreaterThan(0);
     }

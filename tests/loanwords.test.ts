@@ -9,6 +9,7 @@ import {
   JAPANESE_FESTIVALS,
   SOLAR_TERM_FESTIVALS,
 } from "@/data/festivals";
+import { ALL_EXPANSION_FESTIVALS } from "@/lib/festivals";
 
 /** Western/English loanwords forbidden in Korean UI (hangul transliterations). */
 const KO_LOANWORDS = [
@@ -87,6 +88,7 @@ function festivalLocaleBlob(
     ...VIETNAMESE_FESTIVALS,
     ...JAPANESE_FESTIVALS,
     ...SOLAR_TERM_FESTIVALS,
+    ...ALL_EXPANSION_FESTIVALS,
   ];
   return packs
     .map((f) => `${f.titles[locale]}\n${f.introductions[locale]}`)
@@ -166,6 +168,7 @@ describe("ja / ko / vi strict traditional vocabulary", () => {
         ...VIETNAMESE_FESTIVALS,
         ...JAPANESE_FESTIVALS,
         ...SOLAR_TERM_FESTIVALS,
+        ...ALL_EXPANSION_FESTIVALS,
       ].flatMap((f) => [
         [`${f.id}.title`, f.titles.ja],
         [`${f.id}.introduction`, f.introductions.ja],

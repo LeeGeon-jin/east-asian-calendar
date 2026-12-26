@@ -1,6 +1,10 @@
 import type { CalendarSystem } from "@/lib/calendar-engine";
 import type { Locale } from "@/i18n";
-import { FestivalEntrySchema, type FestivalEntry } from "./schema";
+import {
+  FestivalEntrySchema,
+  type FestivalEntry,
+  type FestivalPackId,
+} from "./schema";
 import chinese from "./chinese.json";
 import korean from "./korean.json";
 import vietnamese from "./vietnamese.json";
@@ -50,6 +54,8 @@ export type DayItem = {
   color: string;
   image?: string;
   kind: "festival" | "solarTerm" | "user";
+  /** Present when the item comes from an optional expansion pack. */
+  pack?: FestivalPackId;
   allDay: boolean;
   startTime?: string;
   introduction?: string;
