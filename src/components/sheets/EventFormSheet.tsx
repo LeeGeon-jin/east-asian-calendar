@@ -4,10 +4,21 @@ import { useEffect, useMemo, useState } from "react";
 import { useApp } from "@/app/providers";
 import { BottomSheet } from "./BottomSheet";
 import {
-  getLeapMonth,
+  clampDayForMonth,
+  decodeMonthValue,
+  encodeMonthValue,
+  formatGregorianConversionHint,
+  listDayOptions,
+  listMonthOptions,
+  listYearOptions,
+  mondayBasedWeekday,
+  resolveLeapForYear,
   toGregorian,
   toTraditional,
   todayInSystem,
+  traditionalToGregorianYmd,
+  TRADITIONAL_YEAR_MAX,
+  TRADITIONAL_YEAR_MIN,
 } from "@/lib/calendar-engine";
 import type { UserEvent } from "@/lib/db/schema";
 
@@ -76,13 +87,73 @@ export function EventFormSheet() {
     }
   }, [open, editingEvent, selectedYmd, system, locale]);
 
-  const leap = useMemo(() => getLeapMonth(year, system), [year, system]);
+  const yearOptions = useMemo(() => listYearOptions(locale), [locale]);
+  const monthOptions = useMemo(
+    () => listMonthOptions(year, system, locale),
+    [year, system, locale],
+  );
+  const dayOptions = useMemo(
+    () => listDayOptions(year, month, isLeapMonth, system, locale),
+    [year, month, isLeapMonth, system, locale],
+  );
+
+  const leap = useMemo(
+    () => monthOptions.find((m) => m.isLeapMonth)?.month ?? null,
+    [monthOptions],
+  );
+
+  // Keep leap / day valid when year or month options change.
+  useEffect(() => {
+    const nextLeap = resolveLeapForYear(year, month, isLeapMonth, system);
+    if (nextLeap !== isLeapMonth) {
+      setIsLeapMonth(nextLeap);
+      return;
+    }
+    const nextDay = clampDayForMonth(year, month, isLeapMonth, day, system);
+    if (nextDay !== day) setDay(nextDay);
+  }, [year, month, isLeapMonth, day, system]);
+
+  const gregorianYmd = useMemo(
+    () => traditionalToGregorianYmd(year, month, day, isLeapMonth, system),
+    [year, month, day, isLeapMonth, system],
+  );
+
+  const gregorianHint = useMemo(() => {
+    if (!gregorianYmd) return "";
+    const dow = mondayBasedWeekday(gregorianYmd);
+    return formatGregorianConversionHint(
+      gregorianYmd,
+      locale,
+      t(`weekday.${dow}` as "weekday.0"),
+    );
+  }, [gregorianYmd, locale, t]);
+
   const specialVisible =
     repeat === "yearlyTraditional" && (day === 30 || isLeapMonth || leap === month);
 
   useEffect(() => {
     setShowSpecial(specialVisible);
   }, [specialVisible]);
+
+  function onYearChange(nextYear: number) {
+    const y = Math.min(
+      TRADITIONAL_YEAR_MAX,
+      Math.max(TRADITIONAL_YEAR_MIN, nextYear),
+    );
+    const nextLeap = resolveLeapForYear(y, month, isLeapMonth, system);
+    const nextDay = clampDayForMonth(y, month, nextLeap, day, system);
+    setYear(y);
+    setIsLeapMonth(nextLeap);
+    setDay(nextDay);
+  }
+
+  function onMonthChange(value: string) {
+    const { month: nextMonth, isLeapMonth: nextLeap } = decodeMonthValue(value);
+    const nextDay = clampDayForMonth(year, nextMonth, nextLeap, day, system);
+    setMonth(nextMonth);
+    setIsLeapMonth(nextLeap);
+    setDay(nextDay);
+  }
 
   async function save() {
     if (!title.trim()) return;
@@ -122,6 +193,9 @@ export function EventFormSheet() {
     closeSheet();
   }
 
+  const selectClass =
+    "min-w-0 appearance-none rounded-lg bg-[color:var(--event-pill-bg)] px-1.5 py-2 text-[13px] leading-tight outline-none";
+
   return (
     <BottomSheet open={open} onClose={() => { setEditingEvent(null); closeSheet(); }}>
       <h2 className="mb-4 text-[22px] font-bold">{t("event.new")}</h2>
@@ -141,45 +215,55 @@ export function EventFormSheet() {
         <div className="mb-2 text-[13px] text-[color:var(--foreground-secondary)]">
           {t("event.date")}
         </div>
-        <div className="flex flex-wrap gap-2">
-          <input
-            type="number"
-            className="w-20 rounded-lg bg-[color:var(--event-pill-bg)] px-2 py-2"
-            value={year}
-            onChange={(e) => setYear(Number(e.target.value))}
-          />
+        <div
+          className="grid grid-cols-[minmax(0,1.45fr)_minmax(0,1.05fr)_minmax(0,0.85fr)] gap-1.5"
+          data-testid="traditional-date-picker"
+        >
           <select
-            className="rounded-lg bg-[color:var(--event-pill-bg)] px-2 py-2"
-            value={month}
-            onChange={(e) => setMonth(Number(e.target.value))}
+            className={selectClass}
+            value={year}
+            aria-label="year"
+            onChange={(e) => onYearChange(Number(e.target.value))}
           >
-            {Array.from({ length: 12 }, (_, i) => i + 1).map((m) => (
-              <option key={m} value={m}>
-                {m}
+            {yearOptions.map((opt) => (
+              <option key={opt.year} value={opt.year}>
+                {opt.label}
               </option>
             ))}
           </select>
           <select
-            className="rounded-lg bg-[color:var(--event-pill-bg)] px-2 py-2"
+            className={selectClass}
+            value={encodeMonthValue(month, isLeapMonth)}
+            aria-label="month"
+            onChange={(e) => onMonthChange(e.target.value)}
+          >
+            {monthOptions.map((opt) => (
+              <option key={opt.value} value={opt.value}>
+                {opt.label}
+              </option>
+            ))}
+          </select>
+          <select
+            className={selectClass}
             value={day}
+            aria-label="day"
             onChange={(e) => setDay(Number(e.target.value))}
           >
-            {Array.from({ length: 30 }, (_, i) => i + 1).map((d) => (
-              <option key={d} value={d}>
-                {d}
+            {dayOptions.map((opt) => (
+              <option key={opt.day} value={opt.day}>
+                {opt.label}
               </option>
             ))}
           </select>
-          <label className="flex items-center gap-2 text-[14px]">
-            <input
-              type="checkbox"
-              checked={isLeapMonth}
-              disabled={leap !== month}
-              onChange={(e) => setIsLeapMonth(e.target.checked)}
-            />
-            {t("event.leapMonth")}
-          </label>
         </div>
+        {gregorianHint ? (
+          <div
+            className="mt-2 text-[12px] leading-snug text-[color:var(--foreground-secondary)]"
+            data-testid="gregorian-hint"
+          >
+            {gregorianHint}
+          </div>
+        ) : null}
       </div>
 
       <label className="mb-3 flex items-center justify-between rounded-xl bg-[color:var(--surface-elevated)] px-3 py-3">

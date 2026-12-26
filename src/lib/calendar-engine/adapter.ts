@@ -267,10 +267,13 @@ const MONTH_ZH_TW = [
   "臘月",
 ];
 
-/** Format traditional day number for display (detail / week / archive — full wording) */
+/** Format traditional day number for display (detail / week / archive / picker) */
 export function formatTraditionalDay(day: number, locale: AppLocale): string {
-  if (locale === "zh-CN" || locale === "zh-TW" || locale === "ja") {
+  if (locale === "zh-CN" || locale === "zh-TW") {
     return DAY_ZH[day] ?? String(day);
+  }
+  if (locale === "ja") {
+    return `${day}日`;
   }
   if (locale === "ko") {
     return `${day}일`;
@@ -280,8 +283,7 @@ export function formatTraditionalDay(day: number, locale: AppLocale): string {
     if (day <= 10) return `mùng ${day}`;
     return String(day);
   }
-  // en: use Chinese characters for authenticity in East Asian calendar context
-  return DAY_ZH[day] ?? String(day);
+  return `Day ${day}`;
 }
 
 /**
@@ -299,52 +301,82 @@ export function formatTraditionalDayCell(
   return String(day);
 }
 
+const MONTH_JA = [
+  "",
+  "睦月",
+  "如月",
+  "弥生",
+  "卯月",
+  "皐月",
+  "水無月",
+  "文月",
+  "葉月",
+  "長月",
+  "神無月",
+  "霜月",
+  "師走",
+];
+
+const MONTH_KO = [
+  "",
+  "정월",
+  "2월",
+  "3월",
+  "4월",
+  "5월",
+  "6월",
+  "7월",
+  "8월",
+  "9월",
+  "10월",
+  "동짓달",
+  "섣달",
+];
+
+const MONTH_VI = [
+  "",
+  "Giêng",
+  "Hai",
+  "Ba",
+  "Tư",
+  "Năm",
+  "Sáu",
+  "Bảy",
+  "Tám",
+  "Chín",
+  "Mười",
+  "Một",
+  "Chạp",
+];
+
 /** Format traditional month name */
 export function formatTraditionalMonth(
   month: number,
   isLeapMonth: boolean,
   locale: AppLocale,
 ): string {
-  const leapPrefix =
-    locale === "zh-CN"
-      ? "闰"
-      : locale === "zh-TW"
-        ? "閏"
-        : locale === "ja"
-          ? "閏"
-          : locale === "ko"
-            ? "윤"
-            : locale === "vi"
-              ? "nhuận "
-              : "Leap ";
-
-  let base: string;
-  if (locale === "zh-CN") base = MONTH_ZH[month] ?? `${month}月`;
-  else if (locale === "zh-TW") base = MONTH_ZH_TW[month] ?? `${month}月`;
-  else if (locale === "ja") base = MONTH_ZH_TW[month] ?? `${month}月`;
-  else if (locale === "ko") base = `${month}월`;
-  else if (locale === "vi") {
-    const names = [
-      "",
-      "Giêng",
-      "Hai",
-      "Ba",
-      "Tư",
-      "Năm",
-      "Sáu",
-      "Bảy",
-      "Tám",
-      "Chín",
-      "Mười",
-      "Một",
-      "Chạp",
-    ];
-    base = `tháng ${names[month] ?? month}`;
-  } else {
-    base = MONTH_ZH_TW[month] ?? `M${month}`;
+  if (locale === "zh-CN") {
+    const base = MONTH_ZH[month] ?? `${month}月`;
+    return isLeapMonth ? `闰${base}` : base;
   }
-
-  return isLeapMonth ? `${leapPrefix}${base}` : base;
+  if (locale === "zh-TW") {
+    const base = MONTH_ZH_TW[month] ?? `${month}月`;
+    return isLeapMonth ? `閏${base}` : base;
+  }
+  if (locale === "ja") {
+    const base = MONTH_JA[month] ?? `${month}月`;
+    return isLeapMonth ? `閏${base}` : base;
+  }
+  if (locale === "ko") {
+    if (isLeapMonth) return `윤${month}월`;
+    return MONTH_KO[month] ?? `${month}월`;
+  }
+  if (locale === "vi") {
+    const base = `tháng ${MONTH_VI[month] ?? month}`;
+    return isLeapMonth ? `${base} nhuận` : base;
+  }
+  // en — never use the word "Lunar"
+  return isLeapMonth ? `Leap Month ${month}` : `Month ${month}`;
 }
 
 /** Gregorian month label for the 1st-of-month small text (with underline in UI) */
