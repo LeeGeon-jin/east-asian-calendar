@@ -273,6 +273,8 @@ export function formatTraditionalMonthDay(
   const d = formatTraditionalDay(day, locale);
   // Always separate month and day for vi/ko (fixes `tháng Một14` / `tháng Chạp23`).
   if (locale === "vi" || locale === "ko") return `${m} ${d}`.replace(/\s+/g, " ").trim();
+  // English: "Month 10, Day 1" (space+comma required; bare concat yields Month 10Day 1).
+  if (locale === "en") return `${m}, ${d}`;
   return `${m}${d}`;
 }
 
