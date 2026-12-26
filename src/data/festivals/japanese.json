@@ -159,7 +159,7 @@
     "traditionalDay": 7,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Sendai_Tanabata_Festival_2010.jpg",
     "titles": {
       "zh-CN": "日本七夕",
       "zh-TW": "日本七夕",
@@ -187,7 +187,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": ""
+    "imageCredit": "Nikm · Public domain · Wikimedia Commons"
   },
   {
     "id": "jp-obon",
@@ -197,7 +197,7 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Eiheiji_TourouNagashi.jpg",
     "titles": {
       "zh-CN": "盂兰盆",
       "zh-TW": "盂蘭盆",
@@ -225,7 +225,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": ""
+    "imageCredit": "藤谷良秀(Yoshihide Fujitani) · CC BY-SA 3.0 · Wikimedia Commons"
   },
   {
     "id": "jp-tsukimi",
@@ -349,7 +349,7 @@
     "traditionalDay": 7,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Cooked_nanakusa-gayu_2023_Jan_7.jpeg",
     "titles": {
       "zh-CN": "人日",
       "zh-TW": "人日",
@@ -377,7 +377,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": ""
+    "imageCredit": "Nesnad · CC BY 4.0 · Wikimedia Commons"
   },
   {
     "id": "jp-hassaku",

@@ -46,7 +46,7 @@ describe("background settings schema", () => {
 });
 
 describe("background presets and compress helper", () => {
-  it("exports ten named presets (6 photo + 4 illustration)", () => {
+  it("exports presets with local illustrations after cranes and wave last", () => {
     expect(BACKGROUND_PRESETS.map((p) => p.id)).toEqual([
       "mountains",
       "courtyard",
@@ -54,19 +54,42 @@ describe("background presets and compress helper", () => {
       "maple",
       "bamboo",
       "pavilion",
-      "wave",
       "luckygods",
       "papercut",
       "cranes",
+      "gongbi",
+      "nianhua",
+      "nianhuaMeiren",
+      "nianhuaLiannian",
+      "nianhuaOffspring",
+      "krPainting",
+      "vnPainting",
+      "vnPhuquy",
+      "vnVinhhoa",
+      "wave",
     ]);
     expect(BACKGROUND_PRESETS.filter((p) => p.style === "photo")).toHaveLength(
       6,
     );
     expect(
       BACKGROUND_PRESETS.filter((p) => p.style === "illustration"),
-    ).toHaveLength(4);
-    for (const preset of BACKGROUND_PRESETS) {
-      expect(preset.image.startsWith("https://")).toBe(true);
+    ).toHaveLength(13);
+    expect(BACKGROUND_PRESETS.at(-1)?.id).toBe("wave");
+    const localIds = [
+      "gongbi",
+      "nianhua",
+      "nianhuaMeiren",
+      "nianhuaLiannian",
+      "nianhuaOffspring",
+      "krPainting",
+      "vnPainting",
+      "vnPhuquy",
+      "vnVinhhoa",
+    ];
+    for (const id of localIds) {
+      const preset = BACKGROUND_PRESETS.find((p) => p.id === id)!;
+      expect(preset.image.startsWith("/backgrounds/")).toBe(true);
+      expect(preset.style).toBe("illustration");
     }
   });
 

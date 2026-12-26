@@ -14,6 +14,10 @@ import {
 export const TRADITIONAL_YEAR_MIN = 1900;
 export const TRADITIONAL_YEAR_MAX = 2100;
 
+/** Gregorian year span matching the traditional engine window. */
+export const GREGORIAN_YEAR_MIN = 1900;
+export const GREGORIAN_YEAR_MAX = 2100;
+
 const KO_STEMS = [
   "갑",
   "을",
@@ -164,6 +168,98 @@ export function traditionalToGregorianYmd(
   } catch {
     return null;
   }
+}
+
+/** Localized Gregorian year option label for archive / date selectors. */
+export function formatGregorianYearOptionLabel(
+  year: number,
+  locale: AppLocale,
+): string {
+  if (locale === "zh-CN" || locale === "zh-TW") return `${year} 年`;
+  if (locale === "ja") return `${year}年`;
+  if (locale === "ko") return `${year}년`;
+  if (locale === "vi") return `năm ${year}`;
+  return String(year);
+}
+
+/** Localized Gregorian month option label for archive / date selectors. */
+export function formatGregorianMonthOptionLabel(
+  month: number,
+  locale: AppLocale,
+): string {
+  if (locale === "en") {
+    const names = [
+      "",
+      "January",
+      "February",
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December",
+    ];
+    return names[month] ?? String(month);
+  }
+  if (locale === "ko") return `${month}월`;
+  if (locale === "vi") return `tháng ${month}`;
+  if (locale === "ja") return `${month}月`;
+  return `${month} 月`;
+}
+
+/** Localized Gregorian day option label for archive / date selectors. */
+export function formatGregorianDayOptionLabel(
+  day: number,
+  locale: AppLocale,
+): string {
+  if (locale === "zh-CN" || locale === "zh-TW") return `${day} 日`;
+  if (locale === "ja") return `${day}日`;
+  if (locale === "ko") return `${day}일`;
+  if (locale === "vi") return `ngày ${day}`;
+  return String(day);
+}
+
+export function listGregorianYearOptions(locale: AppLocale): Array<{
+  year: number;
+  label: string;
+}> {
+  const out: Array<{ year: number; label: string }> = [];
+  for (let y = GREGORIAN_YEAR_MIN; y <= GREGORIAN_YEAR_MAX; y++) {
+    out.push({ year: y, label: formatGregorianYearOptionLabel(y, locale) });
+  }
+  return out;
+}
+
+export function listGregorianMonthOptions(locale: AppLocale): Array<{
+  month: number;
+  label: string;
+}> {
+  const out: Array<{ month: number; label: string }> = [];
+  for (let m = 1; m <= 12; m++) {
+    out.push({ month: m, label: formatGregorianMonthOptionLabel(m, locale) });
+  }
+  return out;
+}
+
+export function daysInGregorianMonth(year: number, month: number): number {
+  return new Date(Date.UTC(year, month, 0)).getUTCDate();
+}
+
+export function listGregorianDayOptions(
+  year: number,
+  month: number,
+  locale: AppLocale,
+): Array<{ day: number; label: string }> {
+  const length = daysInGregorianMonth(year, month);
+  const out: Array<{ day: number; label: string }> = [];
+  for (let d = 1; d <= length; d++) {
+    out.push({ day: d, label: formatGregorianDayOptionLabel(d, locale) });
+  }
+  return out;
 }
 
 /**

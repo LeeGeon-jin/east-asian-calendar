@@ -7,7 +7,7 @@
     "traditionalDay": 1,
     "isLeapMonth": false,
     "color": "#FF375F",
-    "image": "",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Tteokguk.jpg",
     "titles": {
       "zh-CN": "韩国春节",
       "zh-TW": "韓國春節",
@@ -35,7 +35,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": ""
+    "imageCredit": "soscs · CC0 · Wikimedia Commons"
   },
   {
     "id": "kr-daeboreum",
@@ -198,7 +198,7 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#FF375F",
-    "image": "",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Korea-Mountain-Jirisan-Valley-25.jpg",
     "titles": {
       "zh-CN": "流头日",
       "zh-TW": "流頭日",
@@ -226,7 +226,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": ""
+    "imageCredit": "eimoberg · CC BY 2.0 · Wikimedia Commons"
   },
   {
     "id": "kr-chilseok",
@@ -236,7 +236,7 @@
     "traditionalDay": 7,
     "isLeapMonth": false,
     "color": "#FF375F",
-    "image": "",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Gyeonu_and_Jiknyeo.webp",
     "titles": {
       "zh-CN": "韩国七夕",
       "zh-TW": "韓國七夕",
@@ -264,7 +264,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": ""
+    "imageCredit": "Unknown · Public domain · Wikimedia Commons"
   },
   {
     "id": "kr-baekjung",
@@ -274,7 +274,7 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#FF375F",
-    "image": "",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Folk_village_-_Korea.jpg",
     "titles": {
       "zh-CN": "百中节",
       "zh-TW": "百中節",
@@ -302,7 +302,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": ""
+    "imageCredit": "Vero Villa · CC BY-SA 2.0 · Wikimedia Commons"
   },
   {
     "id": "kr-chuseok",
@@ -389,7 +389,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 18,
     "color": "#FF375F",
-    "image": "",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Patjuk.jpg",
     "titles": {
       "zh-CN": "韩国冬至",
       "zh-TW": "韓國冬至",
@@ -417,7 +417,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": ""
+    "imageCredit": "wizdata · CC0 · Wikimedia Commons"
   },
   {
     "id": "kr-seotdal",
@@ -427,7 +427,7 @@
     "traditionalDay": 30,
     "isLeapMonth": false,
     "color": "#FF375F",
-    "image": "",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Korea-Seoul-Bosingak-05.jpg",
     "titles": {
       "zh-CN": "韩国除夕",
       "zh-TW": "韓國除夕",
@@ -455,6 +455,6 @@
     "flags": {
       "lastDayOfMonth12": true
     },
-    "imageCredit": ""
+    "imageCredit": "Steve46814 · CC BY-SA 3.0 · Wikimedia Commons"
   }
 ]

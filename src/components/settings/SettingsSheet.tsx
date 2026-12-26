@@ -3,7 +3,10 @@
 import { useEffect, useRef, useState } from "react";
 import { useApp } from "@/app/providers";
 import { BottomSheet } from "@/components/sheets/BottomSheet";
-import { BACKGROUND_PRESETS } from "@/data/backgrounds";
+import {
+  BACKGROUND_PRESETS,
+  getBackgroundPreset,
+} from "@/data/backgrounds";
 import { LOCALES, type Locale } from "@/i18n";
 import { compressImageFile } from "@/lib/background/compress";
 import {
@@ -291,7 +294,7 @@ export function SettingsSheet() {
               onChange={(v) => toggle("hanziSideBySide", v)}
             />
             <Toggle
-              label={t("settings.festivals.rokuyo")}
+              label={label("settings.festivals.rokuyo")}
               checked={settings.showRokuyo}
               onChange={(v) => toggle("showRokuyo", v)}
             />
@@ -462,26 +465,56 @@ export function SettingsSheet() {
               </div>
             )}
             {(settings.backgroundMode ?? "none") !== "none" && (
-              <div className="mt-2 grid grid-cols-2 gap-4 border-t border-[color:var(--separator)] py-2">
-                <SliderRow
-                  label={t("settings.background.overlay")}
-                  min={30}
-                  max={90}
-                  value={Math.round((settings.backgroundOverlay ?? 0.68) * 100)}
-                  suffix="%"
-                  onChange={(v) =>
-                    updateSettings({ backgroundOverlay: v / 100 })
+              <>
+                <BackgroundPreview
+                  mode={settings.backgroundMode ?? "none"}
+                  presetId={settings.backgroundPresetId}
+                  uploadPreview={uploadPreview}
+                  previewHeading={label("settings.background.preview")}
+                  caption={
+                    settings.backgroundMode === "upload"
+                      ? t("settings.background.upload")
+                      : settings.backgroundPresetId
+                        ? t(
+                            getBackgroundPreset(settings.backgroundPresetId)
+                              ?.labelKey ?? "settings.background.presets",
+                          )
+                        : ""
                   }
+                  locale={locale}
+                  sideBySide={sideBySide}
                 />
-                <SliderRow
-                  label={t("settings.background.blur")}
-                  min={0}
-                  max={16}
-                  value={settings.backgroundBlur ?? 4}
-                  suffix={locale === "ja" ? " 画素" : locale === "ko" ? " 화소" : locale === "vi" ? " điểm ảnh" : "px"}
-                  onChange={(v) => updateSettings({ backgroundBlur: v })}
-                />
-              </div>
+                <div className="mt-2 grid grid-cols-2 gap-4 border-t border-[color:var(--separator)] py-2">
+                  <SliderRow
+                    label={label("settings.background.overlay")}
+                    min={30}
+                    max={90}
+                    value={Math.round(
+                      (settings.backgroundOverlay ?? 0.68) * 100,
+                    )}
+                    suffix="%"
+                    onChange={(v) =>
+                      updateSettings({ backgroundOverlay: v / 100 })
+                    }
+                  />
+                  <SliderRow
+                    label={label("settings.background.blur")}
+                    min={0}
+                    max={16}
+                    value={settings.backgroundBlur ?? 4}
+                    suffix={
+                      locale === "ja"
+                        ? " 画素"
+                        : locale === "ko"
+                          ? " 화소"
+                          : locale === "vi"
+                            ? " điểm ảnh"
+                            : "px"
+                    }
+                    onChange={(v) => updateSettings({ backgroundBlur: v })}
+                  />
+                </div>
+              </>
             )}
           </Section>
         </div>
@@ -617,6 +650,58 @@ function SliderRow({
         className="w-full"
       />
     </label>
+  );
+}
+
+function BackgroundPreview({
+  mode,
+  presetId,
+  uploadPreview,
+  previewHeading,
+  caption,
+  locale,
+  sideBySide,
+}: {
+  mode: string;
+  presetId: string | null | undefined;
+  uploadPreview: string | null;
+  previewHeading: string;
+  caption: string;
+  locale: Locale;
+  sideBySide: boolean;
+}) {
+  const src =
+    mode === "upload"
+      ? uploadPreview
+      : mode === "preset"
+        ? getBackgroundPreset(presetId)?.image
+        : undefined;
+  if (!src) return null;
+
+  return (
+    <div className="mt-3 border-t border-[color:var(--separator)] pt-3">
+      <div
+        className={`mb-2 text-[13px] font-semibold text-[color:var(--foreground-secondary)]${locale === "vi" && sideBySide ? " font-nom" : ""}`}
+      >
+        {previewHeading}
+      </div>
+      <div className="mx-auto w-full max-w-[220px]">
+        <div className="overflow-hidden rounded-2xl border border-[color:var(--separator)] bg-[color:var(--event-pill-bg)] aspect-[9/16]">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={src}
+            alt=""
+            referrerPolicy="no-referrer"
+            className="h-full w-full object-cover"
+          />
+        </div>
+        {caption ? (
+          <div className="mt-2 text-center text-[13px] text-[color:var(--foreground-secondary)]">
+            {caption}
+          </div>
+        ) : null}
+      </div>
+    </div>
   );
 }
 

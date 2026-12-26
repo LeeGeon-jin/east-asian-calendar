@@ -1,10 +1,19 @@
 import { describe, expect, it } from "vitest";
 import {
+  appendTraditionalMonths,
+  appendYears,
+  buildTraditionalMonthWindow,
+  buildYearWindow,
+  nextTraditionalMonth,
   parseTraditionalMonthKey,
   pickVisibleMonthKey,
+  prependTraditionalMonths,
+  prependYears,
+  previousTraditionalMonth,
   sameTraditionalMonth,
   traditionalMonthKey,
 } from "@/lib/month-scroll";
+import { TRADITIONAL_YEAR_MAX, TRADITIONAL_YEAR_MIN } from "@/lib/calendar-engine";
 
 describe("month-scroll helpers", () => {
   it("round-trips traditional month keys", () => {
@@ -77,5 +86,58 @@ describe("month-scroll helpers", () => {
       { key: "b", top: 200, bottom: 400 },
     ];
     expect(pickVisibleMonthKey(sections, viewportTop, viewportBottom)).toBe("b");
+  });
+});
+
+describe("bidirectional month / year windows", () => {
+  it("builds a contiguous traditional-month window around the center", () => {
+    const center = { year: 2026, month: 10, isLeapMonth: false };
+    const window = buildTraditionalMonthWindow(center, "cn", 2, 3);
+    expect(window.length).toBe(6);
+    expect(window[2]).toEqual(center);
+    expect(previousTraditionalMonth(center, "cn")).toEqual({
+      year: 2026,
+      month: 9,
+      isLeapMonth: false,
+    });
+    expect(nextTraditionalMonth(center, "cn")).toEqual({
+      year: 2026,
+      month: 11,
+      isLeapMonth: false,
+    });
+  });
+
+  it("clamps traditional months and years to 1900–2100", () => {
+    expect(
+      previousTraditionalMonth(
+        { year: TRADITIONAL_YEAR_MIN, month: 1, isLeapMonth: false },
+        "cn",
+      ),
+    ).toBeNull();
+    expect(
+      nextTraditionalMonth(
+        { year: TRADITIONAL_YEAR_MAX, month: 12, isLeapMonth: false },
+        "cn",
+      ),
+    ).toBeNull();
+
+    const years = buildYearWindow(2026, 1, 1);
+    expect(years).toEqual([2025, 2026, 2027]);
+    expect(prependYears([TRADITIONAL_YEAR_MIN], 3)).toEqual([
+      TRADITIONAL_YEAR_MIN,
+    ]);
+    expect(appendYears([TRADITIONAL_YEAR_MAX], 3)).toEqual([
+      TRADITIONAL_YEAR_MAX,
+    ]);
+  });
+
+  it("prepends and appends traditional months without duplicates", () => {
+    const seed = [{ year: 2026, month: 6, isLeapMonth: false }];
+    const up = prependTraditionalMonths(seed, "cn", 2);
+    expect(up).toHaveLength(3);
+    expect(up[up.length - 1]).toEqual(seed[0]);
+    const down = appendTraditionalMonths(seed, "cn", 2);
+    expect(down).toHaveLength(3);
+    expect(down[0]).toEqual(seed[0]);
   });
 });

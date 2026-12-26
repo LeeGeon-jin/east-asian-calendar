@@ -200,7 +200,13 @@ export function getLeapMonth(
       month: cursor.getUTCMonth() + 1,
       day: cursor.getUTCDate(),
     });
-    const t = toTraditional(ymd, system);
+    let t;
+    try {
+      t = toTraditional(ymd, system);
+    } catch {
+      // Gregorian probe can step past the engine ceiling near year 2100.
+      break;
+    }
     if (t.year > year) break;
     if (t.year === year && t.isLeapMonth) return t.month;
     cursor.setUTCDate(cursor.getUTCDate() + 1);

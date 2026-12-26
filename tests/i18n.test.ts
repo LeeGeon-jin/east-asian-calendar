@@ -66,6 +66,18 @@ describe("i18n key completeness", () => {
       "settings.background.preset.luckygods",
       "settings.background.preset.papercut",
       "settings.background.preset.cranes",
+      "settings.background.preset.gongbi",
+      "settings.background.preset.nianhua",
+      "settings.background.preset.nianhuaMeiren",
+      "settings.background.preset.nianhuaLiannian",
+      "settings.background.preset.nianhuaOffspring",
+      "settings.background.preset.krPainting",
+      "settings.background.preset.vnPainting",
+      "settings.background.preset.vnPhuquy",
+      "settings.background.preset.vnVinhhoa",
+      "settings.background.preview",
+      "archive.range.traditional",
+      "archive.range.gregorian",
       "event.imageCredit",
     ] as const;
     for (const key of bgKeys) {

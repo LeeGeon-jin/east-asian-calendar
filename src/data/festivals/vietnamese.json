@@ -83,7 +83,7 @@
     "traditionalDay": 10,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/%C4%90%E1%BB%81n_H%C3%B9ng.JPG",
     "titles": {
       "zh-CN": "雄王祭祖日",
       "zh-TW": "雄王祭祖日",
@@ -111,7 +111,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": ""
+    "imageCredit": "Hoangvantoanajc · CC BY-SA 3.0 · Wikimedia Commons"
   },
   {
     "id": "vn-doanngo",
@@ -235,7 +235,7 @@
     "traditionalDay": 9,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Yellow_Mum_at_T%E1%BA%BFt.jpg",
     "titles": {
       "zh-CN": "越南重阳",
       "zh-TW": "越南重陽",
@@ -263,7 +263,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": ""
+    "imageCredit": "Mekong Bluesman · CC BY-SA 3.0 · Wikimedia Commons"
   },
   {
     "id": "vn-taoquan",
@@ -349,7 +349,7 @@
     "traditionalDay": 3,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Banhtroi.JPG",
     "titles": {
       "zh-CN": "越南寒食",
       "zh-TW": "越南寒食",
@@ -377,7 +377,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": ""
+    "imageCredit": "Conbo at vi.wikipedia · Public domain · Wikimedia Commons"
   },
   {
     "id": "vn-thatich",
@@ -387,7 +387,7 @@
     "traditionalDay": 7,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Tranh_Ng%C6%B0u_Lang_Ch%E1%BB%A9c_N%E1%BB%AF_th%E1%BB%9Di_nh%C3%A0_Nguy%E1%BB%85n_trong_s%C3%A1ch_V%C3%A2n_Ti%C3%AAn_C%E1%BB%95_T%C3%ADch_Truy%E1%BB%87n_%281897%29.jpg",
     "titles": {
       "zh-CN": "越南七夕",
       "zh-TW": "越南七夕",
@@ -415,7 +415,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": ""
+    "imageCredit": "Nguyenqa · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
     "id": "vn-hanguyen",
@@ -425,7 +425,7 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/In_holy_smoke_%28Unsplash%29.jpg",
     "titles": {
       "zh-CN": "越南下元",
       "zh-TW": "越南下元",
@@ -453,6 +453,6 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": ""
+    "imageCredit": "Chinh Le Duc mero_dnt · CC0 · Wikimedia Commons"
   }
 ]

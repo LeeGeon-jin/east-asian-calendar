@@ -4,7 +4,7 @@
     "traditionalMonth": 1,
     "traditionalDay": 1,
     "color": "#34C759",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Fireworks_-_Chinese_New_Year_%284354952643%29.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Lion_dance_in_Foshang.jpg",
     "titles": {
       "zh-CN": "春节",
       "zh-TW": "春節",
@@ -33,7 +33,7 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "kevinmcgill from Den Bosch, Netherlands · CC BY-SA 2.0 · Wikimedia Commons"
+    "imageCredit": "David Chen · CC BY 3.0 · Wikimedia Commons"
   },
   {
     "id": "cn-yuanxiao",
@@ -112,7 +112,7 @@
     "traditionalMonth": 2,
     "traditionalDay": 15,
     "color": "#FF2D55",
-    "image": "",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Los_estudiantes_de_Jinggangshan_celebran_el_festival_de_las_flores.jpg",
     "titles": {
       "zh-CN": "花朝节",
       "zh-TW": "花朝節",
@@ -141,14 +141,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": ""
+    "imageCredit": "Allervous · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
     "id": "cn-shangsi",
     "traditionalMonth": 3,
     "traditionalDay": 3,
     "color": "#5AC8FA",
-    "image": "",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/%E6%9B%B2%E6%B0%B4.jpg",
     "titles": {
       "zh-CN": "上巳节",
       "zh-TW": "上巳節",
@@ -177,7 +177,7 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": ""
+    "imageCredit": "shizhao · CC BY-SA 2.0 · Wikimedia Commons"
   },
   {
     "id": "cn-yuefo",
@@ -220,7 +220,7 @@
     "traditionalMonth": 5,
     "traditionalDay": 5,
     "color": "#30D158",
-    "image": "",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/Dragon_Boat_Festival_in_Datang_002.jpg",
     "titles": {
       "zh-CN": "端午节",
       "zh-TW": "端午節",
@@ -249,14 +249,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": ""
+    "imageCredit": "Newnujilb · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
     "id": "cn-tiankuang",
     "traditionalMonth": 6,
     "traditionalDay": 6,
     "color": "#64D2FF",
-    "image": "",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Hanfeizi_or_Han_Feizi%2C_Qing_dynasty%2C_Hunan_Museum.jpg",
     "titles": {
       "zh-CN": "天贶节",
       "zh-TW": "天貺節",
@@ -285,14 +285,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": ""
+    "imageCredit": "Huangdan2060 · Public domain · Wikimedia Commons"
   },
   {
     "id": "cn-qixi",
     "traditionalMonth": 7,
     "traditionalDay": 7,
     "color": "#FF2D55",
-    "image": "",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Niulang_and_Zhinv_%28Long_Corridor%29.JPG",
     "titles": {
       "zh-CN": "七夕节",
       "zh-TW": "七夕節",
@@ -321,7 +321,7 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": ""
+    "imageCredit": "shizhao（拍摄，画者不明） · Public domain · Wikimedia Commons"
   },
   {
     "id": "cn-zhongyuan",
@@ -400,7 +400,7 @@
     "traditionalMonth": 9,
     "traditionalDay": 9,
     "color": "#FF9F0A",
-    "image": "",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Chongyang_Cakes.jpg",
     "titles": {
       "zh-CN": "重阳节",
       "zh-TW": "重陽節",
@@ -429,7 +429,7 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": ""
+    "imageCredit": "Fumikas Sagisavas · CC0 · Wikimedia Commons"
   },
   {
     "id": "cn-xiayuan",
@@ -508,7 +508,7 @@
     "traditionalMonth": 12,
     "traditionalDay": 23,
     "color": "#FF9500",
-    "image": "",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/%E5%8F%8C%E5%BA%A7%E7%A6%8F%E5%AF%BF%E7%81%B6%E5%90%9B.jpg",
     "titles": {
       "zh-CN": "北方小年",
       "zh-TW": "北方小年",
@@ -537,7 +537,7 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": ""
+    "imageCredit": "佚名 · Public domain · Wikimedia Commons"
   },
   {
     "id": "cn-xiaonian-24",
@@ -690,7 +690,7 @@
     "traditionalMonth": 1,
     "traditionalDay": 10,
     "color": "#0A84FF",
-    "image": "",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Guangdong_Sheng_Bowuguan_2012.11.18_11-14-14.jpg",
     "titles": {
       "zh-CN": "石头节",
       "zh-TW": "石頭節",
@@ -719,7 +719,7 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": ""
+    "imageCredit": "Zhangzhugang · CC BY-SA 3.0 · Wikimedia Commons"
   },
   {
     "id": "cn-guanyin",
@@ -762,7 +762,7 @@
     "traditionalMonth": 3,
     "traditionalDay": 15,
     "color": "#0A84FF",
-    "image": "",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/%E5%A6%99%E5%B3%B0%E5%B1%B1%E5%A8%98%E5%A8%98%E5%BA%99%E8%B4%A2%E7%A5%9E.JPG",
     "titles": {
       "zh-CN": "财神诞",
       "zh-TW": "財神誕",
@@ -791,7 +791,7 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": ""
+    "imageCredit": "Shizhao · CC BY-SA 3.0 · Wikimedia Commons"
   },
   {
     "id": "cn-guanyu",

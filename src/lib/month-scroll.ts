@@ -1,3 +1,10 @@
+import {
+  monthsInTraditionalYear,
+  TRADITIONAL_YEAR_MAX,
+  TRADITIONAL_YEAR_MIN,
+  type CalendarSystem,
+} from "@/lib/calendar-engine";
+
 /** Traditional month identity used by month-view scroll chrome. */
 export type TraditionalMonthKey = {
   year: number;
@@ -87,4 +94,147 @@ export function pickVisibleMonthKey(
   }
   if (bestKey && bestArea > 0) return bestKey;
   return sections[sections.length - 1]?.key ?? null;
+}
+
+/** Previous traditional month within 1900–2100, or null at the floor. */
+export function previousTraditionalMonth(
+  key: TraditionalMonthKey,
+  system: CalendarSystem,
+): TraditionalMonthKey | null {
+  const months = monthsInTraditionalYear(key.year, system);
+  const idx = months.findIndex(
+    (m) => m.month === key.month && m.isLeapMonth === key.isLeapMonth,
+  );
+  if (idx > 0) {
+    return { year: key.year, ...months[idx - 1] };
+  }
+  if (key.year <= TRADITIONAL_YEAR_MIN) return null;
+  const prev = monthsInTraditionalYear(key.year - 1, system);
+  const last = prev[prev.length - 1];
+  if (!last) return null;
+  return { year: key.year - 1, ...last };
+}
+
+/** Next traditional month within 1900–2100, or null at the ceiling. */
+export function nextTraditionalMonth(
+  key: TraditionalMonthKey,
+  system: CalendarSystem,
+): TraditionalMonthKey | null {
+  const months = monthsInTraditionalYear(key.year, system);
+  const idx = months.findIndex(
+    (m) => m.month === key.month && m.isLeapMonth === key.isLeapMonth,
+  );
+  if (idx >= 0 && idx < months.length - 1) {
+    return { year: key.year, ...months[idx + 1] };
+  }
+  if (key.year >= TRADITIONAL_YEAR_MAX) return null;
+  const next = monthsInTraditionalYear(key.year + 1, system);
+  const first = next[0];
+  if (!first) return null;
+  return { year: key.year + 1, ...first };
+}
+
+/**
+ * Build a contiguous traditional-month window around `center`
+ * (`before` months earlier + center + `after` months later), clamped to 1900–2100.
+ */
+export function buildTraditionalMonthWindow(
+  center: TraditionalMonthKey,
+  system: CalendarSystem,
+  before = 2,
+  after = 3,
+): TraditionalMonthKey[] {
+  const out: TraditionalMonthKey[] = [center];
+  let cursor = center;
+  for (let i = 0; i < before; i++) {
+    const prev = previousTraditionalMonth(cursor, system);
+    if (!prev) break;
+    out.unshift(prev);
+    cursor = prev;
+  }
+  cursor = center;
+  for (let i = 0; i < after; i++) {
+    const next = nextTraditionalMonth(cursor, system);
+    if (!next) break;
+    out.push(next);
+    cursor = next;
+  }
+  return out;
+}
+
+/** Prepend up to `count` earlier months (no duplicates). */
+export function prependTraditionalMonths(
+  blocks: TraditionalMonthKey[],
+  system: CalendarSystem,
+  count: number,
+): TraditionalMonthKey[] {
+  if (blocks.length === 0 || count <= 0) return blocks;
+  const added: TraditionalMonthKey[] = [];
+  let cursor = blocks[0];
+  for (let i = 0; i < count; i++) {
+    const prev = previousTraditionalMonth(cursor, system);
+    if (!prev) break;
+    added.unshift(prev);
+    cursor = prev;
+  }
+  return added.length ? [...added, ...blocks] : blocks;
+}
+
+/** Append up to `count` later months (no duplicates). */
+export function appendTraditionalMonths(
+  blocks: TraditionalMonthKey[],
+  system: CalendarSystem,
+  count: number,
+): TraditionalMonthKey[] {
+  if (blocks.length === 0 || count <= 0) return blocks;
+  const added: TraditionalMonthKey[] = [];
+  let cursor = blocks[blocks.length - 1];
+  for (let i = 0; i < count; i++) {
+    const next = nextTraditionalMonth(cursor, system);
+    if (!next) break;
+    added.push(next);
+    cursor = next;
+  }
+  return added.length ? [...blocks, ...added] : blocks;
+}
+
+/** Year window around `center` within 1900–2100. */
+export function buildYearWindow(
+  centerYear: number,
+  before = 1,
+  after = 1,
+): number[] {
+  const y = Math.min(
+    TRADITIONAL_YEAR_MAX,
+    Math.max(TRADITIONAL_YEAR_MIN, centerYear),
+  );
+  const start = Math.max(TRADITIONAL_YEAR_MIN, y - before);
+  const end = Math.min(TRADITIONAL_YEAR_MAX, y + after);
+  const out: number[] = [];
+  for (let i = start; i <= end; i++) out.push(i);
+  return out;
+}
+
+export function prependYears(years: number[], count: number): number[] {
+  if (years.length === 0 || count <= 0) return years;
+  const first = years[0];
+  const added: number[] = [];
+  for (let i = 1; i <= count; i++) {
+    const y = first - i;
+    if (y < TRADITIONAL_YEAR_MIN) break;
+    added.unshift(y);
+  }
+  return added.length ? [...added, ...years] : years;
+}
+
+export function appendYears(years: number[], count: number): number[] {
+  if (years.length === 0 || count <= 0) return years;
+  const last = years[years.length - 1];
+  const added: number[] = [];
+  for (let i = 1; i <= count; i++) {
+    const y = last + i;
+    if (y > TRADITIONAL_YEAR_MAX) break;
+    added.push(y);
+  }
+  return added.length ? [...years, ...added] : years;
 }

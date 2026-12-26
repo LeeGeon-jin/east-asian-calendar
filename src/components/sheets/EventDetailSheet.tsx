@@ -110,6 +110,9 @@ export function EventDetailSheet() {
               isLeapMonth: trad.isLeapMonth,
               locale,
               gregorianYmd: selectedYmd,
+              // Built-in traditional festivals omit the leading traditional year;
+              // solar terms and custom user events keep it.
+              includeTraditionalYear: item?.kind !== "festival",
             })}
           </div>
           <div
@@ -138,12 +141,31 @@ export function EventDetailSheet() {
             className="h-2.5 w-2.5 rounded-full"
             style={{ background: color }}
           />
-          <span>
+          <span
+            className={
+              locale === "vi" && sideBySide ? "font-nom" : undefined
+            }
+          >
             {item?.kind === "solarTerm"
-              ? t("category.solarTerm")
+              ? formatEventFormLabel(
+                  "category.solarTerm",
+                  t("category.solarTerm"),
+                  locale,
+                  sideBySide,
+                )
               : item?.kind === "user"
-                ? t("category.user")
-                : t(`category.${system}` as "category.cn")}
+                ? formatEventFormLabel(
+                    "category.user",
+                    t("category.user"),
+                    locale,
+                    sideBySide,
+                  )
+                : formatEventFormLabel(
+                    `category.${system}`,
+                    t(`category.${system}` as "category.cn"),
+                    locale,
+                    sideBySide,
+                  )}
           </span>
         </div>
       </div>
