@@ -375,6 +375,7 @@ const UI_LABEL_SIDE: Partial<
     "settings.language": "言語顯示", // Ngôn ngữ hiển thị
     "settings.theme": "色態交面", // Sắc thái giao diện
     "settings.calendarSystem": "系曆", // Hệ lịch
+    "settings.weekStart": "𣈜頭旬", // Ngày đầu tuần
     "settings.festivals": "禮會 & 文化", // Lễ hội & văn hóa
     "settings.festivals.solarTerms": "𠄩𨒒四節氣",
     "settings.festivals.ganZhi": "干支",
@@ -406,6 +407,9 @@ const UI_LABEL_SIDE: Partial<
     "settings.language": "顯示語言",
     "settings.theme": "主題",
     "settings.calendarSystem": "曆法體系",
+    "settings.weekStart": "一週起始日",
+    "settings.weekStart.monday": "周一",
+    "settings.weekStart.sunday": "周日",
     "settings.festivals": "節慶與文化",
     "settings.festivals.solarTerms": "二十四節氣",
     "settings.data": "資料",
@@ -445,6 +449,9 @@ const UI_LABEL_SIDE: Partial<
     "settings.language": "表示 言語",
     "settings.theme": "畫面 色調",
     "settings.calendarSystem": "曆法 體系",
+    "settings.weekStart": "週 始作 曜日",
+    "settings.weekStart.monday": "月曜日",
+    "settings.weekStart.sunday": "日曜日",
     "settings.festivals": "名節과 文化",
     "settings.festivals.solarTerms": "二十四節氣",
     "settings.festivals.ganZhi": "干支",
@@ -475,6 +482,154 @@ export const WEEKDAY_HANJA_KO = [
   "土",
   "日",
 ] as const;
+
+/** Full Korean weekday Hanja for Day/Week view parallel line. */
+export const WEEKDAY_HANJA_KO_FULL = [
+  "月曜日",
+  "火曜日",
+  "水曜日",
+  "木曜日",
+  "金曜日",
+  "土曜日",
+  "日曜日",
+] as const;
+
+/**
+ * Vietnamese weekday Hán-Nôm (Thứ=次; Chủ Nhật=主日).
+ * Digit words reuse MONTH_NOM_VI mappings (𠄩/𠀧/四/𠄼/𦒹/𦉱).
+ * All glyphs are covered by `public/fonts/nom-subset.woff2`.
+ */
+export const WEEKDAY_NOM_VI = [
+  "次𠄩", // Thứ Hai
+  "次𠀧", // Thứ Ba
+  "次四", // Thứ Tư
+  "次𠄼", // Thứ Năm
+  "次𦒹", // Thứ Sáu
+  "次𦉱", // Thứ Bảy
+  "主日", // Chủ Nhật
+] as const;
+
+const DAY_HANJA_KO = [
+  "",
+  "一日",
+  "二日",
+  "三日",
+  "四日",
+  "五日",
+  "六日",
+  "七日",
+  "八日",
+  "九日",
+  "十日",
+  "十一日",
+  "十二日",
+  "十三日",
+  "十四日",
+  "十五日",
+  "十六日",
+  "十七日",
+  "十八日",
+  "十九日",
+  "二十日",
+  "二十一日",
+  "二十二日",
+  "二十三日",
+  "二十四日",
+  "二十五日",
+  "二十六日",
+  "二十七日",
+  "二十八日",
+  "二十九日",
+  "三十日",
+] as const;
+
+/** Korean classical day Hanja (`十五日`), matching Hangul `N일`. */
+export function formatTraditionalDayHanziKo(day: number): string {
+  return DAY_HANJA_KO[day] ?? `${day}日`;
+}
+
+/** Vietnamese native month+day with day-before-month order (`18 tháng Một`). */
+export function formatVietnameseDayMonth(
+  month: number,
+  day: number,
+  isLeapMonth: boolean,
+): string {
+  const d = formatTraditionalDay(day, "vi");
+  const m = formatTraditionalMonth(month, isLeapMonth, "vi");
+  return `${d} ${m}`.replace(/\s+/g, " ").trim();
+}
+
+/**
+ * Structured Day/Week heading for Korean / Vietnamese:
+ * Line 1 = native segments; Line 2 = parallel Hanja / Hán-Nôm when side-by-side.
+ * Segments are meant to render with `whitespace-nowrap` so words never mid-break.
+ */
+export function weekDayHeadingParts(options: {
+  year: number;
+  month: number;
+  day: number;
+  isLeapMonth: boolean;
+  weekdayIndex: number;
+  weekdayLabel: string;
+  locale: AppLocale;
+  sideBySide: boolean;
+  /** When false, omit the year stem-branch from both lines. */
+  showYearStem: boolean;
+}): { primarySegments: string[]; hanziSegments?: string[] } {
+  const {
+    year,
+    month,
+    day,
+    isLeapMonth,
+    weekdayIndex,
+    weekdayLabel,
+    locale,
+    sideBySide,
+    showYearStem,
+  } = options;
+
+  if (locale === "ko") {
+    const monthDay = `${formatTraditionalMonth(month, isLeapMonth, "ko")} ${formatTraditionalDay(day, "ko")}`
+      .replace(/\s+/g, " ")
+      .trim();
+    const primarySegments = showYearStem
+      ? [getYearStemBranchLocalized(year, "ko"), monthDay, weekdayLabel]
+      : [monthDay, weekdayLabel];
+    if (!sideBySide) return { primarySegments };
+    const monthHanzi = formatTraditionalMonthHanzi(month, isLeapMonth, "ko");
+    const dayHanzi = formatTraditionalDayHanziKo(day);
+    const monthDayHanzi = `${monthHanzi} ${dayHanzi}`;
+    const weekdayHanzi =
+      WEEKDAY_HANJA_KO_FULL[weekdayIndex] ?? WEEKDAY_HANJA_KO[weekdayIndex] ?? "";
+    const hanziSegments = showYearStem
+      ? [getYearStemBranchHanzi(year), monthDayHanzi, weekdayHanzi]
+      : [monthDayHanzi, weekdayHanzi];
+    return { primarySegments, hanziSegments };
+  }
+
+  if (locale === "vi") {
+    const monthDay = formatVietnameseDayMonth(month, day, isLeapMonth);
+    const primarySegments = showYearStem
+      ? [getYearStemBranchLocalized(year, "vi"), monthDay, weekdayLabel]
+      : [monthDay, weekdayLabel];
+    if (!sideBySide) return { primarySegments };
+    const monthNom = formatTraditionalMonthHanzi(month, isLeapMonth, "vi");
+    const monthDayNom = `${day} ${monthNom}`;
+    const weekdayNom = WEEKDAY_NOM_VI[weekdayIndex] ?? "";
+    const hanziSegments = showYearStem
+      ? [getYearStemBranchHanzi(year), monthDayNom, weekdayNom]
+      : [monthDayNom, weekdayNom];
+    return { primarySegments, hanziSegments };
+  }
+
+  // Other locales keep a single flat primary line (caller may ignore hanzi).
+  const monthDay = formatTraditionalMonthDay(month, day, isLeapMonth, locale);
+  const yearPrimary = getYearStemBranchLocalized(year, locale);
+  const primary = showYearStem
+    ? `${yearPrimary} · ${monthDay} · ${weekdayLabel}`
+    : `${monthDay} · ${weekdayLabel}`;
+  return { primarySegments: [primary] };
+}
 
 /** Hangul weekday short + optional stacked Hanja (Month / Week headers). */
 export function weekdayShortParts(

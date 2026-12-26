@@ -7,9 +7,11 @@ import {
   formatMonthTitle,
   formatTraditionalDayCell,
   formatYearViewTitle,
+  mondayBasedWeekday,
   monthsInTraditionalYear,
   todayInSystem,
   toTraditional,
+  weekdayShortParts,
 } from "@/lib/calendar-engine";
 import { cn } from "@/lib/cn";
 import {
@@ -17,6 +19,11 @@ import {
   buildYearWindow,
   prependYears,
 } from "@/lib/month-scroll";
+import {
+  isWeekendMondayIndex,
+  leadingBlankCount,
+  weekdayOrder,
+} from "@/lib/week-start";
 
 interface YearViewProps {
   onOpenMonth: (year: number, month: number, isLeapMonth: boolean) => void;
@@ -27,9 +34,19 @@ const EXPAND_CHUNK = 2;
 const EDGE_PX = 280;
 
 export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
-  const { settings, locale } = useApp();
+  const { settings, locale, t } = useApp();
   const system = settings.calendarSystem;
   const sideBySide = settings.hanziSideBySide;
+  const weekStart = settings.weekStart;
+  const weekHeader = weekdayOrder(weekStart).map((dow) => ({
+    dow,
+    ...weekdayShortParts(
+      dow,
+      t(`weekdayShort.${dow}` as "weekdayShort.0"),
+      locale,
+      sideBySide,
+    ),
+  }));
   const today = todayInSystem(system);
   const todayTrad = toTraditional(today, system, locale);
   const todayRef = useRef<HTMLButtonElement>(null);
@@ -145,12 +162,9 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
                   m.isLeapMonth,
                   system,
                 );
-                const firstDow = (() => {
-                  if (!days[0]) return 0;
-                  const g = days[0].gregorian;
-                  const dt = new Date(Date.UTC(g.year, g.month - 1, g.day));
-                  return (dt.getUTCDay() + 6) % 7;
-                })();
+                const firstDow = days[0]
+                  ? leadingBlankCount(days[0].gregorian.date, weekStart)
+                  : 0;
                 const isCurrent =
                   year === todayTrad.year &&
                   m.month === todayTrad.month &&
@@ -166,6 +180,20 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
                     <div className="mb-1 truncate whitespace-nowrap text-[12px] font-semibold leading-tight sm:text-[13px]">
                       {formatMonthTitle(m.month, m.isLeapMonth, locale, sideBySide)}
                     </div>
+                    <div className="mb-0.5 grid grid-cols-7 gap-px text-center text-[8px] text-[color:var(--foreground-secondary)]">
+                      {weekHeader.map((w) => (
+                        <div
+                          key={w.dow}
+                          className={cn(
+                            "leading-tight",
+                            isWeekendMondayIndex(w.dow) &&
+                              "text-[color:var(--accent)]",
+                          )}
+                        >
+                          {w.primary}
+                        </div>
+                      ))}
+                    </div>
                     <div className="grid grid-cols-7 gap-px text-center text-[9px] text-[color:var(--foreground-secondary)]">
                       {Array.from({ length: firstDow }).map((_, i) => (
                         <div key={`p-${i}`} />
@@ -173,6 +201,9 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
                       {days.map(({ gregorian, traditional }) => {
                         const isToday = gregorian.date === today;
                         const isG1 = gregorian.day === 1;
+                        const weekend = isWeekendMondayIndex(
+                          mondayBasedWeekday(gregorian.date),
+                        );
                         return (
                           <div
                             key={gregorian.date}
@@ -181,6 +212,10 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
                               isToday &&
                                 "rounded-full bg-[color:var(--accent)] font-semibold text-white",
                               isG1 && !isToday && "underline-month text-[color:var(--accent)]",
+                              !isToday &&
+                                !isG1 &&
+                                weekend &&
+                                "text-[color:var(--accent)]",
                             )}
                           >
                             {formatTraditionalDayCell(traditional.day, locale)}

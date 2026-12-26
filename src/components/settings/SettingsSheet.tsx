@@ -277,6 +277,17 @@ export function SettingsSheet() {
             ))}
           </Section>
 
+          <Section title={label("settings.weekStart")}>
+            {(["monday", "sunday"] as const).map((day) => (
+              <Radio
+                key={day}
+                checked={settings.weekStart === day}
+                label={label(`settings.weekStart.${day}`)}
+                onChange={() => toggle("weekStart", day)}
+              />
+            ))}
+          </Section>
+
           <Section title={label("settings.festivals")}>
             <Toggle
               label={label("settings.festivals.solarTerms")}
@@ -540,7 +551,7 @@ function Section({
           : "mb-5 bg-[color:var(--surface-elevated)] px-4"
       }`}
     >
-      <div className="py-2 text-[13px] font-semibold text-[color:var(--foreground-secondary)]">
+      <div className="py-2 text-[13px] font-semibold leading-snug break-words text-[color:var(--foreground-secondary)]">
         {title}
       </div>
       {children}
@@ -559,8 +570,8 @@ function Radio({
 }) {
   return (
     <label className="flex cursor-pointer items-center justify-between gap-3 border-t border-[color:var(--separator)] py-3 text-[15px]">
-      <span>{label}</span>
-      <input type="radio" checked={checked} onChange={onChange} />
+      <span className="min-w-0 flex-1 leading-snug break-words">{label}</span>
+      <input type="radio" checked={checked} onChange={onChange} className="shrink-0" />
     </label>
   );
 }
