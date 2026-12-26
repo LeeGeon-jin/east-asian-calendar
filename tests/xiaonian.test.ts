@@ -33,8 +33,7 @@ describe("Xiaonian dual display (腊月廿三 + 腊月廿四)", () => {
       expect(entry.titles.en).not.toMatch(/\bLunar\b/);
       expect(entry.introductions.en).not.toMatch(/\bLunar\b/);
       if (entry.image) {
-        expect(entry.image).toMatch(/^https:\/\/upload\.wikimedia\.org\//);
-        expect(entry.image).not.toMatch(/\.svg(\?|$)/i);
+        expect(entry.image).toBe(`/festivals/${entry.id}.webp`);
         expect(entry.imageCredit?.length ?? 0).toBeGreaterThan(0);
       } else {
         expect(entry.image).toBe("");

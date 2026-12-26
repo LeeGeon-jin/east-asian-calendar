@@ -81,8 +81,6 @@ export function MonthView({
         3,
       ),
     );
-    // center fields listed individually — same pattern as the scroll-into-view effect.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [scrollToken, center.year, center.month, center.isLeapMonth, system]);
 
   function publishVisible(next: TraditionalMonthKey) {

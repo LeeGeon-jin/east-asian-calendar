@@ -7,7 +7,7 @@
     "traditionalDay": 1,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Candy_Box.jpg",
+    "image": "/festivals/vn-tet.webp",
     "titles": {
       "zh-CN": "越南春节",
       "zh-TW": "越南春節",
@@ -45,7 +45,7 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/ShijiazhuangLanternFestval.jpg",
+    "image": "/festivals/vn-ramgieng.webp",
     "titles": {
       "zh-CN": "越南上元",
       "zh-TW": "越南上元",
@@ -83,7 +83,7 @@
     "traditionalDay": 10,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/%C4%90%E1%BB%81n_H%C3%B9ng.JPG",
+    "image": "/festivals/vn-hungvuong.webp",
     "titles": {
       "zh-CN": "雄王祭祖日",
       "zh-TW": "雄王祭祖日",
@@ -121,7 +121,7 @@
     "traditionalDay": 5,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/%E7%AF%80%E7%AB%AF%E9%99%BD%E6%A2%81%F0%A6%B2%BF%F0%B2%84%8C%E6%9C%B1%F0%A1%A5%B5.png",
+    "image": "/festivals/vn-doanngo.webp",
     "titles": {
       "zh-CN": "越南端午",
       "zh-TW": "越南端午",
@@ -159,7 +159,7 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Chinese_floating_lotus_lanterns.jpg",
+    "image": "/festivals/vn-trungnguyen.webp",
     "titles": {
       "zh-CN": "越南中元",
       "zh-TW": "越南中元",
@@ -197,7 +197,7 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Dochoitrungthu01102017.jpg",
+    "image": "/festivals/vn-trungthu.webp",
     "titles": {
       "zh-CN": "越南中秋",
       "zh-TW": "越南中秋",
@@ -235,7 +235,7 @@
     "traditionalDay": 9,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Yellow_Mum_at_T%E1%BA%BFt.jpg",
+    "image": "/festivals/vn-trungcuu.webp",
     "titles": {
       "zh-CN": "越南重阳",
       "zh-TW": "越南重陽",
@@ -273,7 +273,7 @@
     "traditionalDay": 23,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Tranh_%C4%90%C3%B4ng_H%E1%BB%93_%C3%94ng_T%C3%A1o.jpg",
+    "image": "/festivals/vn-taoquan.webp",
     "titles": {
       "zh-CN": "越南灶君节",
       "zh-TW": "越南灶君節",
@@ -311,7 +311,7 @@
     "traditionalDay": 30,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/150704_fireworks_0867.jpg",
+    "image": "/festivals/vn-giaothua.webp",
     "titles": {
       "zh-CN": "越南除夕",
       "zh-TW": "越南除夕",
@@ -349,7 +349,7 @@
     "traditionalDay": 3,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Banhtroi.JPG",
+    "image": "/festivals/vn-hanthuc.webp",
     "titles": {
       "zh-CN": "越南寒食",
       "zh-TW": "越南寒食",
@@ -387,7 +387,7 @@
     "traditionalDay": 7,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Tranh_Ng%C6%B0u_Lang_Ch%E1%BB%A9c_N%E1%BB%AF_th%E1%BB%9Di_nh%C3%A0_Nguy%E1%BB%85n_trong_s%C3%A1ch_V%C3%A2n_Ti%C3%AAn_C%E1%BB%95_T%C3%ADch_Truy%E1%BB%87n_%281897%29.jpg",
+    "image": "/festivals/vn-thatich.webp",
     "titles": {
       "zh-CN": "越南七夕",
       "zh-TW": "越南七夕",
@@ -425,7 +425,7 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/In_holy_smoke_%28Unsplash%29.jpg",
+    "image": "/festivals/vn-hanguyen.webp",
     "titles": {
       "zh-CN": "越南下元",
       "zh-TW": "越南下元",

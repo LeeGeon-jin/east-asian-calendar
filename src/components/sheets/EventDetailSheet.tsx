@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { useApp } from "@/app/providers";
 import { BottomSheet } from "./BottomSheet";
 import {
@@ -62,6 +63,19 @@ export function EventDetailSheet() {
     "";
   const image = item?.image || festival?.image;
   const trad = toTraditional(selectedYmd, system, locale);
+  const [imageFailed, setImageFailed] = useState(false);
+
+  // Reset load-failure state whenever the displayed image URL changes.
+  useEffect(() => {
+    setImageFailed(false);
+  }, [image]);
+
+  const showImage =
+    Boolean(image) &&
+    !imageFailed &&
+    (item?.kind === "festival" ||
+      item?.kind === "solarTerm" ||
+      Boolean(festival));
 
   return (
     <BottomSheet open={open} onClose={closeSheet}>
@@ -170,10 +184,7 @@ export function EventDetailSheet() {
         </div>
       </div>
 
-      {image &&
-        (item?.kind === "festival" ||
-          item?.kind === "solarTerm" ||
-          festival) && (
+      {showImage && image ? (
           <div className="mt-5 overflow-hidden rounded-2xl bg-[color:var(--surface-elevated)]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
@@ -183,6 +194,7 @@ export function EventDetailSheet() {
               referrerPolicy="no-referrer"
               className="h-auto w-full object-cover"
               style={{ maxHeight: 220 }}
+              onError={() => setImageFailed(true)}
             />
             {festival?.imageCredit && (
               <div className="px-3 py-2 text-[11px] leading-snug text-[color:var(--foreground-secondary)]">
@@ -190,7 +202,7 @@ export function EventDetailSheet() {
               </div>
             )}
           </div>
-        )}
+        ) : null}
 
       <div className="mt-4 rounded-2xl bg-[color:var(--surface-elevated)] p-4">
         <div

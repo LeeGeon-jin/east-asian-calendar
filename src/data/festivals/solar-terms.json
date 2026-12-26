@@ -8,7 +8,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 21,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Plum_blossoms.jpg/800px-Plum_blossoms.jpg",
+    "image": "/festivals/st-lichun.webp",
     "titles": {
       "zh-CN": "立春",
       "zh-TW": "立春",
@@ -45,7 +45,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 22,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Raindrops_on_Leaves_%288289343683%29.jpg",
+    "image": "/festivals/st-yushui.webp",
     "titles": {
       "zh-CN": "雨水",
       "zh-TW": "雨水",
@@ -82,7 +82,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 23,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/T_papillosa_eggs.jpg",
+    "image": "/festivals/st-jingzhe.webp",
     "titles": {
       "zh-CN": "惊蛰",
       "zh-TW": "驚蟄",
@@ -119,7 +119,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 0,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Peach_Flower.jpg",
+    "image": "/festivals/st-chunfen.webp",
     "titles": {
       "zh-CN": "春分",
       "zh-TW": "春分",
@@ -156,7 +156,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 1,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Salix.jpg",
+    "image": "/festivals/st-qingming.webp",
     "titles": {
       "zh-CN": "清明",
       "zh-TW": "清明",
@@ -193,7 +193,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 2,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Wheat_field_-_geograph.org.uk_-_595780.jpg",
+    "image": "/festivals/st-guyu.webp",
     "titles": {
       "zh-CN": "谷雨",
       "zh-TW": "穀雨",
@@ -230,7 +230,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 3,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Evergreen_Broad_Leaved_Forest_Nanshan_National_Park_Hunan_China.jpg",
+    "image": "/festivals/st-lixia.webp",
     "titles": {
       "zh-CN": "立夏",
       "zh-TW": "立夏",
@@ -267,7 +267,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 4,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Wheat_field_-_geograph.org.uk_-_595780.jpg",
+    "image": "/festivals/st-xiaoman.webp",
     "titles": {
       "zh-CN": "小满",
       "zh-TW": "小滿",
@@ -304,7 +304,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 5,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Golden_Ears_%2814473495216%29.jpg",
+    "image": "/festivals/st-mangzhong.webp",
     "titles": {
       "zh-CN": "芒种",
       "zh-TW": "芒種",
@@ -341,7 +341,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 6,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Qian_Xuan_-_Flower_Vase_with_Pink_Lotus_-_20.1042_-_Rhode_Island_School_of_Design_Museum.jpg",
+    "image": "/festivals/st-xiazhi.webp",
     "titles": {
       "zh-CN": "夏至",
       "zh-TW": "夏至",
@@ -378,7 +378,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 7,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Pink_lotus_flower.jpg/800px-Pink_lotus_flower.jpg",
+    "image": "/festivals/st-xiaoshu.webp",
     "titles": {
       "zh-CN": "小暑",
       "zh-TW": "小暑",
@@ -415,7 +415,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 8,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/VM_Yuanmingyuan_Lotus_pond_4444.jpg",
+    "image": "/festivals/st-dashu.webp",
     "titles": {
       "zh-CN": "大暑",
       "zh-TW": "大暑",
@@ -452,7 +452,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 9,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Autumn_leaves%2C_Upton_Park_-_geograph.org.uk_-_1005081.jpg",
+    "image": "/festivals/st-liqiu.webp",
     "titles": {
       "zh-CN": "立秋",
       "zh-TW": "立秋",
@@ -489,7 +489,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 10,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Autumn-sky.jpg",
+    "image": "/festivals/st-chushu.webp",
     "titles": {
       "zh-CN": "处暑",
       "zh-TW": "處暑",
@@ -526,7 +526,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 11,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Dewdrop.jpg/800px-Dewdrop.jpg",
+    "image": "/festivals/st-bailu.webp",
     "titles": {
       "zh-CN": "白露",
       "zh-TW": "白露",
@@ -563,7 +563,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 12,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/1014149-harvest_co_operative_garden-The_Gambia.jpg",
+    "image": "/festivals/st-qiufen.webp",
     "titles": {
       "zh-CN": "秋分",
       "zh-TW": "秋分",
@@ -600,7 +600,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 13,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Shining_grass_with_morning_dew_drops.jpg",
+    "image": "/festivals/st-hanlu.webp",
     "titles": {
       "zh-CN": "寒露",
       "zh-TW": "寒露",
@@ -637,7 +637,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 14,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Dry_grass_with_frost_1.jpg",
+    "image": "/festivals/st-shuangjiang.webp",
     "titles": {
       "zh-CN": "霜降",
       "zh-TW": "霜降",
@@ -674,7 +674,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 15,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Berchem_-_Winter_landscape_with_figures_on_the_ice_near_a_bridge.jpg",
+    "image": "/festivals/st-lidong.webp",
     "titles": {
       "zh-CN": "立冬",
       "zh-TW": "立冬",
@@ -711,7 +711,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 16,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Inshraich_Forest_with_light_snow_-_geograph.org.uk_-_1162120.jpg",
+    "image": "/festivals/st-xiaoxue.webp",
     "titles": {
       "zh-CN": "小雪",
       "zh-TW": "小雪",
@@ -748,7 +748,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 17,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Snowy_mountains.jpg/800px-Snowy_mountains.jpg",
+    "image": "/festivals/st-daxue.webp",
     "titles": {
       "zh-CN": "大雪",
       "zh-TW": "大雪",
@@ -785,7 +785,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 18,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/%E5%8F%B0%E7%81%A3%E5%8D%97%E6%8A%95%E8%8D%89%E5%B1%AF%E6%B0%B4%E9%A4%83Nantou%2C_Taiwan_Caotun_dumplings.jpg",
+    "image": "/festivals/st-dongzhi.webp",
     "titles": {
       "zh-CN": "冬至",
       "zh-TW": "冬至",
@@ -822,7 +822,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 19,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/1_%D0%9B%D1%91%D0%B4_%D0%B2%D0%B5%D1%81%D0%BD%D0%BE%D0%B9.JPG",
+    "image": "/festivals/st-xiaohan.webp",
     "titles": {
       "zh-CN": "小寒",
       "zh-TW": "小寒",
@@ -859,7 +859,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 20,
     "color": "#007AFF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Snow%2C_november_2010_024.jpg",
+    "image": "/festivals/st-dahan.webp",
     "titles": {
       "zh-CN": "大寒",
       "zh-TW": "大寒",
