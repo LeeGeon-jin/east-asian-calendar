@@ -23,7 +23,7 @@ const BRANCH_KO = [
   "해",
 ] as const;
 
-/** Traditional Chinese month names (ko / en side-by-side). */
+/** Traditional Chinese month names (en side-by-side; 正月/冬月/臘月). */
 const MONTH_HANZI = [
   "",
   "正月",
@@ -38,6 +38,26 @@ const MONTH_HANZI = [
   "十月",
   "冬月",
   "臘月",
+] as const;
+
+/**
+ * Strict 1:1 Korean Hanja for `N월` — always 一月…十二月
+ * (never Chinese-style 正月 / 冬月 / 臘月).
+ */
+export const MONTH_HANJA_KO = [
+  "",
+  "一月",
+  "二月",
+  "三月",
+  "四月",
+  "五月",
+  "六月",
+  "七月",
+  "八月",
+  "九月",
+  "十月",
+  "十一月",
+  "十二月",
 ] as const;
 
 /**
@@ -87,7 +107,9 @@ export function getYearStemBranchHanzi(traditionalYear: number): string {
 
 /**
  * Side-by-side month characters for the active locale.
- * Vietnamese → word-for-word Chữ Hán-Nôm; others → traditional Chinese.
+ * Vietnamese → word-for-word Chữ Hán-Nôm;
+ * Korean → strict 一月…十二月 Hanja;
+ * English / CJK → traditional Chinese month names.
  */
 export function formatTraditionalMonthHanzi(
   month: number,
@@ -97,6 +119,10 @@ export function formatTraditionalMonthHanzi(
   if (locale === "vi") {
     const base = MONTH_NOM_VI[month] ?? `𣎃${month}`;
     return isLeapMonth ? `${base}潤` : base;
+  }
+  if (locale === "ko") {
+    const base = MONTH_HANJA_KO[month] ?? `${month}月`;
+    return isLeapMonth ? `閏${base}` : base;
   }
   const base = MONTH_HANZI[month] ?? `${month}月`;
   return isLeapMonth ? `閏${base}` : base;

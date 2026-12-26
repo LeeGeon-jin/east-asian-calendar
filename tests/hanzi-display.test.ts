@@ -96,18 +96,24 @@ describe("year / month titles with hanziSideBySide", () => {
     );
   });
 
-  it("Korean year and month titles", () => {
+  it("Korean year and month titles use 一月–十二月 Hanja", () => {
     expect(getYearStemBranchLocalized(2026, "ko")).toBe("병오");
     expect(formatYearStemBranch(2026, "ko", true)).toBe("병오 · 丙午");
     expect(formatYearStemBranch(2026, "ko", false)).toBe("병오");
 
+    expect(formatMonthTitle(1, false, "ko", true)).toBe("1월 · 一月");
     expect(formatMonthTitle(10, false, "ko", true)).toBe("10월 · 十月");
     expect(formatMonthTitle(10, false, "ko", false)).toBe("10월");
-    expect(formatMonthTitle(11, false, "ko", true)).toBe("11월 · 冬月");
+    expect(formatMonthTitle(11, false, "ko", true)).toBe("11월 · 十一月");
+    expect(formatMonthTitle(12, false, "ko", true)).toBe("12월 · 十二月");
+    expect(formatMonthTitle(11, true, "ko", true)).toBe("윤11월 · 閏十一月");
 
     expect(formatMonthSectionTitle(2026, 10, false, "ko", true)).toBe(
       "병오 · 10월 · 丙午 · 十月",
     );
+    expect(formatMonthTitle(1, false, "ko", true)).not.toMatch(/正月|冬月|臘月/);
+    expect(formatMonthTitle(11, false, "ko", true)).not.toMatch(/正月|冬月|臘月/);
+    expect(formatMonthTitle(12, false, "ko", true)).not.toMatch(/正月|冬月|臘月/);
   });
 
   it("English year and month titles", () => {
