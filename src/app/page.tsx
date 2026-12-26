@@ -19,6 +19,7 @@ import {
   todayInSystem,
   toTraditional,
 } from "@/lib/calendar-engine";
+import type { TraditionalMonthKey } from "@/lib/month-scroll";
 
 export default function HomePage() {
   const {
@@ -37,6 +38,10 @@ export default function HomePage() {
     hydrated,
   } = useApp();
   const [scrollToken, setScrollToken] = useState(0);
+  /** Month currently at the top of the month scroller (header / year back chrome). */
+  const [visibleMonth, setVisibleMonth] = useState<TraditionalMonthKey | null>(
+    null,
+  );
   const system = settings.calendarSystem;
 
   if (!hydrated) {
@@ -91,6 +96,9 @@ export default function HomePage() {
     openSheet("event-detail");
   }
 
+  const monthChromeYear =
+    visibleMonth?.year ?? focusTraditional?.year ?? todayTrad.year;
+
   const backLabel =
     view === "week"
       ? formatTraditionalMonth(
@@ -99,7 +107,7 @@ export default function HomePage() {
           locale,
         )
       : view === "month"
-        ? getYearStemBranch(focusTraditional?.year ?? todayTrad.year, locale)
+        ? getYearStemBranch(monthChromeYear, locale)
         : undefined;
 
   return (
@@ -130,6 +138,7 @@ export default function HomePage() {
         <MonthView
           onOpenDay={openDay}
           onOpenDetail={openDetailOnDay}
+          onVisibleMonthChange={setVisibleMonth}
           scrollToken={scrollToken}
         />
       )}
