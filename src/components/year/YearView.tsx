@@ -59,8 +59,9 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
   const scrollRef = useRef<HTMLDivElement>(null);
   const expandingRef = useRef(false);
   const programmaticScrollRef = useRef(false);
-  const focusNavGenRef = useRef(0);
-  const scrolledFocusNavGenRef = useRef(0);
+  // True after mount / Today navigation; cleared only after scrollIntoView runs
+  // (survives Strict Mode effect re-mount).
+  const pendingFocusScrollRef = useRef(true);
   const pendingPrependRef = useRef<{ prevHeight: number; prevTop: number } | null>(
     null,
   );
@@ -72,7 +73,7 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
   );
 
   useEffect(() => {
-    focusNavGenRef.current += 1;
+    pendingFocusScrollRef.current = true;
     setYears(buildYearWindow(todayTrad.year, 1, 1));
   }, [scrollToken, todayTrad.year]);
 
@@ -129,23 +130,30 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
 
   // Scroll to today only on intentional navigation — never on infinite-scroll expand.
   useEffect(() => {
-    const navGen = focusNavGenRef.current;
-    if (scrolledFocusNavGenRef.current === navGen) return;
-    scrolledFocusNavGenRef.current = navGen;
+    if (!pendingFocusScrollRef.current) return;
 
+    let cancelled = false;
+    let timeoutId: ReturnType<typeof setTimeout> | undefined;
     programmaticScrollRef.current = true;
     const token = scrollTokenRef.current;
     const frame = requestAnimationFrame(() => {
+      if (cancelled) return;
+      pendingFocusScrollRef.current = false;
       todayRef.current?.scrollIntoView({
         block: "center",
         behavior: token ? "smooth" : "auto",
       });
       const holdMs = token ? 650 : 120;
-      setTimeout(() => {
-        programmaticScrollRef.current = false;
+      timeoutId = setTimeout(() => {
+        if (!cancelled) programmaticScrollRef.current = false;
       }, holdMs);
     });
-    return () => cancelAnimationFrame(frame);
+    return () => {
+      cancelled = true;
+      cancelAnimationFrame(frame);
+      if (timeoutId) clearTimeout(timeoutId);
+      programmaticScrollRef.current = false;
+    };
   }, [years]);
 
   useEffect(() => {

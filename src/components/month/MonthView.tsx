@@ -64,8 +64,9 @@ export function MonthView({
   const focusSectionRef = useRef<HTMLElement | null>(null);
   const programmaticScrollRef = useRef(false);
   const expandingRef = useRef(false);
-  const focusNavGenRef = useRef(0);
-  const scrolledFocusNavGenRef = useRef(0);
+  // True after mount / Today / center / system navigation; cleared only after
+  // scrollIntoView actually runs (survives Strict Mode effect re-mount).
+  const pendingFocusScrollRef = useRef(true);
   const pendingPrependRef = useRef<{ prevHeight: number; prevTop: number } | null>(
     null,
   );
@@ -88,7 +89,7 @@ export function MonthView({
 
   // Rebuild the window when intentional navigation changes the focus month.
   useEffect(() => {
-    focusNavGenRef.current += 1;
+    pendingFocusScrollRef.current = true;
     setBlocks(
       buildTraditionalMonthWindow(
         {
@@ -196,17 +197,21 @@ export function MonthView({
 
   // Scroll to focus only on intentional navigation — never on infinite-scroll expand.
   useEffect(() => {
-    const navGen = focusNavGenRef.current;
-    if (scrolledFocusNavGenRef.current === navGen) return;
-    scrolledFocusNavGenRef.current = navGen;
+    if (!pendingFocusScrollRef.current) return;
 
-    publishVisible(center);
-    programmaticScrollRef.current = true;
+    let cancelled = false;
     let timeoutId: ReturnType<typeof setTimeout> | undefined;
     let releaseId: ReturnType<typeof setTimeout> | undefined;
+    programmaticScrollRef.current = true;
+    publishVisible(center);
     const token = scrollTokenRef.current;
 
     const frame = requestAnimationFrame(() => {
+      if (cancelled) return;
+      // Consume the pending flag only once scroll actually runs so Strict Mode
+      // effect cleanup/remount can retry without getting stuck.
+      pendingFocusScrollRef.current = false;
+
       const preferToday =
         sameTraditionalMonth(center, {
           year: todayTrad.year,
@@ -226,18 +231,23 @@ export function MonthView({
       }
       const holdMs = token ? 650 : 120;
       timeoutId = setTimeout(() => {
+        if (cancelled) return;
         publishVisible(center);
         programmaticScrollRef.current = false;
-        releaseId = setTimeout(() => syncVisibleFromScroll(), 50);
+        releaseId = setTimeout(() => {
+          if (!cancelled) syncVisibleFromScroll();
+        }, 50);
       }, holdMs);
     });
 
     return () => {
+      cancelled = true;
       cancelAnimationFrame(frame);
       if (timeoutId) clearTimeout(timeoutId);
       if (releaseId) clearTimeout(releaseId);
+      programmaticScrollRef.current = false;
     };
-    // Gated by focusNavGenRef; re-run after blocks rebuild from navigation.
+    // Gated by pendingFocusScrollRef; re-run after blocks rebuild from navigation.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [blocks]);
 
