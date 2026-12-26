@@ -7,12 +7,9 @@ import {
   SOLAR_TERM_FESTIVALS,
   localizeFestival,
 } from "@/data/festivals";
-import {
-  formatDetailDateLine,
-  formatFestivalTitle,
-  toTraditional,
-} from "@/lib/calendar-engine";
+import { formatDetailDateLine, toTraditional } from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
+import { SideBySideTitle } from "@/components/ui/SideBySideTitle";
 
 export function EventDetailSheet() {
   const {
@@ -48,8 +45,11 @@ export function EventDetailSheet() {
   const localized = festival ? localizeFestival(festival, locale) : null;
   const rawTitle =
     item?.title || user?.title || localized?.title || "";
-  const rawHanzi = item?.hanzi ?? (sideBySide ? localized?.hanzi : undefined);
-  const title = formatFestivalTitle(rawTitle, rawHanzi, sideBySide, locale);
+  // User events never carry hanzi — only built-in festival / solar-term rows do.
+  const rawHanzi =
+    item?.kind === "user"
+      ? undefined
+      : (item?.hanzi ?? (sideBySide ? localized?.hanzi : undefined));
   const color = item?.color || user?.color || festival?.color || "#007AFF";
   const intro =
     item?.introduction ||
@@ -65,7 +65,14 @@ export function EventDetailSheet() {
         <div className="w-1.5 shrink-0 rounded-full" style={{ background: color }} />
         <div className="min-w-0 flex-1">
           <div className="flex items-start justify-between gap-2">
-            <h2 className="text-[28px] font-bold leading-tight">{title}</h2>
+            <SideBySideTitle
+              as="h2"
+              className="text-[28px] font-bold leading-tight"
+              title={rawTitle}
+              hanzi={rawHanzi}
+              enabled={sideBySide}
+              locale={locale}
+            />
             {user && (
               <div className="flex gap-2">
                 <button

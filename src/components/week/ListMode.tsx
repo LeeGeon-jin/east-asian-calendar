@@ -3,7 +3,6 @@
 import { useMemo } from "react";
 import { useApp } from "@/app/providers";
 import {
-  formatFestivalTitle,
   formatTraditionalMonthDay,
   formatYmd,
   parseYmd,
@@ -12,6 +11,7 @@ import {
 } from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
 import { cn } from "@/lib/cn";
+import { SideBySideTitle } from "@/components/ui/SideBySideTitle";
 
 interface ListModeProps {
   onOpenDetail: (id: string) => void;
@@ -92,14 +92,13 @@ export function ListMode({ onOpenDetail }: ListModeProps) {
                   >
                     {item.kind === "solarTerm" ? "节" : item.kind === "user" ? "◦" : "★"}
                   </span>
-                  <span className="min-w-0 flex-1 truncate font-medium">
-                    {formatFestivalTitle(
-                      item.title,
-                      item.hanzi,
-                      sideBySide,
-                      locale,
-                    )}
-                  </span>
+                  <SideBySideTitle
+                    className="min-w-0 flex-1 font-medium"
+                    title={item.title}
+                    hanzi={item.kind === "user" ? undefined : item.hanzi}
+                    enabled={sideBySide}
+                    locale={locale}
+                  />
                   <span className="text-[13px] text-[color:var(--foreground-secondary)]">
                     {item.allDay ? t("allDay") : item.startTime}
                   </span>

@@ -3,7 +3,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { useApp } from "@/app/providers";
 import {
-  formatFestivalTitle,
   formatTraditionalDateTitle,
   formatTraditionalDay,
   todayInSystem,
@@ -13,6 +12,7 @@ import {
 } from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
 import { cn } from "@/lib/cn";
+import { SideBySideTitle } from "@/components/ui/SideBySideTitle";
 import { ListMode } from "./ListMode";
 
 interface WeekViewProps {
@@ -154,18 +154,17 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
               key={item.id}
               type="button"
               onClick={() => onOpenDetail(item.id)}
-              className="event-pill max-w-full py-1.5 text-left text-[13px]"
+              className="event-pill max-w-full py-1.5 text-left text-[13px] !whitespace-normal !overflow-visible"
               style={{ borderLeft: `4px solid ${item.color}` }}
             >
               <span style={{ color: item.color }}>●</span>
-              <span className="truncate font-medium">
-                {formatFestivalTitle(
-                  item.title,
-                  item.hanzi,
-                  sideBySide,
-                  locale,
-                )}
-              </span>
+              <SideBySideTitle
+                className="font-medium"
+                title={item.title}
+                hanzi={item.kind === "user" ? undefined : item.hanzi}
+                enabled={sideBySide}
+                locale={locale}
+              />
             </button>
           ))}
         </div>
@@ -200,12 +199,12 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
                   zIndex: 2 + idx,
                 }}
               >
-                {formatFestivalTitle(
-                  item.title,
-                  item.hanzi,
-                  sideBySide,
-                  locale,
-                )}
+                <SideBySideTitle
+                  title={item.title}
+                  hanzi={item.kind === "user" ? undefined : item.hanzi}
+                  enabled={sideBySide}
+                  locale={locale}
+                />
               </button>
             );
           })}

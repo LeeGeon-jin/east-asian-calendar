@@ -9,11 +9,11 @@ import {
   localizeFestival,
 } from "@/data/festivals";
 import {
-  formatFestivalTitle,
   toGregorian,
   toTraditional,
   traditionalDateExists,
 } from "@/lib/calendar-engine";
+import { SideBySideTitle } from "@/components/ui/SideBySideTitle";
 
 export function SearchSheet() {
   const {
@@ -34,8 +34,21 @@ export function SearchSheet() {
 
   const results = useMemo(() => {
     const query = q.trim().toLowerCase();
-    if (!query) return [] as Array<{ id: string; title: string; subtitle: string; ymd?: string }>;
-    const out: Array<{ id: string; title: string; subtitle: string; ymd?: string }> = [];
+    if (!query)
+      return [] as Array<{
+        id: string;
+        title: string;
+        hanzi?: string;
+        subtitle: string;
+        ymd?: string;
+      }>;
+    const out: Array<{
+      id: string;
+      title: string;
+      hanzi?: string;
+      subtitle: string;
+      ymd?: string;
+    }> = [];
 
     // Quick jump: YYYY-MM-DD
     if (/^\d{4}-\d{2}-\d{2}$/.test(query)) {
@@ -68,12 +81,8 @@ export function SearchSheet() {
       if (blob.includes(query)) {
         out.push({
           id: f.id,
-          title: formatFestivalTitle(
-            loc.title,
-            loc.hanzi,
-            settings.hanziSideBySide,
-            locale,
-          ),
+          title: loc.title,
+          hanzi: settings.hanziSideBySide ? loc.hanzi : undefined,
           subtitle: f.type === "solarTerm" ? t("category.solarTerm") : t("category.festival"),
         });
       }
@@ -129,7 +138,13 @@ export function SearchSheet() {
               }
             }}
           >
-            <span className="font-medium">{r.title}</span>
+            <SideBySideTitle
+              className="font-medium"
+              title={r.title}
+              hanzi={r.hanzi}
+              enabled={settings.hanziSideBySide}
+              locale={locale}
+            />
             <span className="text-[13px] text-[color:var(--foreground-secondary)]">
               {r.subtitle}
             </span>

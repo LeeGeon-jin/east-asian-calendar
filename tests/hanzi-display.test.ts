@@ -187,7 +187,7 @@ describe("festival / solar-term titles", () => {
     );
   });
 
-  it("Korean Seollal / Chuseok / Major Snow", () => {
+  it("Korean Seollal / Daeboreum / Chuseok / Baekjung / Jungyang", () => {
     const seollal = localizeFestival(
       KOREAN_FESTIVALS.find((f) => f.id === "kr-seollal")!,
       "ko",
@@ -195,6 +195,14 @@ describe("festival / solar-term titles", () => {
     expect(formatFestivalTitle(seollal.title, seollal.hanzi, true, "ko")).toBe(
       "설날 · 元旦",
     );
+
+    const daeboreum = localizeFestival(
+      KOREAN_FESTIVALS.find((f) => f.id === "kr-daeboreum")!,
+      "ko",
+    );
+    expect(
+      formatFestivalTitle(daeboreum.title, daeboreum.hanzi, true, "ko"),
+    ).toBe("정월대보름 · 正月上元");
 
     const chuseok = localizeFestival(
       KOREAN_FESTIVALS.find((f) => f.id === "kr-chuseok")!,
@@ -204,12 +212,100 @@ describe("festival / solar-term titles", () => {
       "추석 · 秋夕",
     );
 
-    const daxue = localizeFestival(
-      SOLAR_TERM_FESTIVALS.find((s) => s.id === "st-daxue")!,
+    const baekjung = localizeFestival(
+      KOREAN_FESTIVALS.find((f) => f.id === "kr-baekjung")!,
       "ko",
     );
-    expect(formatFestivalTitle(daxue.title, daxue.hanzi, true, "ko")).toBe(
-      "대설 · 大雪",
+    expect(
+      formatFestivalTitle(baekjung.title, baekjung.hanzi, true, "ko"),
+    ).toBe("백중 · 百中");
+
+    const jungyang = localizeFestival(
+      KOREAN_FESTIVALS.find((f) => f.id === "kr-jungyang")!,
+      "ko",
+    );
+    expect(
+      formatFestivalTitle(jungyang.title, jungyang.hanzi, true, "ko"),
+    ).toBe("중양절 · 重陽節");
+  });
+
+  it("all 24 solar terms have traditional Hanzi for vi and ko", () => {
+    const expectedVi: Record<string, [string, string]> = {
+      "st-lichun": ["Lập xuân", "立春"],
+      "st-yushui": ["Vũ thủy", "雨水"],
+      "st-jingzhe": ["Kinh trập", "驚蟄"],
+      "st-chunfen": ["Xuân phân", "春分"],
+      "st-qingming": ["Thanh minh", "清明"],
+      "st-guyu": ["Cốc vũ", "穀雨"],
+      "st-lixia": ["Lập hạ", "立夏"],
+      "st-xiaoman": ["Tiểu mãn", "小滿"],
+      "st-mangzhong": ["Mang chủng", "芒種"],
+      "st-xiazhi": ["Hạ chí", "夏至"],
+      "st-xiaoshu": ["Tiểu thử", "小暑"],
+      "st-dashu": ["Đại thử", "大暑"],
+      "st-liqiu": ["Lập thu", "立秋"],
+      "st-chushu": ["Xử thử", "處暑"],
+      "st-bailu": ["Bạch lộ", "白露"],
+      "st-qiufen": ["Thu phân", "秋分"],
+      "st-hanlu": ["Hàn lộ", "寒露"],
+      "st-shuangjiang": ["Sương giáng", "霜降"],
+      "st-lidong": ["Lập đông", "立冬"],
+      "st-xiaoxue": ["Tiểu tuyết", "小雪"],
+      "st-daxue": ["Đại tuyết", "大雪"],
+      "st-dongzhi": ["Đông chí", "冬至"],
+      "st-xiaohan": ["Tiểu hàn", "小寒"],
+      "st-dahan": ["Đại hàn", "大寒"],
+    };
+    const expectedKo: Record<string, [string, string]> = {
+      "st-lichun": ["입춘", "立春"],
+      "st-yushui": ["우수", "雨水"],
+      "st-jingzhe": ["경칩", "驚蟄"],
+      "st-chunfen": ["춘분", "春分"],
+      "st-qingming": ["청명", "清明"],
+      "st-guyu": ["곡우", "穀雨"],
+      "st-lixia": ["입하", "立夏"],
+      "st-xiaoman": ["소만", "小滿"],
+      "st-mangzhong": ["망종", "芒種"],
+      "st-xiazhi": ["하지", "夏至"],
+      "st-xiaoshu": ["소서", "小暑"],
+      "st-dashu": ["대서", "大暑"],
+      "st-liqiu": ["입추", "立秋"],
+      "st-chushu": ["처서", "處暑"],
+      "st-bailu": ["백로", "白露"],
+      "st-qiufen": ["추분", "秋分"],
+      "st-hanlu": ["한로", "寒露"],
+      "st-shuangjiang": ["상강", "霜降"],
+      "st-lidong": ["입동", "立冬"],
+      "st-xiaoxue": ["소설", "小雪"],
+      "st-daxue": ["대설", "大雪"],
+      "st-dongzhi": ["동지", "冬至"],
+      "st-xiaohan": ["소한", "小寒"],
+      "st-dahan": ["대한", "大寒"],
+    };
+    expect(SOLAR_TERM_FESTIVALS).toHaveLength(24);
+    for (const term of SOLAR_TERM_FESTIVALS) {
+      const [viTitle, viHanzi] = expectedVi[term.id]!;
+      const [koTitle, koHanzi] = expectedKo[term.id]!;
+      const vi = localizeFestival(term, "vi");
+      const ko = localizeFestival(term, "ko");
+      expect(formatFestivalTitle(vi.title, vi.hanzi, true, "vi")).toBe(
+        `${viTitle} · ${viHanzi}`,
+      );
+      expect(formatFestivalTitle(ko.title, ko.hanzi, true, "ko")).toBe(
+        `${koTitle} · ${koHanzi}`,
+      );
+      expect(viHanzi).not.toMatch(/[满惊蛰处谷灶]/);
+      expect(koHanzi).not.toMatch(/[满惊蛰处谷灶]/);
+    }
+  });
+
+  it("Vietnamese Kitchen Gods uses traditional 竈", () => {
+    const tao = localizeFestival(
+      VIETNAMESE_FESTIVALS.find((f) => f.id === "vn-taoquan")!,
+      "vi",
+    );
+    expect(formatFestivalTitle(tao.title, tao.hanzi, true, "vi")).toBe(
+      "Ông Công Ông Táo · 翁公翁竈",
     );
   });
 
@@ -251,6 +347,15 @@ describe("Vietnamese date spacing", () => {
     expect(formatTraditionalMonthDay(10, 14, false, "vi")).toBe(
       "tháng Mười 14",
     );
+    expect(formatTraditionalMonthDay(11, 14, false, "vi")).toBe(
+      "tháng Một 14",
+    );
+    expect(formatTraditionalMonthDay(12, 23, false, "vi")).toBe(
+      "tháng Chạp 23",
+    );
+    expect(formatTraditionalMonthDay(1, 28, false, "vi")).toBe(
+      "tháng Giêng 28",
+    );
     expect(
       formatDetailDateLine({
         year: 2026,
@@ -261,6 +366,60 @@ describe("Vietnamese date spacing", () => {
         gregorianYmd: "2026-11-22",
       }),
     ).toBe("2026 tháng Mười 14 · 2026-11-22");
+    expect(
+      formatDetailDateLine({
+        year: 2026,
+        month: 11,
+        day: 14,
+        isLeapMonth: false,
+        locale: "vi",
+        gregorianYmd: "2026-12-22",
+      }),
+    ).toBe("2026 tháng Một 14 · 2026-12-22");
+    expect(
+      formatDetailDateLine({
+        year: 2026,
+        month: 12,
+        day: 23,
+        isLeapMonth: false,
+        locale: "vi",
+        gregorianYmd: "2027-01-30",
+      }),
+    ).toBe("2026 tháng Chạp 23 · 2027-01-30");
+  });
+
+  it("user events never receive hanzi from itemsForGregorianDate", () => {
+    const items = itemsForGregorianDate(
+      "2026-12-26",
+      "vi",
+      "vi",
+      { ...DEFAULT_SETTINGS, calendarSystem: "vi", hanziSideBySide: true },
+      [
+        {
+          id: "ev-user-1",
+          title: "My custom note",
+          notes: "",
+          traditionalYear: 2026,
+          traditionalMonth: 11,
+          traditionalDay: 18,
+          isLeapMonth: false,
+          gregorianDate: "2026-12-26",
+          allDay: true,
+          repeat: "none",
+          reminderMinutes: null,
+          missingDay30: "advance29",
+          leapMonthRegular: "regularOnly",
+          leapMonthEvent: "preferLeap",
+          color: "#AF52DE",
+          createdAt: 1,
+          updatedAt: 1,
+        },
+      ],
+    );
+    const user = items.find((i) => i.id === "ev-user-1");
+    expect(user?.kind).toBe("user");
+    expect(user?.title).toBe("My custom note");
+    expect(user?.hanzi).toBeUndefined();
   });
 
   it("spaces Korean month and day", () => {

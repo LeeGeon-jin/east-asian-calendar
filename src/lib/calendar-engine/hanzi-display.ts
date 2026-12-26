@@ -263,7 +263,8 @@ export function formatTraditionalMonthDay(
 ): string {
   const m = formatTraditionalMonth(month, isLeapMonth, locale);
   const d = formatTraditionalDay(day, locale);
-  if (locale === "vi" || locale === "ko") return `${m} ${d}`;
+  // Always separate month and day for vi/ko (fixes `tháng Một14` / `tháng Chạp23`).
+  if (locale === "vi" || locale === "ko") return `${m} ${d}`.replace(/\s+/g, " ").trim();
   return `${m}${d}`;
 }
 
