@@ -259,6 +259,38 @@ export const REGIONAL_FESTIVALS = [
     },
   }),
   packFestival({
+    id: "regional-shaiyi",
+    pack: "regional",
+    traditionalMonth: 6,
+    traditionalDay: 6,
+    titles: {
+      "zh-CN": "晒衣节",
+      "zh-TW": "曬衣節",
+      en: "Festival of Airing Clothes and Books",
+      ja: "晒衣節",
+      ko: "쇄의절",
+      vi: "Tiết Sái Y",
+    },
+    hanzi: {
+      "zh-CN": "晒衣节",
+      "zh-TW": "曬衣節",
+      en: "曬衣節",
+      ja: "晒衣節",
+      ko: "曬衣節",
+      vi: "節曬衣",
+    },
+    introductions: {
+      "zh-CN":
+        "六月初六是各地民间的晒衣节，与天贶节同日。江南等地在梅雨过后晾晒衣物、被褥、书籍和字画，寺院也会晒经，以去除潮气、防止虫蛀。许多地方还在这天制作酱料、晒制药材，借盛夏阳光保存一年所需的物品。",
+      "zh-TW":
+        "六月初六是各地民間的曬衣節，與天貺節同日。江南等地在梅雨過後晾曬衣物、被褥、書籍和字畫，寺院也會曬經，以去除潮氣、防止蟲蛀。許多地方還在這天製作醬料、曬製藥材，藉盛夏陽光保存一年所需的物品。",
+      en: "The sixth day of the sixth traditional month is a regional day for airing clothes, observed on the same date as the Tiankuang Festival. After the rainy season, households in Jiangnan and elsewhere put clothing, bedding, books, calligraphy, and paintings out in the sun, while temples air their scriptures to prevent dampness and insect damage. Some communities also make fermented sauces or dry medicinal herbs, using the summer sunlight to preserve goods for the coming year.",
+      ja: "六月六日は各地の民間で晒衣節と呼ばれ、天貺節と同じ日にあたります。江南などでは梅雨のあとに衣服や寝具、書物、書画を干し、寺院では経典を干して湿気や虫を防ぎます。味噌などの調味料を仕込み、薬草を干す土地もあり、夏の日差しを利用して一年分の品々を整えます。",
+      ko: "유월 초엿새는 여러 지방에서 지내는 쇄의절로, 천황절과 같은 날입니다. 강남 등지에서는 장마가 끝난 뒤 옷과 이불, 책과 서화를 햇볕에 말리고, 절에서는 경전을 말려 습기와 벌레를 막습니다. 이날 장을 담그거나 약초를 말리는 곳도 있어, 한여름 햇볕으로 한 해 동안 쓸 물건을 간수합니다.",
+      vi: "Mùng sáu tháng Sáu là Tiết Sái Y của nhiều vùng, trùng ngày với Tiết Thiên huống. Sau mùa mưa, các gia đình ở Giang Nam và nhiều nơi khác đem quần áo, chăn đệm, sách vở, tranh chữ ra phơi; chùa chiền cũng phơi kinh để tránh ẩm mốc và mối mọt. Có nơi còn làm tương hoặc phơi dược liệu, tận dụng nắng hè để bảo quản đồ dùng cho cả năm.",
+    },
+  }),
+  packFestival({
     id: "regional-kaiguimen",
     pack: "regional",
     traditionalMonth: 7,

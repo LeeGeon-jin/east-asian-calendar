@@ -11,10 +11,13 @@ import { itemsForGregorianDate } from "@/lib/day-items";
 import {
   ALL_EXPANSION_FESTIVALS,
   festivalsForPack,
+  findBuiltInFestival,
+  packFestivalDate,
+  PACK_SETTING_KEY,
   getEnabledPackFestivals,
   getFestivalsForSettings,
 } from "@/lib/festivals";
-import { getMonthLength, toGregorian } from "@/lib/calendar-engine";
+import { getMonthLength, toGregorian, toTraditional } from "@/lib/calendar-engine";
 
 const LOCALES = ["zh-CN", "zh-TW", "en", "ja", "ko", "vi"] as const;
 const PACKS = ["ethnic", "regional", "daoist", "buddhist"] as const;
@@ -225,5 +228,60 @@ describe("expansion packs join global festival quality gates", () => {
       const blob = `${f.titles.en}\n${f.introductions.en}`;
       expect(blob).not.toMatch(/\bLunar\b/);
     }
+  });
+});
+
+describe("each expansion pack across calendar systems", () => {
+  it.each(PACKS)("%s appears only when its own toggle is enabled", (pack) => {
+    for (const system of ["cn", "kr", "vi", "jp"] as const) {
+      const enabled = {
+        ...DEFAULT_SETTINGS,
+        calendarSystem: system,
+        [PACK_SETTING_KEY[pack]]: true,
+      };
+      const disabled = { ...enabled, [PACK_SETTING_KEY[pack]]: false };
+      for (const f of festivalsForPack(pack)) {
+        const date = packFestivalDate(f, 2026, system);
+        const on = itemsForGregorianDate(date, system, "zh-CN", enabled, []);
+        const off = itemsForGregorianDate(date, system, "zh-CN", disabled, []);
+        expect(on.filter((i) => i.id === f.id), `${system} ${f.id}`).toHaveLength(1);
+        expect(off.some((i) => i.id === f.id), `${system} ${f.id}`).toBe(false);
+        expect(on.filter((i) => i.pack).every((i) => i.pack === pack)).toBe(true);
+        expect(findBuiltInFestival(f.id, system, enabled)?.id).toBe(f.id);
+        expect(findBuiltInFestival(f.id, system, disabled)).toBeUndefined();
+        const traditional = toTraditional(date, system);
+        expect(traditional.month).toBe(f.traditionalMonth);
+        expect(traditional.isLeapMonth).toBe(false);
+      }
+    }
+  });
+
+  it("keeps solar terms alongside expansion festivals on the same day", () => {
+    const settings = {
+      ...DEFAULT_SETTINGS,
+      calendarSystem: "cn" as const,
+      showSolarTerms: true,
+      packEthnic: true,
+      packRegional: true,
+      packDaoist: true,
+      packBuddhist: true,
+    };
+    let shared = 0;
+    for (let year = 2020; year <= 2030; year++) {
+      for (const f of ALL_EXPANSION_FESTIVALS) {
+        const date = packFestivalDate(f, year, "cn");
+        const on = itemsForGregorianDate(date, "cn", "en", settings, []);
+        const terms = on.filter((i) => i.kind === "solarTerm");
+        if (!terms.length) continue;
+        shared++;
+        expect(on.some((i) => i.id === f.id)).toBe(true);
+        const off = itemsForGregorianDate(
+          date, "cn", "en", { ...DEFAULT_SETTINGS, showSolarTerms: true }, [],
+        );
+        expect(off.filter((i) => i.kind === "solarTerm").map((i) => i.id))
+          .toEqual(terms.map((i) => i.id));
+      }
+    }
+    expect(shared).toBeGreaterThan(0);
   });
 });
