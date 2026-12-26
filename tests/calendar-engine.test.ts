@@ -104,4 +104,10 @@ describe("24 solar terms", () => {
     const terms = getSolarTerms(2026, "vi", "vi");
     expect(terms[0].timeZone).toBe(7);
   });
+
+  it("maps 冬至 2026-12-22 for CN", () => {
+    const terms = getSolarTerms(2026, "cn", "zh-CN");
+    const dongzhi = terms.find((t) => t.index === 18);
+    expect(dongzhi?.date).toBe("2026-12-22");
+  });
 });

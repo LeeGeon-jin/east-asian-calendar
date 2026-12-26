@@ -1,0 +1,844 @@
+[
+  {
+    "id": "cn-chunjie",
+    "traditionalMonth": 1,
+    "traditionalDay": 1,
+    "color": "#34C759",
+    "image": "/images/festivals/cn-chunjie.svg",
+    "titles": {
+      "zh-CN": "春节",
+      "zh-TW": "春節",
+      "en": "Chinese New Year",
+      "ja": "春節",
+      "ko": "춘절",
+      "vi": "Tết Nguyên Đán"
+    },
+    "hanzi": {
+      "zh-CN": "春节",
+      "zh-TW": "春節",
+      "en": "春節",
+      "ja": "春節",
+      "ko": "春節",
+      "vi": "元旦"
+    },
+    "introductions": {
+      "zh-CN": "春节是中华传统岁首，家人团聚、辞旧迎新，贴春联、放鞭炮、拜年贺岁。",
+      "zh-TW": "春節是中华傳統歲首，家人團聚、辞旧迎新，贴春联、放鞭炮、拜年贺歲。",
+      "en": "Chinese New Year marks the start of the traditional year: family reunions, couplets, and greetings usher in renewal.",
+      "ja": "Chinese New Year marks the start of the traditional year: family reunions, couplets, and greetings usher in renewal.",
+      "ko": "Chinese New Year marks the start of the traditional year: family reunions, couplets, and greetings usher in renewal.",
+      "vi": "Chinese New Year marks the start of the traditional year: family reunions, couplets, and greetings usher in renewal."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {}
+  },
+  {
+    "id": "cn-yuanxiao",
+    "traditionalMonth": 1,
+    "traditionalDay": 15,
+    "color": "#FF9500",
+    "image": "/images/festivals/cn-yuanxiao.svg",
+    "titles": {
+      "zh-CN": "元宵节",
+      "zh-TW": "元宵節",
+      "en": "Lantern Festival",
+      "ja": "元宵節",
+      "ko": "원소절",
+      "vi": "Tết Nguyên tiêu"
+    },
+    "hanzi": {
+      "zh-CN": "元宵",
+      "zh-TW": "元宵",
+      "en": "元宵",
+      "ja": "元宵",
+      "ko": "元宵",
+      "vi": "元宵"
+    },
+    "introductions": {
+      "zh-CN": "正月十五元宵节观花灯、吃汤圆，象征团圆与光明。",
+      "zh-TW": "正月十五元宵節觀花燈、吃汤圓，象征團圓與光明。",
+      "en": "On the 15th of the first traditional month, lanterns and sweet rice balls celebrate reunion and light.",
+      "ja": "On the 15th of the first traditional month, lanterns and sweet rice balls celebrate reunion and light.",
+      "ko": "On the 15th of the first traditional month, lanterns and sweet rice balls celebrate reunion and light.",
+      "vi": "On the 15th of the first traditional month, lanterns and sweet rice balls celebrate reunion and light."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {}
+  },
+  {
+    "id": "cn-longtaitou",
+    "traditionalMonth": 2,
+    "traditionalDay": 2,
+    "color": "#007AFF",
+    "image": "/images/festivals/cn-longtaitou.svg",
+    "titles": {
+      "zh-CN": "龙抬头",
+      "zh-TW": "龍抬頭",
+      "en": "Dragon Raises Head",
+      "ja": "龍抬頭",
+      "ko": "용두절",
+      "vi": "Long đầu"
+    },
+    "hanzi": {
+      "zh-CN": "龙抬头",
+      "zh-TW": "龍抬頭",
+      "en": "龍抬頭",
+      "ja": "龍抬頭",
+      "ko": "龍抬頭",
+      "vi": "龍抬頭"
+    },
+    "introductions": {
+      "zh-CN": "二月二龙抬头，民间理发祈福，寓意春回地暖、龙德升天。",
+      "zh-TW": "二月二龍抬头，民间理發祈福，寓意春回地暖、龍德升天。",
+      "en": "On the second day of the second traditional month, people celebrate the dragon awakening with spring rites.",
+      "ja": "On the second day of the second traditional month, people celebrate the dragon awakening with spring rites.",
+      "ko": "On the second day of the second traditional month, people celebrate the dragon awakening with spring rites.",
+      "vi": "On the second day of the second traditional month, people celebrate the dragon awakening with spring rites."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {}
+  },
+  {
+    "id": "cn-huazhao",
+    "traditionalMonth": 2,
+    "traditionalDay": 15,
+    "color": "#FF2D55",
+    "image": "/images/festivals/cn-huazhao.svg",
+    "titles": {
+      "zh-CN": "花朝节",
+      "zh-TW": "花朝節",
+      "en": "Flower Festival",
+      "ja": "花朝節",
+      "ko": "화조절",
+      "vi": "Hoa triều"
+    },
+    "hanzi": {
+      "zh-CN": "花朝",
+      "zh-TW": "花朝",
+      "en": "花朝",
+      "ja": "花朝",
+      "ko": "花朝",
+      "vi": "花朝"
+    },
+    "introductions": {
+      "zh-CN": "花朝节赏花祈春，文人雅集，庆百花生日。",
+      "zh-TW": "花朝節赏花祈春，文人雅集，慶百花生日。",
+      "en": "The Flower Festival honors blossoms and spring gatherings in classical tradition.",
+      "ja": "The Flower Festival honors blossoms and spring gatherings in classical tradition.",
+      "ko": "The Flower Festival honors blossoms and spring gatherings in classical tradition.",
+      "vi": "The Flower Festival honors blossoms and spring gatherings in classical tradition."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {}
+  },
+  {
+    "id": "cn-shangsi",
+    "traditionalMonth": 3,
+    "traditionalDay": 3,
+    "color": "#5AC8FA",
+    "image": "/images/festivals/cn-shangsi.svg",
+    "titles": {
+      "zh-CN": "上巳节",
+      "zh-TW": "上巳節",
+      "en": "Shangsi Festival",
+      "ja": "上巳",
+      "ko": "상사절",
+      "vi": "Thượng Tỵ"
+    },
+    "hanzi": {
+      "zh-CN": "上巳",
+      "zh-TW": "上巳",
+      "en": "上巳",
+      "ja": "上巳",
+      "ko": "上巳",
+      "vi": "上巳"
+    },
+    "introductions": {
+      "zh-CN": "三月三上巳，古人水边祓禊，春游踏青。",
+      "zh-TW": "三月三上巳，古人水边祓禊，春游踏青。",
+      "en": "Shangsi on the third of the third month was a spring purification and outing day.",
+      "ja": "Shangsi on the third of the third month was a spring purification and outing day.",
+      "ko": "Shangsi on the third of the third month was a spring purification and outing day.",
+      "vi": "Shangsi on the third of the third month was a spring purification and outing day."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {}
+  },
+  {
+    "id": "cn-yuefo",
+    "traditionalMonth": 4,
+    "traditionalDay": 8,
+    "color": "#AF52DE",
+    "image": "/images/festivals/cn-yuefo.svg",
+    "titles": {
+      "zh-CN": "浴佛节",
+      "zh-TW": "浴佛節",
+      "en": "Buddha Bathing Festival",
+      "ja": "灌仏会",
+      "ko": "석가탄신",
+      "vi": "Phật Đản (âm)"
+    },
+    "hanzi": {
+      "zh-CN": "浴佛",
+      "zh-TW": "浴佛",
+      "en": "浴佛",
+      "ja": "灌仏",
+      "ko": "浴佛",
+      "vi": "浴佛"
+    },
+    "introductions": {
+      "zh-CN": "四月八浴佛节纪念释迦牟尼诞辰，寺院浴佛祈福。",
+      "zh-TW": "四月八浴佛節纪念释迦牟尼诞辰，寺院浴佛祈福。",
+      "en": "On the eighth of the fourth traditional month, temples commemorate the Buddha with bathing rites.",
+      "ja": "On the eighth of the fourth traditional month, temples commemorate the Buddha with bathing rites.",
+      "ko": "On the eighth of the fourth traditional month, temples commemorate the Buddha with bathing rites.",
+      "vi": "On the eighth of the fourth traditional month, temples commemorate the Buddha with bathing rites."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {}
+  },
+  {
+    "id": "cn-duanwu",
+    "traditionalMonth": 5,
+    "traditionalDay": 5,
+    "color": "#30D158",
+    "image": "/images/festivals/cn-duanwu.svg",
+    "titles": {
+      "zh-CN": "端午节",
+      "zh-TW": "端午節",
+      "en": "Dragon Boat Festival",
+      "ja": "端午",
+      "ko": "단오",
+      "vi": "Tết Đoan Ngọ"
+    },
+    "hanzi": {
+      "zh-CN": "端午",
+      "zh-TW": "端午",
+      "en": "端午",
+      "ja": "端午",
+      "ko": "端午",
+      "vi": "端午"
+    },
+    "introductions": {
+      "zh-CN": "五月五端午节吃粽子、赛龙舟，纪念屈原并驱邪避瘟。",
+      "zh-TW": "五月五端午節吃粽子、赛龍舟，纪念屈原并驱邪避瘟。",
+      "en": "Dragon Boat Festival features rice dumplings and boat races, recalling Qu Yuan and midsummer protection.",
+      "ja": "Dragon Boat Festival features rice dumplings and boat races, recalling Qu Yuan and midsummer protection.",
+      "ko": "Dragon Boat Festival features rice dumplings and boat races, recalling Qu Yuan and midsummer protection.",
+      "vi": "Dragon Boat Festival features rice dumplings and boat races, recalling Qu Yuan and midsummer protection."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {}
+  },
+  {
+    "id": "cn-tiankuang",
+    "traditionalMonth": 6,
+    "traditionalDay": 6,
+    "color": "#64D2FF",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "天贶节",
+      "zh-TW": "天貺節",
+      "en": "Tiankuang Festival",
+      "ja": "天貺節",
+      "ko": "천황절",
+      "vi": "Thiên huống"
+    },
+    "hanzi": {
+      "zh-CN": "天贶",
+      "zh-TW": "天貺",
+      "en": "天貺",
+      "ja": "天貺",
+      "ko": "天貺",
+      "vi": "天貺"
+    },
+    "introductions": {
+      "zh-CN": "六月六天贶节，民间晒衣晒书，祈求晴朗安康。",
+      "zh-TW": "六月六天贶節，民间晒衣晒書，祈求晴朗安康。",
+      "en": "Tiankuang on the sixth of the sixth month is a midsummer day for airing clothes and books.",
+      "ja": "Tiankuang on the sixth of the sixth month is a midsummer day for airing clothes and books.",
+      "ko": "Tiankuang on the sixth of the sixth month is a midsummer day for airing clothes and books.",
+      "vi": "Tiankuang on the sixth of the sixth month is a midsummer day for airing clothes and books."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {}
+  },
+  {
+    "id": "cn-qixi",
+    "traditionalMonth": 7,
+    "traditionalDay": 7,
+    "color": "#FF2D55",
+    "image": "/images/festivals/cn-qixi.svg",
+    "titles": {
+      "zh-CN": "七夕",
+      "zh-TW": "七夕",
+      "en": "Qixi Festival",
+      "ja": "七夕",
+      "ko": "칠석",
+      "vi": "Thất tịch"
+    },
+    "hanzi": {
+      "zh-CN": "七夕",
+      "zh-TW": "七夕",
+      "en": "七夕",
+      "ja": "七夕",
+      "ko": "七夕",
+      "vi": "七夕"
+    },
+    "introductions": {
+      "zh-CN": "七月七七夕，牛郎织女鹊桥相会，传统乞巧祈愿。",
+      "zh-TW": "七月七七夕，牛郎织女鹊桥相会，傳統乞巧祈愿。",
+      "en": "Qixi celebrates the meeting of the Weaver Girl and Cowherd, with crafts and wishes.",
+      "ja": "Qixi celebrates the meeting of the Weaver Girl and Cowherd, with crafts and wishes.",
+      "ko": "Qixi celebrates the meeting of the Weaver Girl and Cowherd, with crafts and wishes.",
+      "vi": "Qixi celebrates the meeting of the Weaver Girl and Cowherd, with crafts and wishes."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {}
+  },
+  {
+    "id": "cn-zhongyuan",
+    "traditionalMonth": 7,
+    "traditionalDay": 15,
+    "color": "#8E8E93",
+    "image": "/images/festivals/cn-zhongyuan.svg",
+    "titles": {
+      "zh-CN": "中元节",
+      "zh-TW": "中元節",
+      "en": "Zhongyuan Festival",
+      "ja": "中元",
+      "ko": "중원",
+      "vi": "Trung nguyên"
+    },
+    "hanzi": {
+      "zh-CN": "中元",
+      "zh-TW": "中元",
+      "en": "中元",
+      "ja": "中元",
+      "ko": "中元",
+      "vi": "中元"
+    },
+    "introductions": {
+      "zh-CN": "七月十五中元，祭祖渡幽，慎终追远。",
+      "zh-TW": "七月十五中元，祭祖渡幽，慎终追远。",
+      "en": "Zhongyuan on the 15th of the seventh month honors ancestors and spirits.",
+      "ja": "Zhongyuan on the 15th of the seventh month honors ancestors and spirits.",
+      "ko": "Zhongyuan on the 15th of the seventh month honors ancestors and spirits.",
+      "vi": "Zhongyuan on the 15th of the seventh month honors ancestors and spirits."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {}
+  },
+  {
+    "id": "cn-zhongqiu",
+    "traditionalMonth": 8,
+    "traditionalDay": 15,
+    "color": "#FFD60A",
+    "image": "/images/festivals/cn-zhongqiu.svg",
+    "titles": {
+      "zh-CN": "中秋节",
+      "zh-TW": "中秋節",
+      "en": "Mid-Autumn Festival",
+      "ja": "中秋",
+      "ko": "중추",
+      "vi": "Tết Trung Thu"
+    },
+    "hanzi": {
+      "zh-CN": "中秋",
+      "zh-TW": "中秋",
+      "en": "中秋",
+      "ja": "中秋",
+      "ko": "中秋",
+      "vi": "中秋"
+    },
+    "introductions": {
+      "zh-CN": "八月十五中秋赏月吃月饼，思念团圆。",
+      "zh-TW": "八月十五中秋赏月吃月饼，思念團圓。",
+      "en": "Mid-Autumn Festival is for moon-gazing, mooncakes, and family reunion.",
+      "ja": "Mid-Autumn Festival is for moon-gazing, mooncakes, and family reunion.",
+      "ko": "Mid-Autumn Festival is for moon-gazing, mooncakes, and family reunion.",
+      "vi": "Mid-Autumn Festival is for moon-gazing, mooncakes, and family reunion."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {}
+  },
+  {
+    "id": "cn-chongyang",
+    "traditionalMonth": 9,
+    "traditionalDay": 9,
+    "color": "#FF9F0A",
+    "image": "/images/festivals/cn-chongyang.svg",
+    "titles": {
+      "zh-CN": "重阳节",
+      "zh-TW": "重陽節",
+      "en": "Double Ninth Festival",
+      "ja": "重陽",
+      "ko": "중양",
+      "vi": "Trùng dương"
+    },
+    "hanzi": {
+      "zh-CN": "重阳",
+      "zh-TW": "重陽",
+      "en": "重陽",
+      "ja": "重陽",
+      "ko": "重陽",
+      "vi": "重陽"
+    },
+    "introductions": {
+      "zh-CN": "九月九重阳登高插茱萸，敬老赏秋。",
+      "zh-TW": "九月九重陽登高插茱萸，敬老赏秋。",
+      "en": "Double Ninth encourages climbing high, respecting elders, and autumn outings.",
+      "ja": "Double Ninth encourages climbing high, respecting elders, and autumn outings.",
+      "ko": "Double Ninth encourages climbing high, respecting elders, and autumn outings.",
+      "vi": "Double Ninth encourages climbing high, respecting elders, and autumn outings."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {}
+  },
+  {
+    "id": "cn-xiayuan",
+    "traditionalMonth": 10,
+    "traditionalDay": 15,
+    "color": "#5856D6",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "下元节",
+      "zh-TW": "下元節",
+      "en": "Xiayuan Festival",
+      "ja": "下元",
+      "ko": "하원",
+      "vi": "Hạ nguyên"
+    },
+    "hanzi": {
+      "zh-CN": "下元",
+      "zh-TW": "下元",
+      "en": "下元",
+      "ja": "下元",
+      "ko": "下元",
+      "vi": "下元"
+    },
+    "introductions": {
+      "zh-CN": "十月十五下元，水官解厄，民间祈福斋戒。",
+      "zh-TW": "十月十五下元，水官解厄，民间祈福斋戒。",
+      "en": "Xiayuan on the 15th of the tenth month is a day of prayers for relief and blessing.",
+      "ja": "Xiayuan on the 15th of the tenth month is a day of prayers for relief and blessing.",
+      "ko": "Xiayuan on the 15th of the tenth month is a day of prayers for relief and blessing.",
+      "vi": "Xiayuan on the 15th of the tenth month is a day of prayers for relief and blessing."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {}
+  },
+  {
+    "id": "cn-laba",
+    "traditionalMonth": 12,
+    "traditionalDay": 8,
+    "color": "#AC8E68",
+    "image": "/images/festivals/cn-laba.svg",
+    "titles": {
+      "zh-CN": "腊八节",
+      "zh-TW": "臘八節",
+      "en": "Laba Festival",
+      "ja": "臘八",
+      "ko": "납팔",
+      "vi": "Lạp bát"
+    },
+    "hanzi": {
+      "zh-CN": "腊八",
+      "zh-TW": "臘八",
+      "en": "臘八",
+      "ja": "臘八",
+      "ko": "臘八",
+      "vi": "臘八"
+    },
+    "introductions": {
+      "zh-CN": "腊月初八喝腊八粥，迎岁末、敬佛缘。",
+      "zh-TW": "腊月初八喝腊八粥，迎歲末、敬佛缘。",
+      "en": "Laba on the eighth of the twelfth month features Laba congee and year-end devotion.",
+      "ja": "Laba on the eighth of the twelfth month features Laba congee and year-end devotion.",
+      "ko": "Laba on the eighth of the twelfth month features Laba congee and year-end devotion.",
+      "vi": "Laba on the eighth of the twelfth month features Laba congee and year-end devotion."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {}
+  },
+  {
+    "id": "cn-xiaonian-23",
+    "traditionalMonth": 12,
+    "traditionalDay": 23,
+    "color": "#FF9500",
+    "image": "/images/festivals/cn-xiaonian.svg",
+    "titles": {
+      "zh-CN": "小年（廿三）",
+      "zh-TW": "小年（廿三）",
+      "en": "Xiaonian (23rd)",
+      "ja": "小年（23日）",
+      "ko": "소한해(23일)",
+      "vi": "Tiểu niên (23)"
+    },
+    "hanzi": {
+      "zh-CN": "小年",
+      "zh-TW": "小年",
+      "en": "小年",
+      "ja": "小年",
+      "ko": "小年",
+      "vi": "小年"
+    },
+    "introductions": {
+      "zh-CN": "北方多以腊月廿三为小年，祭灶神、扫尘迎年。",
+      "zh-TW": "北方多以腊月廿三為小年，祭灶神、掃尘迎年。",
+      "en": "In northern custom, the 23rd of the twelfth month is Xiaonian: kitchen-god offerings and cleaning.",
+      "ja": "In northern custom, the 23rd of the twelfth month is Xiaonian: kitchen-god offerings and cleaning.",
+      "ko": "In northern custom, the 23rd of the twelfth month is Xiaonian: kitchen-god offerings and cleaning.",
+      "vi": "In northern custom, the 23rd of the twelfth month is Xiaonian: kitchen-god offerings and cleaning."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {}
+  },
+  {
+    "id": "cn-xiaonian-24",
+    "traditionalMonth": 12,
+    "traditionalDay": 24,
+    "color": "#FF9500",
+    "image": "/images/festivals/cn-xiaonian.svg",
+    "titles": {
+      "zh-CN": "小年（廿四）",
+      "zh-TW": "小年（廿四）",
+      "en": "Xiaonian (24th)",
+      "ja": "小年（24日）",
+      "ko": "소한해(24일)",
+      "vi": "Tiểu niên (24)"
+    },
+    "hanzi": {
+      "zh-CN": "小年",
+      "zh-TW": "小年",
+      "en": "小年",
+      "ja": "小年",
+      "ko": "小年",
+      "vi": "小年"
+    },
+    "introductions": {
+      "zh-CN": "南方多以腊月廿四为小年，祭灶扫尘，准备过年。",
+      "zh-TW": "南方多以腊月廿四為小年，祭灶掃尘，准备过年。",
+      "en": "In southern custom, Xiaonian falls on the 24th of the twelfth month with kitchen rites and cleaning.",
+      "ja": "In southern custom, Xiaonian falls on the 24th of the twelfth month with kitchen rites and cleaning.",
+      "ko": "In southern custom, Xiaonian falls on the 24th of the twelfth month with kitchen rites and cleaning.",
+      "vi": "In southern custom, Xiaonian falls on the 24th of the twelfth month with kitchen rites and cleaning."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {}
+  },
+  {
+    "id": "cn-chuxi",
+    "traditionalMonth": 12,
+    "traditionalDay": 30,
+    "color": "#FF3B30",
+    "image": "/images/festivals/cn-chuxi.svg",
+    "titles": {
+      "zh-CN": "除夕",
+      "zh-TW": "除夕",
+      "en": "New Year Eve",
+      "ja": "除夕",
+      "ko": "제석",
+      "vi": "Giao thừa"
+    },
+    "hanzi": {
+      "zh-CN": "除夕",
+      "zh-TW": "除夕",
+      "en": "除夕",
+      "ja": "除夕",
+      "ko": "除夕",
+      "vi": "除夕"
+    },
+    "introductions": {
+      "zh-CN": "除夕是传统岁末最后一夜，守岁团圆，迎接新年。小月则以廿九为除夕。",
+      "zh-TW": "除夕是傳統歲末最后一夜，守歲團圓，迎接新年。小月则以廿九為除夕。",
+      "en": "New Year Eve is the last night of the traditional year—vigil, reunion, and welcome of the new year. In short months it falls on the 29th.",
+      "ja": "New Year Eve is the last night of the traditional year—vigil, reunion, and welcome of the new year. In short months it falls on the 29th.",
+      "ko": "New Year Eve is the last night of the traditional year—vigil, reunion, and welcome of the new year. In short months it falls on the 29th.",
+      "vi": "New Year Eve is the last night of the traditional year—vigil, reunion, and welcome of the new year. In short months it falls on the 29th."
+    },
+    "flags": {
+      "lastDayOfMonth12": true
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false
+  },
+  {
+    "id": "cn-hanyi",
+    "traditionalMonth": 10,
+    "traditionalDay": 1,
+    "color": "#64D2FF",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "寒衣节（参考）",
+      "zh-TW": "寒衣節",
+      "en": "Cold Clothes Day",
+      "ja": "寒衣節",
+      "ko": "한의절",
+      "vi": "Hàn y"
+    },
+    "hanzi": {
+      "zh-CN": "寒衣",
+      "zh-TW": "寒衣",
+      "en": "寒衣",
+      "ja": "寒衣",
+      "ko": "寒衣",
+      "vi": "寒衣"
+    },
+    "introductions": {
+      "zh-CN": "十月初一寒衣节送寒衣祭祖（部分地区习俗，此处按常见农历十月初一记）。",
+      "zh-TW": "十月初一寒衣節送寒衣祭祖（部分地区习俗，此处按常见農曆十月初一记）。",
+      "en": "Cold Clothes Day honors ancestors with symbolic winter garments (commonly 10/1; listed as reference).",
+      "ja": "Cold Clothes Day honors ancestors with symbolic winter garments (commonly 10/1; listed as reference).",
+      "ko": "Cold Clothes Day honors ancestors with symbolic winter garments (commonly 10/1; listed as reference).",
+      "vi": "Cold Clothes Day honors ancestors with symbolic winter garments (commonly 10/1; listed as reference)."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {}
+  },
+  {
+    "id": "cn-tiancang",
+    "traditionalMonth": 1,
+    "traditionalDay": 9,
+    "color": "#0A84FF",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "天仓",
+      "zh-TW": "天仓",
+      "en": "Fill Granary",
+      "ja": "天仓",
+      "ko": "天仓",
+      "vi": "天仓"
+    },
+    "hanzi": {
+      "zh-CN": "天仓",
+      "zh-TW": "天仓",
+      "en": "天仓",
+      "ja": "天仓",
+      "ko": "天仓",
+      "vi": "天仓"
+    },
+    "introductions": {
+      "zh-CN": "祈仓满丰年。",
+      "zh-TW": "祈仓满丰年。",
+      "en": "祈仓满丰年.",
+      "ja": "祈仓满丰年.",
+      "ko": "祈仓满丰年.",
+      "vi": "祈仓满丰年."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {}
+  },
+  {
+    "id": "cn-shiyitian",
+    "traditionalMonth": 1,
+    "traditionalDay": 10,
+    "color": "#0A84FF",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "石头生日",
+      "zh-TW": "石头生日",
+      "en": "Stone Birthday",
+      "ja": "石头生日",
+      "ko": "石头生日",
+      "vi": "石头生日"
+    },
+    "hanzi": {
+      "zh-CN": "石头生日",
+      "zh-TW": "石头生日",
+      "en": "石头生日",
+      "ja": "石头生日",
+      "ko": "石头生日",
+      "vi": "石头生日"
+    },
+    "introductions": {
+      "zh-CN": "民间石头生日习俗。",
+      "zh-TW": "民间石头生日习俗。",
+      "en": "民间石头生日习俗.",
+      "ja": "民间石头生日习俗.",
+      "ko": "民间石头生日习俗.",
+      "vi": "民间石头生日习俗."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {}
+  },
+  {
+    "id": "cn-guanyin",
+    "traditionalMonth": 2,
+    "traditionalDay": 19,
+    "color": "#0A84FF",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "观音诞",
+      "zh-TW": "觀音诞",
+      "en": "Guanyin Birthday",
+      "ja": "观音诞",
+      "ko": "观音诞",
+      "vi": "观音诞"
+    },
+    "hanzi": {
+      "zh-CN": "观音诞",
+      "zh-TW": "觀音诞",
+      "en": "觀音诞",
+      "ja": "觀音诞",
+      "ko": "觀音诞",
+      "vi": "觀音诞"
+    },
+    "introductions": {
+      "zh-CN": "纪念观世音菩萨诞辰。",
+      "zh-TW": "纪念觀世音菩萨诞辰。",
+      "en": "纪念观世音菩萨诞辰.",
+      "ja": "纪念观世音菩萨诞辰.",
+      "ko": "纪念观世音菩萨诞辰.",
+      "vi": "纪念观世音菩萨诞辰."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {}
+  },
+  {
+    "id": "cn-caishen",
+    "traditionalMonth": 3,
+    "traditionalDay": 15,
+    "color": "#0A84FF",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "财神诞",
+      "zh-TW": "财神诞",
+      "en": "God of Wealth",
+      "ja": "财神诞",
+      "ko": "财神诞",
+      "vi": "财神诞"
+    },
+    "hanzi": {
+      "zh-CN": "财神诞",
+      "zh-TW": "财神诞",
+      "en": "财神诞",
+      "ja": "财神诞",
+      "ko": "财神诞",
+      "vi": "财神诞"
+    },
+    "introductions": {
+      "zh-CN": "祭财神祈财运。",
+      "zh-TW": "祭财神祈财运。",
+      "en": "祭财神祈财运.",
+      "ja": "祭财神祈财运.",
+      "ko": "祭财神祈财运.",
+      "vi": "祭财神祈财运."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {}
+  },
+  {
+    "id": "cn-guanyu",
+    "traditionalMonth": 5,
+    "traditionalDay": 13,
+    "color": "#0A84FF",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "关帝诞",
+      "zh-TW": "關帝诞",
+      "en": "Guan Yu Birthday",
+      "ja": "关帝诞",
+      "ko": "关帝诞",
+      "vi": "关帝诞"
+    },
+    "hanzi": {
+      "zh-CN": "关帝诞",
+      "zh-TW": "關帝诞",
+      "en": "關帝诞",
+      "ja": "關帝诞",
+      "ko": "關帝诞",
+      "vi": "關帝诞"
+    },
+    "introductions": {
+      "zh-CN": "纪念关公。",
+      "zh-TW": "纪念關公。",
+      "en": "纪念关公.",
+      "ja": "纪念关公.",
+      "ko": "纪念关公.",
+      "vi": "纪念关公."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {}
+  },
+  {
+    "id": "cn-confucius",
+    "traditionalMonth": 8,
+    "traditionalDay": 27,
+    "color": "#0A84FF",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "孔子诞",
+      "zh-TW": "孔子诞",
+      "en": "Confucius Birthday",
+      "ja": "孔子诞",
+      "ko": "孔子诞",
+      "vi": "孔子诞"
+    },
+    "hanzi": {
+      "zh-CN": "孔子诞",
+      "zh-TW": "孔子诞",
+      "en": "孔子诞",
+      "ja": "孔子诞",
+      "ko": "孔子诞",
+      "vi": "孔子诞"
+    },
+    "introductions": {
+      "zh-CN": "纪念至圣先师。",
+      "zh-TW": "纪念至圣先师。",
+      "en": "纪念至圣先师.",
+      "ja": "纪念至圣先师.",
+      "ko": "纪念至圣先师.",
+      "vi": "纪念至圣先师."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {}
+  }
+]

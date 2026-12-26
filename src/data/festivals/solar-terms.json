@@ -1,0 +1,866 @@
+[
+  {
+    "id": "st-lichun",
+    "system": "all",
+    "type": "solarTerm",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "solarTermIndex": 21,
+    "color": "#007AFF",
+    "image": "/images/festivals/st-lichun.svg",
+    "titles": {
+      "zh-CN": "立春",
+      "zh-TW": "立春",
+      "en": "Start of Spring",
+      "ja": "立春",
+      "ko": "立春",
+      "vi": "Start of Spring"
+    },
+    "hanzi": {
+      "zh-CN": "立春",
+      "zh-TW": "立春",
+      "en": "立春",
+      "ja": "立春",
+      "ko": "立春",
+      "vi": "立春"
+    },
+    "introductions": {
+      "zh-CN": "立春是二十四节气之一，标志着自然节律的转换。",
+      "zh-TW": "立春是二十四節气之一，标志着自然節律的转换。",
+      "en": "Start of Spring is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ja": "Start of Spring is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ko": "Start of Spring is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "vi": "Start of Spring is one of the 24 solar terms, marking a shift in the seasonal cycle."
+    },
+    "flags": {}
+  },
+  {
+    "id": "st-yushui",
+    "system": "all",
+    "type": "solarTerm",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "solarTermIndex": 22,
+    "color": "#007AFF",
+    "image": "/images/festivals/st-yushui.svg",
+    "titles": {
+      "zh-CN": "雨水",
+      "zh-TW": "雨水",
+      "en": "Rain Water",
+      "ja": "雨水",
+      "ko": "雨水",
+      "vi": "Rain Water"
+    },
+    "hanzi": {
+      "zh-CN": "雨水",
+      "zh-TW": "雨水",
+      "en": "雨水",
+      "ja": "雨水",
+      "ko": "雨水",
+      "vi": "雨水"
+    },
+    "introductions": {
+      "zh-CN": "雨水是二十四节气之一，标志着自然节律的转换。",
+      "zh-TW": "雨水是二十四節气之一，标志着自然節律的转换。",
+      "en": "Rain Water is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ja": "Rain Water is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ko": "Rain Water is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "vi": "Rain Water is one of the 24 solar terms, marking a shift in the seasonal cycle."
+    },
+    "flags": {}
+  },
+  {
+    "id": "st-jingzhe",
+    "system": "all",
+    "type": "solarTerm",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "solarTermIndex": 23,
+    "color": "#007AFF",
+    "image": "/images/festivals/st-jingzhe.svg",
+    "titles": {
+      "zh-CN": "惊蛰",
+      "zh-TW": "惊蛰",
+      "en": "Awakening of Insects",
+      "ja": "惊蛰",
+      "ko": "惊蛰",
+      "vi": "Awakening of Insects"
+    },
+    "hanzi": {
+      "zh-CN": "惊蛰",
+      "zh-TW": "惊蛰",
+      "en": "惊蛰",
+      "ja": "惊蛰",
+      "ko": "惊蛰",
+      "vi": "惊蛰"
+    },
+    "introductions": {
+      "zh-CN": "惊蛰是二十四节气之一，标志着自然节律的转换。",
+      "zh-TW": "惊蛰是二十四節气之一，标志着自然節律的转换。",
+      "en": "Awakening of Insects is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ja": "Awakening of Insects is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ko": "Awakening of Insects is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "vi": "Awakening of Insects is one of the 24 solar terms, marking a shift in the seasonal cycle."
+    },
+    "flags": {}
+  },
+  {
+    "id": "st-chunfen",
+    "system": "all",
+    "type": "solarTerm",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "solarTermIndex": 0,
+    "color": "#007AFF",
+    "image": "/images/festivals/st-chunfen.svg",
+    "titles": {
+      "zh-CN": "春分",
+      "zh-TW": "春分",
+      "en": "Spring Equinox",
+      "ja": "春分",
+      "ko": "春分",
+      "vi": "Spring Equinox"
+    },
+    "hanzi": {
+      "zh-CN": "春分",
+      "zh-TW": "春分",
+      "en": "春分",
+      "ja": "春分",
+      "ko": "春分",
+      "vi": "春分"
+    },
+    "introductions": {
+      "zh-CN": "春分是二十四节气之一，标志着自然节律的转换。",
+      "zh-TW": "春分是二十四節气之一，标志着自然節律的转换。",
+      "en": "Spring Equinox is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ja": "Spring Equinox is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ko": "Spring Equinox is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "vi": "Spring Equinox is one of the 24 solar terms, marking a shift in the seasonal cycle."
+    },
+    "flags": {}
+  },
+  {
+    "id": "st-qingming",
+    "system": "all",
+    "type": "solarTerm",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "solarTermIndex": 1,
+    "color": "#007AFF",
+    "image": "/images/festivals/st-qingming.svg",
+    "titles": {
+      "zh-CN": "清明",
+      "zh-TW": "清明",
+      "en": "Clear and Bright",
+      "ja": "清明",
+      "ko": "清明",
+      "vi": "Clear and Bright"
+    },
+    "hanzi": {
+      "zh-CN": "清明",
+      "zh-TW": "清明",
+      "en": "清明",
+      "ja": "清明",
+      "ko": "清明",
+      "vi": "清明"
+    },
+    "introductions": {
+      "zh-CN": "清明是二十四节气之一，标志着自然节律的转换。",
+      "zh-TW": "清明是二十四節气之一，标志着自然節律的转换。",
+      "en": "Clear and Bright is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ja": "Clear and Bright is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ko": "Clear and Bright is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "vi": "Clear and Bright is one of the 24 solar terms, marking a shift in the seasonal cycle."
+    },
+    "flags": {}
+  },
+  {
+    "id": "st-guyu",
+    "system": "all",
+    "type": "solarTerm",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "solarTermIndex": 2,
+    "color": "#007AFF",
+    "image": "/images/festivals/st-guyu.svg",
+    "titles": {
+      "zh-CN": "谷雨",
+      "zh-TW": "谷雨",
+      "en": "Grain Rain",
+      "ja": "谷雨",
+      "ko": "谷雨",
+      "vi": "Grain Rain"
+    },
+    "hanzi": {
+      "zh-CN": "谷雨",
+      "zh-TW": "谷雨",
+      "en": "谷雨",
+      "ja": "谷雨",
+      "ko": "谷雨",
+      "vi": "谷雨"
+    },
+    "introductions": {
+      "zh-CN": "谷雨是二十四节气之一，标志着自然节律的转换。",
+      "zh-TW": "谷雨是二十四節气之一，标志着自然節律的转换。",
+      "en": "Grain Rain is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ja": "Grain Rain is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ko": "Grain Rain is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "vi": "Grain Rain is one of the 24 solar terms, marking a shift in the seasonal cycle."
+    },
+    "flags": {}
+  },
+  {
+    "id": "st-lixia",
+    "system": "all",
+    "type": "solarTerm",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "solarTermIndex": 3,
+    "color": "#007AFF",
+    "image": "/images/festivals/st-lixia.svg",
+    "titles": {
+      "zh-CN": "立夏",
+      "zh-TW": "立夏",
+      "en": "Start of Summer",
+      "ja": "立夏",
+      "ko": "立夏",
+      "vi": "Start of Summer"
+    },
+    "hanzi": {
+      "zh-CN": "立夏",
+      "zh-TW": "立夏",
+      "en": "立夏",
+      "ja": "立夏",
+      "ko": "立夏",
+      "vi": "立夏"
+    },
+    "introductions": {
+      "zh-CN": "立夏是二十四节气之一，标志着自然节律的转换。",
+      "zh-TW": "立夏是二十四節气之一，标志着自然節律的转换。",
+      "en": "Start of Summer is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ja": "Start of Summer is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ko": "Start of Summer is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "vi": "Start of Summer is one of the 24 solar terms, marking a shift in the seasonal cycle."
+    },
+    "flags": {}
+  },
+  {
+    "id": "st-xiaoman",
+    "system": "all",
+    "type": "solarTerm",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "solarTermIndex": 4,
+    "color": "#007AFF",
+    "image": "/images/festivals/st-xiaoman.svg",
+    "titles": {
+      "zh-CN": "小满",
+      "zh-TW": "小满",
+      "en": "Grain Buds",
+      "ja": "小满",
+      "ko": "小满",
+      "vi": "Grain Buds"
+    },
+    "hanzi": {
+      "zh-CN": "小满",
+      "zh-TW": "小满",
+      "en": "小满",
+      "ja": "小满",
+      "ko": "小满",
+      "vi": "小满"
+    },
+    "introductions": {
+      "zh-CN": "小满是二十四节气之一，标志着自然节律的转换。",
+      "zh-TW": "小满是二十四節气之一，标志着自然節律的转换。",
+      "en": "Grain Buds is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ja": "Grain Buds is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ko": "Grain Buds is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "vi": "Grain Buds is one of the 24 solar terms, marking a shift in the seasonal cycle."
+    },
+    "flags": {}
+  },
+  {
+    "id": "st-mangzhong",
+    "system": "all",
+    "type": "solarTerm",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "solarTermIndex": 5,
+    "color": "#007AFF",
+    "image": "/images/festivals/st-mangzhong.svg",
+    "titles": {
+      "zh-CN": "芒种",
+      "zh-TW": "芒种",
+      "en": "Grain in Ear",
+      "ja": "芒种",
+      "ko": "芒种",
+      "vi": "Grain in Ear"
+    },
+    "hanzi": {
+      "zh-CN": "芒种",
+      "zh-TW": "芒种",
+      "en": "芒种",
+      "ja": "芒种",
+      "ko": "芒种",
+      "vi": "芒种"
+    },
+    "introductions": {
+      "zh-CN": "芒种是二十四节气之一，标志着自然节律的转换。",
+      "zh-TW": "芒种是二十四節气之一，标志着自然節律的转换。",
+      "en": "Grain in Ear is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ja": "Grain in Ear is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ko": "Grain in Ear is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "vi": "Grain in Ear is one of the 24 solar terms, marking a shift in the seasonal cycle."
+    },
+    "flags": {}
+  },
+  {
+    "id": "st-xiazhi",
+    "system": "all",
+    "type": "solarTerm",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "solarTermIndex": 6,
+    "color": "#007AFF",
+    "image": "/images/festivals/st-xiazhi.svg",
+    "titles": {
+      "zh-CN": "夏至",
+      "zh-TW": "夏至",
+      "en": "Summer Solstice",
+      "ja": "夏至",
+      "ko": "夏至",
+      "vi": "Summer Solstice"
+    },
+    "hanzi": {
+      "zh-CN": "夏至",
+      "zh-TW": "夏至",
+      "en": "夏至",
+      "ja": "夏至",
+      "ko": "夏至",
+      "vi": "夏至"
+    },
+    "introductions": {
+      "zh-CN": "夏至是二十四节气之一，标志着自然节律的转换。",
+      "zh-TW": "夏至是二十四節气之一，标志着自然節律的转换。",
+      "en": "Summer Solstice is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ja": "Summer Solstice is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ko": "Summer Solstice is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "vi": "Summer Solstice is one of the 24 solar terms, marking a shift in the seasonal cycle."
+    },
+    "flags": {}
+  },
+  {
+    "id": "st-xiaoshu",
+    "system": "all",
+    "type": "solarTerm",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "solarTermIndex": 7,
+    "color": "#007AFF",
+    "image": "/images/festivals/st-xiaoshu.svg",
+    "titles": {
+      "zh-CN": "小暑",
+      "zh-TW": "小暑",
+      "en": "Minor Heat",
+      "ja": "小暑",
+      "ko": "小暑",
+      "vi": "Minor Heat"
+    },
+    "hanzi": {
+      "zh-CN": "小暑",
+      "zh-TW": "小暑",
+      "en": "小暑",
+      "ja": "小暑",
+      "ko": "小暑",
+      "vi": "小暑"
+    },
+    "introductions": {
+      "zh-CN": "小暑是二十四节气之一，标志着自然节律的转换。",
+      "zh-TW": "小暑是二十四節气之一，标志着自然節律的转换。",
+      "en": "Minor Heat is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ja": "Minor Heat is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ko": "Minor Heat is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "vi": "Minor Heat is one of the 24 solar terms, marking a shift in the seasonal cycle."
+    },
+    "flags": {}
+  },
+  {
+    "id": "st-dashu",
+    "system": "all",
+    "type": "solarTerm",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "solarTermIndex": 8,
+    "color": "#007AFF",
+    "image": "/images/festivals/st-dashu.svg",
+    "titles": {
+      "zh-CN": "大暑",
+      "zh-TW": "大暑",
+      "en": "Major Heat",
+      "ja": "大暑",
+      "ko": "大暑",
+      "vi": "Major Heat"
+    },
+    "hanzi": {
+      "zh-CN": "大暑",
+      "zh-TW": "大暑",
+      "en": "大暑",
+      "ja": "大暑",
+      "ko": "大暑",
+      "vi": "大暑"
+    },
+    "introductions": {
+      "zh-CN": "大暑是二十四节气之一，标志着自然节律的转换。",
+      "zh-TW": "大暑是二十四節气之一，标志着自然節律的转换。",
+      "en": "Major Heat is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ja": "Major Heat is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ko": "Major Heat is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "vi": "Major Heat is one of the 24 solar terms, marking a shift in the seasonal cycle."
+    },
+    "flags": {}
+  },
+  {
+    "id": "st-liqiu",
+    "system": "all",
+    "type": "solarTerm",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "solarTermIndex": 9,
+    "color": "#007AFF",
+    "image": "/images/festivals/st-liqiu.svg",
+    "titles": {
+      "zh-CN": "立秋",
+      "zh-TW": "立秋",
+      "en": "Start of Autumn",
+      "ja": "立秋",
+      "ko": "立秋",
+      "vi": "Start of Autumn"
+    },
+    "hanzi": {
+      "zh-CN": "立秋",
+      "zh-TW": "立秋",
+      "en": "立秋",
+      "ja": "立秋",
+      "ko": "立秋",
+      "vi": "立秋"
+    },
+    "introductions": {
+      "zh-CN": "立秋是二十四节气之一，标志着自然节律的转换。",
+      "zh-TW": "立秋是二十四節气之一，标志着自然節律的转换。",
+      "en": "Start of Autumn is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ja": "Start of Autumn is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ko": "Start of Autumn is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "vi": "Start of Autumn is one of the 24 solar terms, marking a shift in the seasonal cycle."
+    },
+    "flags": {}
+  },
+  {
+    "id": "st-chushu",
+    "system": "all",
+    "type": "solarTerm",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "solarTermIndex": 10,
+    "color": "#007AFF",
+    "image": "/images/festivals/st-chushu.svg",
+    "titles": {
+      "zh-CN": "处暑",
+      "zh-TW": "处暑",
+      "en": "End of Heat",
+      "ja": "处暑",
+      "ko": "处暑",
+      "vi": "End of Heat"
+    },
+    "hanzi": {
+      "zh-CN": "处暑",
+      "zh-TW": "处暑",
+      "en": "处暑",
+      "ja": "处暑",
+      "ko": "处暑",
+      "vi": "处暑"
+    },
+    "introductions": {
+      "zh-CN": "处暑是二十四节气之一，标志着自然节律的转换。",
+      "zh-TW": "处暑是二十四節气之一，标志着自然節律的转换。",
+      "en": "End of Heat is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ja": "End of Heat is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ko": "End of Heat is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "vi": "End of Heat is one of the 24 solar terms, marking a shift in the seasonal cycle."
+    },
+    "flags": {}
+  },
+  {
+    "id": "st-bailu",
+    "system": "all",
+    "type": "solarTerm",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "solarTermIndex": 11,
+    "color": "#007AFF",
+    "image": "/images/festivals/st-bailu.svg",
+    "titles": {
+      "zh-CN": "白露",
+      "zh-TW": "白露",
+      "en": "White Dew",
+      "ja": "白露",
+      "ko": "白露",
+      "vi": "White Dew"
+    },
+    "hanzi": {
+      "zh-CN": "白露",
+      "zh-TW": "白露",
+      "en": "白露",
+      "ja": "白露",
+      "ko": "白露",
+      "vi": "白露"
+    },
+    "introductions": {
+      "zh-CN": "白露是二十四节气之一，标志着自然节律的转换。",
+      "zh-TW": "白露是二十四節气之一，标志着自然節律的转换。",
+      "en": "White Dew is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ja": "White Dew is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ko": "White Dew is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "vi": "White Dew is one of the 24 solar terms, marking a shift in the seasonal cycle."
+    },
+    "flags": {}
+  },
+  {
+    "id": "st-qiufen",
+    "system": "all",
+    "type": "solarTerm",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "solarTermIndex": 12,
+    "color": "#007AFF",
+    "image": "/images/festivals/st-qiufen.svg",
+    "titles": {
+      "zh-CN": "秋分",
+      "zh-TW": "秋分",
+      "en": "Autumn Equinox",
+      "ja": "秋分",
+      "ko": "秋分",
+      "vi": "Autumn Equinox"
+    },
+    "hanzi": {
+      "zh-CN": "秋分",
+      "zh-TW": "秋分",
+      "en": "秋分",
+      "ja": "秋分",
+      "ko": "秋分",
+      "vi": "秋分"
+    },
+    "introductions": {
+      "zh-CN": "秋分是二十四节气之一，标志着自然节律的转换。",
+      "zh-TW": "秋分是二十四節气之一，标志着自然節律的转换。",
+      "en": "Autumn Equinox is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ja": "Autumn Equinox is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ko": "Autumn Equinox is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "vi": "Autumn Equinox is one of the 24 solar terms, marking a shift in the seasonal cycle."
+    },
+    "flags": {}
+  },
+  {
+    "id": "st-hanlu",
+    "system": "all",
+    "type": "solarTerm",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "solarTermIndex": 13,
+    "color": "#007AFF",
+    "image": "/images/festivals/st-hanlu.svg",
+    "titles": {
+      "zh-CN": "寒露",
+      "zh-TW": "寒露",
+      "en": "Cold Dew",
+      "ja": "寒露",
+      "ko": "寒露",
+      "vi": "Cold Dew"
+    },
+    "hanzi": {
+      "zh-CN": "寒露",
+      "zh-TW": "寒露",
+      "en": "寒露",
+      "ja": "寒露",
+      "ko": "寒露",
+      "vi": "寒露"
+    },
+    "introductions": {
+      "zh-CN": "寒露是二十四节气之一，标志着自然节律的转换。",
+      "zh-TW": "寒露是二十四節气之一，标志着自然節律的转换。",
+      "en": "Cold Dew is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ja": "Cold Dew is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ko": "Cold Dew is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "vi": "Cold Dew is one of the 24 solar terms, marking a shift in the seasonal cycle."
+    },
+    "flags": {}
+  },
+  {
+    "id": "st-shuangjiang",
+    "system": "all",
+    "type": "solarTerm",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "solarTermIndex": 14,
+    "color": "#007AFF",
+    "image": "/images/festivals/st-shuangjiang.svg",
+    "titles": {
+      "zh-CN": "霜降",
+      "zh-TW": "霜降",
+      "en": "Frost Descent",
+      "ja": "霜降",
+      "ko": "霜降",
+      "vi": "Frost Descent"
+    },
+    "hanzi": {
+      "zh-CN": "霜降",
+      "zh-TW": "霜降",
+      "en": "霜降",
+      "ja": "霜降",
+      "ko": "霜降",
+      "vi": "霜降"
+    },
+    "introductions": {
+      "zh-CN": "霜降是二十四节气之一，标志着自然节律的转换。",
+      "zh-TW": "霜降是二十四節气之一，标志着自然節律的转换。",
+      "en": "Frost Descent is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ja": "Frost Descent is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ko": "Frost Descent is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "vi": "Frost Descent is one of the 24 solar terms, marking a shift in the seasonal cycle."
+    },
+    "flags": {}
+  },
+  {
+    "id": "st-lidong",
+    "system": "all",
+    "type": "solarTerm",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "solarTermIndex": 15,
+    "color": "#007AFF",
+    "image": "/images/festivals/st-lidong.svg",
+    "titles": {
+      "zh-CN": "立冬",
+      "zh-TW": "立冬",
+      "en": "Start of Winter",
+      "ja": "立冬",
+      "ko": "立冬",
+      "vi": "Start of Winter"
+    },
+    "hanzi": {
+      "zh-CN": "立冬",
+      "zh-TW": "立冬",
+      "en": "立冬",
+      "ja": "立冬",
+      "ko": "立冬",
+      "vi": "立冬"
+    },
+    "introductions": {
+      "zh-CN": "立冬是二十四节气之一，标志着自然节律的转换。",
+      "zh-TW": "立冬是二十四節气之一，标志着自然節律的转换。",
+      "en": "Start of Winter is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ja": "Start of Winter is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ko": "Start of Winter is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "vi": "Start of Winter is one of the 24 solar terms, marking a shift in the seasonal cycle."
+    },
+    "flags": {}
+  },
+  {
+    "id": "st-xiaoxue",
+    "system": "all",
+    "type": "solarTerm",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "solarTermIndex": 16,
+    "color": "#007AFF",
+    "image": "/images/festivals/st-xiaoxue.svg",
+    "titles": {
+      "zh-CN": "小雪",
+      "zh-TW": "小雪",
+      "en": "Minor Snow",
+      "ja": "小雪",
+      "ko": "小雪",
+      "vi": "Minor Snow"
+    },
+    "hanzi": {
+      "zh-CN": "小雪",
+      "zh-TW": "小雪",
+      "en": "小雪",
+      "ja": "小雪",
+      "ko": "小雪",
+      "vi": "小雪"
+    },
+    "introductions": {
+      "zh-CN": "小雪是二十四节气之一，标志着自然节律的转换。",
+      "zh-TW": "小雪是二十四節气之一，标志着自然節律的转换。",
+      "en": "Minor Snow is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ja": "Minor Snow is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ko": "Minor Snow is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "vi": "Minor Snow is one of the 24 solar terms, marking a shift in the seasonal cycle."
+    },
+    "flags": {}
+  },
+  {
+    "id": "st-daxue",
+    "system": "all",
+    "type": "solarTerm",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "solarTermIndex": 17,
+    "color": "#007AFF",
+    "image": "/images/festivals/st-daxue.svg",
+    "titles": {
+      "zh-CN": "大雪",
+      "zh-TW": "大雪",
+      "en": "Major Snow",
+      "ja": "大雪",
+      "ko": "大雪",
+      "vi": "Major Snow"
+    },
+    "hanzi": {
+      "zh-CN": "大雪",
+      "zh-TW": "大雪",
+      "en": "大雪",
+      "ja": "大雪",
+      "ko": "大雪",
+      "vi": "大雪"
+    },
+    "introductions": {
+      "zh-CN": "大雪是二十四节气之一，标志着自然节律的转换。",
+      "zh-TW": "大雪是二十四節气之一，标志着自然節律的转换。",
+      "en": "Major Snow is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ja": "Major Snow is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ko": "Major Snow is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "vi": "Major Snow is one of the 24 solar terms, marking a shift in the seasonal cycle."
+    },
+    "flags": {}
+  },
+  {
+    "id": "st-dongzhi",
+    "system": "all",
+    "type": "solarTerm",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "solarTermIndex": 18,
+    "color": "#007AFF",
+    "image": "/images/festivals/st-dongzhi.svg",
+    "titles": {
+      "zh-CN": "冬至",
+      "zh-TW": "冬至",
+      "en": "Winter Solstice",
+      "ja": "冬至",
+      "ko": "冬至",
+      "vi": "Winter Solstice"
+    },
+    "hanzi": {
+      "zh-CN": "冬至",
+      "zh-TW": "冬至",
+      "en": "冬至",
+      "ja": "冬至",
+      "ko": "冬至",
+      "vi": "冬至"
+    },
+    "introductions": {
+      "zh-CN": "冬至是二十四节气之一，标志着自然节律的转换。",
+      "zh-TW": "冬至是二十四節气之一，标志着自然節律的转换。",
+      "en": "Winter Solstice is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ja": "Winter Solstice is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ko": "Winter Solstice is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "vi": "Winter Solstice is one of the 24 solar terms, marking a shift in the seasonal cycle."
+    },
+    "flags": {}
+  },
+  {
+    "id": "st-xiaohan",
+    "system": "all",
+    "type": "solarTerm",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "solarTermIndex": 19,
+    "color": "#007AFF",
+    "image": "/images/festivals/st-xiaohan.svg",
+    "titles": {
+      "zh-CN": "小寒",
+      "zh-TW": "小寒",
+      "en": "Minor Cold",
+      "ja": "小寒",
+      "ko": "小寒",
+      "vi": "Minor Cold"
+    },
+    "hanzi": {
+      "zh-CN": "小寒",
+      "zh-TW": "小寒",
+      "en": "小寒",
+      "ja": "小寒",
+      "ko": "小寒",
+      "vi": "小寒"
+    },
+    "introductions": {
+      "zh-CN": "小寒是二十四节气之一，标志着自然节律的转换。",
+      "zh-TW": "小寒是二十四節气之一，标志着自然節律的转换。",
+      "en": "Minor Cold is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ja": "Minor Cold is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ko": "Minor Cold is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "vi": "Minor Cold is one of the 24 solar terms, marking a shift in the seasonal cycle."
+    },
+    "flags": {}
+  },
+  {
+    "id": "st-dahan",
+    "system": "all",
+    "type": "solarTerm",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "solarTermIndex": 20,
+    "color": "#007AFF",
+    "image": "/images/festivals/st-dahan.svg",
+    "titles": {
+      "zh-CN": "大寒",
+      "zh-TW": "大寒",
+      "en": "Major Cold",
+      "ja": "大寒",
+      "ko": "大寒",
+      "vi": "Major Cold"
+    },
+    "hanzi": {
+      "zh-CN": "大寒",
+      "zh-TW": "大寒",
+      "en": "大寒",
+      "ja": "大寒",
+      "ko": "大寒",
+      "vi": "大寒"
+    },
+    "introductions": {
+      "zh-CN": "大寒是二十四节气之一，标志着自然节律的转换。",
+      "zh-TW": "大寒是二十四節气之一，标志着自然節律的转换。",
+      "en": "Major Cold is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ja": "Major Cold is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "ko": "Major Cold is one of the 24 solar terms, marking a shift in the seasonal cycle.",
+      "vi": "Major Cold is one of the 24 solar terms, marking a shift in the seasonal cycle."
+    },
+    "flags": {}
+  }
+]

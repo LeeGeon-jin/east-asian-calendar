@@ -1,0 +1,144 @@
+"use client";
+
+import { useApp } from "@/app/providers";
+import { BottomSheet } from "./BottomSheet";
+import {
+  getBaseFestivals,
+  SOLAR_TERM_FESTIVALS,
+  localizeFestival,
+} from "@/data/festivals";
+import {
+  formatTraditionalDay,
+  formatTraditionalMonth,
+  toTraditional,
+} from "@/lib/calendar-engine";
+import { itemsForGregorianDate } from "@/lib/day-items";
+
+export function EventDetailSheet() {
+  const {
+    sheet,
+    closeSheet,
+    detailId,
+    settings,
+    locale,
+    t,
+    events,
+    selectedYmd,
+    setEditingEvent,
+    openSheet,
+    removeEvent,
+  } = useApp();
+  const open = sheet === "event-detail" && Boolean(detailId);
+
+  const system = settings.calendarSystem;
+  const items = itemsForGregorianDate(
+    selectedYmd,
+    system,
+    locale,
+    settings,
+    events,
+  );
+  const item = items.find((i) => i.id === detailId);
+  const user = events.find((e) => e.id === detailId);
+  const festival =
+    getBaseFestivals(system).find((f) => f.id === detailId) ||
+    SOLAR_TERM_FESTIVALS.find((f) => f.id === detailId);
+
+  const title =
+    item?.title ||
+    user?.title ||
+    (festival ? localizeFestival(festival, locale).title : "");
+  const color = item?.color || user?.color || festival?.color || "#007AFF";
+  const intro =
+    item?.introduction ||
+    user?.notes ||
+    (festival ? localizeFestival(festival, locale).introduction : "");
+  const image = item?.image || festival?.image;
+  const trad = toTraditional(selectedYmd, system, locale);
+
+  return (
+    <BottomSheet open={open} onClose={closeSheet}>
+      <div className="flex gap-3">
+        <div className="w-1.5 shrink-0 rounded-full" style={{ background: color }} />
+        <div className="min-w-0 flex-1">
+          <div className="flex items-start justify-between gap-2">
+            <h2 className="text-[28px] font-bold leading-tight">{title}</h2>
+            {user && (
+              <div className="flex gap-2">
+                <button
+                  type="button"
+                  className="text-[15px] text-[color:var(--accent)]"
+                  onClick={() => {
+                    setEditingEvent(user);
+                    openSheet("event-form");
+                  }}
+                >
+                  {t("edit")}
+                </button>
+                <button
+                  type="button"
+                  className="text-[15px] text-[color:var(--accent)]"
+                  onClick={async () => {
+                    await removeEvent(user.id);
+                    closeSheet();
+                  }}
+                >
+                  {t("delete")}
+                </button>
+              </div>
+            )}
+          </div>
+          <div className="mt-1 text-[15px]">
+            {trad.year}{" "}
+            {formatTraditionalMonth(trad.month, trad.isLeapMonth, locale)}
+            {formatTraditionalDay(trad.day, locale)} · {selectedYmd}
+          </div>
+          <div className="text-[14px] text-[color:var(--foreground-secondary)]">
+            {user && !user.allDay
+              ? `${user.startTime ?? ""} – ${user.endTime ?? ""}`
+              : t("allDay")}
+          </div>
+        </div>
+      </div>
+
+      <div className="mt-5 rounded-2xl bg-[color:var(--surface-elevated)] p-4">
+        <div className="mb-1 text-[13px] text-[color:var(--foreground-secondary)]">
+          {t("event.category")}
+        </div>
+        <div className="flex items-center gap-2">
+          <span
+            className="h-2.5 w-2.5 rounded-full"
+            style={{ background: color }}
+          />
+          <span>
+            {item?.kind === "solarTerm"
+              ? t("category.solarTerm")
+              : item?.kind === "user"
+                ? t("category.user")
+                : t(`category.${system}` as "category.cn")}
+          </span>
+        </div>
+      </div>
+
+      <div className="mt-4 rounded-2xl bg-[color:var(--surface-elevated)] p-4">
+        <div className="mb-2 text-[13px] text-[color:var(--foreground-secondary)]">
+          {t("event.details")}
+        </div>
+        <p className="whitespace-pre-wrap text-[15px] leading-relaxed">{intro}</p>
+        {image && (item?.kind === "festival" || item?.kind === "solarTerm" || festival) && (
+          <div className="mt-4 overflow-hidden rounded-xl">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={image}
+              alt=""
+              loading="lazy"
+              className="mx-auto h-auto w-full max-w-[240px]"
+              width={200}
+              height={200}
+            />
+          </div>
+        )}
+      </div>
+    </BottomSheet>
+  );
+}

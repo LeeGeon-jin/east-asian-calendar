@@ -1,0 +1,446 @@
+[
+  {
+    "id": "vn-tet",
+    "system": "vi",
+    "type": "festival",
+    "traditionalMonth": 1,
+    "traditionalDay": 1,
+    "isLeapMonth": false,
+    "color": "#30D158",
+    "image": "/images/festivals/vn-tet.svg",
+    "titles": {
+      "zh-CN": "元旦",
+      "zh-TW": "元旦",
+      "en": "Vietnamese New Year",
+      "ja": "元旦",
+      "ko": "元旦",
+      "vi": "Tết Nguyên Đán"
+    },
+    "hanzi": {
+      "zh-CN": "元旦",
+      "zh-TW": "元旦",
+      "en": "元旦",
+      "ja": "元旦",
+      "ko": "元旦",
+      "vi": "元旦"
+    },
+    "introductions": {
+      "zh-CN": "元旦是越南传统节日之一。",
+      "zh-TW": "元旦是越南傳統節日之一。",
+      "en": "Vietnamese New Year is a traditional Vietnamese festival.",
+      "ja": "Vietnamese New Year is a traditional Vietnamese festival.",
+      "ko": "Vietnamese New Year is a traditional Vietnamese festival.",
+      "vi": "Vietnamese New Year is a traditional Vietnamese festival."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "vn-ramgieng",
+    "system": "vi",
+    "type": "festival",
+    "traditionalMonth": 1,
+    "traditionalDay": 15,
+    "isLeapMonth": false,
+    "color": "#30D158",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "元宵",
+      "zh-TW": "元宵",
+      "en": "First Full Moon",
+      "ja": "元宵",
+      "ko": "元宵",
+      "vi": "Rằm tháng Giêng"
+    },
+    "hanzi": {
+      "zh-CN": "元宵",
+      "zh-TW": "元宵",
+      "en": "元宵",
+      "ja": "元宵",
+      "ko": "元宵",
+      "vi": "元宵"
+    },
+    "introductions": {
+      "zh-CN": "元宵是越南传统节日之一。",
+      "zh-TW": "元宵是越南傳統節日之一。",
+      "en": "First Full Moon is a traditional Vietnamese festival.",
+      "ja": "First Full Moon is a traditional Vietnamese festival.",
+      "ko": "First Full Moon is a traditional Vietnamese festival.",
+      "vi": "First Full Moon is a traditional Vietnamese festival."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "vn-hungvuong",
+    "system": "vi",
+    "type": "festival",
+    "traditionalMonth": 3,
+    "traditionalDay": 10,
+    "isLeapMonth": false,
+    "color": "#30D158",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "雄王",
+      "zh-TW": "雄王",
+      "en": "Hung Kings Commemoration",
+      "ja": "雄王",
+      "ko": "雄王",
+      "vi": "Giỗ Tổ Hùng Vương"
+    },
+    "hanzi": {
+      "zh-CN": "雄王",
+      "zh-TW": "雄王",
+      "en": "雄王",
+      "ja": "雄王",
+      "ko": "雄王",
+      "vi": "雄王"
+    },
+    "introductions": {
+      "zh-CN": "雄王是越南传统节日之一。",
+      "zh-TW": "雄王是越南傳統節日之一。",
+      "en": "Hung Kings Commemoration is a traditional Vietnamese festival.",
+      "ja": "Hung Kings Commemoration is a traditional Vietnamese festival.",
+      "ko": "Hung Kings Commemoration is a traditional Vietnamese festival.",
+      "vi": "Hung Kings Commemoration is a traditional Vietnamese festival."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "vn-doanngo",
+    "system": "vi",
+    "type": "festival",
+    "traditionalMonth": 5,
+    "traditionalDay": 5,
+    "isLeapMonth": false,
+    "color": "#30D158",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "端午",
+      "zh-TW": "端午",
+      "en": "Doan Ngo Festival",
+      "ja": "端午",
+      "ko": "端午",
+      "vi": "Tết Đoan Ngọ"
+    },
+    "hanzi": {
+      "zh-CN": "端午",
+      "zh-TW": "端午",
+      "en": "端午",
+      "ja": "端午",
+      "ko": "端午",
+      "vi": "端午"
+    },
+    "introductions": {
+      "zh-CN": "端午是越南传统节日之一。",
+      "zh-TW": "端午是越南傳統節日之一。",
+      "en": "Doan Ngo Festival is a traditional Vietnamese festival.",
+      "ja": "Doan Ngo Festival is a traditional Vietnamese festival.",
+      "ko": "Doan Ngo Festival is a traditional Vietnamese festival.",
+      "vi": "Doan Ngo Festival is a traditional Vietnamese festival."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "vn-trungnguyen",
+    "system": "vi",
+    "type": "festival",
+    "traditionalMonth": 7,
+    "traditionalDay": 15,
+    "isLeapMonth": false,
+    "color": "#30D158",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "中元",
+      "zh-TW": "中元",
+      "en": "Vu Lan",
+      "ja": "中元",
+      "ko": "中元",
+      "vi": "Vu Lan"
+    },
+    "hanzi": {
+      "zh-CN": "中元",
+      "zh-TW": "中元",
+      "en": "中元",
+      "ja": "中元",
+      "ko": "中元",
+      "vi": "中元"
+    },
+    "introductions": {
+      "zh-CN": "中元是越南传统节日之一。",
+      "zh-TW": "中元是越南傳統節日之一。",
+      "en": "Vu Lan is a traditional Vietnamese festival.",
+      "ja": "Vu Lan is a traditional Vietnamese festival.",
+      "ko": "Vu Lan is a traditional Vietnamese festival.",
+      "vi": "Vu Lan is a traditional Vietnamese festival."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "vn-trungthu",
+    "system": "vi",
+    "type": "festival",
+    "traditionalMonth": 8,
+    "traditionalDay": 15,
+    "isLeapMonth": false,
+    "color": "#30D158",
+    "image": "/images/festivals/vn-trungthu.svg",
+    "titles": {
+      "zh-CN": "中秋",
+      "zh-TW": "中秋",
+      "en": "Mid-Autumn",
+      "ja": "中秋",
+      "ko": "中秋",
+      "vi": "Tết Trung Thu"
+    },
+    "hanzi": {
+      "zh-CN": "中秋",
+      "zh-TW": "中秋",
+      "en": "中秋",
+      "ja": "中秋",
+      "ko": "中秋",
+      "vi": "中秋"
+    },
+    "introductions": {
+      "zh-CN": "中秋是越南传统节日之一。",
+      "zh-TW": "中秋是越南傳統節日之一。",
+      "en": "Mid-Autumn is a traditional Vietnamese festival.",
+      "ja": "Mid-Autumn is a traditional Vietnamese festival.",
+      "ko": "Mid-Autumn is a traditional Vietnamese festival.",
+      "vi": "Mid-Autumn is a traditional Vietnamese festival."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "vn-trungcuu",
+    "system": "vi",
+    "type": "festival",
+    "traditionalMonth": 9,
+    "traditionalDay": 9,
+    "isLeapMonth": false,
+    "color": "#30D158",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "重陽",
+      "zh-TW": "重陽",
+      "en": "Double Ninth",
+      "ja": "重陽",
+      "ko": "重陽",
+      "vi": "Tết Trùng Cửu"
+    },
+    "hanzi": {
+      "zh-CN": "重陽",
+      "zh-TW": "重陽",
+      "en": "重陽",
+      "ja": "重陽",
+      "ko": "重陽",
+      "vi": "重陽"
+    },
+    "introductions": {
+      "zh-CN": "重陽是越南传统节日之一。",
+      "zh-TW": "重陽是越南傳統節日之一。",
+      "en": "Double Ninth is a traditional Vietnamese festival.",
+      "ja": "Double Ninth is a traditional Vietnamese festival.",
+      "ko": "Double Ninth is a traditional Vietnamese festival.",
+      "vi": "Double Ninth is a traditional Vietnamese festival."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "vn-taoquan",
+    "system": "vi",
+    "type": "festival",
+    "traditionalMonth": 12,
+    "traditionalDay": 23,
+    "isLeapMonth": false,
+    "color": "#30D158",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "灶君",
+      "zh-TW": "灶君",
+      "en": "Kitchen Gods",
+      "ja": "灶君",
+      "ko": "灶君",
+      "vi": "Ông Công Ông Táo"
+    },
+    "hanzi": {
+      "zh-CN": "灶君",
+      "zh-TW": "灶君",
+      "en": "灶君",
+      "ja": "灶君",
+      "ko": "灶君",
+      "vi": "灶君"
+    },
+    "introductions": {
+      "zh-CN": "灶君是越南传统节日之一。",
+      "zh-TW": "灶君是越南傳統節日之一。",
+      "en": "Kitchen Gods is a traditional Vietnamese festival.",
+      "ja": "Kitchen Gods is a traditional Vietnamese festival.",
+      "ko": "Kitchen Gods is a traditional Vietnamese festival.",
+      "vi": "Kitchen Gods is a traditional Vietnamese festival."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "vn-giaothua",
+    "system": "vi",
+    "type": "festival",
+    "traditionalMonth": 12,
+    "traditionalDay": 30,
+    "isLeapMonth": false,
+    "color": "#30D158",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "除夕",
+      "zh-TW": "除夕",
+      "en": "New Year Eve",
+      "ja": "除夕",
+      "ko": "除夕",
+      "vi": "Giao thừa"
+    },
+    "hanzi": {
+      "zh-CN": "除夕",
+      "zh-TW": "除夕",
+      "en": "除夕",
+      "ja": "除夕",
+      "ko": "除夕",
+      "vi": "除夕"
+    },
+    "introductions": {
+      "zh-CN": "除夕是越南传统节日之一。",
+      "zh-TW": "除夕是越南傳統節日之一。",
+      "en": "New Year Eve is a traditional Vietnamese festival.",
+      "ja": "New Year Eve is a traditional Vietnamese festival.",
+      "ko": "New Year Eve is a traditional Vietnamese festival.",
+      "vi": "New Year Eve is a traditional Vietnamese festival."
+    },
+    "flags": {
+      "lastDayOfMonth12": true
+    }
+  },
+  {
+    "id": "vn-hanthuc",
+    "system": "vi",
+    "type": "festival",
+    "traditionalMonth": 3,
+    "traditionalDay": 3,
+    "isLeapMonth": false,
+    "color": "#30D158",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "寒食",
+      "zh-TW": "寒食",
+      "en": "Cold Food",
+      "ja": "寒食",
+      "ko": "寒食",
+      "vi": "Tết Hàn Thực"
+    },
+    "hanzi": {
+      "zh-CN": "寒食",
+      "zh-TW": "寒食",
+      "en": "寒食",
+      "ja": "寒食",
+      "ko": "寒食",
+      "vi": "寒食"
+    },
+    "introductions": {
+      "zh-CN": "寒食是越南传统节日之一。",
+      "zh-TW": "寒食是越南傳統節日之一。",
+      "en": "Cold Food is a traditional Vietnamese festival.",
+      "ja": "Cold Food is a traditional Vietnamese festival.",
+      "ko": "Cold Food is a traditional Vietnamese festival.",
+      "vi": "Cold Food is a traditional Vietnamese festival."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "vn-thatich",
+    "system": "vi",
+    "type": "festival",
+    "traditionalMonth": 7,
+    "traditionalDay": 7,
+    "isLeapMonth": false,
+    "color": "#30D158",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "七夕",
+      "zh-TW": "七夕",
+      "en": "Qixi",
+      "ja": "七夕",
+      "ko": "七夕",
+      "vi": "Thất tịch"
+    },
+    "hanzi": {
+      "zh-CN": "七夕",
+      "zh-TW": "七夕",
+      "en": "七夕",
+      "ja": "七夕",
+      "ko": "七夕",
+      "vi": "七夕"
+    },
+    "introductions": {
+      "zh-CN": "七夕是越南传统节日之一。",
+      "zh-TW": "七夕是越南傳統節日之一。",
+      "en": "Qixi is a traditional Vietnamese festival.",
+      "ja": "Qixi is a traditional Vietnamese festival.",
+      "ko": "Qixi is a traditional Vietnamese festival.",
+      "vi": "Qixi is a traditional Vietnamese festival."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "vn-hanguyen",
+    "system": "vi",
+    "type": "festival",
+    "traditionalMonth": 10,
+    "traditionalDay": 15,
+    "isLeapMonth": false,
+    "color": "#30D158",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "下元",
+      "zh-TW": "下元",
+      "en": "Lower Origin",
+      "ja": "下元",
+      "ko": "下元",
+      "vi": "Hạ nguyên"
+    },
+    "hanzi": {
+      "zh-CN": "下元",
+      "zh-TW": "下元",
+      "en": "下元",
+      "ja": "下元",
+      "ko": "下元",
+      "vi": "下元"
+    },
+    "introductions": {
+      "zh-CN": "下元是越南传统节日之一。",
+      "zh-TW": "下元是越南傳統節日之一。",
+      "en": "Lower Origin is a traditional Vietnamese festival.",
+      "ja": "Lower Origin is a traditional Vietnamese festival.",
+      "ko": "Lower Origin is a traditional Vietnamese festival.",
+      "vi": "Lower Origin is a traditional Vietnamese festival."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  }
+]

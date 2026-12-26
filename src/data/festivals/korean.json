@@ -1,0 +1,446 @@
+[
+  {
+    "id": "kr-seollal",
+    "system": "kr",
+    "type": "festival",
+    "traditionalMonth": 1,
+    "traditionalDay": 1,
+    "isLeapMonth": false,
+    "color": "#FF375F",
+    "image": "/images/festivals/kr-seollal.svg",
+    "titles": {
+      "zh-CN": "春節",
+      "zh-TW": "春節",
+      "en": "Seollal",
+      "ja": "春節",
+      "ko": "설날",
+      "vi": "Seollal"
+    },
+    "hanzi": {
+      "zh-CN": "春節",
+      "zh-TW": "春節",
+      "en": "春節",
+      "ja": "春節",
+      "ko": "春節",
+      "vi": "春節"
+    },
+    "introductions": {
+      "zh-CN": "Korean New Year with ancestral rites and new-year bows.",
+      "zh-TW": "Korean New Year with ancestral rites and new-year bows.",
+      "en": "Korean New Year with ancestral rites and new-year bows.",
+      "ja": "Korean New Year with ancestral rites and new-year bows.",
+      "ko": "한국 최대 명절인 설날, 차례와 세배로 새해를 맞이합니다.",
+      "vi": "Korean New Year with ancestral rites and new-year bows."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "kr-daeboreum",
+    "system": "kr",
+    "type": "festival",
+    "traditionalMonth": 1,
+    "traditionalDay": 15,
+    "isLeapMonth": false,
+    "color": "#FF375F",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "上元",
+      "zh-TW": "上元",
+      "en": "Jeongwol Daeboreum",
+      "ja": "上元",
+      "ko": "정월대보름",
+      "vi": "Jeongwol Daeboreum"
+    },
+    "hanzi": {
+      "zh-CN": "上元",
+      "zh-TW": "上元",
+      "en": "上元",
+      "ja": "上元",
+      "ko": "上元",
+      "vi": "上元"
+    },
+    "introductions": {
+      "zh-CN": "First full moon: cracking nuts and five-grain rice.",
+      "zh-TW": "First full moon: cracking nuts and five-grain rice.",
+      "en": "First full moon: cracking nuts and five-grain rice.",
+      "ja": "First full moon: cracking nuts and five-grain rice.",
+      "ko": "보름달을 보며 부럼을 깨고 오곡밥을 먹습니다.",
+      "vi": "First full moon: cracking nuts and five-grain rice."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "kr-samjinnal",
+    "system": "kr",
+    "type": "festival",
+    "traditionalMonth": 3,
+    "traditionalDay": 3,
+    "isLeapMonth": false,
+    "color": "#FF375F",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "上巳",
+      "zh-TW": "上巳",
+      "en": "Samjinnal",
+      "ja": "上巳",
+      "ko": "삼짇날",
+      "vi": "Samjinnal"
+    },
+    "hanzi": {
+      "zh-CN": "上巳",
+      "zh-TW": "上巳",
+      "en": "上巳",
+      "ja": "上巳",
+      "ko": "上巳",
+      "vi": "上巳"
+    },
+    "introductions": {
+      "zh-CN": "Spring outing day with flower rice cakes.",
+      "zh-TW": "Spring outing day with flower rice cakes.",
+      "en": "Spring outing day with flower rice cakes.",
+      "ja": "Spring outing day with flower rice cakes.",
+      "ko": "봄기운을 맞아 화전을 해 먹던 전통 명절입니다.",
+      "vi": "Spring outing day with flower rice cakes."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "kr-hansik",
+    "system": "kr",
+    "type": "festival",
+    "traditionalMonth": 3,
+    "traditionalDay": 5,
+    "isLeapMonth": false,
+    "color": "#FF375F",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "寒食",
+      "zh-TW": "寒食",
+      "en": "Hansik",
+      "ja": "寒食",
+      "ko": "한식",
+      "vi": "Hansik"
+    },
+    "hanzi": {
+      "zh-CN": "寒食",
+      "zh-TW": "寒食",
+      "en": "寒食",
+      "ja": "寒食",
+      "ko": "寒食",
+      "vi": "寒食"
+    },
+    "introductions": {
+      "zh-CN": "Cold Food day with ancestral grave visits.",
+      "zh-TW": "Cold Food day with ancestral grave visits.",
+      "en": "Cold Food day with ancestral grave visits.",
+      "ja": "Cold Food day with ancestral grave visits.",
+      "ko": "한식은 불 없이 찬 음식을 먹던 풍습과 성묘가 이어집니다.",
+      "vi": "Cold Food day with ancestral grave visits."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "kr-dano",
+    "system": "kr",
+    "type": "festival",
+    "traditionalMonth": 5,
+    "traditionalDay": 5,
+    "isLeapMonth": false,
+    "color": "#FF375F",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "端午",
+      "zh-TW": "端午",
+      "en": "Dano",
+      "ja": "端午",
+      "ko": "단오",
+      "vi": "Dano"
+    },
+    "hanzi": {
+      "zh-CN": "端午",
+      "zh-TW": "端午",
+      "en": "端午",
+      "ja": "端午",
+      "ko": "端午",
+      "vi": "端午"
+    },
+    "introductions": {
+      "zh-CN": "Midsummer festival with wrestling and herbal baths.",
+      "zh-TW": "Midsummer festival with wrestling and herbal baths.",
+      "en": "Midsummer festival with wrestling and herbal baths.",
+      "ja": "Midsummer festival with wrestling and herbal baths.",
+      "ko": "창포에 머리 감고 씨름과 그네를 즐기던 명절입니다.",
+      "vi": "Midsummer festival with wrestling and herbal baths."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "kr-yudu",
+    "system": "kr",
+    "type": "festival",
+    "traditionalMonth": 6,
+    "traditionalDay": 15,
+    "isLeapMonth": false,
+    "color": "#FF375F",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "流頭",
+      "zh-TW": "流頭",
+      "en": "Yudu",
+      "ja": "流頭",
+      "ko": "유두",
+      "vi": "Yudu"
+    },
+    "hanzi": {
+      "zh-CN": "流頭",
+      "zh-TW": "流頭",
+      "en": "流頭",
+      "ja": "流頭",
+      "ko": "流頭",
+      "vi": "流頭"
+    },
+    "introductions": {
+      "zh-CN": "Washing hair in eastern streams to wash away misfortune.",
+      "zh-TW": "Washing hair in eastern streams to wash away misfortune.",
+      "en": "Washing hair in eastern streams to wash away misfortune.",
+      "ja": "Washing hair in eastern streams to wash away misfortune.",
+      "ko": "동쪽으로 흐르는 물에 머리를 감아 액을 씻던 풍습입니다.",
+      "vi": "Washing hair in eastern streams to wash away misfortune."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "kr-chilseok",
+    "system": "kr",
+    "type": "festival",
+    "traditionalMonth": 7,
+    "traditionalDay": 7,
+    "isLeapMonth": false,
+    "color": "#FF375F",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "七夕",
+      "zh-TW": "七夕",
+      "en": "Chilseok",
+      "ja": "七夕",
+      "ko": "칠석",
+      "vi": "Chilseok"
+    },
+    "hanzi": {
+      "zh-CN": "七夕",
+      "zh-TW": "七夕",
+      "en": "七夕",
+      "ja": "七夕",
+      "ko": "七夕",
+      "vi": "七夕"
+    },
+    "introductions": {
+      "zh-CN": "Weaver and herder legend with sewing wishes.",
+      "zh-TW": "Weaver and herder legend with sewing wishes.",
+      "en": "Weaver and herder legend with sewing wishes.",
+      "ja": "Weaver and herder legend with sewing wishes.",
+      "ko": "견우직녀 전설과 함께 바느질 솜씨를 기원하는 날입니다.",
+      "vi": "Weaver and herder legend with sewing wishes."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "kr-baekjung",
+    "system": "kr",
+    "type": "festival",
+    "traditionalMonth": 7,
+    "traditionalDay": 15,
+    "isLeapMonth": false,
+    "color": "#FF375F",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "中元",
+      "zh-TW": "中元",
+      "en": "Baekjung",
+      "ja": "中元",
+      "ko": "백중",
+      "vi": "Baekjung"
+    },
+    "hanzi": {
+      "zh-CN": "中元",
+      "zh-TW": "中元",
+      "en": "中元",
+      "ja": "中元",
+      "ko": "中元",
+      "vi": "中元"
+    },
+    "introductions": {
+      "zh-CN": "Mid-year ancestral and farm rest day.",
+      "zh-TW": "Mid-year ancestral and farm rest day.",
+      "en": "Mid-year ancestral and farm rest day.",
+      "ja": "Mid-year ancestral and farm rest day.",
+      "ko": "조상을 기리고 농번기 중휴를 갖는 날입니다.",
+      "vi": "Mid-year ancestral and farm rest day."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "kr-chuseok",
+    "system": "kr",
+    "type": "festival",
+    "traditionalMonth": 8,
+    "traditionalDay": 15,
+    "isLeapMonth": false,
+    "color": "#FF375F",
+    "image": "/images/festivals/kr-chuseok.svg",
+    "titles": {
+      "zh-CN": "秋夕",
+      "zh-TW": "秋夕",
+      "en": "Chuseok",
+      "ja": "秋夕",
+      "ko": "추석",
+      "vi": "Chuseok"
+    },
+    "hanzi": {
+      "zh-CN": "秋夕",
+      "zh-TW": "秋夕",
+      "en": "秋夕",
+      "ja": "秋夕",
+      "ko": "秋夕",
+      "vi": "秋夕"
+    },
+    "introductions": {
+      "zh-CN": "Great harvest full moon with songpyeon and grave visits.",
+      "zh-TW": "Great harvest full moon with songpyeon and grave visits.",
+      "en": "Great harvest full moon with songpyeon and grave visits.",
+      "ja": "Great harvest full moon with songpyeon and grave visits.",
+      "ko": "한가위 보름달 아래 송편과 성묘로 감사를 전합니다.",
+      "vi": "Great harvest full moon with songpyeon and grave visits."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "kr-jungyang",
+    "system": "kr",
+    "type": "festival",
+    "traditionalMonth": 9,
+    "traditionalDay": 9,
+    "isLeapMonth": false,
+    "color": "#FF375F",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "重陽",
+      "zh-TW": "重陽",
+      "en": "Jungyang",
+      "ja": "重陽",
+      "ko": "중양절",
+      "vi": "Jungyang"
+    },
+    "hanzi": {
+      "zh-CN": "重陽",
+      "zh-TW": "重陽",
+      "en": "重陽",
+      "ja": "重陽",
+      "ko": "重陽",
+      "vi": "重陽"
+    },
+    "introductions": {
+      "zh-CN": "Autumn chrysanthemum and climbing day.",
+      "zh-TW": "Autumn chrysanthemum and climbing day.",
+      "en": "Autumn chrysanthemum and climbing day.",
+      "ja": "Autumn chrysanthemum and climbing day.",
+      "ko": "국화와 등산으로 가을을 즐기는 날입니다.",
+      "vi": "Autumn chrysanthemum and climbing day."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "kr-dongji",
+    "system": "kr",
+    "type": "festival",
+    "traditionalMonth": 11,
+    "traditionalDay": 15,
+    "isLeapMonth": false,
+    "color": "#FF375F",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "冬至",
+      "zh-TW": "冬至",
+      "en": "Dongji",
+      "ja": "冬至",
+      "ko": "동지",
+      "vi": "Dongji"
+    },
+    "hanzi": {
+      "zh-CN": "冬至",
+      "zh-TW": "冬至",
+      "en": "冬至",
+      "ja": "冬至",
+      "ko": "冬至",
+      "vi": "冬至"
+    },
+    "introductions": {
+      "zh-CN": "Winter solstice red-bean porridge for protection.",
+      "zh-TW": "Winter solstice red-bean porridge for protection.",
+      "en": "Winter solstice red-bean porridge for protection.",
+      "ja": "Winter solstice red-bean porridge for protection.",
+      "ko": "동지팥죽으로 액을 막고 새 기운을 맞이합니다.",
+      "vi": "Winter solstice red-bean porridge for protection."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "kr-seotdal",
+    "system": "kr",
+    "type": "festival",
+    "traditionalMonth": 12,
+    "traditionalDay": 30,
+    "isLeapMonth": false,
+    "color": "#FF375F",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "除夕",
+      "zh-TW": "除夕",
+      "en": "Seotdal Geumeum",
+      "ja": "除夕",
+      "ko": "섣달그믐",
+      "vi": "Seotdal Geumeum"
+    },
+    "hanzi": {
+      "zh-CN": "除夕",
+      "zh-TW": "除夕",
+      "en": "除夕",
+      "ja": "除夕",
+      "ko": "除夕",
+      "vi": "除夕"
+    },
+    "introductions": {
+      "zh-CN": "Last day of the traditional year; prepare for the new year.",
+      "zh-TW": "Last day of the traditional year; prepare for the new year.",
+      "en": "Last day of the traditional year; prepare for the new year.",
+      "ja": "Last day of the traditional year; prepare for the new year.",
+      "ko": "한 해의 마지막 날, 묵은세를 보내고 새해를 준비합니다.",
+      "vi": "Last day of the traditional year; prepare for the new year."
+    },
+    "flags": {
+      "lastDayOfMonth12": true
+    }
+  }
+]

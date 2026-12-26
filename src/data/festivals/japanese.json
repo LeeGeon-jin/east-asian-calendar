@@ -1,0 +1,446 @@
+[
+  {
+    "id": "jp-kyuushogatsu",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 1,
+    "traditionalDay": 1,
+    "isLeapMonth": false,
+    "color": "#FF9F0A",
+    "image": "/images/festivals/jp-kyuushogatsu.svg",
+    "titles": {
+      "zh-CN": "旧正月",
+      "zh-TW": "旧正月",
+      "en": "Old New Year",
+      "ja": "旧正月",
+      "ko": "旧正月",
+      "vi": "Old New Year"
+    },
+    "hanzi": {
+      "zh-CN": "旧正月",
+      "zh-TW": "旧正月",
+      "en": "旧正月",
+      "ja": "旧正月",
+      "ko": "旧正月",
+      "vi": "旧正月"
+    },
+    "introductions": {
+      "zh-CN": "旧正月是日本旧历相关传统节点。",
+      "zh-TW": "旧正月是日本旧曆相关傳統節点。",
+      "en": "Old New Year is observed in the Japanese old-calendar tradition.",
+      "ja": "Old New Year is observed in the Japanese old-calendar tradition.",
+      "ko": "Old New Year is observed in the Japanese old-calendar tradition.",
+      "vi": "Old New Year is observed in the Japanese old-calendar tradition."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "jp-koshogatsu",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 1,
+    "traditionalDay": 15,
+    "isLeapMonth": false,
+    "color": "#FF9F0A",
+    "image": "/images/festivals/jp-kyuushogatsu.svg",
+    "titles": {
+      "zh-CN": "小正月",
+      "zh-TW": "小正月",
+      "en": "Little New Year",
+      "ja": "小正月",
+      "ko": "小正月",
+      "vi": "Little New Year"
+    },
+    "hanzi": {
+      "zh-CN": "小正月",
+      "zh-TW": "小正月",
+      "en": "小正月",
+      "ja": "小正月",
+      "ko": "小正月",
+      "vi": "小正月"
+    },
+    "introductions": {
+      "zh-CN": "小正月是日本旧历相关传统节点。",
+      "zh-TW": "小正月是日本旧曆相关傳統節点。",
+      "en": "Little New Year is observed in the Japanese old-calendar tradition.",
+      "ja": "Little New Year is observed in the Japanese old-calendar tradition.",
+      "ko": "Little New Year is observed in the Japanese old-calendar tradition.",
+      "vi": "Little New Year is observed in the Japanese old-calendar tradition."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "jp-momo",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 3,
+    "traditionalDay": 3,
+    "isLeapMonth": false,
+    "color": "#FF9F0A",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "上巳",
+      "zh-TW": "上巳",
+      "en": "Peach Festival",
+      "ja": "桃の節句",
+      "ko": "上巳",
+      "vi": "Peach Festival"
+    },
+    "hanzi": {
+      "zh-CN": "上巳",
+      "zh-TW": "上巳",
+      "en": "上巳",
+      "ja": "上巳",
+      "ko": "上巳",
+      "vi": "上巳"
+    },
+    "introductions": {
+      "zh-CN": "上巳是日本旧历相关传统节点。",
+      "zh-TW": "上巳是日本旧曆相关傳統節点。",
+      "en": "Peach Festival is observed in the Japanese old-calendar tradition.",
+      "ja": "Peach Festival is observed in the Japanese old-calendar tradition.",
+      "ko": "Peach Festival is observed in the Japanese old-calendar tradition.",
+      "vi": "Peach Festival is observed in the Japanese old-calendar tradition."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "jp-tango",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 5,
+    "traditionalDay": 5,
+    "isLeapMonth": false,
+    "color": "#FF9F0A",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "端午",
+      "zh-TW": "端午",
+      "en": "Iris Festival",
+      "ja": "端午の節句",
+      "ko": "端午",
+      "vi": "Iris Festival"
+    },
+    "hanzi": {
+      "zh-CN": "端午",
+      "zh-TW": "端午",
+      "en": "端午",
+      "ja": "端午",
+      "ko": "端午",
+      "vi": "端午"
+    },
+    "introductions": {
+      "zh-CN": "端午是日本旧历相关传统节点。",
+      "zh-TW": "端午是日本旧曆相关傳統節点。",
+      "en": "Iris Festival is observed in the Japanese old-calendar tradition.",
+      "ja": "Iris Festival is observed in the Japanese old-calendar tradition.",
+      "ko": "Iris Festival is observed in the Japanese old-calendar tradition.",
+      "vi": "Iris Festival is observed in the Japanese old-calendar tradition."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "jp-tanabata",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 7,
+    "traditionalDay": 7,
+    "isLeapMonth": false,
+    "color": "#FF9F0A",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "七夕",
+      "zh-TW": "七夕",
+      "en": "Tanabata",
+      "ja": "七夕",
+      "ko": "七夕",
+      "vi": "Tanabata"
+    },
+    "hanzi": {
+      "zh-CN": "七夕",
+      "zh-TW": "七夕",
+      "en": "七夕",
+      "ja": "七夕",
+      "ko": "七夕",
+      "vi": "七夕"
+    },
+    "introductions": {
+      "zh-CN": "七夕是日本旧历相关传统节点。",
+      "zh-TW": "七夕是日本旧曆相关傳統節点。",
+      "en": "Tanabata is observed in the Japanese old-calendar tradition.",
+      "ja": "Tanabata is observed in the Japanese old-calendar tradition.",
+      "ko": "Tanabata is observed in the Japanese old-calendar tradition.",
+      "vi": "Tanabata is observed in the Japanese old-calendar tradition."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "jp-obon",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 7,
+    "traditionalDay": 15,
+    "isLeapMonth": false,
+    "color": "#FF9F0A",
+    "image": "/images/festivals/jp-obon.svg",
+    "titles": {
+      "zh-CN": "中元",
+      "zh-TW": "中元",
+      "en": "Obon",
+      "ja": "お盆",
+      "ko": "中元",
+      "vi": "Obon"
+    },
+    "hanzi": {
+      "zh-CN": "中元",
+      "zh-TW": "中元",
+      "en": "中元",
+      "ja": "中元",
+      "ko": "中元",
+      "vi": "中元"
+    },
+    "introductions": {
+      "zh-CN": "中元是日本旧历相关传统节点。",
+      "zh-TW": "中元是日本旧曆相关傳統節点。",
+      "en": "Obon is observed in the Japanese old-calendar tradition.",
+      "ja": "Obon is observed in the Japanese old-calendar tradition.",
+      "ko": "Obon is observed in the Japanese old-calendar tradition.",
+      "vi": "Obon is observed in the Japanese old-calendar tradition."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "jp-tsukimi",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 8,
+    "traditionalDay": 15,
+    "isLeapMonth": false,
+    "color": "#FF9F0A",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "中秋",
+      "zh-TW": "中秋",
+      "en": "Moon Viewing",
+      "ja": "月見",
+      "ko": "中秋",
+      "vi": "Moon Viewing"
+    },
+    "hanzi": {
+      "zh-CN": "中秋",
+      "zh-TW": "中秋",
+      "en": "中秋",
+      "ja": "中秋",
+      "ko": "中秋",
+      "vi": "中秋"
+    },
+    "introductions": {
+      "zh-CN": "中秋是日本旧历相关传统节点。",
+      "zh-TW": "中秋是日本旧曆相关傳統節点。",
+      "en": "Moon Viewing is observed in the Japanese old-calendar tradition.",
+      "ja": "Moon Viewing is observed in the Japanese old-calendar tradition.",
+      "ko": "Moon Viewing is observed in the Japanese old-calendar tradition.",
+      "vi": "Moon Viewing is observed in the Japanese old-calendar tradition."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "jp-choyo",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 9,
+    "traditionalDay": 9,
+    "isLeapMonth": false,
+    "color": "#FF9F0A",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "重陽",
+      "zh-TW": "重陽",
+      "en": "Chrysanthemum Festival",
+      "ja": "重陽の節句",
+      "ko": "重陽",
+      "vi": "Chrysanthemum Festival"
+    },
+    "hanzi": {
+      "zh-CN": "重陽",
+      "zh-TW": "重陽",
+      "en": "重陽",
+      "ja": "重陽",
+      "ko": "重陽",
+      "vi": "重陽"
+    },
+    "introductions": {
+      "zh-CN": "重陽是日本旧历相关传统节点。",
+      "zh-TW": "重陽是日本旧曆相关傳統節点。",
+      "en": "Chrysanthemum Festival is observed in the Japanese old-calendar tradition.",
+      "ja": "Chrysanthemum Festival is observed in the Japanese old-calendar tradition.",
+      "ko": "Chrysanthemum Festival is observed in the Japanese old-calendar tradition.",
+      "vi": "Chrysanthemum Festival is observed in the Japanese old-calendar tradition."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "jp-joya",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 12,
+    "traditionalDay": 30,
+    "isLeapMonth": false,
+    "color": "#FF9F0A",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "除夕",
+      "zh-TW": "除夕",
+      "en": "Year-End Eve",
+      "ja": "除夜",
+      "ko": "除夕",
+      "vi": "Year-End Eve"
+    },
+    "hanzi": {
+      "zh-CN": "除夕",
+      "zh-TW": "除夕",
+      "en": "除夕",
+      "ja": "除夕",
+      "ko": "除夕",
+      "vi": "除夕"
+    },
+    "introductions": {
+      "zh-CN": "除夕是日本旧历相关传统节点。",
+      "zh-TW": "除夕是日本旧曆相关傳統節点。",
+      "en": "Year-End Eve is observed in the Japanese old-calendar tradition.",
+      "ja": "Year-End Eve is observed in the Japanese old-calendar tradition.",
+      "ko": "Year-End Eve is observed in the Japanese old-calendar tradition.",
+      "vi": "Year-End Eve is observed in the Japanese old-calendar tradition."
+    },
+    "flags": {
+      "lastDayOfMonth12": true
+    }
+  },
+  {
+    "id": "jp-setsubun-ref",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 1,
+    "traditionalDay": 7,
+    "isLeapMonth": false,
+    "color": "#FF9F0A",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "人日",
+      "zh-TW": "人日",
+      "en": "Jinjitsu",
+      "ja": "人日",
+      "ko": "人日",
+      "vi": "Jinjitsu"
+    },
+    "hanzi": {
+      "zh-CN": "人日",
+      "zh-TW": "人日",
+      "en": "人日",
+      "ja": "人日",
+      "ko": "人日",
+      "vi": "人日"
+    },
+    "introductions": {
+      "zh-CN": "人日是日本旧历相关传统节点。",
+      "zh-TW": "人日是日本旧曆相关傳統節点。",
+      "en": "Jinjitsu is observed in the Japanese old-calendar tradition.",
+      "ja": "Jinjitsu is observed in the Japanese old-calendar tradition.",
+      "ko": "Jinjitsu is observed in the Japanese old-calendar tradition.",
+      "vi": "Jinjitsu is observed in the Japanese old-calendar tradition."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "jp-hassaku",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 8,
+    "traditionalDay": 1,
+    "isLeapMonth": false,
+    "color": "#FF9F0A",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "八朔",
+      "zh-TW": "八朔",
+      "en": "Hassaku",
+      "ja": "八朔",
+      "ko": "八朔",
+      "vi": "Hassaku"
+    },
+    "hanzi": {
+      "zh-CN": "八朔",
+      "zh-TW": "八朔",
+      "en": "八朔",
+      "ja": "八朔",
+      "ko": "八朔",
+      "vi": "八朔"
+    },
+    "introductions": {
+      "zh-CN": "八朔是日本旧历相关传统节点。",
+      "zh-TW": "八朔是日本旧曆相关傳統節点。",
+      "en": "Hassaku is observed in the Japanese old-calendar tradition.",
+      "ja": "Hassaku is observed in the Japanese old-calendar tradition.",
+      "ko": "Hassaku is observed in the Japanese old-calendar tradition.",
+      "vi": "Hassaku is observed in the Japanese old-calendar tradition."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  },
+  {
+    "id": "jp-kanname-ref",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 9,
+    "traditionalDay": 11,
+    "isLeapMonth": false,
+    "color": "#FF9F0A",
+    "image": "/images/festivals/festival-default.svg",
+    "titles": {
+      "zh-CN": "神嘗",
+      "zh-TW": "神嘗",
+      "en": "Kanname (old)",
+      "ja": "神嘗祭（旧）",
+      "ko": "神嘗",
+      "vi": "Kanname (old)"
+    },
+    "hanzi": {
+      "zh-CN": "神嘗",
+      "zh-TW": "神嘗",
+      "en": "神嘗",
+      "ja": "神嘗",
+      "ko": "神嘗",
+      "vi": "神嘗"
+    },
+    "introductions": {
+      "zh-CN": "神嘗是日本旧历相关传统节点。",
+      "zh-TW": "神嘗是日本旧曆相关傳統節点。",
+      "en": "Kanname (old) is observed in the Japanese old-calendar tradition.",
+      "ja": "Kanname (old) is observed in the Japanese old-calendar tradition.",
+      "ko": "Kanname (old) is observed in the Japanese old-calendar tradition.",
+      "vi": "Kanname (old) is observed in the Japanese old-calendar tradition."
+    },
+    "flags": {
+      "lastDayOfMonth12": false
+    }
+  }
+]
