@@ -37,7 +37,7 @@ const en = {
   "settings.system.vi": "Vietnamese (UTC+7)",
   "settings.system.jp": "Japanese old calendar (UTC+9)",
   "settings.festivals": "Festivals & culture",
-  "settings.festivals.solarTerms": "24 Solar Terms",
+  "settings.festivals.solarTerms": "Twenty-Four Solar Terms",
   "settings.festivals.ganZhi": "Stem-Branch (Gan-Zhi)",
   "settings.festivals.hanziSideBySide": "Show traditional Hanzi / Han-Nom side-by-side",
   "settings.festivals.rokuyo": "Japanese Rokuyo",
@@ -68,6 +68,16 @@ const en = {
   "settings.background.preset.luckygods": "Lucky Gods",
   "settings.background.preset.papercut": "Paper Cut",
   "settings.background.preset.cranes": "Twin Cranes",
+  "settings.background.preset.gongbi": "Gongbi Birds & Flowers",
+  "settings.background.preset.nianhua": "Door Gods Nianhua",
+  "settings.background.preset.nianhuaMeiren": "Beauty with Child",
+  "settings.background.preset.nianhuaLiannian": "Lotus Year Surplus",
+  "settings.background.preset.nianhuaOffspring": "Continuous Offspring",
+  "settings.background.preset.krPainting": "Joseon Folk Painting",
+  "settings.background.preset.vnPainting": "Five Tigers of Hang Trong",
+  "settings.background.preset.vnPhuquy": "Dong Ho Prosperity",
+  "settings.background.preset.vnVinhhoa": "Dong Ho Glory",
+  "settings.background.preview": "Preview",
 
   // Event form
   "event.title": "Title",
@@ -119,9 +129,11 @@ const en = {
   "archive.title": "Archive export",
   "archive.from": "From",
   "archive.to": "To",
+  "archive.range.traditional": "Traditional calendar",
+  "archive.range.gregorian": "Gregorian calendar",
   "archive.exportMd": "Export colored Markdown",
   "archive.printPdf": "Print / Save as PDF",
-  "archive.hint": "100% on-device. No network, no AI.",
+  "archive.hint": "Export a list of all events in the selected range",
 
   // Weekdays
   "weekday.0": "Mon",
@@ -141,7 +153,7 @@ const en = {
 
   // Categories
   "category.festival": "Traditional festivals",
-  "category.solarTerm": "24 Solar Terms",
+  "category.solarTerm": "Twenty-Four Solar Terms",
   "category.user": "My events",
   "category.cn": "Chinese traditional",
   "category.kr": "Korean traditional",

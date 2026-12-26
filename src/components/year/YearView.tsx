@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useRef, useEffect } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { useApp } from "@/app/providers";
 import {
   daysInTraditionalMonth,
@@ -12,11 +12,19 @@ import {
   toTraditional,
 } from "@/lib/calendar-engine";
 import { cn } from "@/lib/cn";
+import {
+  appendYears,
+  buildYearWindow,
+  prependYears,
+} from "@/lib/month-scroll";
 
 interface YearViewProps {
   onOpenMonth: (year: number, month: number, isLeapMonth: boolean) => void;
   scrollToken?: number;
 }
+
+const EXPAND_CHUNK = 2;
+const EDGE_PX = 280;
 
 export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
   const { settings, locale } = useApp();
@@ -25,22 +33,101 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
   const today = todayInSystem(system);
   const todayTrad = toTraditional(today, system, locale);
   const todayRef = useRef<HTMLButtonElement>(null);
+  const scrollRef = useRef<HTMLDivElement>(null);
+  const expandingRef = useRef(false);
+  const programmaticScrollRef = useRef(false);
 
-  const years = useMemo(() => {
-    const y = todayTrad.year;
-    return [y - 1, y, y + 1];
-  }, [todayTrad.year]);
+  const [years, setYears] = useState<number[]>(() =>
+    buildYearWindow(todayTrad.year, 1, 1),
+  );
 
   useEffect(() => {
-    todayRef.current?.scrollIntoView({ block: "center", behavior: "smooth" });
-  }, [scrollToken]);
+    setYears(buildYearWindow(todayTrad.year, 1, 1));
+  }, [scrollToken, todayTrad.year]);
+
+  const expandIfNeeded = useCallback(() => {
+    if (programmaticScrollRef.current || expandingRef.current) return;
+    const root = scrollRef.current;
+    if (!root) return;
+    const { scrollTop, scrollHeight, clientHeight } = root;
+    const nearTop = scrollTop < EDGE_PX;
+    const nearBottom = scrollTop + clientHeight > scrollHeight - EDGE_PX;
+    if (!nearTop && !nearBottom) return;
+
+    expandingRef.current = true;
+    if (nearTop) {
+      const prevHeight = root.scrollHeight;
+      const prevTop = root.scrollTop;
+      setYears((prev) => {
+        const next = prependYears(prev, EXPAND_CHUNK);
+        if (next === prev || next.length === prev.length) {
+          expandingRef.current = false;
+          return prev;
+        }
+        requestAnimationFrame(() => {
+          const el = scrollRef.current;
+          if (el) {
+            el.scrollTop = prevTop + (el.scrollHeight - prevHeight);
+          }
+          expandingRef.current = false;
+        });
+        return next;
+      });
+    } else {
+      setYears((prev) => {
+        const next = appendYears(prev, EXPAND_CHUNK);
+        requestAnimationFrame(() => {
+          expandingRef.current = false;
+        });
+        return next;
+      });
+    }
+  }, []);
+
+  useEffect(() => {
+    programmaticScrollRef.current = true;
+    const frame = requestAnimationFrame(() => {
+      todayRef.current?.scrollIntoView({
+        block: "center",
+        behavior: scrollToken ? "smooth" : "auto",
+      });
+      const holdMs = scrollToken ? 650 : 120;
+      setTimeout(() => {
+        programmaticScrollRef.current = false;
+      }, holdMs);
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [scrollToken, years]);
+
+  useEffect(() => {
+    const root = scrollRef.current;
+    if (!root) return;
+    let raf = 0;
+    const onScroll = () => {
+      if (raf) return;
+      raf = requestAnimationFrame(() => {
+        raf = 0;
+        expandIfNeeded();
+      });
+    };
+    root.addEventListener("scroll", onScroll, { passive: true });
+    const boot = requestAnimationFrame(() => expandIfNeeded());
+    return () => {
+      root.removeEventListener("scroll", onScroll);
+      cancelAnimationFrame(boot);
+      if (raf) cancelAnimationFrame(raf);
+    };
+  }, [years, expandIfNeeded]);
 
   return (
-    <div className="calendar-scroll scroll-touch min-h-0 flex-1 overflow-y-auto px-3 pb-6">
+    <div
+      ref={scrollRef}
+      className="calendar-scroll scroll-touch min-h-0 flex-1 overflow-y-auto px-3 pb-6"
+    >
       {years.map((year) => {
         const months = monthsInTraditionalYear(year, system);
         return (
-          <section key={year} className="mb-8">
+          <section key={year} data-year={year} className="mb-8">
             <div className="mb-1 text-center">
               <h2 className="text-[28px] font-bold leading-tight tracking-tight text-[color:var(--accent)] sm:text-[32px]">
                 {formatYearViewTitle(year, locale, sideBySide)}

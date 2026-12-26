@@ -89,11 +89,15 @@ describe("year / month titles with hanziSideBySide", () => {
     expect(formatMonthTitle(11, false, "vi", true)).toBe("tháng Một · 𣎃𠬠");
     expect(formatMonthTitle(12, false, "vi", true)).toBe("tháng Chạp · 𣎃臘");
 
+    // Regular months omit the year prefix; month 1 keeps it.
     expect(formatMonthSectionTitle(2026, 10, false, "vi", true)).toBe(
-      "Bính Ngọ · tháng Mười · 丙午 · 𣎃𨒒",
+      "tháng Mười · 𣎃𨒒",
     );
     expect(formatMonthSectionTitle(2026, 10, false, "vi", false)).toBe(
-      "Bính Ngọ · tháng Mười",
+      "tháng Mười",
+    );
+    expect(formatMonthSectionTitle(2026, 1, false, "vi", true)).toBe(
+      "Bính Ngọ · tháng Giêng · 丙午 · 𣎃正",
     );
     expect(formatMonthSectionTitle(2026, 10, false, "vi", true)).not.toMatch(
       /[（）()]/,
@@ -113,7 +117,10 @@ describe("year / month titles with hanziSideBySide", () => {
     expect(formatMonthTitle(11, true, "ko", true)).toBe("윤11월 · 閏十一月");
 
     expect(formatMonthSectionTitle(2026, 10, false, "ko", true)).toBe(
-      "병오 · 10월 · 丙午 · 十月",
+      "10월 · 十月",
+    );
+    expect(formatMonthSectionTitle(2026, 1, false, "ko", true)).toBe(
+      "병오 · 1월 · 丙午 · 一月",
     );
     expect(formatMonthTitle(1, false, "ko", true)).not.toMatch(/正月|冬月|臘月/);
     expect(formatMonthTitle(11, false, "ko", true)).not.toMatch(/正月|冬月|臘月/);
@@ -127,7 +134,10 @@ describe("year / month titles with hanziSideBySide", () => {
 
     expect(formatMonthTitle(10, false, "en", true)).toBe("Month 10 · 十月");
     expect(formatMonthSectionTitle(2026, 10, false, "en", true)).toBe(
-      "Bing-Wu · Month 10 · 丙午 · 十月",
+      "Month 10 · 十月",
+    );
+    expect(formatMonthSectionTitle(2026, 1, false, "en", true)).toBe(
+      "Bing-Wu · Month 1 · 丙午 · 正月",
     );
   });
 
@@ -144,7 +154,10 @@ describe("year / month titles with hanziSideBySide", () => {
     expect(formatYearStemBranch(2026, "zh-CN", true)).toBe("丙午");
     expect(formatMonthTitle(10, false, "zh-CN", true)).toBe("十月");
     expect(formatMonthSectionTitle(2026, 10, false, "zh-TW", true)).toBe(
-      "丙午 · 十月",
+      "十月",
+    );
+    expect(formatMonthSectionTitle(2026, 1, false, "zh-TW", true)).toBe(
+      "丙午 · 正月",
     );
   });
 });
@@ -455,7 +468,7 @@ describe("Vietnamese date spacing", () => {
 describe("no parentheses in side-by-side titles", () => {
   it("section and date titles use · only", () => {
     const section = formatMonthSectionTitle(2026, 11, false, "vi", true);
-    expect(section).toBe("Bính Ngọ · tháng Một · 丙午 · 𣎃𠬠");
+    expect(section).toBe("tháng Một · 𣎃𠬠");
     expect(section).not.toMatch(/[（）()]/);
 
     const dateTitle = formatTraditionalDateTitle({
@@ -472,6 +485,17 @@ describe("no parentheses in side-by-side titles", () => {
     expect(
       formatMonthSectionTitle(2026, 10, false, "en", true),
     ).not.toMatch(/[（）()]/);
+    expect(
+      formatDetailDateLine({
+        year: 2026,
+        month: 10,
+        day: 1,
+        isLeapMonth: false,
+        locale: "zh-CN",
+        gregorianYmd: "2026-11-09",
+        includeTraditionalYear: false,
+      }),
+    ).toBe("十月初一 · 2026-11-09");
   });
 });
 
@@ -526,6 +550,25 @@ describe("Event form side-by-side labels", () => {
     expect(
       formatEventFormLabel("event.details", "상세 정보", "ko", true),
     ).toBe("상세 정보 · 詳細 情報");
+    expect(formatEventFormLabel("event.category", "달력", "ko", true)).toBe(
+      "달력 · 달曆",
+    );
+    expect(
+      formatSettingsLabel(
+        "settings.festivals.solarTerms",
+        "이십사절기",
+        "ko",
+        true,
+      ),
+    ).toBe("이십사절기 · 二十四節氣");
+    expect(
+      formatSettingsLabel(
+        "settings.festivals.solarTerms",
+        "Hai mươi tư tiết khí",
+        "vi",
+        true,
+      ),
+    ).toBe("Hai mươi tư tiết khí · 𠄩𨒒四節氣");
   });
 
   it("Korean form labels use authentic Hanja without forcing native words", () => {

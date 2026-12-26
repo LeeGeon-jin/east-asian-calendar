@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { useApp } from "@/app/providers";
 import {
   daysInTraditionalMonth,
@@ -9,7 +9,6 @@ import {
   formatTraditionalDayCell,
   formatYearStemBranch,
   monthTitleParts,
-  monthsInTraditionalYear,
   todayInSystem,
   toTraditional,
   weekdayShortParts,
@@ -17,8 +16,11 @@ import {
 import { itemsForGregorianDate } from "@/lib/day-items";
 import { cn } from "@/lib/cn";
 import {
+  appendTraditionalMonths,
+  buildTraditionalMonthWindow,
   parseTraditionalMonthKey,
   pickVisibleMonthKey,
+  prependTraditionalMonths,
   sameTraditionalMonth,
   traditionalMonthKey,
   type TraditionalMonthKey,
@@ -30,6 +32,9 @@ interface MonthViewProps {
   onVisibleMonthChange?: (month: TraditionalMonthKey) => void;
   scrollToken?: number;
 }
+
+const EXPAND_CHUNK = 4;
+const EDGE_PX = 320;
 
 export function MonthView({
   onOpenDay,
@@ -46,6 +51,7 @@ export function MonthView({
   const todayEl = useRef<HTMLButtonElement>(null);
   const focusSectionRef = useRef<HTMLElement | null>(null);
   const programmaticScrollRef = useRef(false);
+  const expandingRef = useRef(false);
   const visibleRef = useRef<TraditionalMonthKey | null>(null);
   const onVisibleMonthChangeRef = useRef(onVisibleMonthChange);
   onVisibleMonthChangeRef.current = onVisibleMonthChange;
@@ -57,25 +63,25 @@ export function MonthView({
   };
 
   const [visibleMonth, setVisibleMonth] = useState<TraditionalMonthKey>(center);
+  const [blocks, setBlocks] = useState<TraditionalMonthKey[]>(() =>
+    buildTraditionalMonthWindow(center, system, 2, 3),
+  );
 
-  const blocks = useMemo(() => {
-    // previous 2, current, next 3 traditional months
-    const allYears = [center.year - 1, center.year, center.year + 1];
-    const flat: TraditionalMonthKey[] = [];
-    for (const y of allYears) {
-      for (const m of monthsInTraditionalYear(y, system)) {
-        flat.push({ year: y, ...m });
-      }
-    }
-    const idx = flat.findIndex(
-      (m) =>
-        m.year === center.year &&
-        m.month === center.month &&
-        m.isLeapMonth === center.isLeapMonth,
+  // Rebuild the window when intentional navigation changes the focus month.
+  useEffect(() => {
+    setBlocks(
+      buildTraditionalMonthWindow(
+        {
+          year: center.year,
+          month: center.month,
+          isLeapMonth: center.isLeapMonth,
+        },
+        system,
+        2,
+        3,
+      ),
     );
-    const start = Math.max(0, idx - 2);
-    return flat.slice(start, start + 6);
-  }, [center.year, center.month, center.isLeapMonth, system]);
+  }, [scrollToken, center.year, center.month, center.isLeapMonth, system]);
 
   function publishVisible(next: TraditionalMonthKey) {
     if (visibleRef.current && sameTraditionalMonth(visibleRef.current, next)) {
@@ -86,7 +92,7 @@ export function MonthView({
     onVisibleMonthChangeRef.current?.(next);
   }
 
-  function syncVisibleFromScroll() {
+  const syncVisibleFromScroll = useCallback(() => {
     if (programmaticScrollRef.current) return;
     const root = scrollRef.current;
     if (!root) return;
@@ -115,7 +121,46 @@ export function MonthView({
     );
     const parsed = parseTraditionalMonthKey(key);
     if (parsed) publishVisible(parsed);
-  }
+  }, []);
+
+  const expandIfNeeded = useCallback(() => {
+    if (programmaticScrollRef.current || expandingRef.current) return;
+    const root = scrollRef.current;
+    if (!root) return;
+    const { scrollTop, scrollHeight, clientHeight } = root;
+    const nearTop = scrollTop < EDGE_PX;
+    const nearBottom = scrollTop + clientHeight > scrollHeight - EDGE_PX;
+    if (!nearTop && !nearBottom) return;
+
+    expandingRef.current = true;
+    if (nearTop) {
+      const prevHeight = root.scrollHeight;
+      const prevTop = root.scrollTop;
+      setBlocks((prev) => {
+        const next = prependTraditionalMonths(prev, system, EXPAND_CHUNK);
+        if (next === prev || next.length === prev.length) {
+          expandingRef.current = false;
+          return prev;
+        }
+        requestAnimationFrame(() => {
+          const el = scrollRef.current;
+          if (el) {
+            el.scrollTop = prevTop + (el.scrollHeight - prevHeight);
+          }
+          expandingRef.current = false;
+        });
+        return next;
+      });
+    } else {
+      setBlocks((prev) => {
+        const next = appendTraditionalMonths(prev, system, EXPAND_CHUNK);
+        requestAnimationFrame(() => {
+          expandingRef.current = false;
+        });
+        return next;
+      });
+    }
+  }, [system]);
 
   // Keep header aligned with navigation target (Today / Year → month).
   useEffect(() => {
@@ -132,7 +177,6 @@ export function MonthView({
           isLeapMonth: todayTrad.isLeapMonth,
         }) && todayEl.current;
       if (preferToday) {
-        // Prefer start so the focused month owns the top band (header sync).
         todayEl.current?.scrollIntoView({
           block: "center",
           behavior: scrollToken ? "smooth" : "auto",
@@ -143,8 +187,6 @@ export function MonthView({
           behavior: scrollToken ? "smooth" : "auto",
         });
       }
-      // Hold chrome on the navigation target until smooth scroll settles, then
-      // re-sync from geometry (should still match after area-based picking).
       const holdMs = scrollToken ? 650 : 120;
       timeoutId = setTimeout(() => {
         publishVisible(center);
@@ -160,7 +202,7 @@ export function MonthView({
     };
     // Intentionally keyed to navigation token + focus month, not every render.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [scrollToken, center.year, center.month, center.isLeapMonth]);
+  }, [scrollToken, center.year, center.month, center.isLeapMonth, blocks]);
 
   useEffect(() => {
     const root = scrollRef.current;
@@ -172,12 +214,15 @@ export function MonthView({
       raf = requestAnimationFrame(() => {
         raf = 0;
         syncVisibleFromScroll();
+        expandIfNeeded();
       });
     };
 
     root.addEventListener("scroll", onScroll, { passive: true });
-    // Initial sync after layout (covers first paint without scrollToken).
-    const boot = requestAnimationFrame(() => syncVisibleFromScroll());
+    const boot = requestAnimationFrame(() => {
+      syncVisibleFromScroll();
+      expandIfNeeded();
+    });
 
     const sectionEls = root.querySelectorAll<HTMLElement>("[data-month-key]");
     const observer = new IntersectionObserver(
@@ -186,7 +231,6 @@ export function MonthView({
       },
       {
         root,
-        // Top band under sticky month label (~36–44px); ignore lower 55%.
         rootMargin: "-4px 0px -55% 0px",
         threshold: [0, 0.15, 0.35, 0.55, 0.75, 1],
       },
@@ -199,9 +243,7 @@ export function MonthView({
       if (raf) cancelAnimationFrame(raf);
       observer.disconnect();
     };
-    // Re-bind when the rendered month window changes.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [blocks]);
+  }, [blocks, syncVisibleFromScroll, expandIfNeeded]);
 
   const sideBySide = settings.hanziSideBySide;
   const weekdays = [0, 1, 2, 3, 4, 5, 6].map((i) =>
@@ -259,7 +301,6 @@ export function MonthView({
           const firstDow = (() => {
             const g = days[0].gregorian;
             const dt = new Date(Date.UTC(g.year, g.month - 1, g.day));
-            // Monday=0
             return (dt.getUTCDay() + 6) % 7;
           })();
           const monthKey = traditionalMonthKey(block);
@@ -369,7 +410,6 @@ export function MonthView({
           {yearLabel}
         </div>
       </div>
-      {/* keep selectedYmd referenced for future highlight */}
       <span className="hidden">{selectedYmd}</span>
     </div>
   );

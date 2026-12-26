@@ -51,15 +51,16 @@ describe("festival packs", () => {
     }
   });
 
-  it("uses Wikimedia Commons photo URLs or intentionally empty images (not local SVGs)", () => {
+  it("uses local /festivals/<id>.webp images or intentionally empty (cn-hanyi)", () => {
     for (const f of ALL) {
       if (!f.image) {
+        expect(f.id).toBe("cn-hanyi");
         expect(f.image).toBe("");
         expect(f.imageCredit ?? "").toBe("");
         continue;
       }
-      expect(f.image).toMatch(/^https:\/\/upload\.wikimedia\.org\//);
-      expect(f.image).not.toMatch(/\.svg(\?|$)/i);
+      expect(f.image).toBe(`/festivals/${f.id}.webp`);
+      expect(f.image).not.toMatch(/upload\.wikimedia\.org/);
       expect(f.imageCredit?.length ?? 0).toBeGreaterThan(0);
     }
   });

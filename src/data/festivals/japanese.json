@@ -7,7 +7,7 @@
     "traditionalDay": 1,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Kadomatsu_M1181.jpg",
+    "image": "/festivals/jp-kyuushogatsu.webp",
     "titles": {
       "zh-CN": "日本旧正月",
       "zh-TW": "日本舊正月",
@@ -45,7 +45,7 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Kagami-mochi.jpg",
+    "image": "/festivals/jp-koshogatsu.webp",
     "titles": {
       "zh-CN": "小正月",
       "zh-TW": "小正月",
@@ -83,7 +83,7 @@
     "traditionalDay": 3,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Hina_matsuri.jpg/800px-Hina_matsuri.jpg",
+    "image": "/festivals/jp-momo.webp",
     "titles": {
       "zh-CN": "桃花节",
       "zh-TW": "桃花節",
@@ -121,7 +121,7 @@
     "traditionalDay": 5,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Koinobori.jpg",
+    "image": "/festivals/jp-tango.webp",
     "titles": {
       "zh-CN": "日本端午",
       "zh-TW": "日本端午",
@@ -159,7 +159,7 @@
     "traditionalDay": 7,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "",
+    "image": "/festivals/jp-tanabata.webp",
     "titles": {
       "zh-CN": "日本七夕",
       "zh-TW": "日本七夕",
@@ -187,7 +187,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": ""
+    "imageCredit": "Nikm · Public domain · Wikimedia Commons"
   },
   {
     "id": "jp-obon",
@@ -197,7 +197,7 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "",
+    "image": "/festivals/jp-obon.webp",
     "titles": {
       "zh-CN": "盂兰盆",
       "zh-TW": "盂蘭盆",
@@ -225,7 +225,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": ""
+    "imageCredit": "藤谷良秀(Yoshihide Fujitani) · CC BY-SA 3.0 · Wikimedia Commons"
   },
   {
     "id": "jp-tsukimi",
@@ -235,7 +235,7 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Tsukimi_dango_by_yomi955.jpg",
+    "image": "/festivals/jp-tsukimi.webp",
     "titles": {
       "zh-CN": "日本赏月",
       "zh-TW": "日本賞月",
@@ -273,7 +273,7 @@
     "traditionalDay": 9,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/The_chysanthemum_show_in_Tokyo%2C_Japan_by_Herbert_Ponting.jpg",
+    "image": "/festivals/jp-choyo.webp",
     "titles": {
       "zh-CN": "日本重阳",
       "zh-TW": "日本重陽",
@@ -311,7 +311,7 @@
     "traditionalDay": 30,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Osuzyoyanokane.jpg",
+    "image": "/festivals/jp-joya.webp",
     "titles": {
       "zh-CN": "日本除夜",
       "zh-TW": "日本除夜",
@@ -349,7 +349,7 @@
     "traditionalDay": 7,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "",
+    "image": "/festivals/jp-setsubun-ref.webp",
     "titles": {
       "zh-CN": "人日",
       "zh-TW": "人日",
@@ -377,7 +377,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": ""
+    "imageCredit": "Nesnad · CC BY 4.0 · Wikimedia Commons"
   },
   {
     "id": "jp-hassaku",
@@ -387,7 +387,7 @@
     "traditionalDay": 1,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Paddy_field_in_Japan%2C_-5_Jun._2012_a.jpg",
+    "image": "/festivals/jp-hassaku.webp",
     "titles": {
       "zh-CN": "八朔",
       "zh-TW": "八朔",
@@ -425,7 +425,7 @@
     "traditionalDay": 11,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Itsukushima_Torii.jpg/800px-Itsukushima_Torii.jpg",
+    "image": "/festivals/jp-kanname-ref.webp",
     "titles": {
       "zh-CN": "神尝祭",
       "zh-TW": "神嘗祭",

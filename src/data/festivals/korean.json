@@ -7,7 +7,7 @@
     "traditionalDay": 1,
     "isLeapMonth": false,
     "color": "#FF375F",
-    "image": "",
+    "image": "/festivals/kr-seollal.webp",
     "titles": {
       "zh-CN": "韩国春节",
       "zh-TW": "韓國春節",
@@ -35,7 +35,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": ""
+    "imageCredit": "soscs · CC0 · Wikimedia Commons"
   },
   {
     "id": "kr-daeboreum",
@@ -45,7 +45,7 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#FF375F",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/130225_21_30_Full_Moon_%2826815693%29.jpeg",
+    "image": "/festivals/kr-daeboreum.webp",
     "titles": {
       "zh-CN": "正月大满月",
       "zh-TW": "正月大滿月",
@@ -83,7 +83,7 @@
     "traditionalDay": 3,
     "isLeapMonth": false,
     "color": "#FF375F",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Maehwajeon.jpg",
+    "image": "/festivals/kr-samjinnal.webp",
     "titles": {
       "zh-CN": "韩国三月三",
       "zh-TW": "韓國三月三",
@@ -121,7 +121,7 @@
     "traditionalDay": 0,
     "isLeapMonth": false,
     "color": "#FF375F",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Korean.culture-Jesa-01.jpg",
+    "image": "/festivals/kr-hansik.webp",
     "titles": {
       "zh-CN": "韩国寒食",
       "zh-TW": "韓國寒食",
@@ -160,7 +160,7 @@
     "traditionalDay": 5,
     "isLeapMonth": false,
     "color": "#FF375F",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Korea-Andong-Dano_Festival-Seesawing-05.jpg",
+    "image": "/festivals/kr-dano.webp",
     "titles": {
       "zh-CN": "韩国端午",
       "zh-TW": "韓國端午",
@@ -198,7 +198,7 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#FF375F",
-    "image": "",
+    "image": "/festivals/kr-yudu.webp",
     "titles": {
       "zh-CN": "流头日",
       "zh-TW": "流頭日",
@@ -226,7 +226,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": ""
+    "imageCredit": "eimoberg · CC BY 2.0 · Wikimedia Commons"
   },
   {
     "id": "kr-chilseok",
@@ -236,7 +236,7 @@
     "traditionalDay": 7,
     "isLeapMonth": false,
     "color": "#FF375F",
-    "image": "",
+    "image": "/festivals/kr-chilseok.webp",
     "titles": {
       "zh-CN": "韩国七夕",
       "zh-TW": "韓國七夕",
@@ -264,7 +264,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": ""
+    "imageCredit": "Unknown · Public domain · Wikimedia Commons"
   },
   {
     "id": "kr-baekjung",
@@ -274,7 +274,7 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#FF375F",
-    "image": "",
+    "image": "/festivals/kr-baekjung.webp",
     "titles": {
       "zh-CN": "百中节",
       "zh-TW": "百中節",
@@ -302,7 +302,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": ""
+    "imageCredit": "Vero Villa · CC BY-SA 2.0 · Wikimedia Commons"
   },
   {
     "id": "kr-chuseok",
@@ -312,7 +312,7 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#FF375F",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/Korean_rice_cake-Songpyeon-01.jpg",
+    "image": "/festivals/kr-chuseok.webp",
     "titles": {
       "zh-CN": "秋夕",
       "zh-TW": "秋夕",
@@ -350,7 +350,7 @@
     "traditionalDay": 9,
     "isLeapMonth": false,
     "color": "#FF375F",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Chrysanthemum.jpg/800px-Chrysanthemum.jpg",
+    "image": "/festivals/kr-jungyang.webp",
     "titles": {
       "zh-CN": "韩国重阳",
       "zh-TW": "韓國重陽",
@@ -389,7 +389,7 @@
     "isLeapMonth": false,
     "solarTermIndex": 18,
     "color": "#FF375F",
-    "image": "",
+    "image": "/festivals/kr-dongji.webp",
     "titles": {
       "zh-CN": "韩国冬至",
       "zh-TW": "韓國冬至",
@@ -417,7 +417,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": ""
+    "imageCredit": "wizdata · CC0 · Wikimedia Commons"
   },
   {
     "id": "kr-seotdal",
@@ -427,7 +427,7 @@
     "traditionalDay": 30,
     "isLeapMonth": false,
     "color": "#FF375F",
-    "image": "",
+    "image": "/festivals/kr-seotdal.webp",
     "titles": {
       "zh-CN": "韩国除夕",
       "zh-TW": "韓國除夕",
@@ -455,6 +455,6 @@
     "flags": {
       "lastDayOfMonth12": true
     },
-    "imageCredit": ""
+    "imageCredit": "Steve46814 · CC BY-SA 3.0 · Wikimedia Commons"
   }
 ]

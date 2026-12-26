@@ -230,10 +230,12 @@ export function formatMonthTitle(
 }
 
 /**
- * Sticky / section month heading — side-by-side with · only (no parentheses):
- * vi `Bính Ngọ · tháng Mười · 丙午 · 𣎃𨒒`
- * ko `병오 · 10월 · 丙午 · 十月`
- * en `Bing-Wu · Month 10 · 丙午 · 十月`
+ * Sticky / section month heading — side-by-side with · only (no parentheses).
+ * Year stem is shown only on the first traditional month of a year
+ * (`正月` / month 1, non-leap); other months show the month name alone.
+ * vi (month 1): `Bính Ngọ · tháng Giêng · 丙午 · 𣎃正`
+ * vi (month 10): `tháng Mười · 𣎃𨒒`
+ * ko (month 10): `10월 · 十月`
  */
 export function formatMonthSectionTitle(
   year: number,
@@ -242,8 +244,14 @@ export function formatMonthSectionTitle(
   locale: AppLocale,
   sideBySide: boolean,
 ): string {
-  const yearPrimary = getYearStemBranchLocalized(year, locale);
   const monthPrimary = formatMonthPrimary(month, isLeapMonth, locale, sideBySide);
+  const showYear = month === 1 && !isLeapMonth;
+  if (!showYear) {
+    if (!sideBySide || !localeShowsHanziSideBySide(locale)) return monthPrimary;
+    const monthHanzi = formatTraditionalMonthHanzi(month, isLeapMonth, locale);
+    return joinWithHanzi(monthPrimary, monthHanzi);
+  }
+  const yearPrimary = getYearStemBranchLocalized(year, locale);
   const primary = `${yearPrimary} · ${monthPrimary}`;
   if (!sideBySide || !localeShowsHanziSideBySide(locale)) return primary;
   const yearHanzi = getYearStemBranchHanzi(year);
@@ -265,6 +273,8 @@ export function formatTraditionalMonthDay(
   const d = formatTraditionalDay(day, locale);
   // Always separate month and day for vi/ko (fixes `tháng Một14` / `tháng Chạp23`).
   if (locale === "vi" || locale === "ko") return `${m} ${d}`.replace(/\s+/g, " ").trim();
+  // English: "Month 10, Day 1" (space+comma required; bare concat yields Month 10Day 1).
+  if (locale === "en") return `${m}, ${d}`;
   return `${m}${d}`;
 }
 
@@ -304,7 +314,11 @@ export function formatTraditionalDateTitle(options: {
   return `${primary} · ${monthHanzi}`;
 }
 
-/** Detail sheet date: `2026 tháng Mười 14 · 2026-11-22` */
+/**
+ * Detail sheet date: `2026 tháng Mười 14 · 2026-11-22`.
+ * Built-in traditional festivals omit the leading traditional year
+ * (`tháng Mười 14 · 2026-11-22`); solar terms and user events keep it.
+ */
 export function formatDetailDateLine(options: {
   year: number;
   month: number;
@@ -312,9 +326,19 @@ export function formatDetailDateLine(options: {
   isLeapMonth: boolean;
   locale: AppLocale;
   gregorianYmd: string;
+  includeTraditionalYear?: boolean;
 }): string {
-  const { year, month, day, isLeapMonth, locale, gregorianYmd } = options;
+  const {
+    year,
+    month,
+    day,
+    isLeapMonth,
+    locale,
+    gregorianYmd,
+    includeTraditionalYear = true,
+  } = options;
   const monthDay = formatTraditionalMonthDay(month, day, isLeapMonth, locale);
+  if (!includeTraditionalYear) return `${monthDay} · ${gregorianYmd}`;
   return `${year} ${monthDay} · ${gregorianYmd}`;
 }
 
@@ -338,6 +362,13 @@ const UI_LABEL_SIDE: Partial<
     save: "留", // Lưu
     "event.category": "曆", // Lịch
     "event.details": "細節", // Chi tiết
+    "category.solarTerm": "𠄩𨒒四節氣", // Hai mươi tư tiết khí
+    "category.festival": "禮會傳統",
+    "category.user": "事件𣎏碎",
+    "category.cn": "傳統中華",
+    "category.kr": "傳統韓國",
+    "category.vi": "傳統越南",
+    "category.jp": "曆舊日本",
     settings: "掑達", // Cài đặt — cài=掑, đặt=達 (Wiktionary)
     "settings.tab.general": "終", // Chung
     "settings.tab.appearance": "色態", // Sắc thái
@@ -345,12 +376,30 @@ const UI_LABEL_SIDE: Partial<
     "settings.theme": "色態交面", // Sắc thái giao diện
     "settings.calendarSystem": "系曆", // Hệ lịch
     "settings.festivals": "禮會 & 文化", // Lễ hội & văn hóa
-    "settings.festivals.solarTerms": "24節氣",
+    "settings.festivals.solarTerms": "𠄩𨒒四節氣",
     "settings.festivals.ganZhi": "干支",
+    "settings.festivals.hanziSideBySide": "顯示𡨸漢 / 喃雙雙",
+    "settings.festivals.rokuyo": "六曜日本",
+    "settings.data": "抄留與料",
     "settings.background": "形𡋂", // Hình nền — nền=𡋂
+    // Preview is a section heading (not a background image name).
+    "settings.background.preview": "䀡𠓀", // Xem trước
+    "settings.background.presets": "形𡋂吤意",
+    "settings.background.overlay": "度鋪",
+    "settings.background.blur": "朦𡋂",
+    // Background image preset names intentionally have NO side-by-side mapping.
+    "archive.title": "出貯藏",
+    "archive.hint": "出名冊諸事件𥪝範圍",
+    "archive.from": "自",
+    "archive.to": "至",
+    "archive.range.traditional": "陰曆",
+    "archive.range.gregorian": "陽曆",
   },
   en: {
     "event.new": "新建事件",
+    "event.category": "日曆",
+    "event.details": "詳細",
+    "category.solarTerm": "二十四節氣",
     settings: "設定",
     "settings.tab.general": "一般",
     "settings.tab.appearance": "外觀",
@@ -358,8 +407,13 @@ const UI_LABEL_SIDE: Partial<
     "settings.theme": "主題",
     "settings.calendarSystem": "曆法體系",
     "settings.festivals": "節慶與文化",
+    "settings.festivals.solarTerms": "二十四節氣",
     "settings.data": "資料",
     "settings.background": "背景",
+    "settings.background.preview": "預覽",
+    // Background image preset names intentionally have NO side-by-side mapping.
+    "archive.range.traditional": "農曆",
+    "archive.range.gregorian": "新曆",
   },
   ko: {
     "event.new": "새 日程",
@@ -376,6 +430,15 @@ const UI_LABEL_SIDE: Partial<
     "event.leapEvent": "閏月 日程",
     "event.leapRegular": "閏月이 있는 해의 一般日",
     "event.details": "詳細 情報",
+    // Hybrid 달력 (달 native + 력 ← 曆): authentic mixed script
+    "event.category": "달曆",
+    "category.solarTerm": "二十四節氣",
+    "category.festival": "傳統 名節",
+    "category.user": "내 日程",
+    "category.cn": "中國 傳統",
+    "category.kr": "韓國 傳統",
+    "category.vi": "越南 傳統",
+    "category.jp": "日本 舊曆",
     settings: "設定",
     "settings.tab.general": "一般",
     "settings.tab.appearance": "畫面",
@@ -383,11 +446,22 @@ const UI_LABEL_SIDE: Partial<
     "settings.theme": "畫面 色調",
     "settings.calendarSystem": "曆法 體系",
     "settings.festivals": "名節과 文化",
-    "settings.festivals.solarTerms": "24節氣",
+    "settings.festivals.solarTerms": "二十四節氣",
     "settings.festivals.ganZhi": "干支",
     "settings.festivals.hanziSideBySide": "傳統 漢字 倂記",
+    "settings.festivals.rokuyo": "日本 六曜",
     "settings.data": "資料 保管",
     "settings.background": "背景",
+    // 미리보기 is pure native Korean — no Hanja mapping (heading stays Hangul-only).
+    "settings.background.presets": "基本 그림",
+    "settings.background.overlay": "가림막 濃度",
+    "settings.background.blur": "흐림",
+    // Background image preset names intentionally have NO side-by-side mapping.
+    "archive.title": "記錄 保管 내보내기",
+    "archive.from": "始作",
+    "archive.to": "終了",
+    "archive.range.traditional": "陰曆",
+    "archive.range.gregorian": "陽曆",
   },
 };
 
