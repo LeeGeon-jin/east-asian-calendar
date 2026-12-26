@@ -41,8 +41,6 @@ const ja: Record<MessageKey, string> = {
   "settings.festivals.ganZhi": "干支",
   "settings.festivals.hanziSideBySide": "伝統漢字を併記",
   "settings.festivals.rokuyo": "六曜",
-  "settings.festivals.xiaonian23": "小年（23日）",
-  "settings.festivals.xiaonian24": "小年（24日）",
   "settings.festivals.pack.ethnic": "少数民族の祭日（Step 2）",
   "settings.festivals.pack.regional": "地方民俗（Step 2）",
   "settings.festivals.pack.daoist": "道教の祭日（Step 2）",

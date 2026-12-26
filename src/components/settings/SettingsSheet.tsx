@@ -284,16 +284,6 @@ export function SettingsSheet() {
               checked={settings.showRokuyo}
               onChange={(v) => toggle("showRokuyo", v)}
             />
-            <Radio
-              checked={settings.xiaonianDay === 23}
-              label={t("settings.festivals.xiaonian23")}
-              onChange={() => toggle("xiaonianDay", 23)}
-            />
-            <Radio
-              checked={settings.xiaonianDay === 24}
-              label={t("settings.festivals.xiaonian24")}
-              onChange={() => toggle("xiaonianDay", 24)}
-            />
             <Toggle
               label={t("settings.festivals.pack.ethnic")}
               checked={settings.packEthnic}

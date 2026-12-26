@@ -42,8 +42,6 @@ const zhCN: Record<MessageKey, string> = {
   "settings.festivals.ganZhi": "干支",
   "settings.festivals.hanziSideBySide": "并列显示传统汉字 / 汉喃字",
   "settings.festivals.rokuyo": "日本六曜",
-  "settings.festivals.xiaonian23": "小年（北方廿三）",
-  "settings.festivals.xiaonian24": "小年（南方廿四）",
   "settings.festivals.pack.ethnic": "少数民族节日（第二步完善）",
   "settings.festivals.pack.regional": "地方民俗节日（第二步完善）",
   "settings.festivals.pack.daoist": "道教节日（第二步完善）",

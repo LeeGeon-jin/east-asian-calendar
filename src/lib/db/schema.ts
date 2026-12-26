@@ -41,6 +41,7 @@ export const SettingsSchema = z.object({
   showGanZhi: z.boolean().default(false),
   hanziSideBySide: z.boolean().default(true),
   showRokuyo: z.boolean().default(false),
+  /** Kept for old backup JSON compatibility; both Xiaonian days always display. */
   xiaonianDay: z.union([z.literal(23), z.literal(24)]).default(23),
   packEthnic: z.boolean().default(false),
   packRegional: z.boolean().default(false),
