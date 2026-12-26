@@ -3,6 +3,7 @@
 import { useMemo } from "react";
 import { useApp } from "@/app/providers";
 import {
+  formatGregorianDate,
   formatTraditionalMonthDay,
   formatYmd,
   parseYmd,
@@ -62,16 +63,30 @@ export function ListMode({ onOpenDetail }: ListModeProps) {
                   isToday && "text-[color:var(--accent)]",
                 )}
               >
-                {formatTraditionalMonthDay(
-                  trad.month,
-                  trad.day,
-                  trad.isLeapMonth,
-                  locale,
-                )}{" "}
-                · {t(`weekday.${dow}` as "weekday.0")}
+                {locale === "vi" ? (
+                  <>
+                    {t(`weekday.${dow}` as "weekday.0")} ·{" "}
+                    {formatTraditionalMonthDay(
+                      trad.month,
+                      trad.day,
+                      trad.isLeapMonth,
+                      locale,
+                    )}
+                  </>
+                ) : (
+                  <>
+                    {formatTraditionalMonthDay(
+                      trad.month,
+                      trad.day,
+                      trad.isLeapMonth,
+                      locale,
+                    )}{" "}
+                    · {t(`weekday.${dow}` as "weekday.0")}
+                  </>
+                )}
               </div>
               <div className="text-[13px] text-[color:var(--foreground-secondary)]">
-                {ymd}
+                {formatGregorianDate(ymd, locale)}
               </div>
             </div>
             {items.length === 0 ? (

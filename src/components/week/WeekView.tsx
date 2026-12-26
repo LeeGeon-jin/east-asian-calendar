@@ -3,6 +3,8 @@
 import { useEffect, useMemo, useState } from "react";
 import { useApp } from "@/app/providers";
 import {
+  formatGregorianDate,
+  formatGregorianDayNumber,
   formatTraditionalDateTitle,
   formatTraditionalDay,
   formatTraditionalDayCell,
@@ -139,7 +141,7 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
                   >
                     <span>{wd.primary}</span>
                     {wd.hanzi ? (
-                      <span className="text-[10px] opacity-80">{wd.hanzi}</span>
+                      <span className="text-[11px] opacity-80">{wd.hanzi}</span>
                     ) : null}
                   </span>
                 );
@@ -155,12 +157,12 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
                 )}
               >
                 <span className="text-[15px] font-semibold leading-none">
-                  {locale === "ko"
+                  {locale === "ko" || locale === "en"
                     ? formatTraditionalDayCell(tr.day, locale)
                     : formatTraditionalDay(tr.day, locale)}
                 </span>
                 <span className="text-[10px] leading-none opacity-80">
-                  {tr.solarDate.slice(8)}
+                  {formatGregorianDayNumber(tr.solarDate)}
                 </span>
               </span>
             </button>
@@ -169,7 +171,7 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
       </div>
 
       <div className="border-b border-[color:var(--separator)] px-4 pb-2">
-        {locale === "ko" || locale === "vi" ? (
+        {locale === "ko" || locale === "vi" || locale === "en" ? (
           (() => {
             const heading = weekDayHeadingParts({
               year: trad.year,
@@ -190,7 +192,7 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
                 {heading.hanziSegments ? (
                   <HeadingSegments
                     segments={heading.hanziSegments}
-                    className={`mt-0.5 text-[13px] font-medium text-[color:var(--foreground-secondary)]${
+                    className={`mt-0.5 text-[16px] leading-snug font-medium text-[color:var(--foreground-secondary)]${
                       locale === "vi" ? " font-nom" : ""
                     }`}
                   />
@@ -211,8 +213,8 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
             · {t(`weekday.${weekdayIdx}` as "weekday.0")}
           </div>
         )}
-        <div className="text-[13px] text-[color:var(--foreground-secondary)]">
-          {trad.solarDate}
+        <div className="text-[16px] text-[color:var(--foreground-secondary)]">
+          {formatGregorianDate(trad.solarDate, locale)}
           {settings.showGanZhi ? ` · ${trad.dayStemBranch}` : ""}
         </div>
       </div>

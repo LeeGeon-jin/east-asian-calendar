@@ -86,6 +86,57 @@ export function parseYmd(s: string): GregorianDate {
   return { year: y, month: m, day: d };
 }
 
+/**
+ * User-visible Gregorian date string.
+ * Vietnamese uses day-month-year (`DD-MM-YYYY`); all other locales keep
+ * the existing ISO-style `YYYY-MM-DD` display.
+ * Does not replace internal ISO keys used for storage / state.
+ */
+export function formatGregorianDate(
+  isoOrDate: string | GregorianDate,
+  locale: AppLocale,
+): string {
+  if (locale !== "vi" && typeof isoOrDate === "string") return isoOrDate;
+  const g = typeof isoOrDate === "string" ? parseYmd(isoOrDate) : isoOrDate;
+  if (locale === "vi") {
+    return `${pad(g.day)}-${pad(g.month)}-${g.year}`;
+  }
+  return formatYmd(g);
+}
+
+/** Partial day-month: `DD-MM` (vi) or `MM-DD` (other locales). */
+export function formatGregorianDayMonth(
+  isoOrDate: string | GregorianDate,
+  locale: AppLocale,
+): string {
+  const g = typeof isoOrDate === "string" ? parseYmd(isoOrDate) : isoOrDate;
+  if (locale === "vi") {
+    return `${pad(g.day)}-${pad(g.month)}`;
+  }
+  return `${pad(g.month)}-${pad(g.day)}`;
+}
+
+/** Partial month-year: `MM-YYYY` (vi) or `YYYY-MM` (other locales). */
+export function formatGregorianMonthYear(
+  year: number,
+  month: number,
+  locale: AppLocale,
+): string {
+  if (locale === "vi") {
+    return `${pad(month)}-${year}`;
+  }
+  return `${year}-${pad(month)}`;
+}
+
+/** Day-of-month digits only (`26`), zero-padded. */
+export function formatGregorianDayNumber(
+  isoOrDate: string | GregorianDate | number,
+): string {
+  if (typeof isoOrDate === "number") return pad(isoOrDate);
+  const g = typeof isoOrDate === "string" ? parseYmd(isoOrDate) : isoOrDate;
+  return pad(g.day);
+}
+
 function amLang(locale: AppLocale): "zh" | "en" | "vi" {
   if (locale.startsWith("zh")) return "zh";
   if (locale === "vi") return "vi";
