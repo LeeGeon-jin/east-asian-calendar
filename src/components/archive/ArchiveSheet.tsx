@@ -6,8 +6,8 @@ import { BottomSheet } from "@/components/sheets/BottomSheet";
 import { itemsForGregorianDate } from "@/lib/day-items";
 import { exportColoredMarkdown } from "@/lib/export/markdown";
 import {
-  formatTraditionalDay,
-  formatTraditionalMonth,
+  formatFestivalTitle,
+  formatTraditionalMonthDay,
   formatYmd,
   parseYmd,
   toTraditional,
@@ -48,7 +48,12 @@ export function ArchiveSheet() {
       const trad = toTraditional(ymd, settings.calendarSystem, locale);
       return {
         date: ymd,
-        title: `${formatTraditionalMonth(trad.month, trad.isLeapMonth, locale)}${formatTraditionalDay(trad.day, locale)}`,
+        title: formatTraditionalMonthDay(
+          trad.month,
+          trad.day,
+          trad.isLeapMonth,
+          locale,
+        ),
         items: itemsForGregorianDate(
           ymd,
           settings.calendarSystem,
@@ -61,7 +66,10 @@ export function ArchiveSheet() {
   }, [open, from, to, settings, locale, events]);
 
   function downloadMd() {
-    const md = exportColoredMarkdown(`${from} → ${to}`, days);
+    const md = exportColoredMarkdown(`${from} → ${to}`, days, {
+      locale,
+      hanziSideBySide: settings.hanziSideBySide,
+    });
     const blob = new Blob([md], { type: "text/markdown;charset=utf-8" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
@@ -127,7 +135,13 @@ export function ArchiveSheet() {
             <ul>
               {d.items.map((i) => (
                 <li key={i.id}>
-                  <span style={{ color: i.color }}>●</span> {i.title}
+                  <span style={{ color: i.color }}>●</span>{" "}
+                  {formatFestivalTitle(
+                    i.title,
+                    i.hanzi,
+                    settings.hanziSideBySide,
+                    locale,
+                  )}
                   {!i.allDay && i.startTime ? ` (${i.startTime})` : ""}
                 </li>
               ))}

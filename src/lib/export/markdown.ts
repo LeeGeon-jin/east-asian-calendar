@@ -1,9 +1,14 @@
 import type { DayItem } from "@/data/festivals";
+import type { AppLocale } from "@/lib/calendar-engine";
+import { formatFestivalTitle } from "@/lib/calendar-engine";
 
 export function exportColoredMarkdown(
   rangeLabel: string,
   days: Array<{ date: string; title: string; items: DayItem[] }>,
+  options?: { locale?: AppLocale; hanziSideBySide?: boolean },
 ): string {
+  const locale = options?.locale ?? "en";
+  const sideBySide = options?.hanziSideBySide ?? true;
   const lines: string[] = [
     `# East Asian Calendar Archive`,
     ``,
@@ -21,7 +26,13 @@ export function exportColoredMarkdown(
     }
     for (const item of day.items) {
       const badge = `<span style="display:inline-block;padding:2px 8px;border-radius:999px;background:${item.color}33;color:${item.color};font-size:12px">${item.kind}</span>`;
-      lines.push(`- ${badge} **${item.title}**${item.allDay ? "" : ` \`${item.startTime ?? ""}\``}`);
+      const title = formatFestivalTitle(
+        item.title,
+        item.hanzi,
+        sideBySide,
+        locale,
+      );
+      lines.push(`- ${badge} **${title}**${item.allDay ? "" : ` \`${item.startTime ?? ""}\``}`);
     }
     lines.push(``);
   }

@@ -3,9 +3,9 @@
 import { useEffect, useMemo, useState } from "react";
 import { useApp } from "@/app/providers";
 import {
+  formatFestivalTitle,
+  formatTraditionalDateTitle,
   formatTraditionalDay,
-  formatTraditionalMonth,
-  getYearStemBranch,
   todayInSystem,
   toTraditional,
   formatYmd,
@@ -47,6 +47,7 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
     weekMode,
   } = useApp();
   const system = settings.calendarSystem;
+  const sideBySide = settings.hanziSideBySide;
   const today = todayInSystem(system);
   const [now, setNow] = useState(() => new Date());
 
@@ -122,10 +123,15 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
 
       <div className="border-b border-[color:var(--separator)] px-4 pb-2">
         <div className="text-[18px] font-semibold">
-          {getYearStemBranch(trad.year, locale)}
-          {formatTraditionalMonth(trad.month, trad.isLeapMonth, locale)}
-          {formatTraditionalDay(trad.day, locale)} ·{" "}
-          {t(`weekday.${weekdayIdx}` as "weekday.0")}
+          {formatTraditionalDateTitle({
+            year: trad.year,
+            month: trad.month,
+            day: trad.day,
+            isLeapMonth: trad.isLeapMonth,
+            locale,
+            sideBySide,
+          })}{" "}
+          · {t(`weekday.${weekdayIdx}` as "weekday.0")}
         </div>
         <div className="text-[13px] text-[color:var(--foreground-secondary)]">
           {trad.solarDate}
@@ -152,7 +158,14 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
               style={{ borderLeft: `4px solid ${item.color}` }}
             >
               <span style={{ color: item.color }}>●</span>
-              <span className="truncate font-medium">{item.title}</span>
+              <span className="truncate font-medium">
+                {formatFestivalTitle(
+                  item.title,
+                  item.hanzi,
+                  sideBySide,
+                  locale,
+                )}
+              </span>
             </button>
           ))}
         </div>
@@ -187,7 +200,12 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
                   zIndex: 2 + idx,
                 }}
               >
-                {item.title}
+                {formatFestivalTitle(
+                  item.title,
+                  item.hanzi,
+                  sideBySide,
+                  locale,
+                )}
               </button>
             );
           })}

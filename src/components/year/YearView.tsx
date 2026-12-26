@@ -4,9 +4,9 @@ import { useMemo, useRef, useEffect } from "react";
 import { useApp } from "@/app/providers";
 import {
   daysInTraditionalMonth,
+  formatMonthTitle,
   formatTraditionalDay,
-  formatTraditionalMonth,
-  getYearStemBranch,
+  formatYearStemBranch,
   monthsInTraditionalYear,
   todayInSystem,
   toTraditional,
@@ -21,6 +21,7 @@ interface YearViewProps {
 export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
   const { settings, locale } = useApp();
   const system = settings.calendarSystem;
+  const sideBySide = settings.hanziSideBySide;
   const today = todayInSystem(system);
   const todayTrad = toTraditional(today, system, locale);
   const todayRef = useRef<HTMLButtonElement>(null);
@@ -42,10 +43,10 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
           <section key={year} className="mb-8">
             <div className="mb-1 text-center">
               <h2 className="text-[32px] font-bold text-[color:var(--accent)]">
-                {getYearStemBranch(year, locale)} · {year}
+                {formatYearStemBranch(year, locale, sideBySide)} · {year}
               </h2>
               <div className="mt-1 text-[12px] text-[color:var(--foreground-secondary)]">
-                — {formatTraditionalMonth(1, false, locale)} ·{" "}
+                — {formatMonthTitle(1, false, locale, sideBySide)} ·{" "}
                 {months.length === 13 ? "13" : "12"} —
               </div>
             </div>
@@ -75,8 +76,8 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
                     onClick={() => onOpenMonth(year, m.month, m.isLeapMonth)}
                     className="rounded-xl p-2 text-left hover:bg-[color:var(--event-pill-bg)]"
                   >
-                    <div className="mb-1 text-[14px] font-semibold">
-                      {formatTraditionalMonth(m.month, m.isLeapMonth, locale)}
+                    <div className="mb-1 truncate whitespace-nowrap text-[14px] font-semibold">
+                      {formatMonthTitle(m.month, m.isLeapMonth, locale, sideBySide)}
                     </div>
                     <div className="grid grid-cols-7 gap-px text-center text-[9px] text-[color:var(--foreground-secondary)]">
                       {Array.from({ length: firstDow }).map((_, i) => (

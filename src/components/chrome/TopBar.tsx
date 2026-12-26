@@ -31,9 +31,11 @@ export function TopBar({
           <button
             type="button"
             onClick={onBack}
-            className="glass-pill max-w-full truncate px-3 py-1.5 text-[15px] font-medium text-[color:var(--accent)]"
+            className="glass-pill max-w-full px-3 py-1.5 text-[15px] font-medium leading-tight text-[color:var(--accent)]"
           >
-            ‹ {backLabel}
+            <span className="inline-block max-w-[min(52vw,14rem)] truncate align-bottom">
+              ‹ {backLabel}
+            </span>
           </button>
         ) : title ? (
           <h1 className="truncate text-[28px] font-bold leading-tight tracking-tight">

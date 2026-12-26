@@ -8,7 +8,12 @@ import {
   SOLAR_TERM_FESTIVALS,
   localizeFestival,
 } from "@/data/festivals";
-import { toGregorian, toTraditional, traditionalDateExists } from "@/lib/calendar-engine";
+import {
+  formatFestivalTitle,
+  toGregorian,
+  toTraditional,
+  traditionalDateExists,
+} from "@/lib/calendar-engine";
 
 export function SearchSheet() {
   const {
@@ -63,7 +68,12 @@ export function SearchSheet() {
       if (blob.includes(query)) {
         out.push({
           id: f.id,
-          title: loc.title,
+          title: formatFestivalTitle(
+            loc.title,
+            loc.hanzi,
+            settings.hanziSideBySide,
+            locale,
+          ),
           subtitle: f.type === "solarTerm" ? t("category.solarTerm") : t("category.festival"),
         });
       }

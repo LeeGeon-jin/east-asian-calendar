@@ -5,9 +5,10 @@ import { useApp } from "@/app/providers";
 import {
   daysInTraditionalMonth,
   formatGregorianMonthLabel,
+  formatMonthSectionTitle,
+  formatYearStemBranch,
   formatTraditionalDay,
-  formatTraditionalMonth,
-  getYearStemBranch,
+  monthTitleParts,
   monthsInTraditionalYear,
   todayInSystem,
   toTraditional,
@@ -60,18 +61,28 @@ export function MonthView({ onOpenDay, onOpenDetail, scrollToken }: MonthViewPro
   }, [scrollToken]);
 
   const weekdays = [0, 1, 2, 3, 4, 5, 6].map((i) => t(`weekdayShort.${i}` as "weekdayShort.0"));
+  const sideBySide = settings.hanziSideBySide;
 
-  const headerMonth = formatTraditionalMonth(
+  const headerMonth = monthTitleParts(
     center.month,
     center.isLeapMonth,
     locale,
+    sideBySide,
   );
-  const yearLabel = getYearStemBranch(center.year, locale);
+  const yearLabel = formatYearStemBranch(center.year, locale, sideBySide);
 
   return (
     <div className="flex min-h-0 flex-1 flex-col">
       <div className="px-4 pb-1">
-        <div className="text-[28px] font-bold tracking-tight">{headerMonth}</div>
+        <div className="text-[28px] font-bold tracking-tight">
+          {headerMonth.primary}
+          {headerMonth.hanzi ? (
+            <span className="font-semibold text-[color:var(--foreground-secondary)]">
+              {" "}
+              · {headerMonth.hanzi}
+            </span>
+          ) : null}
+        </div>
         <div className="mt-1 grid grid-cols-7 text-center text-[12px] text-[color:var(--foreground-secondary)]">
           {weekdays.map((w, i) => (
             <div key={i}>{w}</div>
@@ -93,16 +104,17 @@ export function MonthView({ onOpenDay, onOpenDetail, scrollToken }: MonthViewPro
             // Monday=0
             return (dt.getUTCDay() + 6) % 7;
           })();
-          const label = formatTraditionalMonth(
-            block.month,
-            block.isLeapMonth,
-            locale,
-          );
           return (
             <section key={`${block.year}-${block.month}-${block.isLeapMonth}`} className="mb-3">
               <div className="month-sticky-label sticky top-0 z-10 mb-1 px-2 py-1.5">
                 <div className="text-[15px] font-bold text-[color:var(--accent)]">
-                  {getYearStemBranch(block.year, locale)} · {label}
+                  {formatMonthSectionTitle(
+                    block.year,
+                    block.month,
+                    block.isLeapMonth,
+                    locale,
+                    sideBySide,
+                  )}
                 </div>
               </div>
               <div className="grid grid-cols-7 gap-y-1">

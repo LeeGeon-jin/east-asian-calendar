@@ -8,8 +8,8 @@ import {
   localizeFestival,
 } from "@/data/festivals";
 import {
-  formatTraditionalDay,
-  formatTraditionalMonth,
+  formatDetailDateLine,
+  formatFestivalTitle,
   toTraditional,
 } from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
@@ -31,6 +31,7 @@ export function EventDetailSheet() {
   const open = sheet === "event-detail" && Boolean(detailId);
 
   const system = settings.calendarSystem;
+  const sideBySide = settings.hanziSideBySide;
   const items = itemsForGregorianDate(
     selectedYmd,
     system,
@@ -44,15 +45,17 @@ export function EventDetailSheet() {
     getBaseFestivals(system).find((f) => f.id === detailId) ||
     SOLAR_TERM_FESTIVALS.find((f) => f.id === detailId);
 
-  const title =
-    item?.title ||
-    user?.title ||
-    (festival ? localizeFestival(festival, locale).title : "");
+  const localized = festival ? localizeFestival(festival, locale) : null;
+  const rawTitle =
+    item?.title || user?.title || localized?.title || "";
+  const rawHanzi = item?.hanzi ?? (sideBySide ? localized?.hanzi : undefined);
+  const title = formatFestivalTitle(rawTitle, rawHanzi, sideBySide, locale);
   const color = item?.color || user?.color || festival?.color || "#007AFF";
   const intro =
     item?.introduction ||
     user?.notes ||
-    (festival ? localizeFestival(festival, locale).introduction : "");
+    localized?.introduction ||
+    "";
   const image = item?.image || festival?.image;
   const trad = toTraditional(selectedYmd, system, locale);
 
@@ -89,9 +92,14 @@ export function EventDetailSheet() {
             )}
           </div>
           <div className="mt-1 text-[15px]">
-            {trad.year}{" "}
-            {formatTraditionalMonth(trad.month, trad.isLeapMonth, locale)}
-            {formatTraditionalDay(trad.day, locale)} · {selectedYmd}
+            {formatDetailDateLine({
+              year: trad.year,
+              month: trad.month,
+              day: trad.day,
+              isLeapMonth: trad.isLeapMonth,
+              locale,
+              gregorianYmd: selectedYmd,
+            })}
           </div>
           <div className="text-[14px] text-[color:var(--foreground-secondary)]">
             {user && !user.allDay
