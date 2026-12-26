@@ -32,13 +32,9 @@ function HeadingSegments({
   return (
     <div className={cn("flex flex-wrap items-baseline gap-x-1.5", className)}>
       {segments.map((seg, i) => (
-        <span key={`${i}-${seg}`} className="contents">
-          {i > 0 ? (
-            <span className="whitespace-nowrap" aria-hidden="true">
-              ·
-            </span>
-          ) : null}
-          <span className="whitespace-nowrap">{seg}</span>
+        <span key={`${i}-${seg}`} className="whitespace-nowrap">
+          {i > 0 ? "· " : ""}
+          {seg}
         </span>
       ))}
     </div>

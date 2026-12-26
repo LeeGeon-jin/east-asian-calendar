@@ -43,15 +43,12 @@ export function TopBar({
               grow/wrap at · boundaries so labels like `tháng Một · 𣎃𠬠` stay intact.
             */}
             <span className="inline-flex min-w-0 flex-wrap items-baseline gap-x-1.5">
-              <span className="whitespace-nowrap">‹</span>
-              {backParts.map((part, i) => (
-                <span key={`${i}-${part}`} className="contents">
-                  {i > 0 ? (
-                    <span className="whitespace-nowrap" aria-hidden="true">
-                      ·
-                    </span>
-                  ) : null}
-                  <span className="whitespace-nowrap">{part}</span>
+              <span className="whitespace-nowrap">
+                ‹{backParts[0] ? ` ${backParts[0]}` : ""}
+              </span>
+              {backParts.slice(1).map((part, i) => (
+                <span key={`${i}-${part}`} className="whitespace-nowrap">
+                  · {part}
                 </span>
               ))}
             </span>
