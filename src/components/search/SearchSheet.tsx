@@ -10,6 +10,7 @@ import {
 } from "@/data/festivals";
 import {
   formatGregorianDate,
+  formatVietnameseDayMonth,
   parseYmd,
   toGregorian,
   toTraditional,
@@ -83,19 +84,39 @@ export function SearchSheet() {
         ymd: jumpYmd,
       });
     }
-    // Traditional jump: M/D or Y/M/D
+    // Traditional jump: Vietnamese D/M or D/M/Y; other locales M/D or Y/M/D.
+    const viTradMatch =
+      locale === "vi"
+        ? query.match(/^(\d{1,2})[/-](\d{1,2})(?:[/-](\d{4}))?$/)
+        : null;
     const tradMatch = query.match(/^(\d{4}[/-])?(\d{1,2})[/-](\d{1,2})$/);
-    if (tradMatch) {
-      const year = tradMatch[1] ? Number(tradMatch[1].replace(/[/-]/, "")) : toTraditional(new Date().toISOString().slice(0, 10), settings.calendarSystem).year;
-      const month = Number(tradMatch[2]);
-      const day = Number(tradMatch[3]);
+    if (viTradMatch || tradMatch) {
+      let year: number;
+      let month: number;
+      let day: number;
+      if (viTradMatch) {
+        year = viTradMatch[3]
+          ? Number(viTradMatch[3])
+          : toTraditional(new Date().toISOString().slice(0, 10), settings.calendarSystem).year;
+        day = Number(viTradMatch[1]);
+        month = Number(viTradMatch[2]);
+      } else {
+        const match = tradMatch!;
+        year = match[1] ? Number(match[1].replace(/[/-]/, "")) : toTraditional(new Date().toISOString().slice(0, 10), settings.calendarSystem).year;
+        month = Number(match[2]);
+        day = Number(match[3]);
+      }
       const td = { year, month, day, isLeapMonth: false };
       if (traditionalDateExists(td, settings.calendarSystem)) {
         const g = toGregorian(td, settings.calendarSystem);
+        const traditionalLabel =
+          locale === "vi"
+            ? `${formatVietnameseDayMonth(month, day, false)} năm ${year}`
+            : `${year}/${month}/${day}`;
         out.push({
           id: `jump-t-${g.date}`,
           title: t("search.jumpTraditional"),
-          subtitle: `${year}/${month}/${day} → ${formatGregorianDate(g.date, locale)}`,
+          subtitle: `${traditionalLabel} → ${formatGregorianDate(g.date, locale)}`,
           ymd: g.date,
         });
       }

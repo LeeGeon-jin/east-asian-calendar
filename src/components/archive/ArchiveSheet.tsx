@@ -398,6 +398,55 @@ function DateBound({
     </select>
   );
 
+  const gregorianYearSelect = (
+    <select
+      className={selectClass}
+      value={g.year}
+      aria-label="year"
+      onChange={(e) =>
+        onGregorian(Number(e.target.value), g.month, g.day)
+      }
+    >
+      {gYearOptions.map((opt) => (
+        <option key={opt.year} value={opt.year}>
+          {opt.label}
+        </option>
+      ))}
+    </select>
+  );
+
+  const gregorianMonthSelect = (
+    <select
+      className={selectClass}
+      value={g.month}
+      aria-label="month"
+      onChange={(e) => onGregorian(g.year, Number(e.target.value), g.day)}
+    >
+      {gMonthOptions.map((opt) => (
+        <option key={opt.month} value={opt.month}>
+          {opt.label}
+        </option>
+      ))}
+    </select>
+  );
+
+  const gregorianDaySelect = (
+    <select
+      className={selectClass}
+      value={g.day}
+      aria-label="day"
+      onChange={(e) =>
+        onGregorian(g.year, g.month, Number(e.target.value))
+      }
+    >
+      {gDayOptions.map((opt) => (
+        <option key={opt.day} value={opt.day}>
+          {opt.label}
+        </option>
+      ))}
+    </select>
+  );
+
   return (
     <div className="mb-4">
       <div
@@ -427,46 +476,19 @@ function DateBound({
         </div>
       ) : (
         <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
-          <select
-            className={selectClass}
-            value={g.year}
-            aria-label="year"
-            onChange={(e) =>
-              onGregorian(Number(e.target.value), g.month, g.day)
-            }
-          >
-            {gYearOptions.map((opt) => (
-              <option key={opt.year} value={opt.year}>
-                {opt.label}
-              </option>
-            ))}
-          </select>
-          <select
-            className={selectClass}
-            value={g.month}
-            aria-label="month"
-            onChange={(e) => onGregorian(g.year, Number(e.target.value), g.day)}
-          >
-            {gMonthOptions.map((opt) => (
-              <option key={opt.month} value={opt.month}>
-                {opt.label}
-              </option>
-            ))}
-          </select>
-          <select
-            className={selectClass}
-            value={g.day}
-            aria-label="day"
-            onChange={(e) =>
-              onGregorian(g.year, g.month, Number(e.target.value))
-            }
-          >
-            {gDayOptions.map((opt) => (
-              <option key={opt.day} value={opt.day}>
-                {opt.label}
-              </option>
-            ))}
-          </select>
+          {locale === "vi" ? (
+            <>
+              {gregorianDaySelect}
+              {gregorianMonthSelect}
+              {gregorianYearSelect}
+            </>
+          ) : (
+            <>
+              {gregorianYearSelect}
+              {gregorianMonthSelect}
+              {gregorianDaySelect}
+            </>
+          )}
         </div>
       )}
     </div>

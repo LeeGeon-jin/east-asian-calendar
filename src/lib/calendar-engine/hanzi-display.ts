@@ -256,9 +256,15 @@ export function formatMonthSectionTitle(
     return joinWithHanzi(monthPrimary, monthHanzi);
   }
   const yearPrimary = getYearStemBranchLocalized(year, locale);
-  const primary = `${yearPrimary} · ${monthPrimary}`;
+  const primary =
+    locale === "vi"
+      ? `${monthPrimary} · ${yearPrimary}`
+      : `${yearPrimary} · ${monthPrimary}`;
   if (!sideBySide || !localeShowsHanziSideBySide(locale)) return primary;
   const yearHanzi = getYearStemBranchHanzi(year);
+  if (locale === "vi") {
+    return `${primary} · ${formatTraditionalMonthHanzi(month, isLeapMonth, locale)} · ${yearHanzi}`;
+  }
   const monthHanzi = formatTraditionalMonthHanzi(month, isLeapMonth, locale);
   return `${primary} · ${yearHanzi} · ${monthHanzi}`;
 }
@@ -275,8 +281,9 @@ export function formatTraditionalMonthDay(
 ): string {
   const m = formatTraditionalMonth(month, isLeapMonth, locale);
   const d = formatTraditionalDay(day, locale);
-  // Always separate month and day for vi/ko (fixes `tháng Một14` / `tháng Chạp23`).
-  if (locale === "vi" || locale === "ko") return `${m} ${d}`.replace(/\s+/g, " ").trim();
+  if (locale === "vi") return formatVietnameseDayMonth(month, day, isLeapMonth);
+  // Always separate month and day for ko (fixes `tháng Một14` / `tháng Chạp23`).
+  if (locale === "ko") return `${m} ${d}`.replace(/\s+/g, " ").trim();
   // English: "Month 10, Day 1" (space+comma required; bare concat yields Month 10Day 1).
   if (locale === "en") return `${m}, ${d}`;
   return `${m}${d}`;
@@ -306,12 +313,22 @@ export function formatTraditionalDateTitle(options: {
   } = options;
   const monthDay = formatTraditionalMonthDay(month, day, isLeapMonth, locale);
   const yearPrimary = getYearStemBranchLocalized(year, locale);
-  const primary = includeYearStem ? `${yearPrimary} · ${monthDay}` : monthDay;
+  const primary = includeYearStem
+    ? locale === "vi"
+      ? `${monthDay} · ${yearPrimary}`
+      : `${yearPrimary} · ${monthDay}`
+    : monthDay;
 
   if (!sideBySide || !localeShowsHanziSideBySide(locale)) return primary;
 
   const yearHanzi = getYearStemBranchHanzi(year);
   const monthHanzi = formatTraditionalMonthHanzi(month, isLeapMonth, locale);
+  if (locale === "vi") {
+    const monthDayNom = `${formatTraditionalDayNomVi(day)} ${monthHanzi}`;
+    return includeYearStem
+      ? `${primary} · ${monthDayNom} · ${yearHanzi}`
+      : `${primary} · ${monthDayNom}`;
+  }
   if (includeYearStem) {
     return `${primary} · ${yearHanzi} · ${monthHanzi}`;
   }
@@ -345,6 +362,7 @@ export function formatDetailDateLine(options: {
   const monthDay = formatTraditionalMonthDay(month, day, isLeapMonth, locale);
   const gregorian = formatGregorianDate(gregorianYmd, locale);
   if (!includeTraditionalYear) return `${monthDay} · ${gregorian}`;
+  if (locale === "vi") return `${monthDay} năm ${year} · ${gregorian}`;
   return `${year} ${monthDay} · ${gregorian}`;
 }
 
@@ -661,15 +679,15 @@ export function weekDayHeadingParts(options: {
   if (locale === "vi") {
     const monthDay = formatVietnameseDayMonth(month, day, isLeapMonth);
     const primarySegments = showYearStem
-      ? [getYearStemBranchLocalized(year, "vi"), monthDay, weekdayLabel]
-      : [monthDay, weekdayLabel];
+      ? [weekdayLabel, monthDay, getYearStemBranchLocalized(year, "vi")]
+      : [weekdayLabel, monthDay];
     if (!sideBySide) return { primarySegments };
     const monthNom = formatTraditionalMonthHanzi(month, isLeapMonth, "vi");
     const monthDayNom = `${formatTraditionalDayNomVi(day)} ${monthNom}`;
     const weekdayNom = WEEKDAY_NOM_VI[weekdayIndex] ?? "";
     const hanziSegments = showYearStem
-      ? [getYearStemBranchHanzi(year), monthDayNom, weekdayNom]
-      : [monthDayNom, weekdayNom];
+      ? [weekdayNom, monthDayNom, getYearStemBranchHanzi(year)]
+      : [weekdayNom, monthDayNom];
     return { primarySegments, hanziSegments };
   }
 
@@ -738,5 +756,13 @@ export function formatSettingsLabel(
  */
 export function vietnameseNomGlyphCorpus(): string {
   const ui = Object.values(UI_LABEL_SIDE.vi ?? {}).join("");
-  return [...DAY_NOM_VI, ...MONTH_NOM_VI, ...WEEKDAY_NOM_VI, ui].join("");
+  const stemsAndBranches = "甲乙丙丁戊己庚辛壬癸子丑寅卯辰巳午未申酉戌亥";
+  return [
+    ...DAY_NOM_VI,
+    ...MONTH_NOM_VI,
+    ...WEEKDAY_NOM_VI,
+    ui,
+    stemsAndBranches,
+    "潤",
+  ].join("");
 }

@@ -89,6 +89,8 @@ def scrape_required_from_ts(path: pathlib.Path) -> tuple[set[int], set[int]]:
     required: set[int] = set()
     for name in ("DAY_NOM_VI", "MONTH_NOM_VI", "WEEKDAY_NOM_VI"):
         required |= scrape_array_const(text, name)
+    # Year stem-branch characters and the leap-month suffix in Vietnamese headings.
+    required |= {ord(ch) for ch in "甲乙丙丁戊己庚辛壬癸子丑寅卯辰巳午未申酉戌亥潤"}
     optional = scrape_ui_label_vi(text)
     return required, optional
 
