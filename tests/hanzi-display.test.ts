@@ -15,6 +15,8 @@ import {
   getYearStemBranchLocalized,
   localeShowsHanziSideBySide,
   MONTH_NOM_VI,
+  weekdayShortParts,
+  WEEKDAY_HANJA_KO,
 } from "@/lib/calendar-engine";
 import {
   localizeFestival,
@@ -185,6 +187,28 @@ describe("festival / solar-term titles", () => {
     expect(formatFestivalTitle(vulan.title, vulan.hanzi, true, "vi")).toBe(
       "Lễ Vu Lan · 禮盂蘭",
     );
+
+    const hung = localizeFestival(
+      VIETNAMESE_FESTIVALS.find((f) => f.id === "vn-hungvuong")!,
+      "vi",
+    );
+    expect(formatFestivalTitle(hung.title, hung.hanzi, true, "vi")).toBe(
+      "Giỗ Tổ Hùng Vương · 𣐆祖雄王",
+    );
+  });
+
+  it("Korean weekday headers stack Hanja under Hangul when enabled", () => {
+    expect(WEEKDAY_HANJA_KO.join("")).toBe("月火水木金土日");
+    expect(weekdayShortParts(0, "월", "ko", true)).toEqual({
+      primary: "월",
+      hanzi: "月",
+    });
+    expect(weekdayShortParts(6, "일", "ko", true)).toEqual({
+      primary: "일",
+      hanzi: "日",
+    });
+    expect(weekdayShortParts(0, "월", "ko", false)).toEqual({ primary: "월" });
+    expect(weekdayShortParts(0, "2", "vi", true)).toEqual({ primary: "2" });
   });
 
   it("Korean Seollal / Daeboreum / Chuseok / Baekjung / Jungyang", () => {
@@ -192,8 +216,9 @@ describe("festival / solar-term titles", () => {
       KOREAN_FESTIVALS.find((f) => f.id === "kr-seollal")!,
       "ko",
     );
+    // Pure native Korean — no Hanja
     expect(formatFestivalTitle(seollal.title, seollal.hanzi, true, "ko")).toBe(
-      "설날 · 元旦",
+      "설날",
     );
 
     const daeboreum = localizeFestival(
@@ -202,7 +227,7 @@ describe("festival / solar-term titles", () => {
     );
     expect(
       formatFestivalTitle(daeboreum.title, daeboreum.hanzi, true, "ko"),
-    ).toBe("정월대보름 · 正月上元");
+    ).toBe("정월대보름 · 正月 대보름");
 
     const chuseok = localizeFestival(
       KOREAN_FESTIVALS.find((f) => f.id === "kr-chuseok")!,
@@ -463,6 +488,46 @@ describe("Event form side-by-side labels", () => {
     ).toBe("Sự kiện mới");
   });
 
+  it("Vietnamese New Event form labels use word-for-word Hán-Nôm", () => {
+    expect(formatEventFormLabel("event.title", "Tiêu đề", "vi", true)).toBe(
+      "Tiêu đề · 標題",
+    );
+    expect(
+      formatEventFormLabel("event.date", "Ngày âm lịch", "vi", true),
+    ).toBe("Ngày âm lịch · 𣈜陰曆");
+    expect(formatEventFormLabel("allDay", "Cả ngày", "vi", true)).toBe(
+      "Cả ngày · 哿𣈜",
+    );
+    expect(formatEventFormLabel("event.repeat", "Lặp lại", "vi", true)).toBe(
+      "Lặp lại · 立吏",
+    );
+    expect(
+      formatEventFormLabel("event.reminder", "Nhắc nhở", "vi", true),
+    ).toBe("Nhắc nhở · 𢩮𠲤");
+    expect(formatEventFormLabel("event.notes", "Ghi chú", "vi", true)).toBe(
+      "Ghi chú · 記註",
+    );
+    expect(formatEventFormLabel("save", "Lưu", "vi", true)).toBe("Lưu · 留");
+  });
+
+  it("Vietnamese / Korean Event Detail subheadings", () => {
+    expect(formatEventFormLabel("allDay", "Cả ngày", "vi", true)).toBe(
+      "Cả ngày · 哿𣈜",
+    );
+    expect(formatEventFormLabel("event.category", "Lịch", "vi", true)).toBe(
+      "Lịch · 曆",
+    );
+    expect(formatEventFormLabel("event.details", "Chi tiết", "vi", true)).toBe(
+      "Chi tiết · 細節",
+    );
+    expect(formatEventFormLabel("allDay", "종일", "ko", true)).toBe(
+      "종일 · 終日",
+    );
+    expect(
+      formatEventFormLabel("event.details", "상세 정보", "ko", true),
+    ).toBe("상세 정보 · 詳細 情報");
+  });
+
   it("Korean form labels use authentic Hanja without forcing native words", () => {
     expect(formatEventFormLabel("event.new", "새 일정", "ko", true)).toBe(
       "새 일정 · 새 日程",
@@ -531,6 +596,9 @@ describe("Settings sheet side-by-side labels", () => {
       "Cài đặt · 掑達",
     );
     expect(
+      formatSettingsLabel("settings.tab.general", "Chung", "vi", true),
+    ).toBe("Chung · 終");
+    expect(
       formatSettingsLabel("settings.language", "Ngôn ngữ hiển thị", "vi", true),
     ).toBe("Ngôn ngữ hiển thị · 言語顯示");
     expect(
@@ -539,6 +607,12 @@ describe("Settings sheet side-by-side labels", () => {
     expect(
       formatSettingsLabel("settings.tab.appearance", "Sắc thái", "vi", true),
     ).toBe("Sắc thái · 色態");
+    expect(
+      formatSettingsLabel("settings.theme", "Sắc thái giao diện", "vi", true),
+    ).toBe("Sắc thái giao diện · 色態交面");
+    expect(
+      formatSettingsLabel("settings.background", "Hình nền", "vi", true),
+    ).toBe("Hình nền · 形𡋂");
   });
 
   it("English settings title side-by-side", () => {

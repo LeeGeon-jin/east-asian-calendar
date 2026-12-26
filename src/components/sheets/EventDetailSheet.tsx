@@ -7,7 +7,11 @@ import {
   SOLAR_TERM_FESTIVALS,
   localizeFestival,
 } from "@/data/festivals";
-import { formatDetailDateLine, toTraditional } from "@/lib/calendar-engine";
+import {
+  formatDetailDateLine,
+  formatEventFormLabel,
+  toTraditional,
+} from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
 import { SideBySideTitle } from "@/components/ui/SideBySideTitle";
 
@@ -108,17 +112,26 @@ export function EventDetailSheet() {
               gregorianYmd: selectedYmd,
             })}
           </div>
-          <div className="text-[14px] text-[color:var(--foreground-secondary)]">
+          <div
+            className={`text-[14px] text-[color:var(--foreground-secondary)]${locale === "vi" && sideBySide ? " font-nom" : ""}`}
+          >
             {user && !user.allDay
               ? `${user.startTime ?? ""} – ${user.endTime ?? ""}`
-              : t("allDay")}
+              : formatEventFormLabel("allDay", t("allDay"), locale, sideBySide)}
           </div>
         </div>
       </div>
 
       <div className="mt-5 rounded-2xl bg-[color:var(--surface-elevated)] p-4">
-        <div className="mb-1 text-[13px] text-[color:var(--foreground-secondary)]">
-          {t("event.category")}
+        <div
+          className={`mb-1 text-[13px] text-[color:var(--foreground-secondary)]${locale === "vi" && sideBySide ? " font-nom" : ""}`}
+        >
+          {formatEventFormLabel(
+            "event.category",
+            t("event.category"),
+            locale,
+            sideBySide,
+          )}
         </div>
         <div className="flex items-center gap-2">
           <span
@@ -158,8 +171,15 @@ export function EventDetailSheet() {
         )}
 
       <div className="mt-4 rounded-2xl bg-[color:var(--surface-elevated)] p-4">
-        <div className="mb-2 text-[13px] text-[color:var(--foreground-secondary)]">
-          {t("event.details")}
+        <div
+          className={`mb-2 text-[13px] text-[color:var(--foreground-secondary)]${locale === "vi" && sideBySide ? " font-nom" : ""}`}
+        >
+          {formatEventFormLabel(
+            "event.details",
+            t("event.details"),
+            locale,
+            sideBySide,
+          )}
         </div>
         <p className="whitespace-pre-wrap text-[15px] leading-relaxed">{intro}</p>
       </div>

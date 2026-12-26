@@ -12,6 +12,7 @@ import {
   monthsInTraditionalYear,
   todayInSystem,
   toTraditional,
+  weekdayShortParts,
 } from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
 import { cn } from "@/lib/cn";
@@ -202,8 +203,15 @@ export function MonthView({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [blocks]);
 
-  const weekdays = [0, 1, 2, 3, 4, 5, 6].map((i) => t(`weekdayShort.${i}` as "weekdayShort.0"));
   const sideBySide = settings.hanziSideBySide;
+  const weekdays = [0, 1, 2, 3, 4, 5, 6].map((i) =>
+    weekdayShortParts(
+      i,
+      t(`weekdayShort.${i}` as "weekdayShort.0"),
+      locale,
+      sideBySide,
+    ),
+  );
 
   const headerMonth = monthTitleParts(
     visibleMonth.month,
@@ -227,7 +235,12 @@ export function MonthView({
         </div>
         <div className="mt-1 grid grid-cols-7 text-center text-[12px] text-[color:var(--foreground-secondary)]">
           {weekdays.map((w, i) => (
-            <div key={i}>{w}</div>
+            <div key={i} className="flex flex-col items-center leading-tight">
+              <span>{w.primary}</span>
+              {w.hanzi ? (
+                <span className="text-[10px] opacity-80">{w.hanzi}</span>
+              ) : null}
+            </div>
           ))}
         </div>
       </div>

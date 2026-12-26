@@ -21,8 +21,8 @@
       "zh-TW": "舊正月",
       "en": "舊正月",
       "ja": "舊正月",
-      "ko": "舊正月",
-      "vi": "舊正月"
+      "ko": "日本 舊正月",
+      "vi": "節舊日本"
     },
     "introductions": {
       "zh-CN": "旧正月是日本旧历的岁首，相当于正月初一。明治改历以后，全国多改过公历新年，但冲绳、奄美及一些地方仍保留旧正月习俗。家人团聚、祭祖、吃御节料理或当地年菜，把旧历新年过成社区的节日。",
@@ -59,8 +59,8 @@
       "zh-TW": "小正月",
       "en": "小正月",
       "ja": "小正月",
-      "ko": "小正月",
-      "vi": "小正月"
+      "ko": "작은 正月",
+      "vi": "節小日本"
     },
     "introductions": {
       "zh-CN": "小正月在日本旧历正月十五前后，是大正月之后的又一波年节。民间煮小豆粥、装饰繭玉或稻穗，举行驱鸟、祈年等行事，祈求五谷丰登。火祭如どんど焼き，把新年装饰送入火中，为农事一年揭开序幕。",
@@ -97,8 +97,8 @@
       "zh-TW": "上巳",
       "en": "上巳",
       "ja": "上巳",
-      "ko": "上巳",
-      "vi": "上巳"
+      "ko": "복숭아 名節",
+      "vi": "節花桃日本"
     },
     "introductions": {
       "zh-CN": "桃之节句在日本旧历三月三，又称雏祭、上巳。家中陈列雏人形，供菱饼、白酒与桃花，祈愿女孩健康成长。桃花盛开时节，节日把祓禊的古意与对孩子的祝福叠在一起。",
@@ -135,8 +135,8 @@
       "zh-TW": "端午",
       "en": "端午",
       "ja": "端午",
-      "ko": "端午",
-      "vi": "端午"
+      "ko": "日本 端午",
+      "vi": "節端午日本"
     },
     "introductions": {
       "zh-CN": "端午之节句在日本旧历五月五，又称菖蒲节。家家挂鲤鱼旗、陈武士人形，菖蒲入浴，吃柏饼或粽子，祈愿男孩茁壮。后来这一天也成为儿童之日，祝福所有孩子健康。",
@@ -159,7 +159,7 @@
     "traditionalDay": 7,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Dmitry_Medvedev_at_the_34th_G8_Summit_7-9_July_2008-14.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "日本七夕",
       "zh-TW": "日本七夕",
@@ -173,8 +173,8 @@
       "zh-TW": "七夕",
       "en": "七夕",
       "ja": "七夕",
-      "ko": "七夕",
-      "vi": "七夕"
+      "ko": "日本 七夕",
+      "vi": "禮Tanabata"
     },
     "introductions": {
       "zh-CN": "日本七夕在旧历七月七，融合了乞巧与牵牛织女的传说。人们在竹枝上悬挂短册，写下愿望，并陈列供品。夏夜的竹饰与星空，把一年一度的相会写成可以许愿的节日。",
@@ -187,7 +187,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": "Presidential Press and Information Office · CC BY 4.0 · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "jp-obon",
@@ -197,7 +197,7 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Obon.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "盂兰盆",
       "zh-TW": "盂蘭盆",
@@ -211,8 +211,8 @@
       "zh-TW": "中元",
       "en": "中元",
       "ja": "中元",
-      "ko": "中元",
-      "vi": "中元"
+      "ko": "",
+      "vi": "禮Obon"
     },
     "introductions": {
       "zh-CN": "お盆在日本旧历七月十五前后，是迎接祖先之灵回家的日子。人们扫墓、点迎魂火与送魂火，跳盆踊，供奉精霊棚。夏末的灯火与舞蹈，把追思做成家人团聚的节日。",
@@ -225,7 +225,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": "Dabide / www.delariva.tk · CC BY-SA 3.0 · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "jp-tsukimi",
@@ -249,8 +249,8 @@
       "zh-TW": "中秋",
       "en": "中秋",
       "ja": "中秋",
-      "ko": "中秋",
-      "vi": "中秋"
+      "ko": "日本 달맞이",
+      "vi": "𥉩𦝄日本"
     },
     "introductions": {
       "zh-CN": "日本月见在旧历八月十五，又称十五夜、中秋名月。人们供奉团子、芒草与芋头，在廊下或庭中赏月，感谢秋收。满月清辉下，季节的馈赠被安静地领受。",
@@ -287,8 +287,8 @@
       "zh-TW": "重陽",
       "en": "重陽",
       "ja": "重陽",
-      "ko": "重陽",
-      "vi": "重陽"
+      "ko": "日本 重陽",
+      "vi": "節花菊日本"
     },
     "introductions": {
       "zh-CN": "重阳之节句在日本旧历九月九，又称菊之节句。人们赏菊、饮菊花酒，也有以菊棉拭身祈求长寿的古俗。秋菊盛开，节日把延寿与雅趣放在同一席上。",
@@ -325,8 +325,8 @@
       "zh-TW": "除夕",
       "en": "除夕",
       "ja": "除夕",
-      "ko": "除夕",
-      "vi": "除夕"
+      "ko": "日本 除夜",
+      "vi": "𣇞除夕日本"
     },
     "introductions": {
       "zh-CN": "除夜是日本旧历一年的最后一夜。人们吃过年荞麦面，听寺院除夜钟声，送走一年的烦恼，准备迎接正月。若腊月为小月，则以廿九为除夜。钟声一百零八响，把旧年敲到尽头。",
@@ -349,7 +349,7 @@
     "traditionalDay": 7,
     "isLeapMonth": false,
     "color": "#FF9F0A",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Setsubun.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "人日",
       "zh-TW": "人日",
@@ -364,7 +364,7 @@
       "en": "人日",
       "ja": "人日",
       "ko": "人日",
-      "vi": "人日"
+      "vi": "𣈜人日"
     },
     "introductions": {
       "zh-CN": "人日在日本旧历正月七，是五节句之一。人们吃七草粥，以春天的七种菜驱邪、调养身体，祈求一年无病。正月的节庆过后，七草的清香把人重新带回日常的节令。",
@@ -377,7 +377,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": "Wikimedia / Wikipedia · Setsubun"
+    "imageCredit": ""
   },
   {
     "id": "jp-hassaku",
@@ -402,7 +402,7 @@
       "en": "八朔",
       "ja": "八朔",
       "ko": "八朔",
-      "vi": "八朔"
+      "vi": "𣈜Hassaku"
     },
     "introductions": {
       "zh-CN": "八朔在日本旧历八月初一，又称田实节。农家以新谷或初穗互相馈赠，感谢田地的恩惠，并祈求秋收顺利。台风季节将近，这一天也提醒人们留意风雨、守护庄稼。",
@@ -439,8 +439,8 @@
       "zh-TW": "神嘗",
       "en": "神嘗",
       "ja": "神嘗",
-      "ko": "神嘗",
-      "vi": "神嘗"
+      "ko": "神嘗祭",
+      "vi": "禮Kanname"
     },
     "introductions": {
       "zh-CN": "神尝祭是日本以新谷奉祭天照大神的收获祭，本条目按旧历九月相关节点列出，便于对照传统历法。伊势神宫等处举行庄严祭典，感谢一年的稻熟。新米的香气里，信仰与农事的一年在此交汇。",

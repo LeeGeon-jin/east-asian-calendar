@@ -5,5 +5,7 @@ Subset of **NomNaTong-Regular** (Vietnamese Nôm Preservation Foundation,
 
 - License: MIT
 - Purpose: render Chữ Nôm / CJK Extension B glyphs used by Vietnamese
-  `hanziSideBySide` labels (e.g. month `𣎃` / `𠬠` / `𨒒`, and `𡤓` in
-  `Sự kiện mới · 事件𡤓`) where system fonts would otherwise show tofu boxes.
+  `hanziSideBySide` labels (festival titles, Settings/Event form chrome,
+  months `𣎃` / `𠬠` / `𨒒`, form labels like `𣈜` / `𡋂` / `𢩮𠲤`, and
+  `𡤓` in `Sự kiện mới · 事件𡤓`) where system fonts would otherwise show
+  tofu boxes.

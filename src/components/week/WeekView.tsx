@@ -9,6 +9,7 @@ import {
   toTraditional,
   formatYmd,
   parseYmd,
+  weekdayShortParts,
 } from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
 import { cn } from "@/lib/cn";
@@ -100,9 +101,22 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
               onClick={() => setSelectedYmd(ymd)}
               className="flex flex-col items-center gap-1 py-1"
             >
-              <span className="text-[11px] text-[color:var(--foreground-secondary)]">
-                {t(`weekdayShort.${i}` as "weekdayShort.0")}
-              </span>
+              {(() => {
+                const wd = weekdayShortParts(
+                  i,
+                  t(`weekdayShort.${i}` as "weekdayShort.0"),
+                  locale,
+                  sideBySide,
+                );
+                return (
+                  <span className="flex flex-col items-center text-[11px] leading-tight text-[color:var(--foreground-secondary)]">
+                    <span>{wd.primary}</span>
+                    {wd.hanzi ? (
+                      <span className="text-[10px] opacity-80">{wd.hanzi}</span>
+                    ) : null}
+                  </span>
+                );
+              })()}
               <span
                 className={cn(
                   "flex h-11 w-11 flex-col items-center justify-center rounded-full",

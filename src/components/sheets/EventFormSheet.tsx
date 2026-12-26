@@ -342,7 +342,7 @@ export function EventFormSheet() {
       )}
 
       <label className="mb-3 block">
-        <div className="mb-1 text-[13px] text-[color:var(--foreground-secondary)]">{t("event.reminder")}</div>
+        <div className="mb-1 text-[13px] text-[color:var(--foreground-secondary)]">{label("event.reminder")}</div>
         <select
           className="w-full rounded-xl bg-[color:var(--surface-elevated)] px-3 py-3"
           value={reminder ?? -1}

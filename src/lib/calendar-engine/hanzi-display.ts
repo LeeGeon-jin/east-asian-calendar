@@ -329,8 +329,17 @@ const UI_LABEL_SIDE: Partial<
 > = {
   vi: {
     "event.new": "事件𡤓", // Sự=事, kiện=件, mới=𡤓 (U+21913)
+    "event.title": "標題", // Tiêu đề
+    "event.date": "𣈜陰曆", // Ngày âm lịch
+    allDay: "哿𣈜", // Cả ngày
+    "event.repeat": "立吏", // Lặp lại
+    "event.reminder": "𢩮𠲤", // Nhắc nhở
+    "event.notes": "記註", // Ghi chú
+    save: "留", // Lưu
+    "event.category": "曆", // Lịch
+    "event.details": "細節", // Chi tiết
     settings: "掑達", // Cài đặt — cài=掑, đặt=達 (Wiktionary)
-    // "Chung" (General tab) has no single verified Nôm we can assert — leave unpaired
+    "settings.tab.general": "終", // Chung
     "settings.tab.appearance": "色態", // Sắc thái
     "settings.language": "言語顯示", // Ngôn ngữ hiển thị
     "settings.theme": "色態交面", // Sắc thái giao diện
@@ -338,7 +347,7 @@ const UI_LABEL_SIDE: Partial<
     "settings.festivals": "禮會 & 文化", // Lễ hội & văn hóa
     "settings.festivals.solarTerms": "24節氣",
     "settings.festivals.ganZhi": "干支",
-    "settings.background": "形 nền", // Hình nền — nền is native
+    "settings.background": "形𡋂", // Hình nền — nền=𡋂
   },
   en: {
     "event.new": "新建事件",
@@ -366,6 +375,7 @@ const UI_LABEL_SIDE: Partial<
     "event.leapMonth": "閏月",
     "event.leapEvent": "閏月 日程",
     "event.leapRegular": "閏月이 있는 해의 一般日",
+    "event.details": "詳細 情報",
     settings: "設定",
     "settings.tab.general": "一般",
     "settings.tab.appearance": "畫面",
@@ -380,6 +390,35 @@ const UI_LABEL_SIDE: Partial<
     "settings.background": "背景",
   },
 };
+
+/** Monday-first traditional Hanja weekday headers for Korean UI. */
+export const WEEKDAY_HANJA_KO = [
+  "月",
+  "火",
+  "水",
+  "木",
+  "金",
+  "土",
+  "日",
+] as const;
+
+/** Hangul weekday short + optional stacked Hanja (Month / Week headers). */
+export function weekdayShortParts(
+  index: number,
+  primary: string,
+  locale: AppLocale,
+  sideBySide: boolean,
+): { primary: string; hanzi?: string } {
+  if (
+    !sideBySide ||
+    locale !== "ko" ||
+    index < 0 ||
+    index >= WEEKDAY_HANJA_KO.length
+  ) {
+    return { primary };
+  }
+  return { primary, hanzi: WEEKDAY_HANJA_KO[index] };
+}
 
 function formatUiSideBySideLabel(
   key: string,

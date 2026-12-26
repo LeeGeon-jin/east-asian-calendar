@@ -21,7 +21,7 @@
       "zh-TW": "元旦",
       "en": "元旦",
       "ja": "越南の元旦",
-      "ko": "元旦",
+      "ko": "",
       "vi": "節元旦"
     },
     "introductions": {
@@ -59,7 +59,7 @@
       "zh-TW": "元宵",
       "en": "元宵",
       "ja": "元宵",
-      "ko": "元宵",
+      "ko": "越南 正月 대보름",
       "vi": "𨷈𣎃正"
     },
     "introductions": {
@@ -83,7 +83,7 @@
     "traditionalDay": 10,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/One_Pillar_Pagoda_Hanoi.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "雄王祭祖日",
       "zh-TW": "雄王祭祖日",
@@ -98,7 +98,7 @@
       "en": "雄王",
       "ja": "雄王",
       "ko": "雄王",
-      "vi": "祭祖雄王"
+      "vi": "𣐆祖雄王"
     },
     "introductions": {
       "zh-CN": "三月初十是越南雄王祭祖日，纪念传说中建国的雄王。人们前往义庙或各地祠庙上香，饮水思源，铭记“越南子孙不忘祖先”。这一天把民族起源的故事，写成共同的祭礼。",
@@ -111,7 +111,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": "Staffan Scherz · CC BY 2.0 · Wikimedia Commons (thematic)"
+    "imageCredit": ""
   },
   {
     "id": "vn-doanngo",
@@ -135,7 +135,7 @@
       "zh-TW": "端午",
       "en": "端午",
       "ja": "端午",
-      "ko": "端午",
+      "ko": "越南 端午",
       "vi": "節端午"
     },
     "introductions": {
@@ -173,7 +173,7 @@
       "zh-TW": "中元",
       "en": "中元",
       "ja": "中元",
-      "ko": "中元",
+      "ko": "越南 盂蘭盆",
       "vi": "禮盂蘭"
     },
     "introductions": {
@@ -211,7 +211,7 @@
       "zh-TW": "中秋",
       "en": "中秋",
       "ja": "中秋",
-      "ko": "中秋",
+      "ko": "越南 中秋",
       "vi": "節中秋"
     },
     "introductions": {
@@ -235,7 +235,7 @@
     "traditionalDay": 9,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/-_panoramio_-_georgios_%285%29.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "越南重阳",
       "zh-TW": "越南重陽",
@@ -249,7 +249,7 @@
       "zh-TW": "重陽",
       "en": "重陽",
       "ja": "重陽",
-      "ko": "重陽",
+      "ko": "越南 重陽",
       "vi": "節重九"
     },
     "introductions": {
@@ -263,7 +263,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": "georgios__ · CC BY 3.0 · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "vn-taoquan",
@@ -287,7 +287,7 @@
       "zh-TW": "竈君",
       "en": "竈君",
       "ja": "竈君",
-      "ko": "竈君",
+      "ko": "越南 竈王 傳送",
       "vi": "翁公翁竈"
     },
     "introductions": {
@@ -325,7 +325,7 @@
       "zh-TW": "除夕",
       "en": "除夕",
       "ja": "除夕",
-      "ko": "除夕",
+      "ko": "越南 除夜",
       "vi": "交承"
     },
     "introductions": {
@@ -349,7 +349,7 @@
     "traditionalDay": 3,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Bui_Vi_Hao_vs_Hanoi_FC_%28cropped%29.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "越南寒食",
       "zh-TW": "越南寒食",
@@ -363,7 +363,7 @@
       "zh-TW": "寒食",
       "en": "寒食",
       "ja": "寒食",
-      "ko": "寒食",
+      "ko": "越南 寒食",
       "vi": "節寒食"
     },
     "introductions": {
@@ -377,7 +377,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": "Thplam2004 · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "vn-thatich",
@@ -387,7 +387,7 @@
     "traditionalDay": 7,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/%22Celestial_Crossing%22_%288441037458%29.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "越南七夕",
       "zh-TW": "越南七夕",
@@ -401,7 +401,7 @@
       "zh-TW": "七夕",
       "en": "七夕",
       "ja": "七夕",
-      "ko": "七夕",
+      "ko": "越南 七夕",
       "vi": "七夕"
     },
     "introductions": {
@@ -415,7 +415,7 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": "jason jenkins from stockton, california · CC BY-SA 2.0 · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "vn-hanguyen",
@@ -425,7 +425,7 @@
     "traditionalDay": 15,
     "isLeapMonth": false,
     "color": "#30D158",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/One_Pillar_Pagoda_Hanoi.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "越南下元",
       "zh-TW": "越南下元",
@@ -439,7 +439,7 @@
       "zh-TW": "下元",
       "en": "下元",
       "ja": "下元",
-      "ko": "下元",
+      "ko": "越南 下元",
       "vi": "節下元"
     },
     "introductions": {
@@ -453,6 +453,6 @@
     "flags": {
       "lastDayOfMonth12": false
     },
-    "imageCredit": "Staffan Scherz · CC BY 2.0 · Wikimedia Commons"
+    "imageCredit": ""
   }
 ]

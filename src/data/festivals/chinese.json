@@ -54,7 +54,7 @@
       "zh-TW": "元宵",
       "en": "元宵",
       "ja": "元宵",
-      "ko": "元宵",
+      "ko": "元宵節",
       "vi": "節元宵"
     },
     "introductions": {
@@ -91,7 +91,7 @@
       "en": "龍抬頭",
       "ja": "龍抬頭",
       "ko": "龍抬頭",
-      "vi": "龍抬頭"
+      "vi": "𣈜龍抬頭"
     },
     "introductions": {
       "zh-CN": "二月二俗称龙抬头，传说此时龙抬头苏醒，春雷将动、雨水渐多。民间多在这天理发，称为剃龙头，并吃春饼、龙须面，祈求一年顺遂。农事上，这也提醒人们春耕将近、土地回暖。",
@@ -112,7 +112,7 @@
     "traditionalMonth": 2,
     "traditionalDay": 15,
     "color": "#FF2D55",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Peach_blossom.jpg/800px-Peach_blossom.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "花朝节",
       "zh-TW": "花朝節",
@@ -126,8 +126,8 @@
       "zh-TW": "花朝",
       "en": "花朝",
       "ja": "花朝",
-      "ko": "花朝",
-      "vi": "花朝"
+      "ko": "花朝節",
+      "vi": "節花朝"
     },
     "introductions": {
       "zh-CN": "花朝节多在二月十五，民间视为百花生日。人们赏花、踏青，文人雅集吟诗，也有为花挂红、祭祀花神的习俗。春光正好，这一天把对草木复苏的喜悦写成节日。",
@@ -141,14 +141,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "Peach_blossom.jpg · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "cn-shangsi",
     "traditionalMonth": 3,
     "traditionalDay": 3,
     "color": "#5AC8FA",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Krokus2.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "上巳节",
       "zh-TW": "上巳節",
@@ -162,8 +162,8 @@
       "zh-TW": "上巳",
       "en": "上巳",
       "ja": "上巳",
-      "ko": "上巳",
-      "vi": "上巳"
+      "ko": "上巳節",
+      "vi": "節上巳"
     },
     "introductions": {
       "zh-CN": "上巳节在三月三，古代在水边举行祓禊，洗濯身体、祓除不祥。后来又与春游踏青、曲水流觞等雅事相连。三月春深，人们借水与郊野迎接清明前后的生机。",
@@ -177,7 +177,7 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "Martin Zahnd · CC BY-SA 3.0 · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "cn-yuefo",
@@ -198,8 +198,8 @@
       "zh-TW": "浴佛",
       "en": "浴佛",
       "ja": "灌仏",
-      "ko": "浴佛",
-      "vi": "浴佛"
+      "ko": "浴佛節",
+      "vi": "禮𤂬佛"
     },
     "introductions": {
       "zh-CN": "浴佛节在四月初八，纪念释迦牟尼佛诞辰。寺院举行浴佛仪式，信众以香汤灌沐太子像，并有放生、斋僧、供花等善行。这一天提醒人们以清净心对待自己与众生。",
@@ -220,7 +220,7 @@
     "traditionalMonth": 5,
     "traditionalDay": 5,
     "color": "#30D158",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Qing_Dynasty_Dragon_Boat_Festival.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "端午节",
       "zh-TW": "端午節",
@@ -234,7 +234,7 @@
       "zh-TW": "端午",
       "en": "端午",
       "ja": "端午",
-      "ko": "端午",
+      "ko": "端午節",
       "vi": "節端午"
     },
     "introductions": {
@@ -249,14 +249,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "Wikimedia / Wikipedia · Dragon Boat Festival"
+    "imageCredit": ""
   },
   {
     "id": "cn-tiankuang",
     "traditionalMonth": 6,
     "traditionalDay": 6,
     "color": "#64D2FF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/I-che-j%C3%BCan%2C_Peking.jpg/800px-I-che-j%C3%BCan%2C_Peking.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "天贶节",
       "zh-TW": "天貺節",
@@ -270,8 +270,8 @@
       "zh-TW": "天貺",
       "en": "天貺",
       "ja": "天貺",
-      "ko": "天貺",
-      "vi": "天貺"
+      "ko": "天貺節",
+      "vi": "節天貺"
     },
     "introductions": {
       "zh-CN": "天贶节在六月初六，正值盛夏。民间晒衣晒书，借烈日驱潮防蛀，也称为晒伏。有的地方还在这天洗头、祭祀，祈求晴朗安康、衣物书籍得以妥善保存。",
@@ -285,14 +285,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "Yiheyuan.jpg · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "cn-qixi",
     "traditionalMonth": 7,
     "traditionalDay": 7,
     "color": "#FF2D55",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/aa/7c_gal.png",
+    "image": "",
     "titles": {
       "zh-CN": "七夕节",
       "zh-TW": "七夕節",
@@ -321,7 +321,7 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "Bob Tubbs at English Wikipedia · CC BY-SA 3.0 · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "cn-zhongyuan",
@@ -342,8 +342,8 @@
       "zh-TW": "中元",
       "en": "中元",
       "ja": "中元",
-      "ko": "中元",
-      "vi": "中元"
+      "ko": "中元節",
+      "vi": "節中元"
     },
     "introductions": {
       "zh-CN": "中元节在七月十五，道教称中元，佛教则与盂兰盆会相通。民间祭祖、放河灯、施食，超荐先人与无主孤魂。慎终追远的心意，在夏末的夜里化作灯火与供品。",
@@ -378,7 +378,7 @@
       "zh-TW": "中秋",
       "en": "中秋",
       "ja": "中秋",
-      "ko": "中秋",
+      "ko": "中秋節",
       "vi": "節中秋"
     },
     "introductions": {
@@ -400,7 +400,7 @@
     "traditionalMonth": 9,
     "traditionalDay": 9,
     "color": "#FF9F0A",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Huangshan.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "重阳节",
       "zh-TW": "重陽節",
@@ -414,8 +414,8 @@
       "zh-TW": "重陽",
       "en": "重陽",
       "ja": "重陽",
-      "ko": "重陽",
-      "vi": "節重九"
+      "ko": "重陽節",
+      "vi": "節重陽"
     },
     "introductions": {
       "zh-CN": "重阳节在九月初九，九为阳数之极，两九相重，故称重阳。人们登高望远、佩戴茱萸、饮菊花酒，也在这一天敬老。秋高气爽，登高既是健身，也是对长久安康的祝愿。",
@@ -429,7 +429,7 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "Huangshan.jpg · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "cn-xiayuan",
@@ -450,7 +450,7 @@
       "zh-TW": "下元",
       "en": "下元",
       "ja": "下元",
-      "ko": "下元",
+      "ko": "下元節",
       "vi": "節下元"
     },
     "introductions": {
@@ -486,8 +486,8 @@
       "zh-TW": "臘八",
       "en": "臘八",
       "ja": "臘八",
-      "ko": "臘八",
-      "vi": "臘八"
+      "ko": "臘八節",
+      "vi": "節臘八"
     },
     "introductions": {
       "zh-CN": "腊八节在腊月初八。佛教纪念释迦牟尼成道，民间则煮腊八粥，以谷豆果仁汇成一锅，分享邻里。岁暮将近，一碗热粥既是供佛的余韵，也是团聚过年的前奏。",
@@ -508,7 +508,7 @@
     "traditionalMonth": 12,
     "traditionalDay": 23,
     "color": "#FF9500",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Yangjian_taisui%281609%29.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "北方小年",
       "zh-TW": "北方小年",
@@ -522,8 +522,8 @@
       "zh-TW": "小年",
       "en": "小年",
       "ja": "小年",
-      "ko": "小年",
-      "vi": "小年"
+      "ko": "北方 작은설",
+      "vi": "小年沔北"
     },
     "introductions": {
       "zh-CN": "北方许多地方以腊月二十三为小年，祭灶神，送灶王上天禀报一家善恶。人们扫尘、吃灶糖或饺子，开始忙年。小年一过，春节的脚步就近了。",
@@ -537,7 +537,7 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "Anonymous, fl. 1609 · Public domain · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "cn-xiaonian-24",
@@ -558,8 +558,8 @@
       "zh-TW": "小年",
       "en": "小年",
       "ja": "小年",
-      "ko": "小年",
-      "vi": "小年"
+      "ko": "南方 작은설",
+      "vi": "小年沔南"
     },
     "introductions": {
       "zh-CN": "南方许多地方以腊月二十四为小年，同样祭灶、扫尘，准备过年。有的人家在这天掸尘、洗祭器，把屋子收拾干净迎接灶神归来。南北日期不同，心意却都是辞旧迎新。",
@@ -594,8 +594,8 @@
       "zh-TW": "除夕",
       "en": "除夕",
       "ja": "除夕",
-      "ko": "除夕",
-      "vi": "除夕"
+      "ko": "除夜",
+      "vi": "𣇞交承"
     },
     "introductions": {
       "zh-CN": "除夕是传统历法一年的最后一夜，家人团聚吃年夜饭，守岁迎新。若腊月为小月，则以廿九为除夕。灯火、饺子或年糕、压岁钱，把旧年的辛劳收束在团圆桌上。",
@@ -618,7 +618,7 @@
     "traditionalMonth": 10,
     "traditionalDay": 1,
     "color": "#64D2FF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Salix_babylonica.jpg/800px-Salix_babylonica.jpg",
+    "image": "",
     "titles": {
       "zh-CN": "寒衣节",
       "zh-TW": "寒衣節",
@@ -632,8 +632,8 @@
       "zh-TW": "寒衣",
       "en": "寒衣",
       "ja": "寒衣",
-      "ko": "寒衣",
-      "vi": "寒衣"
+      "ko": "寒衣節",
+      "vi": "節寒衣"
     },
     "introductions": {
       "zh-CN": "寒衣节在十月初一，时值秋尽冬来。民间焚化纸衣、祭扫先茔，为祖先送上御寒的寒衣，也提醒在世的人添衣保暖。这一天把对亲人的惦念，做成可以寄往幽冥的衣裳。",
@@ -647,7 +647,7 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "Salix_babylonica.jpg · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "cn-tiancang",
@@ -668,8 +668,8 @@
       "zh-TW": "天倉",
       "en": "天倉",
       "ja": "天倉",
-      "ko": "天倉",
-      "vi": "天倉"
+      "ko": "天倉節",
+      "vi": "𣈜天倉"
     },
     "introductions": {
       "zh-CN": "正月初九民间称为天仓节，或填仓、天仓。人们祈愿仓廪充实、五谷丰登，有的地方填仓、祭仓神，把新年的第一场农事愿望安放在粮仓上。春耕未起，先把丰年的盼头立起来。",
@@ -690,7 +690,7 @@
     "traditionalMonth": 1,
     "traditionalDay": 10,
     "color": "#0A84FF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Temple_of_Heaven_Beijing.JPG/800px-Temple_of_Heaven_Beijing.JPG",
+    "image": "",
     "titles": {
       "zh-CN": "石头节",
       "zh-TW": "石頭節",
@@ -704,8 +704,8 @@
       "zh-TW": "石頭生日",
       "en": "石頭生日",
       "ja": "石頭生日",
-      "ko": "石頭生日",
-      "vi": "石頭生日"
+      "ko": "돌의 生日",
+      "vi": "𣈜𤽸石"
     },
     "introductions": {
       "zh-CN": "正月初十俗称石头生日，或十不动、石头节。民间忌搬动石头、磨盘等重物，认为石头有灵，宜敬不宜扰。有的地方还祭石、贴红，祈求家宅稳固、农具平安。",
@@ -719,7 +719,7 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "Temple_of_Heaven_Beijing.JPG · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "cn-guanyin",
@@ -741,7 +741,7 @@
       "en": "觀音誕",
       "ja": "觀音誕",
       "ko": "觀音誕",
-      "vi": "觀音誕"
+      "vi": "𤽸觀音"
     },
     "introductions": {
       "zh-CN": "二月十九相传为观世音菩萨诞辰。寺院举行法会，信众进香礼拜，祈求慈悲护佑、家宅平安。观音信仰深入民间，这一天也成为许多人行善、放生、吃斋的日子。",
@@ -762,7 +762,7 @@
     "traditionalMonth": 3,
     "traditionalDay": 15,
     "color": "#0A84FF",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/Avila_-_Real_Monasterio_de_Santo_Tomas%2C_Museo_de_Arte_Oriental_12.JPG",
+    "image": "",
     "titles": {
       "zh-CN": "财神诞",
       "zh-TW": "財神誕",
@@ -777,7 +777,7 @@
       "en": "財神誕",
       "ja": "財神誕",
       "ko": "財神誕",
-      "vi": "財神誕"
+      "vi": "神財"
     },
     "introductions": {
       "zh-CN": "三月十五民间多祭财神，称为财神诞。商家与住户摆供品、燃香烛，祈愿财源通达、买卖公平。求财之外，传统上也强调勤俭与信义，把兴旺建立在正当经营上。",
@@ -791,7 +791,7 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "Zarateman · CC0 · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "cn-guanyu",
@@ -813,7 +813,7 @@
       "en": "關帝誕",
       "ja": "關帝誕",
       "ko": "關帝誕",
-      "vi": "關帝誕"
+      "vi": "關聖"
     },
     "introductions": {
       "zh-CN": "五月十三相传为关圣帝君诞辰。关庙举行祭典，信众敬香，感念忠义与信诺。商贾也常在这一天祭关公，把诚信经营看作关帝精神的日常实践。",
@@ -849,7 +849,7 @@
       "en": "孔子誕",
       "ja": "孔子誕",
       "ko": "孔子誕",
-      "vi": "孔子誕"
+      "vi": "𤽸孔子"
     },
     "introductions": {
       "zh-CN": "八月廿七为传统的孔子诞辰。孔庙举行祭孔典礼，学子与士人致敬至圣先师，重温仁义礼乐。这一天提醒人们尊师重道，把修身与教化看作长久的功课。",
