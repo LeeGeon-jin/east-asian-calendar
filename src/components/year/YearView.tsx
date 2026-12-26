@@ -5,7 +5,7 @@ import { useApp } from "@/app/providers";
 import {
   daysInTraditionalMonth,
   formatMonthTitle,
-  formatTraditionalDay,
+  formatTraditionalDayCell,
   formatYearViewTitle,
   monthsInTraditionalYear,
   todayInSystem,
@@ -96,7 +96,7 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
                               isG1 && !isToday && "underline-month text-[color:var(--accent)]",
                             )}
                           >
-                            {formatTraditionalDay(traditional.day, locale).slice(0, 2)}
+                            {formatTraditionalDayCell(traditional.day, locale)}
                           </div>
                         );
                       })}
