@@ -37,6 +37,8 @@ export const SettingsSchema = z.object({
     .default("en"),
   theme: z.enum(["system", "light", "dark"]).default("system"),
   calendarSystem: z.enum(["cn", "kr", "vi", "jp"]).default("cn"),
+  /** First day of the week; locale switch auto-syncs (still manually overridable). */
+  weekStart: z.enum(["monday", "sunday"]).default("monday"),
   showSolarTerms: z.boolean().default(true),
   showGanZhi: z.boolean().default(false),
   hanziSideBySide: z.boolean().default(true),
@@ -61,6 +63,7 @@ export const DEFAULT_SETTINGS: AppSettings = {
   locale: "en",
   theme: "system",
   calendarSystem: "cn",
+  weekStart: "monday",
   showSolarTerms: true,
   showGanZhi: false,
   hanziSideBySide: true,

@@ -8,9 +8,12 @@ import {
   formatMonthSectionTitle,
   formatTraditionalDayCell,
   formatYearStemBranch,
+  isWeekendUtcDay,
+  leadingEmptyCount,
   monthTitleParts,
   todayInSystem,
   toTraditional,
+  weekdayColumnOrder,
   weekdayShortParts,
 } from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
@@ -246,14 +249,18 @@ export function MonthView({
   }, [blocks, syncVisibleFromScroll, expandIfNeeded]);
 
   const sideBySide = settings.hanziSideBySide;
-  const weekdays = [0, 1, 2, 3, 4, 5, 6].map((i) =>
-    weekdayShortParts(
+  const weekStart = settings.weekStart;
+  const weekdays = weekdayColumnOrder(weekStart).map((i) => {
+    const parts = weekdayShortParts(
       i,
       t(`weekdayShort.${i}` as "weekdayShort.0"),
       locale,
       sideBySide,
-    ),
-  );
+    );
+    // Monday-based i: 5=Sat, 6=Sun → JS utcDay 6 / 0
+    const utcDay = i === 6 ? 0 : i + 1;
+    return { ...parts, utcDay };
+  });
 
   const headerMonth = monthTitleParts(
     visibleMonth.month,
@@ -277,7 +284,14 @@ export function MonthView({
         </div>
         <div className="mt-1 grid grid-cols-7 text-center text-[12px] text-[color:var(--foreground-secondary)]">
           {weekdays.map((w, i) => (
-            <div key={i} className="flex flex-col items-center leading-tight">
+            <div
+              key={i}
+              className={cn(
+                "flex flex-col items-center leading-tight",
+                w.utcDay === 6 && "text-[color:var(--weekend-saturday)]",
+                w.utcDay === 0 && "text-[color:var(--weekend-sunday)]",
+              )}
+            >
               <span>{w.primary}</span>
               {w.hanzi ? (
                 <span className="text-[10px] opacity-80">{w.hanzi}</span>
@@ -301,7 +315,7 @@ export function MonthView({
           const firstDow = (() => {
             const g = days[0].gregorian;
             const dt = new Date(Date.UTC(g.year, g.month - 1, g.day));
-            return (dt.getUTCDay() + 6) % 7;
+            return leadingEmptyCount(dt.getUTCDay(), weekStart);
           })();
           const monthKey = traditionalMonthKey(block);
           const isFocusBlock = sameTraditionalMonth(block, center);
@@ -330,6 +344,10 @@ export function MonthView({
                 {days.map(({ gregorian, traditional }) => {
                   const ymd = gregorian.date;
                   const isToday = ymd === today;
+                  const utcDay = new Date(
+                    Date.UTC(gregorian.year, gregorian.month - 1, gregorian.day),
+                  ).getUTCDay();
+                  const weekend = isWeekendUtcDay(utcDay);
                   const allDayItems = itemsForGregorianDate(
                     ymd,
                     system,
@@ -364,7 +382,17 @@ export function MonthView({
                           isToday && "today-circle",
                         )}
                       >
-                        <span className="text-[15px] font-semibold leading-none">
+                        <span
+                          className={cn(
+                            "text-[15px] font-semibold leading-none",
+                            !isToday &&
+                              utcDay === 6 &&
+                              "text-[color:var(--weekend-saturday)]",
+                            !isToday &&
+                              utcDay === 0 &&
+                              "text-[color:var(--weekend-sunday)]",
+                          )}
+                        >
                           {formatTraditionalDayCell(traditional.day, locale)}
                         </span>
                         <span
@@ -372,7 +400,11 @@ export function MonthView({
                             "mt-0.5 text-[10px] leading-none",
                             isToday
                               ? "text-white/90"
-                              : "text-[color:var(--foreground-secondary)]",
+                              : weekend
+                                ? utcDay === 6
+                                  ? "text-[color:var(--weekend-saturday)]"
+                                  : "text-[color:var(--weekend-sunday)]"
+                                : "text-[color:var(--foreground-secondary)]",
                             gregorian.day === 1 && "underline-month",
                           )}
                         >

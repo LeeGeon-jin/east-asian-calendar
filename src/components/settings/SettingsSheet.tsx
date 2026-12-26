@@ -277,6 +277,24 @@ export function SettingsSheet() {
             ))}
           </Section>
 
+          <Section
+            title={label("settings.weekStart")}
+            nom={locale === "vi" && sideBySide}
+          >
+            <Radio
+              checked={settings.weekStart === "monday"}
+              label={label("settings.weekStart.monday")}
+              onChange={() => toggle("weekStart", "monday")}
+              nom={locale === "vi" && sideBySide}
+            />
+            <Radio
+              checked={settings.weekStart === "sunday"}
+              label={label("settings.weekStart.sunday")}
+              onChange={() => toggle("weekStart", "sunday")}
+              nom={locale === "vi" && sideBySide}
+            />
+          </Section>
+
           <Section title={label("settings.festivals")}>
             <Toggle
               label={label("settings.festivals.solarTerms")}
@@ -527,10 +545,12 @@ function Section({
   title,
   children,
   translucent = false,
+  nom = false,
 }: {
   title: string;
   children: React.ReactNode;
   translucent?: boolean;
+  nom?: boolean;
 }) {
   return (
     <section
@@ -540,7 +560,9 @@ function Section({
           : "mb-5 bg-[color:var(--surface-elevated)] px-4"
       }`}
     >
-      <div className="py-2 text-[13px] font-semibold text-[color:var(--foreground-secondary)]">
+      <div
+        className={`py-2 text-[13px] font-semibold text-[color:var(--foreground-secondary)]${nom ? " font-nom" : ""}`}
+      >
         {title}
       </div>
       {children}
@@ -552,14 +574,18 @@ function Radio({
   checked,
   label,
   onChange,
+  nom = false,
 }: {
   checked: boolean;
   label: string;
   onChange: () => void;
+  nom?: boolean;
 }) {
   return (
     <label className="flex cursor-pointer items-center justify-between gap-3 border-t border-[color:var(--separator)] py-3 text-[15px]">
-      <span>{label}</span>
+      <span className={`min-w-0 break-words${nom ? " font-nom" : ""}`}>
+        {label}
+      </span>
       <input type="radio" checked={checked} onChange={onChange} />
     </label>
   );

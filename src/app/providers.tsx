@@ -18,6 +18,7 @@ import {
 } from "@/i18n";
 import {
   DEFAULT_SETTINGS,
+  db,
   deleteEvent as dbDeleteEvent,
   getSettings,
   listEvents,
@@ -26,7 +27,10 @@ import {
   type AppSettings,
   type UserEvent,
 } from "@/lib/db/schema";
-import { defaultSystemForLocale } from "@/lib/calendar-engine";
+import {
+  defaultSystemForLocale,
+  defaultWeekStartForLocale,
+} from "@/lib/calendar-engine";
 
 export type ViewMode = "month" | "year" | "week";
 export type WeekMode = "timeline" | "list";
@@ -110,12 +114,18 @@ export function AppProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     (async () => {
+      const raw = db ? await db.settings.get("app") : null;
       const s = await getSettings();
-      // First visit: sync calendar system from detected locale
+      // First visit: sync calendar system + week start from detected locale
       if (s.localeMode === "system") {
         const loc = detectSystemLocale(navigator.language);
         if (s.calendarSystem === "cn" && loc !== "en" && loc !== "zh-CN" && loc !== "zh-TW") {
           s.calendarSystem = defaultSystemForLocale(loc);
+        }
+        // Seed weekStart from locale only when unset in storage (never clobber a
+        // manual Monday/Sunday choice already persisted by the user).
+        if (!raw || !("weekStart" in raw)) {
+          s.weekStart = defaultWeekStartForLocale(loc);
         }
         s.locale = loc;
       }
@@ -143,10 +153,17 @@ export function AppProvider({ children }: { children: ReactNode }) {
   }, [settings.theme, locale, hydrated]);
 
   const updateSettings = useCallback(async (patch: Partial<AppSettings>) => {
-    // Language → auto-link calendar system (still overridable later)
+    // Language → auto-link calendar system + week start (still overridable later)
     if (patch.locale && patch.localeMode === "manual") {
-      const linked = defaultSystemForLocale(patch.locale);
+      const nextLocale = patch.locale;
+      const linked = defaultSystemForLocale(nextLocale);
       if (!patch.calendarSystem) patch = { ...patch, calendarSystem: linked };
+      if (!patch.weekStart) {
+        patch = {
+          ...patch,
+          weekStart: defaultWeekStartForLocale(nextLocale),
+        };
+      }
     }
     const next = await saveSettings(patch);
     setSettings(next);

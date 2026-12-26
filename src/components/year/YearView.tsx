@@ -7,9 +7,13 @@ import {
   formatMonthTitle,
   formatTraditionalDayCell,
   formatYearViewTitle,
+  isWeekendUtcDay,
+  leadingEmptyCount,
   monthsInTraditionalYear,
   todayInSystem,
   toTraditional,
+  weekdayColumnOrder,
+  weekdayShortParts,
 } from "@/lib/calendar-engine";
 import { cn } from "@/lib/cn";
 import {
@@ -27,15 +31,27 @@ const EXPAND_CHUNK = 2;
 const EDGE_PX = 280;
 
 export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
-  const { settings, locale } = useApp();
+  const { settings, locale, t } = useApp();
   const system = settings.calendarSystem;
   const sideBySide = settings.hanziSideBySide;
+  const weekStart = settings.weekStart;
   const today = todayInSystem(system);
   const todayTrad = toTraditional(today, system, locale);
   const todayRef = useRef<HTMLButtonElement>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
   const expandingRef = useRef(false);
   const programmaticScrollRef = useRef(false);
+
+  const weekdays = weekdayColumnOrder(weekStart).map((i) => {
+    const parts = weekdayShortParts(
+      i,
+      t(`weekdayShort.${i}` as "weekdayShort.0"),
+      locale,
+      sideBySide,
+    );
+    const utcDay = i === 6 ? 0 : i + 1;
+    return { ...parts, utcDay };
+  });
 
   const [years, setYears] = useState<number[]>(() =>
     buildYearWindow(todayTrad.year, 1, 1),
@@ -149,7 +165,7 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
                   if (!days[0]) return 0;
                   const g = days[0].gregorian;
                   const dt = new Date(Date.UTC(g.year, g.month - 1, g.day));
-                  return (dt.getUTCDay() + 6) % 7;
+                  return leadingEmptyCount(dt.getUTCDay(), weekStart);
                 })();
                 const isCurrent =
                   year === todayTrad.year &&
@@ -166,6 +182,22 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
                     <div className="mb-1 truncate whitespace-nowrap text-[12px] font-semibold leading-tight sm:text-[13px]">
                       {formatMonthTitle(m.month, m.isLeapMonth, locale, sideBySide)}
                     </div>
+                    <div className="mb-0.5 grid grid-cols-7 gap-px text-center text-[8px] text-[color:var(--foreground-secondary)]">
+                      {weekdays.map((w, i) => (
+                        <div
+                          key={i}
+                          className={cn(
+                            "leading-tight",
+                            w.utcDay === 6 &&
+                              "text-[color:var(--weekend-saturday)]",
+                            w.utcDay === 0 &&
+                              "text-[color:var(--weekend-sunday)]",
+                          )}
+                        >
+                          {w.primary}
+                        </div>
+                      ))}
+                    </div>
                     <div className="grid grid-cols-7 gap-px text-center text-[9px] text-[color:var(--foreground-secondary)]">
                       {Array.from({ length: firstDow }).map((_, i) => (
                         <div key={`p-${i}`} />
@@ -173,6 +205,14 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
                       {days.map(({ gregorian, traditional }) => {
                         const isToday = gregorian.date === today;
                         const isG1 = gregorian.day === 1;
+                        const utcDay = new Date(
+                          Date.UTC(
+                            gregorian.year,
+                            gregorian.month - 1,
+                            gregorian.day,
+                          ),
+                        ).getUTCDay();
+                        const weekend = isWeekendUtcDay(utcDay);
                         return (
                           <div
                             key={gregorian.date}
@@ -180,7 +220,19 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
                               "leading-tight",
                               isToday &&
                                 "rounded-full bg-[color:var(--accent)] font-semibold text-white",
-                              isG1 && !isToday && "underline-month text-[color:var(--accent)]",
+                              isG1 &&
+                                !isToday &&
+                                "underline-month text-[color:var(--accent)]",
+                              !isToday &&
+                                !isG1 &&
+                                weekend &&
+                                utcDay === 6 &&
+                                "text-[color:var(--weekend-saturday)]",
+                              !isToday &&
+                                !isG1 &&
+                                weekend &&
+                                utcDay === 0 &&
+                                "text-[color:var(--weekend-sunday)]",
                             )}
                           >
                             {formatTraditionalDayCell(traditional.day, locale)}

@@ -195,7 +195,9 @@ describe("ja / ko / vi strict traditional vocabulary", () => {
   it("Vietnamese dictionary allows only Vietnamese vocabulary and standard identifiers", () => {
     const violations: string[] = [];
     for (const [key, value] of Object.entries(vi)) {
-      if (key === "weekdayShort.6" && value === "CN") continue; // Chủ Nhật
+      // CLDR weekday shorts: T2–T7 / CN (Thứ Hai…Thứ Bảy / Chủ Nhật)
+      if (/^weekdayShort\.[0-5]$/.test(key) && /^T[2-7]$/.test(value)) continue;
+      if (key === "weekdayShort.6" && value === "CN") continue;
       const remaining = value
         .normalize("NFC")
         .replace(/\{n\}/g, " ")

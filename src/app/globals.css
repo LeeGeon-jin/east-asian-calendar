@@ -23,6 +23,8 @@
   --glass-bg: rgba(255, 255, 255, 0.72);
   --glass-border: rgba(0, 0, 0, 0.08);
   --event-pill-bg: rgba(0, 0, 0, 0.06);
+  --weekend-saturday: #007aff;
+  --weekend-sunday: #ff3b30;
   --sheet-bg: #f2f2f7;
   --sheet-bg-translucent: color-mix(in srgb, #f2f2f7 80%, transparent);
   --segment-track: rgba(118, 118, 128, 0.16);
@@ -45,6 +47,8 @@
   --glass-bg: rgba(44, 44, 46, 0.72);
   --glass-border: rgba(255, 255, 255, 0.12);
   --event-pill-bg: rgba(255, 255, 255, 0.1);
+  --weekend-saturday: #0a84ff;
+  --weekend-sunday: #ff453a;
   --sheet-bg: #1c1c1e;
   --sheet-bg-translucent: color-mix(in srgb, #1c1c1e 80%, transparent);
   --segment-track: rgba(118, 118, 128, 0.24);
@@ -62,6 +66,8 @@
     --glass-bg: rgba(44, 44, 46, 0.72);
     --glass-border: rgba(255, 255, 255, 0.12);
     --event-pill-bg: rgba(255, 255, 255, 0.1);
+    --weekend-saturday: #0a84ff;
+    --weekend-sunday: #ff453a;
     --sheet-bg: #1c1c1e;
     --sheet-bg-translucent: color-mix(in srgb, #1c1c1e 80%, transparent);
     --segment-track: rgba(118, 118, 128, 0.24);

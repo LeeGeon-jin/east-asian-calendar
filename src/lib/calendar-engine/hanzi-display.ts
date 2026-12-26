@@ -375,6 +375,9 @@ const UI_LABEL_SIDE: Partial<
     "settings.language": "言語顯示", // Ngôn ngữ hiển thị
     "settings.theme": "色態交面", // Sắc thái giao diện
     "settings.calendarSystem": "系曆", // Hệ lịch
+    "settings.weekStart": "𣈜頭旬", // Ngày đầu tuần
+    "settings.weekStart.monday": "次𠄩", // Thứ Hai
+    "settings.weekStart.sunday": "主日", // Chủ Nhật
     "settings.festivals": "禮會 & 文化", // Lễ hội & văn hóa
     "settings.festivals.solarTerms": "𠄩𨒒四節氣",
     "settings.festivals.ganZhi": "干支",
@@ -406,6 +409,9 @@ const UI_LABEL_SIDE: Partial<
     "settings.language": "顯示語言",
     "settings.theme": "主題",
     "settings.calendarSystem": "曆法體系",
+    "settings.weekStart": "一週起始日",
+    "settings.weekStart.monday": "週一",
+    "settings.weekStart.sunday": "週日",
     "settings.festivals": "節慶與文化",
     "settings.festivals.solarTerms": "二十四節氣",
     "settings.data": "資料",
@@ -445,6 +451,9 @@ const UI_LABEL_SIDE: Partial<
     "settings.language": "表示 言語",
     "settings.theme": "畫面 色調",
     "settings.calendarSystem": "曆法 體系",
+    "settings.weekStart": "週 始作 曜日",
+    "settings.weekStart.monday": "月曜日",
+    "settings.weekStart.sunday": "日曜日",
     "settings.festivals": "名節과 文化",
     "settings.festivals.solarTerms": "二十四節氣",
     "settings.festivals.ganZhi": "干支",

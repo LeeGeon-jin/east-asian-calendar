@@ -5,10 +5,14 @@ import { useApp } from "@/app/providers";
 import {
   formatTraditionalDateTitle,
   formatTraditionalDay,
+  formatYmd,
+  mondayBasedWeekday,
+  parseYmd,
+  startOfWeekYmd,
   todayInSystem,
   toTraditional,
-  formatYmd,
-  parseYmd,
+  utcWeekday,
+  weekdayColumnOrder,
   weekdayShortParts,
 } from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
@@ -30,13 +34,6 @@ function addDays(ymd: string, delta: number): string {
   });
 }
 
-function startOfWeekMonday(ymd: string): string {
-  const g = parseYmd(ymd);
-  const dt = new Date(Date.UTC(g.year, g.month - 1, g.day));
-  const dow = (dt.getUTCDay() + 6) % 7;
-  return addDays(ymd, -dow);
-}
-
 export function WeekView({ onOpenDetail }: WeekViewProps) {
   const {
     settings,
@@ -49,6 +46,7 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
   } = useApp();
   const system = settings.calendarSystem;
   const sideBySide = settings.hanziSideBySide;
+  const weekStartPref = settings.weekStart;
   const today = todayInSystem(system);
   const [now, setNow] = useState(() => new Date());
 
@@ -57,17 +55,15 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
     return () => clearInterval(id);
   }, []);
 
-  const weekStart = startOfWeekMonday(selectedYmd);
+  const weekStartYmd = startOfWeekYmd(selectedYmd, weekStartPref);
   const weekDays = useMemo(
-    () => Array.from({ length: 7 }, (_, i) => addDays(weekStart, i)),
-    [weekStart],
+    () => Array.from({ length: 7 }, (_, i) => addDays(weekStartYmd, i)),
+    [weekStartYmd],
   );
+  const columnWeekdays = weekdayColumnOrder(weekStartPref);
 
   const trad = toTraditional(selectedYmd, system, locale);
-  const weekdayIdx = (() => {
-    const g = parseYmd(selectedYmd);
-    return (new Date(Date.UTC(g.year, g.month - 1, g.day)).getUTCDay() + 6) % 7;
-  })();
+  const weekdayIdx = mondayBasedWeekday(selectedYmd);
 
   const dayItems = itemsForGregorianDate(
     selectedYmd,
@@ -94,6 +90,8 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
           const tr = toTraditional(ymd, system, locale);
           const isSel = ymd === selectedYmd;
           const isToday = ymd === today;
+          const mondayIdx = columnWeekdays[i];
+          const jsDay = utcWeekday(ymd);
           return (
             <button
               key={ymd}
@@ -103,13 +101,19 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
             >
               {(() => {
                 const wd = weekdayShortParts(
-                  i,
-                  t(`weekdayShort.${i}` as "weekdayShort.0"),
+                  mondayIdx,
+                  t(`weekdayShort.${mondayIdx}` as "weekdayShort.0"),
                   locale,
                   sideBySide,
                 );
                 return (
-                  <span className="flex flex-col items-center text-[11px] leading-tight text-[color:var(--foreground-secondary)]">
+                  <span
+                    className={cn(
+                      "flex flex-col items-center text-[11px] leading-tight text-[color:var(--foreground-secondary)]",
+                      jsDay === 6 && "text-[color:var(--weekend-saturday)]",
+                      jsDay === 0 && "text-[color:var(--weekend-sunday)]",
+                    )}
+                  >
                     <span>{wd.primary}</span>
                     {wd.hanzi ? (
                       <span className="text-[10px] opacity-80">{wd.hanzi}</span>
@@ -123,7 +127,19 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
                   (isSel || isToday) && "today-circle",
                 )}
               >
-                <span className="text-[15px] font-semibold leading-none">
+                <span
+                  className={cn(
+                    "text-[15px] font-semibold leading-none",
+                    !isSel &&
+                      !isToday &&
+                      jsDay === 6 &&
+                      "text-[color:var(--weekend-saturday)]",
+                    !isSel &&
+                      !isToday &&
+                      jsDay === 0 &&
+                      "text-[color:var(--weekend-sunday)]",
+                  )}
+                >
                   {formatTraditionalDay(tr.day, locale)}
                 </span>
                 <span className="text-[10px] leading-none opacity-80">
