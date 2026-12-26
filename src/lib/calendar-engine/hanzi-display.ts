@@ -1,9 +1,10 @@
-import { yearPillar } from "@nhatnguyet/am-lich";
-import type { AppLocale } from "./types";
+import { dayPillar, yearPillar } from "@nhatnguyet/am-lich";
+import type { AppLocale, GregorianDate } from "./types";
 import {
   formatGregorianDate,
   formatTraditionalDay,
   formatTraditionalMonth,
+  formatYmd,
 } from "./adapter";
 
 /** Locales that benefit from traditional Hanzi / Han-Nom side-by-side (CJK UIs already are Hanzi). */
@@ -107,6 +108,81 @@ export function getYearStemBranchLocalized(
 /** Always traditional Chinese characters for a year pillar. */
 export function getYearStemBranchHanzi(traditionalYear: number): string {
   return yearPillar(traditionalYear, { lang: "zh", terms: "han" }).label;
+}
+
+function solarYmd(date: string | GregorianDate): string {
+  return typeof date === "string" ? date : formatYmd(date);
+}
+
+/**
+ * Localized day stem-branch for the active UI language.
+ * - vi → quốc ngữ (`Giáp Tuất`)
+ * - ko → Hangul (`갑술`)
+ * - zh-CN / zh-TW / ja / en → traditional Hanzi (`甲戌`)
+ *   (English day pillars stay Hanzi so side-by-side never duplicates.)
+ */
+export function getDayStemBranchLocalized(
+  date: string | GregorianDate,
+  locale: AppLocale,
+): string {
+  const solarDate = solarYmd(date);
+  if (locale === "ko") {
+    const p = dayPillar(solarDate, { lang: "zh", terms: "han" });
+    return `${STEM_KO[p.stemIndex]}${BRANCH_KO[p.branchIndex]}`;
+  }
+  if (locale === "vi") {
+    return dayPillar(solarDate, { lang: "vi" }).label;
+  }
+  return dayPillar(solarDate, { lang: "zh", terms: "han" }).label;
+}
+
+/** Always traditional Chinese characters for a day pillar. */
+export function getDayStemBranchHanzi(date: string | GregorianDate): string {
+  return dayPillar(solarYmd(date), { lang: "zh", terms: "han" }).label;
+}
+
+/**
+ * Join localized stem-branch with traditional Hanzi using a single space
+ * (no middle dot). Used for day pillars on the Gregorian line.
+ */
+export function joinStemBranchWithHanzi(
+  primary: string,
+  hanzi?: string,
+): string {
+  if (!hanzi) return primary;
+  return `${primary} ${hanzi}`;
+}
+
+/**
+ * Day stem-branch, optionally with Hanzi side-by-side via a single space.
+ * Examples (ON): `Giáp Tuất 甲戌` / `갑술 甲戌`
+ * CJK / English already-Hanzi locales never duplicate.
+ */
+export function formatDayStemBranch(
+  date: string | GregorianDate,
+  locale: AppLocale,
+  sideBySide: boolean,
+): string {
+  const primary = getDayStemBranchLocalized(date, locale);
+  if (!sideBySide || !localeShowsHanziSideBySide(locale)) return primary;
+  const hanzi = getDayStemBranchHanzi(date);
+  if (hanzi === primary) return primary;
+  return joinStemBranchWithHanzi(primary, hanzi);
+}
+
+/**
+ * Gregorian date line with optional day stem-branch:
+ * `26-12-2026 · Giáp Tuất 甲戌` / `2026-12-26 · 갑술 甲戌`.
+ */
+export function formatSolarDateWithDayStem(
+  date: string | GregorianDate,
+  locale: AppLocale,
+  options: { showGanZhi: boolean; sideBySide: boolean },
+): string {
+  const solarDate = solarYmd(date);
+  const gregorian = formatGregorianDate(solarDate, locale);
+  if (!options.showGanZhi) return gregorian;
+  return `${gregorian} · ${formatDayStemBranch(solarDate, locale, options.sideBySide)}`;
 }
 
 /**

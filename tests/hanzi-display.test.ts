@@ -1,11 +1,13 @@
 import { describe, expect, it } from "vitest";
 import {
+  formatDayStemBranch,
   formatDetailDateLine,
   formatEventFormLabel,
   formatSettingsLabel,
   formatFestivalTitle,
   formatMonthSectionTitle,
   formatMonthTitle,
+  formatSolarDateWithDayStem,
   formatTraditionalDateTitle,
   DAY_NOM_VI,
   formatTraditionalDayHanziKo,
@@ -16,6 +18,8 @@ import {
   formatVietnameseDayMonth,
   formatYearStemBranch,
   formatYearViewTitle,
+  getDayStemBranchHanzi,
+  getDayStemBranchLocalized,
   getYearStemBranchLocalized,
   localeShowsHanziSideBySide,
   MONTH_NOM_VI,
@@ -83,6 +87,69 @@ describe("Vietnamese word-for-word Hán-Nôm months", () => {
     expect(formatMonthTitle(6, true, "vi", true)).toBe(
       "tháng Sáu nhuận · 𣎃𦒹潤",
     );
+  });
+});
+
+describe("day stem-branch with hanziSideBySide (space, no ·)", () => {
+  const ymd = "2026-12-26";
+
+  it("Vietnamese pairs quốc ngữ with Hanzi via a single space", () => {
+    expect(getDayStemBranchLocalized(ymd, "vi")).toBe("Giáp Tuất");
+    expect(getDayStemBranchHanzi(ymd)).toBe("甲戌");
+    expect(formatDayStemBranch(ymd, "vi", true)).toBe("Giáp Tuất 甲戌");
+    expect(formatDayStemBranch(ymd, "vi", false)).toBe("Giáp Tuất");
+    expect(formatDayStemBranch(ymd, "vi", true)).not.toMatch(/·/);
+    expect(
+      formatSolarDateWithDayStem(ymd, "vi", {
+        showGanZhi: true,
+        sideBySide: true,
+      }),
+    ).toBe("26-12-2026 · Giáp Tuất 甲戌");
+    expect(
+      formatSolarDateWithDayStem(ymd, "vi", {
+        showGanZhi: true,
+        sideBySide: false,
+      }),
+    ).toBe("26-12-2026 · Giáp Tuất");
+    expect(
+      formatSolarDateWithDayStem(ymd, "vi", {
+        showGanZhi: false,
+        sideBySide: true,
+      }),
+    ).toBe("26-12-2026");
+  });
+
+  it("Korean pairs Hangul with Hanzi via a single space", () => {
+    expect(getDayStemBranchLocalized(ymd, "ko")).toBe("갑술");
+    expect(formatDayStemBranch(ymd, "ko", true)).toBe("갑술 甲戌");
+    expect(formatDayStemBranch(ymd, "ko", false)).toBe("갑술");
+    expect(formatDayStemBranch(ymd, "ko", true)).not.toMatch(/·/);
+    expect(
+      formatSolarDateWithDayStem(ymd, "ko", {
+        showGanZhi: true,
+        sideBySide: true,
+      }),
+    ).toBe("2026-12-26 · 갑술 甲戌");
+    expect(
+      formatSolarDateWithDayStem(ymd, "ko", {
+        showGanZhi: true,
+        sideBySide: false,
+      }),
+    ).toBe("2026-12-26 · 갑술");
+  });
+
+  it("does not duplicate Hanzi for zh-CN / zh-TW / ja / en", () => {
+    for (const locale of ["zh-CN", "zh-TW", "ja", "en"] as const) {
+      expect(getDayStemBranchLocalized(ymd, locale)).toBe("甲戌");
+      expect(formatDayStemBranch(ymd, locale, true)).toBe("甲戌");
+      expect(formatDayStemBranch(ymd, locale, false)).toBe("甲戌");
+      expect(
+        formatSolarDateWithDayStem(ymd, locale, {
+          showGanZhi: true,
+          sideBySide: true,
+        }),
+      ).toBe("2026-12-26 · 甲戌");
+    }
   });
 });
 
