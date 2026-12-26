@@ -8,6 +8,7 @@ import {
   VIETNAMESE_FESTIVALS,
   JAPANESE_FESTIVALS,
   SOLAR_TERM_FESTIVALS,
+  SANFU_SHUJIU_MARKERS,
 } from "@/data/festivals";
 
 /** Western/English loanwords forbidden in Korean UI (hangul transliterations). */
@@ -87,6 +88,7 @@ function festivalLocaleBlob(
     ...VIETNAMESE_FESTIVALS,
     ...JAPANESE_FESTIVALS,
     ...SOLAR_TERM_FESTIVALS,
+    ...SANFU_SHUJIU_MARKERS,
   ];
   return packs
     .map((f) => `${f.titles[locale]}\n${f.introductions[locale]}`)

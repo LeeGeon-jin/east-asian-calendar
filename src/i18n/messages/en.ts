@@ -41,8 +41,9 @@ const en = {
   "settings.weekStart.sunday": "Sunday",
   "settings.festivals": "Festivals & culture",
   "settings.festivals.solarTerms": "Twenty-Four Solar Terms",
-  "settings.festivals.ganZhi": "Stem-Branch (Gan-Zhi)",
+  "settings.festivals.ganZhi": "Day Stem-Branch",
   "settings.festivals.hanziSideBySide": "Show traditional Hanzi / Han-Nom side-by-side",
+  "settings.festivals.sanfuShujiu": "Sanfu & Shujiu",
   "settings.festivals.rokuyo": "Japanese Rokuyo",
   "settings.festivals.pack.ethnic": "Ethnic minority festivals (coming in Step 2)",
   "settings.festivals.pack.regional": "Regional folk festivals (coming in Step 2)",
@@ -161,6 +162,7 @@ const en = {
   // Categories
   "category.festival": "Traditional festivals",
   "category.solarTerm": "Twenty-Four Solar Terms",
+  "category.sanfuShujiu": "Sanfu & Shujiu",
   "category.user": "My events",
   "category.cn": "Chinese traditional",
   "category.kr": "Korean traditional",

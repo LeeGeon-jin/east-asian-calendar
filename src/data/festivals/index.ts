@@ -6,6 +6,7 @@ import korean from "./korean.json";
 import vietnamese from "./vietnamese.json";
 import japanese from "./japanese.json";
 import solarTerms from "./solar-terms.json";
+import sanfuShujiu from "./sanfu-shujiu.json";
 
 function parseAll(raw: unknown[]): FestivalEntry[] {
   return raw.map((r) => FestivalEntrySchema.parse(r));
@@ -16,6 +17,7 @@ export const KOREAN_FESTIVALS = parseAll(korean as unknown[]);
 export const VIETNAMESE_FESTIVALS = parseAll(vietnamese as unknown[]);
 export const JAPANESE_FESTIVALS = parseAll(japanese as unknown[]);
 export const SOLAR_TERM_FESTIVALS = parseAll(solarTerms as unknown[]);
+export const SANFU_SHUJIU_MARKERS = parseAll(sanfuShujiu as unknown[]);
 
 export function getBaseFestivals(system: CalendarSystem): FestivalEntry[] {
   switch (system) {
@@ -49,7 +51,7 @@ export type DayItem = {
   hanzi?: string;
   color: string;
   image?: string;
-  kind: "festival" | "solarTerm" | "user";
+  kind: "festival" | "solarTerm" | "seasonalMarker" | "user";
   allDay: boolean;
   startTime?: string;
   introduction?: string;

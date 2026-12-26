@@ -44,6 +44,8 @@ export const SettingsSchema = z.object({
   showSolarTerms: z.boolean().default(true),
   showGanZhi: z.boolean().default(false),
   hanziSideBySide: z.boolean().default(true),
+  /** Sanfu (三伏) & Shujiu (数九) seasonal first-day markers. */
+  showSanfuShujiu: z.boolean().default(true),
   showRokuyo: z.boolean().default(false),
   /** Kept for old backup JSON compatibility; both Xiaonian days always display. */
   xiaonianDay: z.union([z.literal(23), z.literal(24)]).default(23),
@@ -69,6 +71,7 @@ export const DEFAULT_SETTINGS: AppSettings = {
   showSolarTerms: true,
   showGanZhi: false,
   hanziSideBySide: true,
+  showSanfuShujiu: true,
   showRokuyo: false,
   xiaonianDay: 23,
   packEthnic: false,

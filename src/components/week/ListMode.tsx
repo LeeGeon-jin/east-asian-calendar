@@ -105,7 +105,13 @@ export function ListMode({ onOpenDetail }: ListModeProps) {
                     className="flex h-7 w-7 items-center justify-center rounded-full text-[12px] text-white"
                     style={{ background: item.color }}
                   >
-                    {item.kind === "solarTerm" ? "节" : item.kind === "user" ? "◦" : "★"}
+                    {item.kind === "solarTerm"
+                      ? "节"
+                      : item.kind === "seasonalMarker"
+                        ? "候"
+                        : item.kind === "user"
+                          ? "◦"
+                          : "★"}
                   </span>
                   <SideBySideTitle
                     className="min-w-0 flex-1 font-medium"

@@ -5,6 +5,7 @@ import { useApp } from "@/app/providers";
 import { BottomSheet } from "./BottomSheet";
 import {
   getBaseFestivals,
+  SANFU_SHUJIU_MARKERS,
   SOLAR_TERM_FESTIVALS,
   localizeFestival,
 } from "@/data/festivals";
@@ -45,7 +46,8 @@ export function EventDetailSheet() {
   const user = events.find((e) => e.id === detailId);
   const festival =
     getBaseFestivals(system).find((f) => f.id === detailId) ||
-    SOLAR_TERM_FESTIVALS.find((f) => f.id === detailId);
+    SOLAR_TERM_FESTIVALS.find((f) => f.id === detailId) ||
+    SANFU_SHUJIU_MARKERS.find((f) => f.id === detailId);
 
   const localized = festival ? localizeFestival(festival, locale) : null;
   const rawTitle =
@@ -75,6 +77,7 @@ export function EventDetailSheet() {
     !imageFailed &&
     (item?.kind === "festival" ||
       item?.kind === "solarTerm" ||
+      item?.kind === "seasonalMarker" ||
       Boolean(festival));
 
   return (
@@ -160,26 +163,34 @@ export function EventDetailSheet() {
               locale === "vi" && sideBySide ? "font-nom" : undefined
             }
           >
-            {item?.kind === "solarTerm"
+            {item?.kind === "solarTerm" || festival?.type === "solarTerm"
               ? formatEventFormLabel(
                   "category.solarTerm",
                   t("category.solarTerm"),
                   locale,
                   sideBySide,
                 )
-              : item?.kind === "user"
+              : item?.kind === "seasonalMarker" ||
+                  festival?.type === "seasonalMarker"
                 ? formatEventFormLabel(
-                    "category.user",
-                    t("category.user"),
+                    "category.sanfuShujiu",
+                    t("category.sanfuShujiu"),
                     locale,
                     sideBySide,
                   )
-                : formatEventFormLabel(
-                    `category.${system}`,
-                    t(`category.${system}` as "category.cn"),
-                    locale,
-                    sideBySide,
-                  )}
+                : item?.kind === "user"
+                  ? formatEventFormLabel(
+                      "category.user",
+                      t("category.user"),
+                      locale,
+                      sideBySide,
+                    )
+                  : formatEventFormLabel(
+                      `category.${system}`,
+                      t(`category.${system}` as "category.cn"),
+                      locale,
+                      sideBySide,
+                    )}
           </span>
         </div>
       </div>

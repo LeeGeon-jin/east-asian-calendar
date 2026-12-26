@@ -5,6 +5,7 @@ import {
   VIETNAMESE_FESTIVALS,
   JAPANESE_FESTIVALS,
   SOLAR_TERM_FESTIVALS,
+  SANFU_SHUJIU_MARKERS,
 } from "@/data/festivals";
 
 const ALL = [
@@ -13,6 +14,7 @@ const ALL = [
   ...VIETNAMESE_FESTIVALS,
   ...JAPANESE_FESTIVALS,
   ...SOLAR_TERM_FESTIVALS,
+  ...SANFU_SHUJIU_MARKERS,
 ];
 
 const LOCALES = ["zh-CN", "zh-TW", "en", "ja", "ko", "vi"] as const;
@@ -51,10 +53,12 @@ describe("festival packs", () => {
     }
   });
 
-  it("uses local /festivals/<id>.webp images or intentionally empty (cn-hanyi)", () => {
+  it("uses local /festivals/<id>.webp images or intentionally empty (cn-hanyi, sanfu/shujiu)", () => {
     for (const f of ALL) {
       if (!f.image) {
-        expect(f.id).toBe("cn-hanyi");
+        expect(
+          f.id === "cn-hanyi" || f.type === "seasonalMarker",
+        ).toBe(true);
         expect(f.image).toBe("");
         expect(f.imageCredit ?? "").toBe("");
         continue;
@@ -62,6 +66,14 @@ describe("festival packs", () => {
       expect(f.image).toBe(`/festivals/${f.id}.webp`);
       expect(f.image).not.toMatch(/upload\.wikimedia\.org/);
       expect(f.imageCredit?.length ?? 0).toBeGreaterThan(0);
+    }
+  });
+
+  it("has 12 Sanfu/Shujiu seasonal markers with 6-locale intros", () => {
+    expect(SANFU_SHUJIU_MARKERS).toHaveLength(12);
+    for (const m of SANFU_SHUJIU_MARKERS) {
+      expect(m.type).toBe("seasonalMarker");
+      expect(m.system).toBe("all");
     }
   });
 });

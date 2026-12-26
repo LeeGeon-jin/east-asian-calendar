@@ -290,9 +290,9 @@ export function SettingsSheet() {
 
           <Section title={label("settings.festivals")}>
             <Toggle
-              label={label("settings.festivals.solarTerms")}
-              checked={settings.showSolarTerms}
-              onChange={(v) => toggle("showSolarTerms", v)}
+              label={label("settings.festivals.hanziSideBySide")}
+              checked={settings.hanziSideBySide}
+              onChange={(v) => toggle("hanziSideBySide", v)}
             />
             <Toggle
               label={label("settings.festivals.ganZhi")}
@@ -300,14 +300,14 @@ export function SettingsSheet() {
               onChange={(v) => toggle("showGanZhi", v)}
             />
             <Toggle
-              label={label("settings.festivals.hanziSideBySide")}
-              checked={settings.hanziSideBySide}
-              onChange={(v) => toggle("hanziSideBySide", v)}
+              label={label("settings.festivals.solarTerms")}
+              checked={settings.showSolarTerms}
+              onChange={(v) => toggle("showSolarTerms", v)}
             />
             <Toggle
-              label={label("settings.festivals.rokuyo")}
-              checked={settings.showRokuyo}
-              onChange={(v) => toggle("showRokuyo", v)}
+              label={label("settings.festivals.sanfuShujiu")}
+              checked={settings.showSanfuShujiu}
+              onChange={(v) => toggle("showSanfuShujiu", v)}
             />
             <Toggle
               label={t("settings.festivals.pack.ethnic")}
@@ -328,6 +328,11 @@ export function SettingsSheet() {
               label={t("settings.festivals.pack.buddhist")}
               checked={settings.packBuddhist}
               onChange={(v) => toggle("packBuddhist", v)}
+            />
+            <Toggle
+              label={label("settings.festivals.rokuyo")}
+              checked={settings.showRokuyo}
+              onChange={(v) => toggle("showRokuyo", v)}
             />
           </Section>
 

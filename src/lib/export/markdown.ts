@@ -27,6 +27,7 @@ export function exportColoredMarkdown(
   const kindKeys = {
     festival: "category.festival",
     solarTerm: "category.solarTerm",
+    seasonalMarker: "category.sanfuShujiu",
     user: "category.user",
   } as const;
   for (const day of days) {

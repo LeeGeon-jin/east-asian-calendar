@@ -478,9 +478,11 @@ const UI_LABEL_SIDE: Partial<
     "settings.weekStart": "𣈜頭旬", // Ngày đầu tuần
     "settings.festivals": "禮會 & 文化", // Lễ hội & văn hóa
     "settings.festivals.solarTerms": "𠄩𨒒四節氣",
-    "settings.festivals.ganZhi": "干支",
+    "settings.festivals.ganZhi": "日干支",
     "settings.festivals.hanziSideBySide": "顯示𡨸漢 / 喃雙雙",
+    "settings.festivals.sanfuShujiu": "數伏與數九",
     "settings.festivals.rokuyo": "六曜日本",
+    "category.sanfuShujiu": "數伏與數九",
     "settings.data": "抄留與料",
     "settings.background": "形𡋂", // Hình nền — nền=𡋂
     // Preview is a section heading (not a background image name).
@@ -512,6 +514,9 @@ const UI_LABEL_SIDE: Partial<
     "settings.weekStart.sunday": "周日",
     "settings.festivals": "節慶與文化",
     "settings.festivals.solarTerms": "二十四節氣",
+    "settings.festivals.ganZhi": "日干支",
+    "settings.festivals.sanfuShujiu": "數伏與數九",
+    "category.sanfuShujiu": "數伏與數九",
     "settings.data": "資料",
     "settings.background": "背景",
     "settings.background.preview": "預覽",
@@ -554,9 +559,11 @@ const UI_LABEL_SIDE: Partial<
     "settings.weekStart.sunday": "日曜日",
     "settings.festivals": "名節과 文化",
     "settings.festivals.solarTerms": "二十四節氣",
-    "settings.festivals.ganZhi": "干支",
+    "settings.festivals.ganZhi": "日干支",
     "settings.festivals.hanziSideBySide": "傳統 漢字 倂記",
+    "settings.festivals.sanfuShujiu": "三伏·數九",
     "settings.festivals.rokuyo": "日本 六曜",
+    "category.sanfuShujiu": "三伏·數九",
     "settings.data": "資料 保管",
     "settings.background": "背景",
     // 미리보기 is pure native Korean — no Hanja mapping (heading stays Hangul-only).
