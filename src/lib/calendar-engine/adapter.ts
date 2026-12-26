@@ -317,22 +317,6 @@ const MONTH_JA = [
   "師走",
 ];
 
-const MONTH_KO = [
-  "",
-  "정월",
-  "2월",
-  "3월",
-  "4월",
-  "5월",
-  "6월",
-  "7월",
-  "8월",
-  "9월",
-  "10월",
-  "동짓달",
-  "섣달",
-];
-
 const MONTH_VI = [
   "",
   "Giêng",
@@ -368,8 +352,7 @@ export function formatTraditionalMonth(
     return isLeapMonth ? `閏${base}` : base;
   }
   if (locale === "ko") {
-    if (isLeapMonth) return `윤${month}월`;
-    return MONTH_KO[month] ?? `${month}월`;
+    return isLeapMonth ? `윤${month}월` : `${month}월`;
   }
   if (locale === "vi") {
     const base = `tháng ${MONTH_VI[month] ?? month}`;

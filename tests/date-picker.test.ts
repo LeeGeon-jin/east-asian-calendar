@@ -87,9 +87,11 @@ describe("traditional month options with dynamic leap month", () => {
     expect(formatTraditionalMonth(6, true, "ja")).toBe("閏水無月");
     expect(formatTraditionalMonth(6, true, "en")).toBe("Leap Month 6");
     expect(formatTraditionalMonth(6, false, "ja")).toBe("水無月");
-    expect(formatTraditionalMonth(1, false, "ko")).toBe("정월");
-    expect(formatTraditionalMonth(11, false, "ko")).toBe("동짓달");
-    expect(formatTraditionalMonth(12, false, "ko")).toBe("섣달");
+    expect(formatTraditionalMonth(1, false, "ko")).toBe("1월");
+    expect(formatTraditionalMonth(11, false, "ko")).toBe("11월");
+    expect(formatTraditionalMonth(12, false, "ko")).toBe("12월");
+    expect(formatTraditionalMonth(1, true, "ko")).toBe("윤1월");
+    expect(formatTraditionalMonth(12, true, "ko")).toBe("윤12월");
     expect(formatTraditionalMonth(11, false, "zh-CN")).toBe("冬月");
     expect(formatTraditionalMonth(12, false, "zh-CN")).toBe("腊月");
     expect(formatTraditionalMonth(1, false, "en")).toBe("Month 1");
