@@ -969,6 +969,12 @@ describe("Settings sheet side-by-side labels", () => {
       formatEventFormLabel("category.minnanTaiwan", "민남·대만", "ko", true),
     ).toBe("민남·대만 · 閩南·臺灣");
     expect(
+      formatSettingsLabel("settings.packs.hakka", "객가", "ko", true),
+    ).toBe("객가 · 客家");
+    expect(
+      formatEventFormLabel("category.hakka", "객가", "ko", true),
+    ).toBe("객가 · 客家");
+    expect(
       formatSettingsLabel(
         "settings.packs.ethnic",
         "중국 소수민족",
@@ -1061,6 +1067,12 @@ describe("Settings sheet side-by-side labels", () => {
         true,
       ),
     ).toBe("Mân Nam · Đài Loan · 閩南·臺灣");
+    expect(
+      formatSettingsLabel("settings.packs.hakka", "Khách Gia", "vi", true),
+    ).toBe("Khách Gia · 客家");
+    expect(
+      formatEventFormLabel("category.hakka", "Khách Gia", "vi", true),
+    ).toBe("Khách Gia · 客家");
     expect(
       formatSettingsLabel(
         "settings.packs.ethnic",
@@ -1186,6 +1198,12 @@ describe("Settings sheet side-by-side labels", () => {
         true,
       ),
     ).toBe("Minnan · Taiwan · 閩南·臺灣");
+    expect(
+      formatSettingsLabel("settings.packs.hakka", "Hakka", "en", true),
+    ).toBe("Hakka · 客家");
+    expect(
+      formatEventFormLabel("category.hakka", "Hakka", "en", true),
+    ).toBe("Hakka · 客家");
     expect(
       formatSettingsLabel(
         "settings.packs.ethnic",

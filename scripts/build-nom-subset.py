@@ -15,6 +15,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import json
 import pathlib
 import re
 import sys
@@ -252,10 +253,38 @@ def main() -> None:
         print(f"Added {len(extra)} from {args.unicodes_file}")
 
     required, optional_ui = scrape_required_from_ts(HANZI_DISPLAY)
+    hakka = json.loads(
+        (ROOT / "src" / "data" / "festivals" / "hakka.json").read_text(encoding="utf-8")
+    )
+    for festival in hakka:
+        texts = [
+            festival["hanzi"]["vi"],
+            festival["titles"]["vi"],
+            festival["introductions"]["vi"],
+        ]
+        for text in texts:
+            for ch in text:
+                o = ord(ch)
+                if (
+                    0x2E80 <= o <= 0x2FDF
+                    or 0x3000 <= o <= 0x303F
+                    or 0x3400 <= o <= 0x9FFF
+                    or 0xF900 <= o <= 0xFAFF
+                    or 0x20000 <= o <= 0x323AF
+                ):
+                    required.add(o)
     print(
         f"Scraped {len(required)} required + {len(optional_ui)} UI "
         f"codepoints from {HANZI_DISPLAY.name}"
     )
+
+    # Rare Hakka characters (e.g. 𪹚 in 苗栗𪹚龙) need a bundled fallback glyph.
+    for festival in hakka:
+        texts = [festival.get("imageCredit", "")]
+        for field in ("hanzi", "titles", "introductions"):
+            texts.extend(festival[field].values())
+        for text in texts:
+            required.update(ord(ch) for ch in text if 0x20000 <= ord(ch) <= 0x323AF)
 
     source_cps = cmap_codepoints(args.source)
     missing_required = sorted(cp for cp in required if cp not in source_cps)

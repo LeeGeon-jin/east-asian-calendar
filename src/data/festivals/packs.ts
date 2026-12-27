@@ -6,11 +6,13 @@ import type { FestivalEntry, FestivalPackId } from "./schema";
  * Distinct accent colors for optional expansion packs.
  * Kept separate from the four base regional calendars
  * (cn mixed / kr #FF375F / vi #30D158 / jp #FF9F0A).
+ * Hakka uses traditional indigo-violet `#6D4C9E`.
  * Mahayana Buddhist uses warm saffron/amber gold `#C99716`.
  */
 export const PACK_COLORS: Record<FestivalPackId, string> = {
   chaoshan: "#C45C26",
   "minnan-taiwan": "#2F6FED",
+  hakka: "#6D4C9E",
   buddhist: "#C99716",
   daoist: "#0F8A6B",
   ethnic: "#AC8E68",
@@ -23,6 +25,7 @@ export function packCategoryMessageKey(
   MessageKey,
   | "category.chaoshan"
   | "category.minnanTaiwan"
+  | "category.hakka"
   | "category.buddhist"
   | "category.daoist"
   | "category.ethnic"
@@ -32,6 +35,8 @@ export function packCategoryMessageKey(
       return "category.chaoshan";
     case "minnan-taiwan":
       return "category.minnanTaiwan";
+    case "hakka":
+      return "category.hakka";
     case "buddhist":
       return "category.buddhist";
     case "daoist":
