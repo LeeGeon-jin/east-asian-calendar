@@ -17,6 +17,7 @@ describe("Chinese regional folk pack settings", () => {
     expect(DEFAULT_SETTINGS.packHakka).toBe(false);
     expect(DEFAULT_SETTINGS.packGuangfu).toBe(false);
     expect(DEFAULT_SETTINGS.packMindong).toBe(false);
+    expect(DEFAULT_SETTINGS.packZhenan).toBe(false);
 
     const parsed = SettingsSchema.parse({ id: "app" });
     expect(parsed.packChaoshan).toBe(false);
@@ -25,6 +26,7 @@ describe("Chinese regional folk pack settings", () => {
     expect(parsed.packHakka).toBe(false);
     expect(parsed.packGuangfu).toBe(false);
     expect(parsed.packMindong).toBe(false);
+    expect(parsed.packZhenan).toBe(false);
   });
 
   it("loads omitted pack fields as false for backward compatibility", () => {
@@ -45,6 +47,7 @@ describe("Chinese regional folk pack settings", () => {
     expect(parsed.packHakka).toBe(false);
     expect(parsed.packGuangfu).toBe(false);
     expect(parsed.packMindong).toBe(false);
+    expect(parsed.packZhenan).toBe(false);
   });
 
   it("persists toggled regional folk packs through schema parse", () => {
@@ -56,6 +59,7 @@ describe("Chinese regional folk pack settings", () => {
       packHakka: true,
       packGuangfu: true,
       packMindong: true,
+      packZhenan: true,
     });
     expect(toggled.packChaoshan).toBe(true);
     expect(toggled.packMinnanTaiwan).toBe(true);
@@ -63,23 +67,26 @@ describe("Chinese regional folk pack settings", () => {
     expect(toggled.packHakka).toBe(true);
     expect(toggled.packGuangfu).toBe(true);
     expect(toggled.packMindong).toBe(true);
+    expect(toggled.packZhenan).toBe(true);
 
     for (const [key, flag] of [
       ["packChaoshan", "packChaoshan"],
       ["packMinnanTaiwan", "packMinnanTaiwan"],
-      ["packJiangnan", "packJiangnan"],
       ["packHakka", "packHakka"],
       ["packGuangfu", "packGuangfu"],
       ["packMindong", "packMindong"],
+      ["packZhenan", "packZhenan"],
+      ["packJiangnan", "packJiangnan"],
     ] as const) {
       const only = SettingsSchema.parse({
         ...DEFAULT_SETTINGS,
         packChaoshan: false,
         packMinnanTaiwan: false,
-        packJiangnan: false,
         packHakka: false,
         packGuangfu: false,
         packMindong: false,
+        packZhenan: false,
+        packJiangnan: false,
         [flag]: true,
       });
       expect(only.packChaoshan).toBe(flag === "packChaoshan");
@@ -88,6 +95,7 @@ describe("Chinese regional folk pack settings", () => {
       expect(only.packHakka).toBe(flag === "packHakka");
       expect(only.packGuangfu).toBe(flag === "packGuangfu");
       expect(only.packMindong).toBe(flag === "packMindong");
+      expect(only.packZhenan).toBe(flag === "packZhenan");
       void key;
     }
   });
@@ -101,6 +109,7 @@ describe("Chinese regional folk pack settings", () => {
       packHakka: true,
       packGuangfu: true,
       packMindong: true,
+      packZhenan: true,
     });
     const json = JSON.stringify(buildBackupPayload(settings, []), null, 2);
     const restored = parseBackupJson(json);
@@ -110,6 +119,7 @@ describe("Chinese regional folk pack settings", () => {
     expect(restored.settings.packHakka).toBe(true);
     expect(restored.settings.packGuangfu).toBe(true);
     expect(restored.settings.packMindong).toBe(true);
+    expect(restored.settings.packZhenan).toBe(true);
   });
 
   it("finalizeSettings leaves regional pack toggles unchanged", () => {
@@ -122,6 +132,7 @@ describe("Chinese regional folk pack settings", () => {
         packHakka: true,
         packGuangfu: true,
         packMindong: true,
+        packZhenan: true,
       }),
     );
     expect(on.packChaoshan).toBe(true);
@@ -130,6 +141,7 @@ describe("Chinese regional folk pack settings", () => {
     expect(on.packHakka).toBe(true);
     expect(on.packGuangfu).toBe(true);
     expect(on.packMindong).toBe(true);
+    expect(on.packZhenan).toBe(true);
 
     const off = finalizeSettings(
       SettingsSchema.parse({
@@ -140,6 +152,7 @@ describe("Chinese regional folk pack settings", () => {
         packHakka: false,
         packGuangfu: false,
         packMindong: false,
+        packZhenan: false,
       }),
     );
     expect(off.packChaoshan).toBe(false);
@@ -148,6 +161,7 @@ describe("Chinese regional folk pack settings", () => {
     expect(off.packHakka).toBe(false);
     expect(off.packGuangfu).toBe(false);
     expect(off.packMindong).toBe(false);
+    expect(off.packZhenan).toBe(false);
   });
 });
 
@@ -172,12 +186,14 @@ describe("Festivals tab regional folk Toggle rendering", () => {
     expect(regionalSection).toContain('label("settings.packs.hakka")');
     expect(regionalSection).toContain('label("settings.packs.guangfu")');
     expect(regionalSection).toContain('label("settings.packs.mindong")');
+    expect(regionalSection).toContain('label("settings.packs.zhenan")');
     expect(regionalSection).toContain('toggle("packChaoshan", v)');
     expect(regionalSection).toContain('toggle("packMinnanTaiwan", v)');
     expect(regionalSection).toContain('toggle("packJiangnan", v)');
     expect(regionalSection).toContain('toggle("packHakka", v)');
     expect(regionalSection).toContain('toggle("packGuangfu", v)');
     expect(regionalSection).toContain('toggle("packMindong", v)');
+    expect(regionalSection).toContain('toggle("packZhenan", v)');
     expect(regionalSection).toMatch(/<Toggle[\s\S]*settings\.packs\.chaoshan/);
     expect(regionalSection).toMatch(
       /<Toggle[\s\S]*settings\.packs\.minnanTaiwan/,
@@ -186,12 +202,10 @@ describe("Festivals tab regional folk Toggle rendering", () => {
     expect(regionalSection).toMatch(/<Toggle[\s\S]*settings\.packs\.hakka/);
     expect(regionalSection).toMatch(/<Toggle[\s\S]*settings\.packs\.guangfu/);
     expect(regionalSection).toMatch(/<Toggle[\s\S]*settings\.packs\.mindong/);
-    // Order: Chaoshan → Minnan·Taiwan → Jiangnan → Hakka → Guangfu → Mindong
+    expect(regionalSection).toMatch(/<Toggle[\s\S]*settings\.packs\.zhenan/);
+    // Order: Chaoshan → Minnan·Taiwan → Hakka → Guangfu → Mindong → Zhenan → Jiangnan
     expect(
       regionalSection.indexOf('settings.packs.minnanTaiwan'),
-    ).toBeLessThan(regionalSection.indexOf('settings.packs.jiangnan'));
-    expect(
-      regionalSection.indexOf('settings.packs.jiangnan'),
     ).toBeLessThan(regionalSection.indexOf('settings.packs.hakka'));
     expect(
       regionalSection.indexOf('settings.packs.hakka'),
@@ -199,6 +213,12 @@ describe("Festivals tab regional folk Toggle rendering", () => {
     expect(
       regionalSection.indexOf('settings.packs.guangfu'),
     ).toBeLessThan(regionalSection.indexOf('settings.packs.mindong'));
+    expect(
+      regionalSection.indexOf('settings.packs.mindong'),
+    ).toBeLessThan(regionalSection.indexOf('settings.packs.zhenan'));
+    expect(
+      regionalSection.indexOf('settings.packs.zhenan'),
+    ).toBeLessThan(regionalSection.indexOf('settings.packs.jiangnan'));
     expect(regionalSection).not.toContain("settings.packs.regional.hint");
     expect(regionalSection).not.toContain("settings.packs.buddhist");
     expect(regionalSection).not.toContain("settings.packs.daoist");

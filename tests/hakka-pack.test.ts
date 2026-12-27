@@ -54,10 +54,11 @@ const FIXED_DATE_ROWS = [
 const PACK_OFF = {
   packChaoshan: false,
   packMinnanTaiwan: false,
-  packJiangnan: false,
   packHakka: false,
   packGuangfu: false,
   packMindong: false,
+  packZhenan: false,
+  packJiangnan: false,
   packBuddhist: false,
   packDaoist: false,
 } as const;

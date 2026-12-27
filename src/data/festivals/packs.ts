@@ -9,15 +9,17 @@ import type { FestivalEntry, FestivalPackId } from "./schema";
  * Hakka uses traditional indigo-violet `#6D4C9E`.
  * Guangfu uses kapok crimson `#B8336A`.
  * Mindong uses Minjiang sea-cyan `#1B7A8C`.
+ * Zhenan uses East China Sea indigo `#2B4C7E`.
  * Mahayana Buddhist uses warm saffron/amber gold `#C99716`.
  */
 export const PACK_COLORS: Record<FestivalPackId, string> = {
   chaoshan: "#C45C26",
   "minnan-taiwan": "#2F6FED",
-  jiangnan: "#5B7B3A",
   hakka: "#6D4C9E",
   guangfu: "#B8336A",
   mindong: "#1B7A8C",
+  zhenan: "#2B4C7E",
+  jiangnan: "#5B7B3A",
   buddhist: "#C99716",
   daoist: "#0F8A6B",
   ethnic: "#AC8E68",
@@ -30,10 +32,11 @@ export function packCategoryMessageKey(
   MessageKey,
   | "category.chaoshan"
   | "category.minnanTaiwan"
-  | "category.jiangnan"
   | "category.hakka"
   | "category.guangfu"
   | "category.mindong"
+  | "category.zhenan"
+  | "category.jiangnan"
   | "category.buddhist"
   | "category.daoist"
   | "category.ethnic"
@@ -43,14 +46,16 @@ export function packCategoryMessageKey(
       return "category.chaoshan";
     case "minnan-taiwan":
       return "category.minnanTaiwan";
-    case "jiangnan":
-      return "category.jiangnan";
     case "hakka":
       return "category.hakka";
     case "guangfu":
       return "category.guangfu";
     case "mindong":
       return "category.mindong";
+    case "zhenan":
+      return "category.zhenan";
+    case "jiangnan":
+      return "category.jiangnan";
     case "buddhist":
       return "category.buddhist";
     case "daoist":

@@ -199,6 +199,7 @@ describe("Search → EventDetailSheet date resolution", () => {
       packHakka: false,
       packGuangfu: false,
       packMindong: false,
+      packZhenan: false,
       packBuddhist: false,
       packDaoist: false,
     }).find((f) => f.id === "kr-dongji")!;
@@ -209,6 +210,7 @@ describe("Search → EventDetailSheet date resolution", () => {
       packHakka: false,
       packGuangfu: false,
       packMindong: false,
+      packZhenan: false,
       packBuddhist: false,
       packDaoist: false,
     }).find((f) => f.id === "kr-hansik")!;

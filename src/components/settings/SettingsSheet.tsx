@@ -411,11 +411,6 @@ export function SettingsSheet() {
               onChange={(v) => toggle("packMinnanTaiwan", v)}
             />
             <Toggle
-              label={label("settings.packs.jiangnan")}
-              checked={settings.packJiangnan}
-              onChange={(v) => toggle("packJiangnan", v)}
-            />
-            <Toggle
               label={label("settings.packs.hakka")}
               checked={settings.packHakka}
               onChange={(v) => toggle("packHakka", v)}
@@ -429,6 +424,16 @@ export function SettingsSheet() {
               label={label("settings.packs.mindong")}
               checked={settings.packMindong}
               onChange={(v) => toggle("packMindong", v)}
+            />
+            <Toggle
+              label={label("settings.packs.zhenan")}
+              checked={settings.packZhenan}
+              onChange={(v) => toggle("packZhenan", v)}
+            />
+            <Toggle
+              label={label("settings.packs.jiangnan")}
+              checked={settings.packJiangnan}
+              onChange={(v) => toggle("packJiangnan", v)}
             />
           </Section>
 

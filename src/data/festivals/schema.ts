@@ -16,10 +16,11 @@ export const LocaleStringSchema = z.object({
 export const FestivalPackSchema = z.enum([
   "chaoshan",
   "minnan-taiwan",
-  "jiangnan",
   "hakka",
   "guangfu",
   "mindong",
+  "zhenan",
+  "jiangnan",
   "buddhist",
   "daoist",
   "ethnic",

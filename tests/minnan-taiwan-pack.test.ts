@@ -123,10 +123,11 @@ describe("Minnan·Taiwan regional folk pack", () => {
       getActiveFestivals("cn", {
         packChaoshan: false,
         packMinnanTaiwan: false,
-        packJiangnan: false,
         packHakka: false,
         packGuangfu: false,
         packMindong: false,
+        packZhenan: false,
+        packJiangnan: false,
         packBuddhist: false,
         packDaoist: false,
       }),

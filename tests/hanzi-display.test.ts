@@ -987,6 +987,12 @@ describe("Settings sheet side-by-side labels", () => {
       formatEventFormLabel("category.mindong", "민동", "ko", true),
     ).toBe("민동 · 閩東");
     expect(
+      formatSettingsLabel("settings.packs.zhenan", "절남 산해", "ko", true),
+    ).toBe("절남 산해 · 浙南山海");
+    expect(
+      formatEventFormLabel("category.zhenan", "절남 산해", "ko", true),
+    ).toBe("절남 산해 · 浙南山海");
+    expect(
       formatSettingsLabel(
         "settings.packs.jiangnan",
         "강남 수향",
@@ -1108,6 +1114,22 @@ describe("Settings sheet side-by-side labels", () => {
     expect(
       formatEventFormLabel("category.mindong", "Mân Đông", "vi", true),
     ).toBe("Mân Đông · 閩東");
+    expect(
+      formatSettingsLabel(
+        "settings.packs.zhenan",
+        "Chiết Nam Sơn Hải",
+        "vi",
+        true,
+      ),
+    ).toBe("Chiết Nam Sơn Hải · 浙南山海");
+    expect(
+      formatEventFormLabel(
+        "category.zhenan",
+        "Chiết Nam Sơn Hải",
+        "vi",
+        true,
+      ),
+    ).toBe("Chiết Nam Sơn Hải · 浙南山海");
     expect(
       formatSettingsLabel(
         "settings.packs.jiangnan",
@@ -1267,6 +1289,22 @@ describe("Settings sheet side-by-side labels", () => {
     expect(
       formatEventFormLabel("category.mindong", "Min Dong", "en", true),
     ).toBe("Min Dong · 閩東");
+    expect(
+      formatSettingsLabel(
+        "settings.packs.zhenan",
+        "Southern Zhejiang",
+        "en",
+        true,
+      ),
+    ).toBe("Southern Zhejiang · 浙南山海");
+    expect(
+      formatEventFormLabel(
+        "category.zhenan",
+        "Southern Zhejiang",
+        "en",
+        true,
+      ),
+    ).toBe("Southern Zhejiang · 浙南山海");
     expect(
       formatSettingsLabel(
         "settings.packs.jiangnan",
