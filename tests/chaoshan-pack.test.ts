@@ -107,6 +107,7 @@ describe("Chaoshan regional folk pack", () => {
       getActiveFestivals("cn", {
         packChaoshan: false,
         packMinnanTaiwan: false,
+        packHakka: false,
         packMindong: false,
         packBuddhist: false,
         packDaoist: false,
@@ -120,6 +121,7 @@ describe("Chaoshan regional folk pack", () => {
       getActiveFestivals("cn", {
         packChaoshan: false,
         packMinnanTaiwan: false,
+        packHakka: false,
         packMindong: false,
         packBuddhist: false,
         packDaoist: false,

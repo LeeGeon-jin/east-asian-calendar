@@ -32,6 +32,7 @@ const ENABLED = {
   packBuddhist: true,
   packChaoshan: true,
   packMinnanTaiwan: true,
+  packHakka: false,
 };
 
 describe("Mahayana Buddhist pack identity on the unified registry", () => {

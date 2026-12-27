@@ -52,6 +52,7 @@ const vi: Record<MessageKey, string> = {
   "settings.packs.regional": "Dân gian địa phương Hoa Hạ",
   "settings.packs.chaoshan": "Triều Sán",
   "settings.packs.minnanTaiwan": "Mân Nam · Đài Loan",
+  "settings.packs.hakka": "Khách Gia",
   "settings.packs.mindong": "Mân Đông",
   "settings.packs.ethnic": "Dân tộc thiểu số Trung Quốc",
   "settings.packs.ethnic.hint":
@@ -168,6 +169,7 @@ const vi: Record<MessageKey, string> = {
   "category.jp": "Lịch cũ Nhật Bản",
   "category.chaoshan": "Triều Sán",
   "category.minnanTaiwan": "Mân Nam · Đài Loan",
+  "category.hakka": "Khách Gia",
   "category.mindong": "Mân Đông",
   "category.buddhist": "Phật giáo Đại thừa",
   "category.daoist": "Đạo giáo",

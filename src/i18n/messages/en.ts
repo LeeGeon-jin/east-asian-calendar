@@ -52,6 +52,7 @@ const en = {
   "settings.packs.regional": "Chinese Regional Folk",
   "settings.packs.chaoshan": "Chaoshan",
   "settings.packs.minnanTaiwan": "Minnan · Taiwan",
+  "settings.packs.hakka": "Hakka",
   "settings.packs.mindong": "Min Dong",
   "settings.packs.ethnic": "Chinese Ethnic Minorities",
   "settings.packs.ethnic.hint":
@@ -179,6 +180,7 @@ const en = {
   // Expansion packs — mirror settings.packs.* exactly
   "category.chaoshan": "Chaoshan",
   "category.minnanTaiwan": "Minnan · Taiwan",
+  "category.hakka": "Hakka",
   "category.mindong": "Min Dong",
   "category.buddhist": "Mahayana Buddhism",
   "category.daoist": "Taoist",

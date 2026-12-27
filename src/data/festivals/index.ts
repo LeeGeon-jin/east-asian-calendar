@@ -12,6 +12,7 @@ import vietnamese from "./vietnamese.json";
 import japanese from "./japanese.json";
 import chaoshan from "./chaoshan.json";
 import minnanTaiwan from "./minnan-taiwan.json";
+import hakka from "./hakka.json";
 import mindong from "./mindong.json";
 import buddhist from "./buddhist.json";
 import daoist from "./daoist.json";
@@ -36,6 +37,11 @@ export const CHAOSHAN_FESTIVALS = stampFestivalPack(
 export const MINNAN_TAIWAN_FESTIVALS = stampFestivalPack(
   parseAll(minnanTaiwan as unknown[]),
   "minnan-taiwan",
+);
+/** Hakka folk pack — independent pack identity + indigo-violet accent. */
+export const HAKKA_FESTIVALS = stampFestivalPack(
+  parseAll(hakka as unknown[]),
+  "hakka",
 );
 /** Mindong (闽东) folk pack — independent pack identity + Minjiang sea-cyan. */
 export const MINDONG_FESTIVALS = stampFestivalPack(
@@ -75,6 +81,7 @@ export function getActiveFestivals(
     AppSettings,
     | "packChaoshan"
     | "packMinnanTaiwan"
+    | "packHakka"
     | "packMindong"
     | "packBuddhist"
     | "packDaoist"
@@ -83,6 +90,7 @@ export function getActiveFestivals(
   const out = [...getBaseFestivals(system)];
   if (settings.packChaoshan) out.push(...CHAOSHAN_FESTIVALS);
   if (settings.packMinnanTaiwan) out.push(...MINNAN_TAIWAN_FESTIVALS);
+  if (settings.packHakka) out.push(...HAKKA_FESTIVALS);
   if (settings.packMindong) out.push(...MINDONG_FESTIVALS);
   if (settings.packBuddhist) out.push(...BUDDHIST_FESTIVALS);
   if (settings.packDaoist) out.push(...DAOIST_FESTIVALS);

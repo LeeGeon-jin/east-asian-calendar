@@ -18,6 +18,7 @@ import {
   type AppSettings,
 } from "@/lib/db/schema";
 import { exportToIcs } from "@/lib/ics/export";
+import { appendHakkaFestivalsToIcs } from "@/lib/ics/hakka";
 import {
   formatSettingsLabel,
   type CalendarSystem,
@@ -127,7 +128,7 @@ export function SettingsSheet() {
   }
 
   function icsExport() {
-    const ics = exportToIcs(
+    const userIcs = exportToIcs(
       events.map((e) => ({
         id: e.id,
         title: e.title,
@@ -150,6 +151,13 @@ export function SettingsSheet() {
       })),
       settings.calendarSystem,
       { years: 10, reminderText: locale === "ja" || locale === "ko" || locale === "vi" ? t("event.reminder") : undefined },
+    );
+    const ics = appendHakkaFestivalsToIcs(
+      userIcs,
+      settings.calendarSystem,
+      locale,
+      settings,
+      { years: 10 },
     );
     const blob = new Blob([ics], { type: "text/calendar;charset=utf-8" });
     const url = URL.createObjectURL(blob);
@@ -401,6 +409,11 @@ export function SettingsSheet() {
               label={label("settings.packs.minnanTaiwan")}
               checked={settings.packMinnanTaiwan}
               onChange={(v) => toggle("packMinnanTaiwan", v)}
+            />
+            <Toggle
+              label={label("settings.packs.hakka")}
+              checked={settings.packHakka}
+              onChange={(v) => toggle("packHakka", v)}
             />
             <Toggle
               label={label("settings.packs.mindong")}

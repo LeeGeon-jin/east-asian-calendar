@@ -1,0 +1,794 @@
+[
+  {
+    "id": "hk-chunianjie",
+    "traditionalMonth": 1,
+    "traditionalDay": 5,
+    "color": "#6D4C9E",
+    "image": "/festivals/hk-chunianjie.webp",
+    "titles": {
+      "zh-CN": "出年界（开小正 / 出年挂）",
+      "zh-TW": "出年界（開小正 / 出年掛）",
+      "en": "Leaving the New Year Bounds",
+      "ja": "出年界（開小正・出年掛）",
+      "ko": "출연계(개소정·출년괘)",
+      "vi": "Xuất Niên Giới (Khai Tiểu Chính / Xuất Niên Quải)"
+    },
+    "hanzi": {
+      "zh-CN": "出年界",
+      "zh-TW": "出年界",
+      "en": "出年界",
+      "ja": "出年界",
+      "ko": "出年界",
+      "vi": "出年界"
+    },
+    "introductions": {
+      "zh-CN": "出年界在正月初五，客家也称开小正、出年挂，标志年假结束。家家火烧门前纸，揭下门神与春联余纸焚化，随后开市开工、恢复日常劳作。热闹的年节至此结束，人们重新回到田间与作坊劳作。",
+      "zh-TW": "出年界在正月初五，客家也稱開小正、出年掛，標誌年假結束。家家火燒門前紙，揭下門神與春聯餘紙焚化，隨後開市開工、恢復日常勞作。熱鬧的年節至此結束，人們重新回到田間與作坊勞作。",
+      "en": "Leaving the New Year Bounds falls on the fifth of the first traditional month; Hakka households also call it Opening the Lesser First Month or Taking Down New Year Hangings. It marks the end of the New Year holiday: families burn the door paper pasted at the gate, then reopen shops and resume work. With the festive days over, people return to their work in the fields and workshops.",
+      "ja": "出年界は正月五日で、客家では開小正・出年掛ともいい、年始の休みの終わりを示します。家々は門前に貼った紙を火で焼き、門神や春聯の残りを焚いたあと、店を開き仕事を再開します。賑やかな年始の行事はここで終わり、人々は田畑や仕事場での日々の仕事に戻ります。",
+      "ko": "출연계는 정월 초닷새로, 객가에서는 개소정·출년괘라고도 하며 설 연휴의 끝을 알립니다. 집집마다 문 앞에 붙인 종이를 불사르고 문신과 춘련 남은 종이를 태운 뒤 가게를 열고 일을 다시 시작합니다. 이로써 흥겨운 설맞이가 끝나고, 사람들은 다시 밭과 일터에서 일상을 시작합니다.",
+      "vi": "Xuất Niên Giới nhằm mùng năm tháng Giêng; người Khách Gia còn gọi Khai Tiểu Chính hay Xuất Niên Quải, đánh dấu hết kỳ nghỉ năm mới. Nhà nhà đốt giấy dán trước cửa, gỡ giấy thần cửa và câu đối còn sót rồi hóa, sau đó mở chợ mở việc, trở lại lao động thường ngày. Những ngày đầu năm náo nhiệt khép lại, mọi người trở về làm việc trên đồng ruộng và trong xưởng."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Nanyuan Ancient Village CNY red couplets.jpg · LANENWM Meso Amermbalin · CC0 · Wikimedia Commons"
+  },
+  {
+    "id": "hk-dingguang",
+    "traditionalMonth": 1,
+    "traditionalDay": 6,
+    "color": "#6D4C9E",
+    "image": "/festivals/hk-dingguang.webp",
+    "titles": {
+      "zh-CN": "定光古佛诞辰",
+      "zh-TW": "定光古佛誕辰",
+      "en": "Birthday of Dingguang Ancient Buddha",
+      "ja": "定光古仏誕辰",
+      "ko": "정광고불 탄신",
+      "vi": "Đản Định Quang Cổ Phật"
+    },
+    "hanzi": {
+      "zh-CN": "定光古佛诞辰",
+      "zh-TW": "定光古佛誕辰",
+      "en": "定光古佛誕辰",
+      "ja": "定光古仏誕辰",
+      "ko": "定光古佛誕辰",
+      "vi": "誕定光古佛"
+    },
+    "introductions": {
+      "zh-CN": "正月初六恭祝定光古佛诞辰。古佛本为北宋高僧郑自严，生于汀州，后成为闽粤赣台客家共同尊奉的守护神。乡庙上香演戏，信众祈合境平安、风调雨顺，把汀州香火接到客家迁徙所到的州县。",
+      "zh-TW": "正月初六恭祝定光古佛誕辰。古佛本為北宋高僧鄭自嚴，生於汀州，後成為閩粵贛臺客家共同尊奉的守護神。鄉廟上香演戲，信眾祈合境平安、風調雨順，把汀州香火接到客家遷徙所到的州縣。",
+      "en": "The sixth of the first traditional month honors Dingguang Ancient Buddha. He was the Northern Song monk Zheng Ziyan, born in Tingzhou, and later became a shared patron of Hakka communities across Min, Yue, Gan and Taiwan. Village temples offer incense and opera, praying for peace and timely rain, carrying Tingzhou incense wherever Hakka families settled.",
+      "ja": "正月六日は定光古仏の誕辰です。古仏は北宋の高僧・鄭自厳で、汀州に生まれ、のちに閩・粤・贛・台湾の客家がともに尊ぶ守護神となりました。郷廟で香を上げ芝居を演じ、境の平安と風雨順調を祈り、汀州の香火を客家の移った州県へつなぎます。",
+      "ko": "정월 초엿새는 정광고불 탄신입니다. 고불은 북송의 고승 정자엄으로 정주에서 태어나, 뒤에 민·월·감·대만 객가가 함께 받드는 수호신이 되었습니다. 마을 사당에서 향을 올리고 연희를 하며 온 경내의 평안과 풍조우순을 빌어, 정주의 향화를 객가가 옮겨 간 고을까지 잇습니다.",
+      "vi": "Mùng sáu tháng Giêng kính đản Định Quang Cổ Phật. Cổ Phật vốn là cao tăng Bắc Tống Trịnh Tự Nghiêm, sinh ở Đinh Châu, sau thành thần hộ được người Khách Gia Mân–Việt–Cám–Đài cùng tôn. Miếu làng dâng hương diễn tuồng, cầu bình an cả cảnh và mưa thuận gió hòa, nối hương hỏa Đinh Châu tới những châu huyện người Khách Gia đã đến."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "淡水鄞山寺定光古佛.jpg · Karenli.tw0207 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "hk-meinong",
+    "traditionalMonth": 1,
+    "traditionalDay": 9,
+    "color": "#6D4C9E",
+    "image": "/festivals/hk-meinong.webp",
+    "titles": {
+      "zh-CN": "美浓迎圣迹·送字纸祭典",
+      "zh-TW": "美濃迎聖蹟·送字紙祭典",
+      "en": "Meinong Welcoming the Sacred Traces and Sending Written Paper",
+      "ja": "美濃迎聖蹟・送字紙祭典",
+      "ko": "미농 영성적·송자지 제전",
+      "vi": "Nghênh Thánh Tích Mỹ Nùng · Tế tiễn giấy chữ"
+    },
+    "hanzi": {
+      "zh-CN": "美浓迎圣迹·送字纸",
+      "zh-TW": "美濃迎聖蹟·送字紙",
+      "en": "美濃迎聖蹟·送字紙",
+      "ja": "美濃迎聖蹟・送字紙",
+      "ko": "美濃迎聖蹟·送字紙",
+      "vi": "迎聖蹟美濃·送字紙"
+    },
+    "introductions": {
+      "zh-CN": "正月初九，高雄美浓客家举行迎圣迹与送字纸祭典，表达对文字与圣贤的敬惜。乡人把敬字亭中积存的字纸焚化，再将纸灰恭送入河，不使片纸落地受辱。惜字如金的礼俗，把客庄的读书风气写成正月里的庄严行列。",
+      "zh-TW": "正月初九，高雄美濃客家舉行迎聖蹟與送字紙祭典，表達對文字與聖賢的敬惜。鄉人把敬字亭中積存的字紙焚化，再將紙灰恭送入河，不使片紙落地受辱。惜字如金的禮俗，把客庄的讀書風氣寫成正月裡的莊嚴行列。",
+      "en": "On the ninth of the first traditional month, Hakka Meinong in Kaohsiung holds the rite of welcoming sacred traces and sending written paper, honoring letters and sages. Villagers burn the written paper stored in the Jingzi Pavilion, then reverently send the ashes to the river so no scrap is left to be trodden. Cherishing writing as gold turns the Hakka village’s love of learning into a solemn first-month procession.",
+      "ja": "正月九日、高雄の美濃客家は迎聖蹟と送字紙の祭典を行い、文字と聖賢への敬惜を示します。村人は敬字亭に積もった字紙を焚き、その灰を恭しく川へ送り、一片の紙も地に落ちて辱められないようにします。字を金のように惜しむ礼が、客庄の学びの風を正月の厳かな行列にします。",
+      "ko": "정월 초아흐레, 고웅 미농 객가는 성현의 자취를 기리고 글이 적힌 종이를 보내는 제전을 열어 글과 성현을 공경합니다. 마을 사람들은 경자정에 쌓인 글자 종이를 태운 뒤 그 재를 삼가 강으로 보내, 종이 한 조각도 땅에 떨어져 더럽혀지지 않게 합니다. 글을 금처럼 아끼는 예가 객가 마을의 배움 풍속을 정월의 엄숙한 행렬로 만듭니다.",
+      "vi": "Mùng chín tháng Giêng, người Khách Gia Mỹ Nùng ở Cao Hùng cử lễ nghênh thánh tích và tiễn giấy chữ, tỏ lòng kính chữ và thánh hiền. Dân làng hóa giấy chữ tích trong đình Kính Tự, rồi kính tiễn tro giấy xuống sông, không để mảnh giấy rơi đất chịu nhục. Tục tiếc chữ như vàng biến nếp học của làng Khách Gia thành hàng ngũ trang nghiêm trong tháng Giêng."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "美濃廣善堂送字紙灰祭典.jpg · Sean Chiu · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "hk-shangdeng",
+    "traditionalMonth": 1,
+    "traditionalDay": 11,
+    "color": "#6D4C9E",
+    "image": "/festivals/hk-shangdeng.webp",
+    "titles": {
+      "zh-CN": "上灯节（赏灯 / 吊灯 / 新丁粄）",
+      "zh-TW": "上燈節（賞燈 / 吊燈 / 新丁粄）",
+      "en": "Lantern-Raising Festival",
+      "ja": "上灯節（賞灯・吊灯・新丁粄）",
+      "ko": "상등절(상등·조등·신정반)",
+      "vi": "Lễ Thượng Đăng (Thưởng Đăng / Điếu Đăng / Bánh Tân Đinh)"
+    },
+    "hanzi": {
+      "zh-CN": "上灯节",
+      "zh-TW": "上燈節",
+      "en": "上燈節",
+      "ja": "上灯節",
+      "ko": "上燈節",
+      "vi": "節上燈"
+    },
+    "introductions": {
+      "zh-CN": "上灯节自正月十一起至十五，是客家元宵前后的完整灯期。梅州兴宁有「赏灯大过年」之说，河源盛行吊灯，闽西有出新丁之俗，东势则分送新丁粄。灯与丁谐音，添丁之家挂灯设宴，把新生男丁的喜庆照进祠堂与街巷。",
+      "zh-TW": "上燈節自正月十一起至十五，是客家元宵前後的完整燈期。梅州興寧有「賞燈大過年」之說，河源盛行吊燈，閩西有出新丁之俗，東勢則分送新丁粄。燈與丁諧音，添丁之家掛燈設宴，把新生男丁的喜慶照進祠堂與街巷。",
+      "en": "The Lantern-Raising Festival runs from the eleventh through the fifteenth of the first traditional month, the full Hakka lantern window around the Lantern Festival. Xingning in Meizhou says viewing lanterns outshines the New Year; Heyuan hangs lanterns; western Fujian marks the coming-out of newborn sons; Dongshi shares new-son rice cakes. Lantern and ding, the word for a newborn son, sound alike, so families with a new son hang lamps and feast, lighting clan halls and lanes with the joy of a birth.",
+      "ja": "上灯節は正月十一日から十五日まで続き、客家の元宵前後の灯りの期間です。梅州興寧には「賞灯は年より大きい」といい、河源では吊灯が盛ん、閩西では出新丁の習わしがあり、東勢では新丁粄を配ります。灯と丁は同音で、男児が生まれた家は灯を掛け宴を開き、誕生の喜びを祠堂と路地に照らします。",
+      "ko": "상등절은 정월 열하루부터 보름까지 이어지며, 객가 원소절 전후의 온전한 등불 기간입니다. 메이저우 흥녕에는 「등 구경이 설보다 크다」는 말이 있고, 하원에서는 등을 다는 풍속이 성하며, 민서에서는 새 사내아이를 알리는 출신정이 있고, 동세에서는 신정반을 나눕니다. 등과 정은 소리가 같아, 아들을 얻은 집이 등을 걸고 잔치를 열어 탄생의 기쁨을 사당과 골목에 비춥니다.",
+      "vi": "Lễ Thượng Đăng kéo từ mùng mười một đến rằm tháng Giêng, trọn kỳ đèn quanh Nguyên tiêu của người Khách Gia. Hưng Ninh thuộc Mai Châu có câu «xem đèn còn hơn năm mới»; Hà Nguyên thịnh tục treo đèn; Mân Tây có lệ xuất tân đinh; Đông Thế chia bánh tân đinh. Đèn và đinh đồng âm, nhà mới sinh con trai treo đèn mở tiệc, soi niềm vui đinh mới vào từ đường và ngõ làng."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "浪漫台三線-台灣台中東勢-東勢新丁粄節-06.jpg · Mingwu1977 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "hk-gutian-long",
+    "traditionalMonth": 1,
+    "traditionalDay": 15,
+    "color": "#6D4C9E",
+    "image": "/festivals/hk-gutian-long.webp",
+    "titles": {
+      "zh-CN": "姑田游大龙与罗坊走古事",
+      "zh-TW": "姑田遊大龍與羅坊走古事",
+      "en": "Gutian Giant Dragon Parade and Luofang Ancient Procession Race",
+      "ja": "姑田遊大龍と羅坊走古事",
+      "ko": "고전 유대룡과 나방 주고사",
+      "vi": "Du Đại Long Cô Điền và Tẩu Cổ Sự La Phường"
+    },
+    "hanzi": {
+      "zh-CN": "姑田游大龙·罗坊走古事",
+      "zh-TW": "姑田遊大龍·羅坊走古事",
+      "en": "姑田遊大龍·羅坊走古事",
+      "ja": "姑田遊大龍・羅坊走古事",
+      "ko": "姑田遊大龍·羅坊走古事",
+      "vi": "遊大龍姑田·走古事羅坊"
+    },
+    "introductions": {
+      "zh-CN": "正月十五，福建连城姑田游大龙与罗坊走古事同为国家级非物质文化遗产。姑田各姓扎制巨型纸龙，号称「天下第一龙」，数十节龙身穿街过巷。罗坊则扮古事，抬阁竞走，陆上与河中争先，把元宵夜写成宗族与水系共同的奔腾。",
+      "zh-TW": "正月十五，福建連城姑田遊大龍與羅坊走古事同為國家級非物質文化遺產。姑田各姓紮製巨型紙龍，號稱「天下第一龍」，數十節龍身穿街過巷。羅坊則扮古事，抬閣競走，陸上與河中爭先，把元宵夜寫成宗族與水系共同的奔騰。",
+      "en": "On the fifteenth of the first traditional month, Gutian’s giant dragon parade and Luofang’s ancient procession race in Liancheng, Fujian, are both national intangible heritage. Gutian clans bind a huge paper dragon called the First Dragon under Heaven, dozens of sections winding through streets. Luofang troupes costume historical tableaux and race palanquins on land and in the river, turning Lantern Festival night into a shared rush of clan and waterway.",
+      "ja": "正月十五日、福建連城の姑田遊大龍と羅坊走古事は、ともに国家級の無形文化遺産です。姑田の各姓は巨大な紙龍を仕立て、「天下第一龍」と称し、数十節の龍身が街を巡ります。羅坊では古事に扮し、台閣を担いで陸上と川の中で先を争い、元宵の夜を宗族と水系の奔流にします。",
+      "ko": "정월 보름, 복건 연성의 고전 유대룡과 나방 주고사는 모두 국가급 무형문화유산입니다. 고전의 각 성씨는 거대한 종이 용을 매어 「천하제일룡」이라 부르며, 수십 마디 용몸이 거리를 지납니다. 나방에서는 옛일을 꾸미고 가마를 메고 뭍과 강물에서 앞을 다투어, 원소절의 밤을 종족과 물길이 함께 달리는 장면으로 만듭니다.",
+      "vi": "Rằm tháng Giêng, Du Đại Long Cô Điền và Tẩu Cổ Sự La Phường ở Liên Thành (Phúc Kiến) đều là di sản phi vật thể cấp quốc gia. Các họ Cô Điền kết rồng giấy khổng lồ, gọi là «Đệ nhất long thiên hạ», thân rồng mấy chục đốt đi khắp phố. La Phường hóa trang cổ sự, khiêng kiệu đua trên bộ và dưới sông, biến đêm Nguyên tiêu thành nhịp chạy chung của tông tộc và dòng nước."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Lantern festival dragon in Lishui.jpg · Lishuilynn · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "hk-puzhai",
+    "traditionalMonth": 1,
+    "traditionalDay": 15,
+    "color": "#6D4C9E",
+    "image": "/festivals/hk-puzhai.webp",
+    "titles": {
+      "zh-CN": "埔寨烧火龙",
+      "zh-TW": "埔寨燒火龍",
+      "en": "Puzhai Fire Dragon Burning",
+      "ja": "埔寨焼火龍",
+      "ko": "포채 소화룡",
+      "vi": "Thiêu Hỏa Long Bồ Trại"
+    },
+    "hanzi": {
+      "zh-CN": "埔寨烧火龙",
+      "zh-TW": "埔寨燒火龍",
+      "en": "埔寨燒火龍",
+      "ja": "埔寨焼火龍",
+      "ko": "埔寨燒火龍",
+      "vi": "燒火龍埔寨"
+    },
+    "introductions": {
+      "zh-CN": "正月十五元宵夜，广东梅州丰顺埔寨举行烧火龙，列为国家级非物质文化遗产。村民扎制草龙，周身遍插鞭炮，入夜点火巡游，炮火裹着龙身穿村而过。火光驱邪祈福，把客家元宵的勇毅与热闹一并烧进夜空。",
+      "zh-TW": "正月十五元宵夜，廣東梅州豐順埔寨舉行燒火龍，列為國家級非物質文化遺產。村民紮製草龍，周身遍插鞭炮，入夜點火巡遊，炮火裹著龍身穿村而過。火光驅邪祈福，把客家元宵的勇毅與熱鬧一併燒進夜空。",
+      "en": "On Lantern Festival night, the fifteenth of the first traditional month, Puzhai in Fengshun, Meizhou, Guangdong, burns a fire dragon, a rite listed as national intangible heritage. Villagers bind a straw dragon studded with firecrackers, light it after dark, and parade it through the village wrapped in bursting fire. Flame drives off harm and prays for blessing, burning Hakka Lantern Festival courage and bustle into the night sky.",
+      "ja": "正月十五日の元宵の夜、広東梅州豊順の埔寨では焼火龍が行われ、国家級の無形文化遺産に数えられます。村人は草龍を仕立て、全身に爆竹を挿し、夜に火を入れて村を巡ります。砲火が龍身を包み、炎が邪を払い福を祈り、客家の元宵の勇と賑わいを夜空へ焼き上げます。",
+      "ko": "정월 보름 원소절의 밤, 광둥 메이저우 풍순 포채에서는 불용을 태우며, 국가급 무형문화유산으로 꼽힙니다. 마을 사람들은 짚용을 매고 온몸에 폭죽을 꽂은 뒤 밤에 불을 붙여 마을을 돕니다. 포화가 용몸을 감싸고, 불빛이 사악함을 쫓고 복을 빌며 객가 원소절의 용기와 흥성함을 밤하늘에 태워 올립니다.",
+      "vi": "Đêm Nguyên tiêu rằm tháng Giêng, Bồ Trại thuộc Phong Thuận, Mai Châu (Quảng Đông) cử lễ thiêu hỏa long, được xếp di sản phi vật thể cấp quốc gia. Dân làng kết rồng cỏ, cắm đầy pháo quanh thân, tối đến châm lửa tuần du, lửa pháo bọc thân rồng đi xuyên làng. Ánh lửa trừ tà cầu phúc, đốt cả sự dũng cảm và náo nhiệt Nguyên tiêu Khách Gia lên trời đêm."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "埔仔舞火龙 5965.jpg · Cangminzho · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "hk-miaoli-long",
+    "traditionalMonth": 1,
+    "traditionalDay": 15,
+    "color": "#6D4C9E",
+    "image": "/festivals/hk-miaoli-long.webp",
+    "titles": {
+      "zh-CN": "苗栗𪹚龙（火旁龙）",
+      "zh-TW": "苗栗𪹚龍（火旁龍）",
+      "en": "Miaoli Firecracker Dragon (Hakka Fire Dragon)",
+      "ja": "苗栗炸龍（火旁龍）",
+      "ko": "묘율 작룡(화방룡)",
+      "vi": "Tạc Long Miêu Lật (Hỏa Bàng Long)"
+    },
+    "hanzi": {
+      "zh-CN": "苗栗𪹚龙",
+      "zh-TW": "苗栗𪹚龍",
+      "en": "苗栗𪹚龍",
+      "ja": "苗栗𪹚龍",
+      "ko": "苗栗𪹚龍",
+      "vi": "炸龍苗栗"
+    },
+    "introductions": {
+      "zh-CN": "正月十五前后，台湾苗栗客家庄举行𪹚龙（炸龙），又称火旁龙。仪式依次为糊龙、点睛、迎龙、炸龙、化龙：先扎糊龙身，点睛开光，迎龙绕境，再以鞭炮炸龙，最后送龙火化归天。炮火与香火并行，把客庄元宵的祈福写成一条火龙的一生。",
+      "zh-TW": "正月十五前後，臺灣苗栗客家庄舉行𪹚龍（炸龍），又稱火旁龍。儀式依次為糊龍、點睛、迎龍、炸龍、化龍：先紮糊龍身，點睛開光，迎龍繞境，再以鞭炮炸龍，最後送龍火化歸天。炮火與香火並行，把客庄元宵的祈福寫成一條火龍的一生。",
+      "en": "Around the fifteenth of the first traditional month, Hakka villages in Miaoli, Taiwan, hold a firecracker dragon ritual, known in Hakka as the fire dragon. The sequence is pasting the dragon, dotting its eyes, welcoming it on circuit, bombing it with firecrackers, and transforming it by fire: the body is framed and pasted, eyes opened, the dragon tours the bounds, crackers explode along its length, and finally it is burned to return to Heaven. Firecrackers and incense run together, writing Hakka Lantern Festival prayers as one fire dragon’s life.",
+      "ja": "正月十五日前後、台湾苗栗の客家庄では炸龍が行われ、火旁龍とも呼ばれます。次第は糊龍・点睛・迎龍・炸龍・化龍で、まず龍身を張り、眼を入れて光を開き、龍を迎えて境を巡り、龍に向けて爆竹を鳴らし、最後に火化して天へ送ります。砲火と香火が並び、客庄の元宵の祈りを一匹の火龍の一生として記します。",
+      "ko": "정월 보름 전후, 대만 묘율의 객가 마을에서는 작룡을 열며 화방룡이라고도 합니다. 차례는 호룡·점정·영룡·작룡·화룡으로, 먼저 용의 뼈대에 종이를 붙여 만들고 눈을 그려 넣어 신령함을 부여한 뒤 용을 맞아 경계를 돌고, 폭죽으로 용을 터뜨린 다음 마지막으로 불살라 하늘로 보냅니다. 포화와 향화가 나란히 가며 객가 마을 원소절의 기원을 한 마리 불용의 일생으로 적습니다.",
+      "vi": "Khoảng rằm tháng Giêng, làng Khách Gia Miêu Lật trên Đài Loan cử lễ tạc long, còn gọi hỏa bàng long. Thứ tự là hồ long, điểm nhãn, nghênh long, tạc long, hóa long: trước hết dán thân rồng, điểm mắt khai quang, rước rồng nhiễu cảnh, rồi lấy pháo tạc rồng, cuối cùng hóa lửa tiễn rồng về trời. Lửa pháo và hương hỏa đi song song, viết lời cầu Nguyên tiêu của làng Khách Gia thành một đời rồng lửa."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "苗栗市五文昌廟前的𪹚龍活動.jpg · Sean Chiu · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "hk-liudui",
+    "traditionalMonth": 1,
+    "traditionalDay": 15,
+    "color": "#6D4C9E",
+    "image": "/festivals/hk-liudui.webp",
+    "titles": {
+      "zh-CN": "六堆祈福尖炮城",
+      "zh-TW": "六堆祈福尖炮城",
+      "en": "Liudui Blessing Attack on the Firecracker Fort",
+      "ja": "六堆祈福・尖炮城",
+      "ko": "육퇴 기복 첨포성",
+      "vi": "Tiêm Pháo Thành Kỳ Phúc Lục Đôi"
+    },
+    "hanzi": {
+      "zh-CN": "六堆祈福尖炮城",
+      "zh-TW": "六堆祈福尖炮城",
+      "en": "六堆祈福尖炮城",
+      "ja": "六堆祈福・尖炮城",
+      "ko": "六堆祈福尖炮城",
+      "vi": "尖炮城祈福六堆"
+    },
+    "introductions": {
+      "zh-CN": "正月十五前后，台湾南部六堆客家举行祈福尖炮城。此俗源于清代六堆义勇操练，今日则在高处悬挂炮城，参赛者投掷点燃的鞭炮入城，先中者得彩。攻城祈福，把昔日军阵的敏捷写成元宵夜里的勇气与彩头。",
+      "zh-TW": "正月十五前後，臺灣南部六堆客家舉行祈福尖炮城。此俗源於清代六堆義勇操練，今日則在高處懸掛炮城，參賽者投擲點燃的鞭炮入城，先中者得彩。攻城祈福，把昔日軍陣的敏捷寫成元宵夜裡的勇氣與彩頭。",
+      "en": "Around the fifteenth of the first traditional month, Liudui Hakka in southern Taiwan hold the blessing attack on the firecracker fort. The custom grew from Qing-era militia drills of the Liudui companies; today a turret is hung high, and contestants toss lit firecrackers into it, the first to score taking the prize. Storming the fort for blessing turns former drill agility into courage and luck on Lantern Festival night.",
+      "ja": "正月十五日前後、台湾南部の六堆客家は祈福の尖炮城を行います。この習わしは清代の六堆義勇の操練に由来し、今日は高い所に炮城を吊り、火のついた爆竹を投げ込んで最初に当てた者が賞を得ます。城を攻めて福を祈り、かつての軍陣の敏捷を元宵の夜の勇気と彩にします。",
+      "ko": "정월 보름 전후, 대만 남부 육퇴 객가는 기복 첨포성을 엽니다. 이 풍속은 청대 육퇴 의용의 조련에서 비롯되었고, 오늘은 높은 곳에 포성을 달아 불을 붙인 폭죽을 던져 먼저 맞힌 사람이 상을 받습니다. 성을 공격해 복을 빌며, 옛 군진의 민첩함을 원소절 밤의 용기와 경사로 바꿉니다.",
+      "vi": "Khoảng rằm tháng Giêng, người Khách Gia Lục Đôi miền nam Đài Loan cử lễ kỳ phúc tiêm pháo thành. Tục này khởi từ thao luyện nghĩa dũng Lục Đôi thời Thanh; nay treo thành pháo trên cao, người dự ném pháo đã châm vào thành, người nào trúng trước được thưởng. Công thành cầu phúc, biến sự nhanh nhẹn trận xưa thành dũng khí và lộc đêm Nguyên tiêu."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "六堆客家祈福尖炮城.jpg · Chang660614 · CC0 · Wikimedia Commons"
+  },
+  {
+    "id": "hk-guazhi",
+    "traditionalMonth": 1,
+    "traditionalDay": 16,
+    "color": "#6D4C9E",
+    "image": "/festivals/hk-guazhi.webp",
+    "titles": {
+      "zh-CN": "正月十六挂纸（客家早扫墓）",
+      "zh-TW": "正月十六掛紙（客家早掃墓）",
+      "en": "Hanging Paper on the Sixteenth (Early Hakka Tomb-Sweeping)",
+      "ja": "正月十六掛紙（客家の早掃墓）",
+      "ko": "정월 열엿새 괘지(객가 이른 성묘)",
+      "vi": "Quải Chỉ ngày mười sáu tháng Giêng (Tảo mộ sớm Khách Gia)"
+    },
+    "hanzi": {
+      "zh-CN": "正月十六挂纸",
+      "zh-TW": "正月十六掛紙",
+      "en": "正月十六掛紙",
+      "ja": "正月十六掛紙",
+      "ko": "正月十六掛紙",
+      "vi": "掛紙𣈜十六𣎃正"
+    },
+    "introductions": {
+      "zh-CN": "正月十六，客家有挂纸之俗，是元宵之后的早扫墓。子孙携纸钱、牲果上山，在祖坟压纸祭扫，慎终追远。各地日期不一，约自正月十六延至二月初二，皆以恭敬之心整理墓地、告慰先人，不尚铺张。",
+      "zh-TW": "正月十六，客家有掛紙之俗，是元宵之後的早掃墓。子孫攜紙錢、牲果上山，在祖墳壓紙祭掃，慎終追遠。各地日期不一，約自正月十六延至二月初二，皆以恭敬之心整理墓地、告慰先人，不尚鋪張。",
+      "en": "On the sixteenth of the first traditional month, Hakka families hang paper at the graves, an early tomb-sweeping after the Lantern Festival. Descendants take paper offerings, meat and fruit uphill, press paper on ancestral tombs and tidy the ground in remembrance. Dates vary by region from the sixteenth of the first month to the second of the second month; everywhere the tone is respectful care for the resting place and quiet comfort to the forebears.",
+      "ja": "正月十六日、客家には掛紙の習わしがあり、元宵のあとの早い墓参りです。子孫は紙銭と牲果を携えて山に上がり、祖墳に紙を押さえて掃墓し、祖先を丁重に偲びます。土地により日付は異なり、おおむね正月十六日から二月二日までで、いずれも恭しい心で墓地を整え、先人を慰め、華美を競いません。",
+      "ko": "정월 열엿새, 객가에는 괘지의 풍속이 있어 원소절 뒤의 이른 성묘입니다. 자손은 지전과 제물을 들고 산에 올라 조상의 무덤에 종이를 눌러 벌초하며 조상을 정중히 기립니다. 고장마다 날짜는 달라 대체로 정월 열엿새부터 이월 초이틀까지이며, 모두 공경하는 마음으로 묘역을 정돈하고 선조를 위로할 뿐 화려함을 숭상하지 않습니다.",
+      "vi": "Ngày mười sáu tháng Giêng, người Khách Gia có tục quải chỉ, tức tảo mộ sớm sau Nguyên tiêu. Con cháu mang giấy tiền và lễ vật lên núi, ép giấy trên mộ tổ, tảo mộ, tưởng nhớ tổ tiên. Ngày tháng tùy vùng, khoảng từ mười sáu tháng Giêng đến mùng hai tháng Hai; đâu đâu cũng lấy lòng kính mà sửa sang phần mộ, an ủi tiên nhân, không chuộng phô trương."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "內埔鄉謝氏宗祠＜1＞.jpg · WEI, WAN-CHEN（魏琬臻） · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "hk-tianchuan",
+    "traditionalMonth": 1,
+    "traditionalDay": 20,
+    "color": "#6D4C9E",
+    "image": "/festivals/hk-tianchuan.webp",
+    "titles": {
+      "zh-CN": "天穿日（补天节 / 尞天穿）",
+      "zh-TW": "天穿日（補天節 / 尞天穿）",
+      "en": "Sky-Mending Day",
+      "ja": "天穿日（補天節・尞天穿）",
+      "ko": "천천일(보천절·요천천)",
+      "vi": "Ngày Thiên Xuyên (Lễ Bổ Thiên / Liêu Thiên Xuyên)"
+    },
+    "hanzi": {
+      "zh-CN": "天穿日",
+      "zh-TW": "天穿日",
+      "en": "天穿日",
+      "ja": "天穿日",
+      "ko": "天穿日",
+      "vi": "𣈜天穿"
+    },
+    "introductions": {
+      "zh-CN": "天穿日在正月二十，是泛客家最标志性的节日，纪念女娲补天，也称补天节、尞天穿。是日男不耕田、女不织布，家家煎甜粄祭天补天。各地还举办客家山歌比赛，以歌声应和补天的传说，把闲尞与敬意放在同一天。",
+      "zh-TW": "天穿日在正月二十，是泛客家最標誌性的節日，紀念女媧補天，也稱補天節、尞天穿。是日男不耕田、女不織布，家家煎甜粄祭天補天。各地還舉辦客家山歌比賽，以歌聲應和補天的傳說，把閒尞與敬意放在同一天。",
+      "en": "Sky-Mending Day on the twentieth of the first traditional month is the flagship festival shared across Hakka communities, honoring Nüwa mending the sky; it is also called the Heaven-Repair Festival or Leisure on Tianchuan. On this day men do not plow and women do not weave; families fry sweet rice cakes to offer Heaven. Many places also hold Hakka mountain-song contests, answering the mending legend with song and setting rest and reverence on the same day.",
+      "ja": "天穿日は正月二十日で、客家全体を代表する祭りであり、女媧が天を補ったことを記念し、補天節・尞天穿ともいいます。この日は男は田を耕さず、女は機を織らず、家々は甜粄を揚げて天を祭り補天に報います。各地では客家の山歌の競演も開かれ、歌声で補天の伝説に応え、休みと敬意を同じ日に置きます。",
+      "ko": "천천일은 정월 스무날로, 객가 전체를 대표하는 명절이며 여와가 하늘을 기운 일을 기리고 보천절·요천천이라고도 합니다. 이 날은 남자는 밭을 갈지 않고 여자는 베를 짜지 않으며, 집집마다 단병을 지져 하늘에 제사하고 보천에 보답합니다. 곳곳에서 객가 산가 겨루기도 열려 노래로 보천 전설에 화답하고, 쉼과 공경을 같은 날에 둡니다.",
+      "vi": "Ngày Thiên Xuyên nhằm hai mươi tháng Giêng, là lễ tiêu biểu chung của người Khách Gia, tưởng niệm Nữ Oa vá trời, còn gọi Lễ Bổ Thiên hay Liêu Thiên Xuyên. Hôm ấy nam không cày ruộng, nữ không dệt vải; nhà nhà chiên bánh ngọt tế trời đáp công vá trời. Nhiều nơi còn mở hội thi sơn ca Khách Gia, lấy tiếng hát họa truyền thuyết vá trời, đặt nghỉ ngơi và lòng kính trong cùng một ngày."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "踩街迎天穿.jpg · Yang yang end · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "hk-xuzhenjun",
+    "traditionalMonth": 1,
+    "traditionalDay": 28,
+    "color": "#6D4C9E",
+    "image": "/festivals/hk-xuzhenjun.webp",
+    "titles": {
+      "zh-CN": "许真君诞辰（旌阳祖师）",
+      "zh-TW": "許真君誕辰（旌陽祖師）",
+      "en": "Birthday of Xu Zhenjun (Jingyang Patriarch)",
+      "ja": "許真君誕辰（旌陽祖師）",
+      "ko": "허진군 탄신(정양조사)",
+      "vi": "Đản Hứa Chân Quân (Tổ Sư Tinh Dương)"
+    },
+    "hanzi": {
+      "zh-CN": "许真君诞辰",
+      "zh-TW": "許真君誕辰",
+      "en": "許真君誕辰",
+      "ja": "許真君誕辰",
+      "ko": "許真君誕辰",
+      "vi": "誕許真君"
+    },
+    "introductions": {
+      "zh-CN": "正月廿八恭祝许真君诞辰，又称旌阳祖师。许逊为东晋贤者，赣南及闽粤赣客家广建万寿宫奉祀，尊为重要守护神。是日宫庙上香演戏，信众祈水患不侵、合境平安，把旌阳香火接到客家水系与村落。",
+      "zh-TW": "正月廿八恭祝許真君誕辰，又稱旌陽祖師。許遜為東晉賢者，贛南及閩粵贛客家廣建萬壽宮奉祀，尊為重要守護神。是日宮廟上香演戲，信眾祈水患不侵、合境平安，把旌陽香火接到客家水系與村落。",
+      "en": "The twenty-eighth of the first traditional month honors Xu Zhenjun, also called the Jingyang Patriarch. Xu Xun was an Eastern Jin sage; Hakka in southern Jiangxi and across Min, Yue and Gan built Wanshou palaces to him as a major patron. Palaces offer incense and opera, praying that floods stay away and the bounds stay peaceful, carrying Jingyang incense along Hakka rivers and villages.",
+      "ja": "正月二十八日は許真君の誕辰で、旌陽祖師とも呼ばれます。許遜は東晋の賢者で、贛南および閩・粤・贛の客家は広く万寿宮を建てて祀り、重要な守護神と仰ぎます。この日は宮廟で香を上げ芝居を演じ、水難なく境の平安を祈り、旌陽の香火を客家の水系と村落へつなぎます。",
+      "ko": "정월 스무여드렛날은 허진군 탄신이며 정양조사라고도 합니다. 허손은 동진의 현자로, 감남과 민·월·감 객가는 널리 만수궁을 세워 모시고 중요한 수호신으로 받듭니다. 이 날 궁묘에서 향을 올리고 연희를 하며 물난리가 없고 온 경내가 평안하기를 빌어, 정양의 향화를 객가의 물길과 마을에 잇습니다.",
+      "vi": "Hai mươi tám tháng Giêng kính đản Hứa Chân Quân, còn gọi Tổ Sư Tinh Dương. Hứa Tốn là hiền giả Đông Tấn; người Khách Gia Cám Nam và Mân–Việt–Cám dựng nhiều cung Vạn Thọ thờ phụng, tôn làm thần hộ quan trọng. Hôm ấy cung miếu dâng hương diễn tuồng, cầu nước lũ không xâm và cả cảnh bình an, nối hương hỏa Tinh Dương theo sông nước và làng Khách Gia."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Wanshou Palace.jpg · 钉钉 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "hk-bogong",
+    "traditionalMonth": 2,
+    "traditionalDay": 2,
+    "color": "#6D4C9E",
+    "image": "/festivals/hk-bogong.webp",
+    "titles": {
+      "zh-CN": "伯公生（食伯公福）",
+      "zh-TW": "伯公生（食伯公福）",
+      "en": "Bogong’s Birthday",
+      "ja": "伯公生（食伯公福）",
+      "ko": "백공생(식백공복)",
+      "vi": "Sinh nhật Bá Công (Ăn phúc Bá Công)"
+    },
+    "hanzi": {
+      "zh-CN": "伯公生",
+      "zh-TW": "伯公生",
+      "en": "伯公生",
+      "ja": "伯公生",
+      "ko": "伯公生",
+      "vi": "生伯公"
+    },
+    "introductions": {
+      "zh-CN": "二月初二伯公生，伯公是客家对土地神的亲切称呼。乡社备牲醴祭拜，演戏酬神，随后全村「食伯公福」，共享祭品所化的宴席。伯公护佑田园屋场，邻里借这顿共餐表达对伯公的敬意，增进彼此情谊。",
+      "zh-TW": "二月初二伯公生，伯公是客家對土地神的親切稱呼。鄉社備牲醴祭拜，演戲酬神，隨後全村「食伯公福」，共享祭品所化的宴席。伯公護佑田園屋場，鄰里藉這頓共餐表達對伯公的敬意，增進彼此情誼。",
+      "en": "The second of the second traditional month is Bogong’s birthday; Bogong is the Hakka affectionate name for the Earth God. The community sets meat and wine, stages opera in thanks, then the whole village shares the “Bogong blessing” feast made from the offerings. Bogong protects fields and homes, and the shared meal brings neighbors closer together.",
+      "ja": "二月二日は伯公生で、伯公は客家が土地神を親しんで呼ぶ名です。郷社は牲醴を備えて祭り、芝居で神に報い、そのあと村じゅうで「食伯公福」として供物を宴に分け合います。土地が田園と屋場を護り、この一食が伯公への敬意を隣近所へ行き渡らせます。",
+      "ko": "이월 초이틀은 백공생으로, 백공은 객가가 토지신을 다정히 부르는 이름입니다. 마을은 희생과 술을 차려 제사하고 연희로 신에 보답한 뒤, 온 마을이 「식백공복」으로 제물을 잔치에 나눠 먹습니다. 토지가 전원과 집터를 지키고, 이 한 끼가 백공에 대한 공경을 이웃 사이에 나눕니다.",
+      "vi": "Mùng hai tháng Hai là sinh nhật Bá Công; Bá Công là cách gọi thân mật của người Khách Gia đối với thần Thổ Địa. Dân làng bày thịt và rượu để cúng, diễn tuồng tạ ơn thần, rồi cả làng «ăn phúc Bá Công», cùng hưởng bữa tiệc làm từ lễ vật. Bá Công che chở ruộng vườn và nhà cửa; bữa tiệc chung này giúp xóm giềng thêm gắn bó."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "浪漫台三線-台灣台中東勢-大茅埔-原型伯公-01.jpg · Mingwu1977 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "hk-sanshan",
+    "traditionalMonth": 2,
+    "traditionalDay": 25,
+    "color": "#6D4C9E",
+    "image": "/festivals/hk-sanshan.webp",
+    "titles": {
+      "zh-CN": "三山国王大王诞辰（巾山国王）",
+      "zh-TW": "三山國王大王誕辰（巾山國王）",
+      "en": "Birthday of the First of the Three Mountain Kings",
+      "ja": "三山国王大王誕辰（巾山国王）",
+      "ko": "삼산국왕 대왕 탄신(건산국왕)",
+      "vi": "Đản Đại Vương Tam Sơn Quốc Vương (Cân Sơn Quốc Vương)"
+    },
+    "hanzi": {
+      "zh-CN": "三山国王大王诞辰",
+      "zh-TW": "三山國王大王誕辰",
+      "en": "三山國王大王誕辰",
+      "ja": "三山国王大王誕辰",
+      "ko": "三山國王大王誕辰",
+      "vi": "誕大王三山國王"
+    },
+    "introductions": {
+      "zh-CN": "二月廿五恭祝三山国王大王诞辰，大王即巾山国王。三山国王是梅州与台湾客家庄普遍崇奉的守护神，乡庙演戏巡境，祈合境平安。二王诞在六月廿五，三王诞在九月廿五，三山并祀，护一方水土。",
+      "zh-TW": "二月廿五恭祝三山國王大王誕辰，大王即巾山國王。三山國王是梅州與臺灣客家庄普遍崇奉的守護神，鄉廟演戲巡境，祈合境平安。二王誕在六月廿五，三王誕在九月廿五，三山並祀，護一方水土。",
+      "en": "The twenty-fifth of the second traditional month honors the First Lord of the Three Mountain Kings, the Jinshan King. The Three Mountain Kings are major guardians in Meizhou and Taiwan Hakka villages; temples stage opera and circuit the bounds, praying for peace. The Second King’s birthday is the twenty-fifth of the sixth month and the Third King’s the twenty-fifth of the ninth; the three mountains are worshipped together, guarding local land and water.",
+      "ja": "二月二十五日は三山国王の大王、すなわち巾山国王の誕辰です。三山国王は梅州と台湾の客家庄で広く崇められる守護神で、郷廟は芝居を演じ境を巡り、合境の平安を祈ります。二王の誕は六月二十五日、三王の誕は九月二十五日で、三山を並び祀り、一方の水土を護ります。",
+      "ko": "이월 스무닷샛날은 삼산국왕 대왕 곧 건산국왕의 탄신입니다. 삼산국왕은 메이저우와 대만 객가 마을에서 널리 받드는 수호신으로, 마을 사당이 연희를 하고 경계를 돌며 온 경내의 평안을 빕니다. 이왕의 탄신은 유월 스무닷새, 삼왕의 탄신은 구월 스무닷새이며, 세 산을 함께 모셔 한 지방의 땅과 물을 지킵니다.",
+      "vi": "Hai mươi lăm tháng Hai kính đản Đại Vương Tam Sơn Quốc Vương, tức Cân Sơn Quốc Vương. Tam Sơn Quốc Vương là thần hộ được làng Khách Gia Mai Châu và Đài Loan thờ rộng; miếu làng diễn tuồng tuần cảnh, cầu bình an cả cảnh. Đản Nhị Vương nhằm hai mươi lăm tháng Sáu, đản Tam Vương nhằm hai mươi lăm tháng Chín; ba núi thờ chung, hộ đất nước một phương."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Yancheng Sanshan Guowang Temple.jpg · Jonashtand · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "hk-wugu",
+    "traditionalMonth": 4,
+    "traditionalDay": 26,
+    "color": "#6D4C9E",
+    "image": "/festivals/hk-wugu.webp",
+    "titles": {
+      "zh-CN": "五谷爷诞辰（神农大帝）",
+      "zh-TW": "五穀爺誕辰（神農大帝）",
+      "en": "Birthday of the Five Grains Lord",
+      "ja": "五穀爺誕辰（神農大帝）",
+      "ko": "오곡야 탄신(신농대제)",
+      "vi": "Đản Ngũ Cốc Gia (Thần Nông Đại Đế)"
+    },
+    "hanzi": {
+      "zh-CN": "五谷爷诞辰",
+      "zh-TW": "五穀爺誕辰",
+      "en": "五穀爺誕辰",
+      "ja": "五穀爺誕辰",
+      "ko": "五穀爺誕辰",
+      "vi": "誕五穀爺"
+    },
+    "introductions": {
+      "zh-CN": "四月廿六恭祝五谷爷诞辰，五谷爷即神农大帝，是客家农耕的守护神。粤东、闽西与台湾各地五谷庙香火鼎盛，乡人备五谷牲果祭拜，祈风调雨顺、禾稼丰登。春深夏近，把对土地与种子的感恩写成庙里的诞辰。",
+      "zh-TW": "四月廿六恭祝五穀爺誕辰，五穀爺即神農大帝，是客家農耕的守護神。粵東、閩西與臺灣各地五穀廟香火鼎盛，鄉人備五穀牲果祭拜，祈風調雨順、禾稼豐登。春深夏近，把對土地與種子的感恩寫成廟裡的誕辰。",
+      "en": "The twenty-sixth of the fourth traditional month honors the Five Grains Lord, Shennong the Divine Farmer, agricultural patron of Hakka farming. Wugu temples flourish across eastern Guangdong, western Fujian and Taiwan; villagers offer the five grains, meat and fruit, praying for fair weather and full harvests. As spring deepens toward summer, gratitude for soil and seed becomes a temple birthday.",
+      "ja": "四月二十六日は五穀爺の誕辰で、五穀爺は神農大帝であり、客家農耕の守護神です。粤東・閩西・台湾各地の五穀廟は香火が盛んで、村人は五穀と牲果を供え、風雨順調と豊作を祈ります。春が深まり夏が近づくころ、土地と種子への感謝が廟の誕辰になります。",
+      "ko": "사월 스무엿샛날은 오곡야 탄신으로, 오곡야는 곧 신농대제이며 객가 농경의 수호신입니다. 광둥 동부·민서·대만 각지의 오곡묘는 향화가 성하고, 마을 사람들은 오곡과 제물을 올려 풍조우순과 풍년을 빕니다. 봄이 깊고 여름이 가까울 때, 땅과 씨앗에 대한 감사가 사당의 탄신이 됩니다.",
+      "vi": "Hai mươi sáu tháng Tư kính đản Ngũ Cốc Gia, tức Thần Nông Đại Đế, thần hộ nông canh của người Khách Gia. Miếu Ngũ Cốc khắp miền đông Quảng Đông, Mân Tây và Đài Loan hương hỏa thịnh; dân làng dâng ngũ cốc, thịt và trái cây, cầu gió hòa mưa thuận, lúa má được mùa. Xuân sâu hè gần, lòng cảm ơn đất và hạt giống thành ngày đản trong miếu."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "神農大帝.JPG · Suzuki1314 at Chinese Wikipedia · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "hk-qiyueban",
+    "traditionalMonth": 7,
+    "traditionalDay": 14,
+    "color": "#6D4C9E",
+    "image": "/festivals/hk-qiyueban.webp",
+    "titles": {
+      "zh-CN": "客家七月半（接太公太婆 / 烧包）",
+      "zh-TW": "客家七月半（接太公太婆 / 燒包）",
+      "en": "Hakka Mid-Seventh Month",
+      "ja": "客家七月半（接太公太婆・焼包）",
+      "ko": "객가 칠월반(접태공태파·소포)",
+      "vi": "Thất Nguyệt Bán Khách Gia (Đón Thái Công Thái Bà / Thiêu Bao)"
+    },
+    "hanzi": {
+      "zh-CN": "客家七月半",
+      "zh-TW": "客家七月半",
+      "en": "客家七月半",
+      "ja": "客家七月半",
+      "ko": "客家七月半",
+      "vi": "七月半客家"
+    },
+    "introductions": {
+      "zh-CN": "客家七月半在七月十四，闽西、粤东、赣南与广西客家多于此日过中元，而非十五。子孙接太公太婆回家，设香案牲果，夜里烧包寄衣，恭送先人。这一节日以追思先人、家人团聚为重，寄托着子孙对祖先的敬爱。",
+      "zh-TW": "客家七月半在七月十四，閩西、粵東、贛南與廣西客家多於此日過中元，而非十五。子孫接太公太婆回家，設香案牲果，夜裡燒包寄衣，恭送先人。這一節日以追思先人、家人團聚為重，寄託著子孫對祖先的敬愛。",
+      "en": "Hakka Mid-Seventh Month falls on the fourteenth of the seventh traditional month. Hakka in western Fujian, eastern Guangdong, southern Jiangxi and Guangxi commonly keep Zhongyuan on the fourteenth rather than the fifteenth. Descendants welcome the great-grandparents home, set incense, meat and fruit, and at night burn offering packets and clothing for the ancestors. The festival centers on remembering forebears and reuniting the family, expressing the descendants’ love and respect for their ancestors.",
+      "ja": "客家の七月半は七月十四日で、閩西・粤東・贛南・広西の客家はこの日に中元を過ごし、十五日ではありません。子孫は太公太婆を家に迎え、香案と牲果を設け、夜に包を焼いて衣を送り、先人を恭しく送ります。先祖を偲び家族が集う祭りであり、子孫は祖先への敬意と感謝を表します。",
+      "ko": "객가 칠월반은 칠월 열나흗날로, 민서·광둥 동부·감남·광서 객가는 이 날에 중원을 쇠고 보름이 아닙니다. 자손은 태공태파를 집으로 맞이하고 향안과 제물을 차리며, 밤에 종이돈과 종이옷을 태워 보내고 선조를 공손히 보냅니다. 이 명절은 선조를 기리고 가족이 모이는 데 뜻을 두며, 후손이 조상에게 사랑과 존경을 전하는 날입니다.",
+      "vi": "Thất Nguyệt Bán của người Khách Gia nhằm mười bốn tháng Bảy; người Khách Gia Mân Tây, miền đông Quảng Đông, Cám Nam và Quảng Tây thường giữ Trung Nguyên ngày này chứ không phải rằm. Con cháu đón Thái Công Thái Bà về nhà, bày bàn thờ với hương, thịt và trái cây, đêm đến đốt các gói giấy tiền và quần áo giấy, kính tiễn tiên nhân. Ngày lễ chú trọng việc tưởng nhớ tổ tiên và sum họp gia đình, thể hiện lòng kính yêu của con cháu đối với tổ tiên."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "宗聖公祠-1.jpg · WEI, WAN-CHEN（魏琬臻） · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "hk-yimin",
+    "traditionalMonth": 7,
+    "traditionalDay": 20,
+    "color": "#6D4C9E",
+    "image": "/festivals/hk-yimin.webp",
+    "titles": {
+      "zh-CN": "义民节（褒忠亭义民祭）",
+      "zh-TW": "義民節（褒忠亭義民祭）",
+      "en": "Yimin Festival (Baozhong Pavilion Rite)",
+      "ja": "義民節（褒忠亭義民祭）",
+      "ko": "의민절(포충정 의민제)",
+      "vi": "Lễ Nghĩa Dân (Tế Nghĩa Dân đình Bao Trung)"
+    },
+    "hanzi": {
+      "zh-CN": "义民节",
+      "zh-TW": "義民節",
+      "en": "義民節",
+      "ja": "義民節",
+      "ko": "義民節",
+      "vi": "節義民"
+    },
+    "introductions": {
+      "zh-CN": "义民节是台湾客家最高的精神节日，祭期自七月十八至二十，正日为二十。褒忠亭义民祭由十五乡轮值，祭祀为保卫乡里而捐躯的客家义勇。六堆忠义祠另有春秋二祭，与褒忠体系相互辉映，把忠义写成客庄共同的记忆。",
+      "zh-TW": "義民節是臺灣客家最高的精神節日，祭期自七月十八至二十，正日為二十。褒忠亭義民祭由十五鄉輪值，祭祀為保衛鄉里而捐軀的客家義勇。六堆忠義祠另有春秋二祭，與褒忠體系相互輝映，把忠義寫成客庄共同的記憶。",
+      "en": "The Yimin Festival is the highest spiritual festival of Taiwan Hakka, kept from the eighteenth through the twentieth of the seventh traditional month, with the main day on the twentieth. The Baozhong Pavilion rite rotates among fifteen townships and honors Hakka militia who fell defending their villages. Liudui’s Zhongyi Shrine holds separate spring and autumn rites that echo the Baozhong tradition, writing loyalty and righteousness into shared Hakka memory.",
+      "ja": "義民節は台湾客家の最高の精神的な祭りで、七月十八日から二十日まで続き、正日は二十日です。褒忠亭の義民祭は十五の郷が輪番で担い、郷里を守って倒れた客家の義勇を祀ります。六堆の忠義祠には別に春秋の二祭があり、褒忠の体系と照り合い、忠義を客庄共通の記憶にします。",
+      "ko": "의민절은 대만 객가의 가장 높은 정신적 명절로, 칠월 열여드레부터 스무날까지 이어지고 본날은 스무날입니다. 포충정 의민제는 열다섯 고을이 돌아가며 맡아, 고장을 지키다 쓰러진 객가 의용을 제사합니다. 육퇴 충의사에는 따로 봄가을 두 제사가 있어 포충 체계와 서로 빛나며, 충의를 객가 마을의 공동 기억으로 적습니다.",
+      "vi": "Lễ Nghĩa Dân là ngày hội tinh thần cao nhất của người Khách Gia Đài Loan, kỳ tế từ mười tám đến hai mươi tháng Bảy, ngày chính là hai mươi. Tế Nghĩa Dân đình Bao Trung do mười lăm làng thay phiên chủ trì, thờ nghĩa dũng Khách Gia đã hy sinh giữ làng. Đền Trung Nghĩa Lục Đôi còn có hai kỳ xuân thu, soi chiếu với hệ Bao Trung, viết trung nghĩa thành ký ức chung của làng Khách Gia."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "The Yimin Festival at Baozhong Yimin Temple 2021-08-27.jpg · Wang Yu Ching / Office of the President (中華民國總統府) · CC BY 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "hk-pinganxi",
+    "traditionalMonth": 8,
+    "traditionalDay": 2,
+    "color": "#6D4C9E",
+    "image": "/festivals/hk-pinganxi.webp",
+    "titles": {
+      "zh-CN": "平安戏（还福 / 秋报）",
+      "zh-TW": "平安戲（還福 / 秋報）",
+      "en": "Peace Opera (Returning Blessings)",
+      "ja": "平安戯（還福・秋報）",
+      "ko": "평안희(환복·추보)",
+      "vi": "Hí Bình An (Hoàn Phúc / Thu Báo)"
+    },
+    "hanzi": {
+      "zh-CN": "平安戏",
+      "zh-TW": "平安戲",
+      "en": "平安戲",
+      "ja": "平安戯",
+      "ko": "平安戲",
+      "vi": "戲平安"
+    },
+    "introductions": {
+      "zh-CN": "平安戏自八月初二起，至十月十五止，是桃园、新竹客家庄的秋报还福。各庄轮演大戏，酬谢新年许愿的三界爷与伯公，感谢一境平安、五谷有收。戏台连着田野，把春祈秋报写成客庄的公共约定。",
+      "zh-TW": "平安戲自八月初二起，至十月十五止，是桃園、新竹客家庄的秋報還福。各庄輪演大戲，酬謝新年許願的三界爺與伯公，感謝一境平安、五穀有收。戲臺連著田野，把春祈秋報寫成客庄的公共約定。",
+      "en": "Peace Opera runs from the second of the eighth traditional month through the fifteenth of the tenth, the autumn thanksgiving of Taoyuan and Hsinchu Hakka villages. Villages take turns staging grand opera to fulfill New Year vows to the Three Officials and Bogong, giving thanks for a peaceful bound and a gathered harvest. The stage faces the fields, writing spring prayer and autumn repayment as a public covenant of the Hakka village.",
+      "ja": "平安戯は八月二日から十月十五日まで続き、桃園・新竹の客家庄の秋報・還福です。各庄が大戯を輪番で演じ、新年に願をかけた三界爺と伯公に報い、一境の平安と五穀の実りに感謝します。舞台は田野につながり、春に祈り秋に報いることを客庄の公の約束にします。",
+      "ko": "평안희는 팔월 초이틀부터 시월 보름까지 이어지며, 도원·신죽 객가 마을의 추보·환복입니다. 각 마을이 큰 연희를 돌아가며 올려, 새해에 서원한 삼계야와 백공에게 보답하고 한 경내의 평안과 오곡의 수확에 감사합니다. 무대가 들에 이어져, 봄에 빌고 가을에 갚는 일을 객가 마을의 공동 약속으로 만듭니다.",
+      "vi": "Hí Bình An kéo từ mùng hai tháng Tám đến rằm tháng Mười, là thu báo hoàn phúc của làng Khách Gia Đào Viên và Tân Trúc. Các làng lần lượt diễn đại hí, đáp lời khấn năm mới với Tam Giới Gia và Bá Công, cảm ơn cả cảnh bình an và ngũ cốc có thu. Sân khấu nối với đồng ruộng, biến xuân cầu thu báo thành ước hẹn chung của làng Khách Gia."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "湖口三元宮平安戲.jpg · Te pao-chou · CC BY 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "hk-zuodafu",
+    "traditionalMonth": 9,
+    "traditionalDay": 11,
+    "color": "#6D4C9E",
+    "image": "/festivals/hk-zuodafu.webp",
+    "titles": {
+      "zh-CN": "永定作大福（打醮）",
+      "zh-TW": "永定作大福（打醮）",
+      "en": "Yongding Grand Blessing",
+      "ja": "永定作大福（打醮）",
+      "ko": "영정 작대복(타초)",
+      "vi": "Tác Đại Phúc Vĩnh Định (Đả Tiếu)"
+    },
+    "hanzi": {
+      "zh-CN": "永定作大福",
+      "zh-TW": "永定作大福",
+      "en": "永定作大福",
+      "ja": "永定作大福",
+      "ko": "永定作大福",
+      "vi": "作大福永定"
+    },
+    "introductions": {
+      "zh-CN": "永定作大福约在九月十一至十六，部分村落则在十月十四至十八，是闽西土楼客家每三年一度的盛大打醮。全境设坛建醮、抬神巡游，酬谢神明护佑，场面往往比新年更热闹。土楼内外鼓乐喧天，把秋收之后的感恩写成全族的大典。",
+      "zh-TW": "永定作大福約在九月十一至十六，部分村落則在十月十四至十八，是閩西土樓客家每三年一度的盛大打醮。全境設壇建醮、抬神巡遊，酬謝神明護佑，場面往往比新年更熱鬧。土樓內外鼓樂喧天，把秋收之後的感恩寫成全族的大典。",
+      "en": "Yongding’s Grand Blessing usually runs from the eleventh through the sixteenth of the ninth traditional month, while some villages keep the fourteenth through the eighteenth of the tenth. It is a grand triennial thanksgiving ceremony of the Hakka people living in the earthen buildings of western Fujian: the whole bound raises altars, holds the rite, and carries gods on circuit to thank divine protection, often livelier than the New Year. Drums fill the tulou inside and out, writing post-harvest gratitude as a clan-wide ceremony.",
+      "ja": "永定の作大福はおおむね九月十一日から十六日までで、一部の村では十月十四日から十八日に行います。閩西の土楼客家が三年に一度開く盛大な打醮で、境じゅうに壇を設け、神を舁いて巡り、加護に報い、新年よりも賑わうことが多いです。土楼の内外に鼓楽が響き、収穫のあとの感謝を一族の大典にします。",
+      "ko": "영정 작대복은 대체로 구월 열하루부터 열엿새까지이며, 일부 마을은 시월 열나흘부터 열여드레에 엽니다. 민서 토루 객가가 삼 년에 한 번 여는 성대한 타초로, 온 경내에 단을 세우고 신을 메고 돌며 신의 가호에 보답하고, 새해보다 더 흥성하는 경우가 많습니다. 토루 안팎에 북과 풍악이 울려, 수확 뒤의 감사를 온 겨레의 대전으로 만듭니다.",
+      "vi": "Tác Đại Phúc Vĩnh Định thường từ mười một đến mười sáu tháng Chín; một số làng giữ từ mười bốn đến mười tám tháng Mười. Đây là đại đả tiếu ba năm một lần của người Khách Gia thổ lâu Mân Tây: cả cảnh lập đàn kiến tiếu, khiêng thần tuần du, đáp ơn thần hộ, cảnh tượng thường còn náo nhiệt hơn năm mới. Trống nhạc vang trong ngoài thổ lâu, biến lòng cảm ơn sau mùa gặt thành đại điển cả họ."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Yongding Hongkeng Zhencheng Lou.jpg · Lennartbj · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "hk-wuxian",
+    "traditionalMonth": 9,
+    "traditionalDay": 28,
+    "color": "#6D4C9E",
+    "image": "/festivals/hk-wuxian.webp",
+    "titles": {
+      "zh-CN": "五显公王诞辰（五显大帝）",
+      "zh-TW": "五顯公王誕辰（五顯大帝）",
+      "en": "Birthday of the Five Manifest Lords",
+      "ja": "五顕公王誕辰（五顕大帝）",
+      "ko": "오현공왕 탄신(오현대제)",
+      "vi": "Đản Ngũ Hiển Công Vương (Ngũ Hiển Đại Đế)"
+    },
+    "hanzi": {
+      "zh-CN": "五显公王诞辰",
+      "zh-TW": "五顯公王誕辰",
+      "en": "五顯公王誕辰",
+      "ja": "五顕公王誕辰",
+      "ko": "五顯公王誕辰",
+      "vi": "誕五顯公王"
+    },
+    "introductions": {
+      "zh-CN": "九月廿八恭祝五显公王诞辰，又称五显大帝。梅州与赣南客家庄多建五显庙，奉为地方守护，是日庙会演戏、巡境祈福。秋深香火聚乡邻，把五显的威灵写成客家村落一年一度的热闹。",
+      "zh-TW": "九月廿八恭祝五顯公王誕辰，又稱五顯大帝。梅州與贛南客家庄多建五顯廟，奉為地方守護，是日廟會演戲、巡境祈福。秋深香火聚鄉鄰，把五顯的威靈寫成客家村落一年一度的熱鬧。",
+      "en": "The twenty-eighth of the ninth traditional month honors the Five Manifest Lords, also called the Five Manifest Emperors. Hakka villages in Meizhou and southern Jiangxi commonly raise Five Manifest temples as local guardians; on this day temple fairs stage opera, circuit the bounds and pray for blessing. Deep-autumn incense gathers neighbors, writing the lords’ protective power into the Hakka village’s yearly bustle.",
+      "ja": "九月二十八日は五顕公王の誕辰で、五顕大帝とも呼ばれます。梅州と贛南の客家庄では五顕廟を建てて地方の守護とし、この日は廟会で芝居を演じ、境を巡って福を祈ります。秋深い香火が郷隣を集め、五顕の威霊を客家村落の年に一度の賑わいにします。",
+      "ko": "구월 스무여드렛날은 오현공왕 탄신이며 오현대제라고도 합니다. 메이저우와 감남 객가 마을은 오현묘를 세워 고장의 수호로 모시고, 이 날 묘회에서 연희를 하며 경계를 돌아 복을 빕니다. 깊은 가을 향화가 이웃을 모아, 오현의 위령을 객가 마을의 한 해 한 번 흥성함으로 만듭니다.",
+      "vi": "Hai mươi tám tháng Chín kính đản Ngũ Hiển Công Vương, còn gọi Ngũ Hiển Đại Đế. Làng Khách Gia Mai Châu và Cám Nam thường dựng miếu Ngũ Hiển làm thần hộ địa phương; hôm ấy hội miếu diễn tuồng, tuần cảnh cầu phúc. Hương hỏa sâu thu họp xóm làng, biến uy linh Ngũ Hiển thành náo nhiệt mỗi năm một lần của làng Khách Gia."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "埤腳五通宮聖德五顯大帝.jpg · WTGhubert · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "hk-shiyuezhao",
+    "traditionalMonth": 10,
+    "traditionalDay": 1,
+    "color": "#6D4C9E",
+    "image": "/festivals/hk-shiyuezhao.webp",
+    "titles": {
+      "zh-CN": "十月朝（牛神诞 / 烳糍粑）",
+      "zh-TW": "十月朝（牛神誕 / 烳糍粑）",
+      "en": "First Day of the Tenth Month (Ox Birthday)",
+      "ja": "十月朝（牛神誕・烳糍粑）",
+      "ko": "십월조(우신탄·난자파)",
+      "vi": "Thập Nguyệt Triều (Đản Ngưu Thần / Hấp Từ Ba)"
+    },
+    "hanzi": {
+      "zh-CN": "十月朝",
+      "zh-TW": "十月朝",
+      "en": "十月朝",
+      "ja": "十月朝",
+      "ko": "十月朝",
+      "vi": "十月朝"
+    },
+    "introductions": {
+      "zh-CN": "十月朝在十月初一，客家俗语「十月朝，糍粑粄子碌碌烧」。秋收之后家家舂热糍粑，先祭牛神，再犒劳耕牛，因是日亦为牛神诞。热气腾腾的粄子谢过一年耕作，把对牛与土地的感激端上十月的桌面。",
+      "zh-TW": "十月朝在十月初一，客家俗語「十月朝，糍粑粄子碌碌燒」。秋收之後家家舂熱糍粑，先祭牛神，再犒勞耕牛，因是日亦為牛神誕。熱氣騰騰的粄子謝過一年耕作，把對牛與土地的感激端上十月的桌面。",
+      "en": "This Hakka festival falls on the first of the tenth traditional month. The Hakka saying runs “On the first day of the tenth month, glutinous rice cakes are freshly cooked and steaming hot.” After harvest, families pound warm glutinous rice cakes, first offering them to the Ox Deity and then rewarding the plow oxen, for this is also the Ox Birthday. Steaming cakes thank a year of tillage and set gratitude for ox and soil on the tenth-month table.",
+      "ja": "十月朝は十月一日で、客家には「十月朝、糍粑粄子碌碌焼」という言い習わしがあります。収穫のあと家々は熱い糍粑を搗き、まず牛神を祭り、ついで耕牛をねぎらいます。この日は牛神の誕辰でもあるからです。湯気の立つ粄が一年の耕作に礼を述べ、牛と土地への感謝を十月の膳に載せます。",
+      "ko": "십월조는 시월 초하루로, 객가에는 「십월조, 자파 반자가 펄펄 뜨겁다」는 속담이 있습니다. 가을걷이 뒤 집집마다 따뜻한 찹쌀떡을 찧어 먼저 우신에게 제사하고, 이어 밭가는 소를 위로합니다. 이 날이 우신의 탄신이기도 하기 때문입니다. 김 오르는 떡이 한 해 밭갈이에 사례하고, 소와 땅에 대한 감사를 시월의 상에 올립니다.",
+      "vi": "Thập Nguyệt Triều nhằm mùng một tháng Mười; tục ngữ Khách Gia nói «Thập nguyệt triều, bánh từ ba nóng hổi». Sau mùa gặt, nhà nhà giã bánh nếp nóng, trước tế Ngưu Thần, sau đãi trâu cày, vì hôm ấy cũng là đản Ngưu Thần. Bánh còn bốc hơi tạ ơn một năm cày cấy, đưa lòng cảm ơn trâu và đất lên mâm tháng Mười."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Ciba cake 2.jpg · Yve00 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "hk-wanfu",
+    "traditionalMonth": 10,
+    "traditionalDay": 15,
+    "color": "#6D4C9E",
+    "image": "/festivals/hk-wanfu.webp",
+    "titles": {
+      "zh-CN": "完福与收冬戏",
+      "zh-TW": "完福與收冬戲",
+      "en": "Completing the Blessing and Harvest-Closing Opera",
+      "ja": "完福と収冬戯",
+      "ko": "완복과 수동희",
+      "vi": "Hoàn Phúc và Hí Thu Đông"
+    },
+    "hanzi": {
+      "zh-CN": "完福·收冬戏",
+      "zh-TW": "完福·收冬戲",
+      "en": "完福·收冬戲",
+      "ja": "完福・収冬戯",
+      "ko": "完福·收冬戲",
+      "vi": "完福·戲收冬"
+    },
+    "introductions": {
+      "zh-CN": "完福与收冬戏自十月十五起，至冬至前止，是客家收成之后的谢神。各庄演收冬戏酬神，并举行阉鸡比赛，比羽色肥硕、品评饲养功夫。冬将近、仓已满，戏台与鸡埘把一年的收成写成热闹的完福。",
+      "zh-TW": "完福與收冬戲自十月十五起，至冬至前止，是客家收成之後的謝神。各庄演收冬戲酬神，並舉行閹雞比賽，比羽色肥碩、品評飼養功夫。冬將近、倉已滿，戲臺與雞塒把一年的收成寫成熱鬧的完福。",
+      "en": "Completing the Blessing and Harvest-Closing Opera run from the fifteenth of the tenth traditional month until before the Winter Solstice, Hakka thanksgiving after the harvest. Villages stage harvest-closing grand opera to thank the gods and hold capon contests, judging plumage, size and the skill of rearing. Winter nears and granaries are full; stage and coop write the year’s yield as a lively completion of blessing.",
+      "ja": "完福と収冬戯は十月十五日から冬至の前まで続き、客家の収穫後の謝神です。各庄は収冬戯を演じて神に報い、閹鶏の品評も開き、羽色や肥え具合、飼育の技を競います。冬が近づき倉が満ち、舞台と鶏舎が一年の実りを賑やかな完福にします。",
+      "ko": "완복과 수동희는 시월 보름부터 동지 전까지 이어지며, 객가의 수확 뒤 사례입니다. 각 마을이 수동희를 올려 신에 보답하고 거세 닭 품평도 열어 깃빛과 살집, 기르는 솜씨를 겨룹니다. 겨울이 가깝고 곳간이 차면, 무대와 닭장이 한 해의 수확을 흥겨운 완복으로 만듭니다.",
+      "vi": "Hoàn Phúc và Hí Thu Đông kéo từ rằm tháng Mười đến trước Đông chí, là tạ thần sau mùa gặt của người Khách Gia. Các làng diễn hí thu đông đáp thần, đồng thời mở hội thi gà thiến, so màu lông, độ béo và tài nuôi. Đông gần, kho đã đầy; sân khấu và chuồng gà biến mùa màng cả năm thành hoàn phúc náo nhiệt."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "客家大戲扮仙.jpg · Sean Chiu · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "hk-runianjie",
+    "traditionalMonth": 12,
+    "traditionalDay": 24,
+    "color": "#6D4C9E",
+    "image": "/festivals/hk-runianjie.webp",
+    "titles": {
+      "zh-CN": "入年界（入年假）",
+      "zh-TW": "入年界（入年假）",
+      "en": "Entering the New Year Bounds",
+      "ja": "入年界（入年仮）",
+      "ko": "입연계(입연가)",
+      "vi": "Nhập Niên Giới (Nhập Niên Giả)"
+    },
+    "hanzi": {
+      "zh-CN": "入年界",
+      "zh-TW": "入年界",
+      "en": "入年界",
+      "ja": "入年界",
+      "ko": "入年界",
+      "vi": "入年界"
+    },
+    "introductions": {
+      "zh-CN": "入年界在腊月廿四，客家也称入年假，标志新年筹备开始。家家大扫除、掸尘洗窗，动手做粄、蒸年糕，并互送年礼。灶君上天之后，门庭一新，客庄把忙碌与期待一起推进年关。",
+      "zh-TW": "入年界在臘月廿四，客家也稱入年假，標誌新年籌備開始。家家大掃除、撣塵洗窗，動手做粄、蒸年糕，並互送年禮。灶君上天之後，門庭一新，客庄把忙碌與期待一起推進年關。",
+      "en": "Entering the New Year Bounds falls on the twenty-fourth of the twelfth traditional month; Hakka also call it New Year Leave, marking the start of Chinese New Year preparation. Households clean thoroughly, dust and wash windows, make ban rice cakes and steam New Year cakes, and exchange New Year gifts. After the Kitchen God ascends, gates and courtyards look new, and Hakka villages carry both busyness and hope toward the year’s end.",
+      "ja": "入年界は十二月二十四日で、客家では入年仮ともいい、新年の支度の始まりを示します。家々は大掃除をして塵を払い窓を洗い、粄を作り年糕を蒸し、年礼を贈り合います。竈君が天へ上がったあと門庭が新たになり、客庄は忙しさと期待をともに歳末へ進めます。",
+      "ko": "입연계는 섣달 스무나흘로, 객가에서는 입연가라고도 하며 새해 준비의 시작을 알립니다. 집집마다 대청소를 하고 먼지를 털고 창을 씻으며, 객가의 쌀떡을 만들고 설에 먹는 떡을 찌며 설 선물을 주고받습니다. 조왕이 하늘에 오른 뒤 집을 깨끗이 단장하고, 객가 마을 사람들은 분주하면서도 설레는 마음으로 새해를 기다립니다.",
+      "vi": "Nhập Niên Giới nhằm hai mươi bốn tháng Chạp; người Khách Gia còn gọi Nhập Niên Giả, đánh dấu bắt đầu sửa soạn năm mới. Nhà nhà đại tảo trừ, phủi bụi rửa cửa sổ, làm bánh bản, hấp bánh niên cao, và gửi quà năm mới cho nhau. Sau khi Táo Quân lên trời, cửa sân đổi mới; làng Khách Gia đưa cả bận rộn lẫn mong đợi vào cửa năm."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "瀰濃永安庄伯公福廠入年駕祭典-05.jpg · Sin-siōng · CC BY-SA 4.0 · Wikimedia Commons"
+  }
+]

@@ -156,6 +156,7 @@ describe("Mahayana Buddhist festival pack", () => {
       getActiveFestivals("cn", {
         packChaoshan: false,
         packMinnanTaiwan: false,
+        packHakka: false,
         packMindong: false,
         packBuddhist: false,
         packDaoist: false,
