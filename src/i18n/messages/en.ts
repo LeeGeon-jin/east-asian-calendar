@@ -57,7 +57,7 @@ const en = {
   "settings.packs.mindong": "Min Dong",
   "settings.packs.wuyue": "Wu-Yue",
   "settings.packs.ethnic": "Chinese Ethnic Minorities",
-  "settings.packs.huazhongnan": "Central-South China",
+  "settings.packs.zhongnan": "Central-South China",
   "settings.packs.xinan": "Southwest China",
   "settings.packs.beifang": "North China",
   "settings.data": "Data & sync",
@@ -189,7 +189,7 @@ const en = {
   "category.wuyue": "Wu-Yue",
   "category.buddhist": "Mahayana Buddhism",
   "category.daoist": "Taoist",
-  "category.huazhongnan": "Central-South China",
+  "category.zhongnan": "Central-South China",
   "category.xinan": "Southwest China",
   "category.beifang": "North China",
 

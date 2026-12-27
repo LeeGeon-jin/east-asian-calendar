@@ -11,7 +11,7 @@ import type { FestivalEntry, FestivalPackId } from "./schema";
  * Mindong uses Minjiang sea-cyan `#1B7A8C`.
  * Wu-Yue uses moss green `#5B7B3A` (former Jiangnan accent).
  * Mahayana Buddhist uses warm saffron/amber gold `#C99716`.
- * 华中南 uses sienna `#A0522D`; 西南 steel blue `#4B6A88`; 北方 brick `#8B3A3A`.
+ * 中南 uses sienna `#A0522D`; 西南 steel blue `#4B6A88`; 北方 brick `#8B3A3A`.
  */
 export const PACK_COLORS: Record<FestivalPackId, string> = {
   chaoshan: "#C45C26",
@@ -22,7 +22,7 @@ export const PACK_COLORS: Record<FestivalPackId, string> = {
   wuyue: "#5B7B3A",
   buddhist: "#C99716",
   daoist: "#0F8A6B",
-  huazhongnan: "#A0522D",
+  zhongnan: "#A0522D",
   xinan: "#4B6A88",
   beifang: "#8B3A3A",
 };
@@ -40,7 +40,7 @@ export function packCategoryMessageKey(
   | "category.wuyue"
   | "category.buddhist"
   | "category.daoist"
-  | "category.huazhongnan"
+  | "category.zhongnan"
   | "category.xinan"
   | "category.beifang"
 > {
@@ -61,8 +61,8 @@ export function packCategoryMessageKey(
       return "category.buddhist";
     case "daoist":
       return "category.daoist";
-    case "huazhongnan":
-      return "category.huazhongnan";
+    case "zhongnan":
+      return "category.zhongnan";
     case "xinan":
       return "category.xinan";
     case "beifang":

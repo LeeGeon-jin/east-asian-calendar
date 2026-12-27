@@ -437,9 +437,9 @@ export function SettingsSheet() {
             titleClassName={nomClass}
           >
             <Toggle
-              label={label("settings.packs.huazhongnan")}
-              checked={settings.packHuazhongnan}
-              onChange={(v) => toggle("packHuazhongnan", v)}
+              label={label("settings.packs.zhongnan")}
+              checked={settings.packZhongnan}
+              onChange={(v) => toggle("packZhongnan", v)}
             />
             <Toggle
               label={label("settings.packs.xinan")}

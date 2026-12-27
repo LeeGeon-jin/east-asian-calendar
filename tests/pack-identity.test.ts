@@ -186,8 +186,8 @@ describe("expansion pack identity", () => {
       expect(t(locale, "category.daoist")).toBe(
         t(locale, "settings.packs.daoist"),
       );
-      expect(t(locale, "category.huazhongnan")).toBe(
-        t(locale, "settings.packs.huazhongnan"),
+      expect(t(locale, "category.zhongnan")).toBe(
+        t(locale, "settings.packs.zhongnan"),
       );
       expect(t(locale, "category.xinan")).toBe(
         t(locale, "settings.packs.xinan"),
@@ -298,7 +298,7 @@ describe("expansion pack identity", () => {
     expect(packCategoryMessageKey("mindong")).toBe("category.mindong");
     expect(packCategoryMessageKey("buddhist")).toBe("category.buddhist");
     expect(packCategoryMessageKey("daoist")).toBe("category.daoist");
-    expect(packCategoryMessageKey("huazhongnan")).toBe("category.huazhongnan");
+    expect(packCategoryMessageKey("zhongnan")).toBe("category.zhongnan");
     expect(packCategoryMessageKey("xinan")).toBe("category.xinan");
     expect(packCategoryMessageKey("beifang")).toBe("category.beifang");
     expect(PACK_COLORS.wuyue).toBe("#5B7B3A");
@@ -307,7 +307,7 @@ describe("expansion pack identity", () => {
     expect(PACK_COLORS.mindong).toBe("#1B7A8C");
     expect(PACK_COLORS.buddhist).toBe("#C99716");
     expect(PACK_COLORS.daoist).toBe("#0F8A6B");
-    expect(PACK_COLORS.huazhongnan).toBe("#A0522D");
+    expect(PACK_COLORS.zhongnan).toBe("#A0522D");
     expect(PACK_COLORS.xinan).toBe("#4B6A88");
     expect(PACK_COLORS.beifang).toBe("#8B3A3A");
     const reserved = new Set([
@@ -323,7 +323,7 @@ describe("expansion pack identity", () => {
     ]);
     expect(reserved.has(PACK_COLORS.buddhist)).toBe(false);
     expect(reserved.has(PACK_COLORS.daoist)).toBe(false);
-    expect(reserved.has(PACK_COLORS.huazhongnan)).toBe(false);
+    expect(reserved.has(PACK_COLORS.zhongnan)).toBe(false);
     expect(reserved.has(PACK_COLORS.xinan)).toBe(false);
     expect(reserved.has(PACK_COLORS.beifang)).toBe(false);
   });

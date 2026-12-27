@@ -551,7 +551,7 @@ const UI_LABEL_SIDE: Partial<
     "category.wuyue": "吳越", // Ngô Việt
     "category.buddhist": "佛教大乘", // Phật giáo Đại thừa
     "category.daoist": "道教", // Đạo giáo
-    "category.huazhongnan": "華中南", // Hoa Trung Nam
+    "category.zhongnan": "中南", // Trung Nam
     "category.xinan": "西南", // Tây Nam
     "category.beifang": "北方", // Bắc Phương
     settings: "掑達", // Cài đặt — cài=掑, đặt=達 (Wiktionary)
@@ -587,7 +587,7 @@ const UI_LABEL_SIDE: Partial<
     "settings.packs.mindong": "閩東", // Mân Đông
     "settings.packs.wuyue": "吳越", // Ngô Việt
     "settings.packs.ethnic": "民族少數中國", // Dân tộc thiểu số Trung Quốc
-    "settings.packs.huazhongnan": "華中南", // Hoa Trung Nam
+    "settings.packs.zhongnan": "中南", // Trung Nam
     "settings.packs.xinan": "西南", // Tây Nam
     "settings.packs.beifang": "北方", // Bắc Phương
     "category.sanfuShujiu": "數伏與數九",
@@ -638,7 +638,7 @@ const UI_LABEL_SIDE: Partial<
     "settings.packs.mindong": "閩東",
     "settings.packs.wuyue": "吳越",
     "settings.packs.ethnic": "中國少數民族",
-    "settings.packs.huazhongnan": "華中南",
+    "settings.packs.zhongnan": "中南",
     "settings.packs.xinan": "西南",
     "settings.packs.beifang": "北方",
     "category.chaoshan": "潮汕",
@@ -649,7 +649,7 @@ const UI_LABEL_SIDE: Partial<
     "category.wuyue": "吳越",
     "category.buddhist": "大乘佛教",
     "category.daoist": "道教",
-    "category.huazhongnan": "華中南",
+    "category.zhongnan": "中南",
     "category.xinan": "西南",
     "category.beifang": "北方",
     "category.sanfuShujiu": "數伏與數九",
@@ -693,7 +693,7 @@ const UI_LABEL_SIDE: Partial<
     "category.wuyue": "吳越 地方",
     "category.buddhist": "大乘佛教",
     "category.daoist": "道教",
-    "category.huazhongnan": "華中南",
+    "category.zhongnan": "中南",
     "category.xinan": "西南",
     "category.beifang": "北方",
     settings: "設定",
@@ -725,7 +725,7 @@ const UI_LABEL_SIDE: Partial<
     "settings.packs.mindong": "閩東",
     "settings.packs.wuyue": "吳越 地方",
     "settings.packs.ethnic": "中國 少數民族",
-    "settings.packs.huazhongnan": "華中南",
+    "settings.packs.zhongnan": "中南",
     "settings.packs.xinan": "西南",
     "settings.packs.beifang": "北方",
     "category.sanfuShujiu": "三伏·數九",

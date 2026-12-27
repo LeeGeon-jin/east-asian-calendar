@@ -5,7 +5,7 @@ import { describe, expect, it } from "vitest";
 import {
   BEIFANG_FESTIVALS,
   CHINESE_FESTIVALS,
-  HUAZHONGNAN_FESTIVALS,
+  ZHONGNAN_FESTIVALS,
   PACK_COLORS,
   XINAN_FESTIVALS,
   festivalCategoryMessageKey,
@@ -30,7 +30,7 @@ const PUBLIC = path.resolve(__dirname, "../public");
 const LOCALES6 = ["zh-CN", "zh-TW", "en", "ja", "ko", "vi"] as const;
 
 const ALL_ETHNIC = [
-  ...HUAZHONGNAN_FESTIVALS,
+  ...ZHONGNAN_FESTIVALS,
   ...XINAN_FESTIVALS,
   ...BEIFANG_FESTIVALS,
 ];
@@ -38,20 +38,20 @@ const ALL_ETHNIC = [
 const ENABLED = {
   ...DEFAULT_SETTINGS,
   calendarSystem: "cn" as const,
-  packHuazhongnan: true,
+  packZhongnan: true,
   packXinan: true,
   packBeifang: true,
   showSolarTerms: true,
 };
 
-const HZ_FIXED = [
-  { id: "hz-zhuang-sanyuesan", month: 3, day: 3 },
-  { id: "hz-li-sanyuesan", month: 3, day: 3 },
-  { id: "hz-she-sanyuesan", month: 3, day: 3 },
-  { id: "hz-yao-zhuzhu", month: 5, day: 29 },
-  { id: "hz-tujia-liuyueliu", month: 6, day: 6 },
-  { id: "hz-jing-hajie", month: 6, day: 10 },
-  { id: "hz-yao-panwang", month: 10, day: 16 },
+const ZN2_FIXED = [
+  { id: "zn2-zhuang-sanyuesan", month: 3, day: 3 },
+  { id: "zn2-li-sanyuesan", month: 3, day: 3 },
+  { id: "zn2-she-sanyuesan", month: 3, day: 3 },
+  { id: "zn2-yao-zhuzhu", month: 5, day: 29 },
+  { id: "zn2-tujia-liuyueliu", month: 6, day: 6 },
+  { id: "zn2-jing-hajie", month: 6, day: 10 },
+  { id: "zn2-yao-panwang", month: 10, day: 16 },
 ] as const;
 
 const XN_FIXED = [
@@ -83,12 +83,12 @@ const BF_FIXED = [
 
 describe("Chinese ethnic-minority expansion packs", () => {
   it("has exact counts with independent pack identity and distinct accents", () => {
-    expect(HUAZHONGNAN_FESTIVALS).toHaveLength(8);
+    expect(ZHONGNAN_FESTIVALS).toHaveLength(8);
     expect(XINAN_FESTIVALS).toHaveLength(17);
     expect(BEIFANG_FESTIVALS).toHaveLength(5);
     expect(ALL_ETHNIC).toHaveLength(30);
 
-    expect(PACK_COLORS.huazhongnan).toBe("#A0522D");
+    expect(PACK_COLORS.zhongnan).toBe("#A0522D");
     expect(PACK_COLORS.xinan).toBe("#4B6A88");
     expect(PACK_COLORS.beifang).toBe("#8B3A3A");
 
@@ -106,17 +106,17 @@ describe("Chinese ethnic-minority expansion packs", () => {
       "#FF9F0A",
       "#007AFF",
     ]);
-    expect(reserved.has(PACK_COLORS.huazhongnan)).toBe(false);
+    expect(reserved.has(PACK_COLORS.zhongnan)).toBe(false);
     expect(reserved.has(PACK_COLORS.xinan)).toBe(false);
     expect(reserved.has(PACK_COLORS.beifang)).toBe(false);
-    expect(PACK_COLORS.huazhongnan).not.toEqual(PACK_COLORS.xinan);
-    expect(PACK_COLORS.huazhongnan).not.toEqual(PACK_COLORS.beifang);
+    expect(PACK_COLORS.zhongnan).not.toEqual(PACK_COLORS.xinan);
+    expect(PACK_COLORS.zhongnan).not.toEqual(PACK_COLORS.beifang);
     expect(PACK_COLORS.xinan).not.toEqual(PACK_COLORS.beifang);
 
-    for (const f of HUAZHONGNAN_FESTIVALS) {
-      expect(f.pack).toBe("huazhongnan");
-      expect(f.color).toBe(PACK_COLORS.huazhongnan);
-      expect(festivalCategoryMessageKey(f, "cn")).toBe("category.huazhongnan");
+    for (const f of ZHONGNAN_FESTIVALS) {
+      expect(f.pack).toBe("zhongnan");
+      expect(f.color).toBe(PACK_COLORS.zhongnan);
+      expect(festivalCategoryMessageKey(f, "cn")).toBe("category.zhongnan");
       expect(festivalCategoryMessageKey(f, "jp")).not.toBe("category.jp");
     }
     for (const f of XINAN_FESTIVALS) {
@@ -133,8 +133,8 @@ describe("Chinese ethnic-minority expansion packs", () => {
 
   it("category labels match Settings pack names in all locales", () => {
     for (const locale of LOCALES) {
-      expect(t(locale, "category.huazhongnan")).toBe(
-        t(locale, "settings.packs.huazhongnan"),
+      expect(t(locale, "category.zhongnan")).toBe(
+        t(locale, "settings.packs.zhongnan"),
       );
       expect(t(locale, "category.xinan")).toBe(t(locale, "settings.packs.xinan"));
       expect(t(locale, "category.beifang")).toBe(
@@ -142,7 +142,7 @@ describe("Chinese ethnic-minority expansion packs", () => {
       );
       expect(t(locale, "settings.packs.ethnic").length).toBeGreaterThan(0);
     }
-    expect(t("zh-CN", "settings.packs.huazhongnan")).toBe("华中南");
+    expect(t("zh-CN", "settings.packs.zhongnan")).toBe("中南");
     expect(t("zh-CN", "settings.packs.xinan")).toBe("西南");
     expect(t("zh-CN", "settings.packs.beifang")).toBe("北方");
   });
@@ -213,16 +213,16 @@ describe("Chinese ethnic-minority expansion packs", () => {
   });
 
   it("pins fixed traditional dates and special rules for 过赶年 / 赶秋", () => {
-    for (const row of HZ_FIXED) {
-      const f = HUAZHONGNAN_FESTIVALS.find((x) => x.id === row.id);
+    for (const row of ZN2_FIXED) {
+      const f = ZHONGNAN_FESTIVALS.find((x) => x.id === row.id);
       expect(f, row.id).toBeTruthy();
       expect(f!.traditionalMonth).toBe(row.month);
       expect(f!.traditionalDay).toBe(row.day);
       expect(f!.solarTermIndex).toBeUndefined();
       expect(f!.flags?.dayBeforeLastDayOfMonth12).toBeUndefined();
     }
-    const guogan = HUAZHONGNAN_FESTIVALS.find(
-      (f) => f.id === "hz-tujia-guogannian",
+    const guogan = ZHONGNAN_FESTIVALS.find(
+      (f) => f.id === "zn2-tujia-guogannian",
     );
     expect(guogan?.flags?.dayBeforeLastDayOfMonth12).toBe(true);
     expect(guogan?.traditionalMonth).toBe(12);
@@ -248,8 +248,8 @@ describe("Chinese ethnic-minority expansion packs", () => {
   });
 
   it("resolves 过赶年 as day before 除夕 for both 29- and 30-day 12th months", () => {
-    const guogan = HUAZHONGNAN_FESTIVALS.find(
-      (f) => f.id === "hz-tujia-guogannian",
+    const guogan = ZHONGNAN_FESTIVALS.find(
+      (f) => f.id === "zn2-tujia-guogannian",
     )!;
     // Find traditional years with 12th month length 29 and 30 under cn.
     let year29: number | null = null;
@@ -285,10 +285,10 @@ describe("Chinese ethnic-minority expansion packs", () => {
       expect(detail?.ymd).toBe(want);
 
       const items = itemsForGregorianDate(want, "cn", "zh-CN", ENABLED, []);
-      const hit = items.find((i) => i.id === "hz-tujia-guogannian");
+      const hit = items.find((i) => i.id === "zn2-tujia-guogannian");
       expect(hit, `${tradYear} day ${expectDay}`).toBeTruthy();
-      expect(hit!.pack).toBe("huazhongnan");
-      expect(hit!.color).toBe(PACK_COLORS.huazhongnan);
+      expect(hit!.pack).toBe("zhongnan");
+      expect(hit!.color).toBe(PACK_COLORS.zhongnan);
       expect(hit!.title).toBe("土家族过赶年");
 
       const trad = toTraditional(want, "cn");
@@ -329,9 +329,9 @@ describe("Chinese ethnic-minority expansion packs", () => {
     );
     const items = itemsForGregorianDate(g.date, "cn", "zh-CN", ENABLED, []);
     const ids = items.map((i) => i.id);
-    expect(ids.filter((id) => id === "hz-zhuang-sanyuesan")).toHaveLength(1);
-    expect(ids.filter((id) => id === "hz-li-sanyuesan")).toHaveLength(1);
-    expect(ids.filter((id) => id === "hz-she-sanyuesan")).toHaveLength(1);
+    expect(ids.filter((id) => id === "zn2-zhuang-sanyuesan")).toHaveLength(1);
+    expect(ids.filter((id) => id === "zn2-li-sanyuesan")).toHaveLength(1);
+    expect(ids.filter((id) => id === "zn2-she-sanyuesan")).toHaveLength(1);
     expect(ids.filter((id) => id === "xn-buyi-sanyuesan")).toHaveLength(1);
     expect(ids.filter((id) => id === "xn-gelao-jishan")).toHaveLength(1);
     // Base Chinese Shangsi if present on same day
@@ -348,16 +348,16 @@ describe("Chinese ethnic-minority expansion packs", () => {
       { year: 2026, month: 5, day: 29, isLeapMonth: false },
       "cn",
     );
-    const onlyHz = itemsForGregorianDate(
+    const onlyZn2 = itemsForGregorianDate(
       sampleHz.date,
       "cn",
       "zh-CN",
-      { ...DEFAULT_SETTINGS, packHuazhongnan: true },
+      { ...DEFAULT_SETTINGS, packZhongnan: true },
       [],
     );
-    expect(onlyHz.some((i) => i.id === "hz-yao-zhuzhu")).toBe(true);
-    expect(onlyHz.some((i) => i.id.startsWith("xn-"))).toBe(false);
-    expect(onlyHz.some((i) => i.id.startsWith("bf-"))).toBe(false);
+    expect(onlyZn2.some((i) => i.id === "zn2-yao-zhuzhu")).toBe(true);
+    expect(onlyZn2.some((i) => i.id.startsWith("xn-"))).toBe(false);
+    expect(onlyZn2.some((i) => i.id.startsWith("bf-"))).toBe(false);
 
     const sampleXn = toGregorian(
       { year: 2026, month: 6, day: 24, isLeapMonth: false },
@@ -371,15 +371,15 @@ describe("Chinese ethnic-minority expansion packs", () => {
       [],
     );
     expect(onlyXn.some((i) => i.id === "xn-yi-huoba")).toBe(true);
-    expect(onlyXn.some((i) => i.id.startsWith("hz-"))).toBe(false);
+    expect(onlyXn.some((i) => i.id.startsWith("zn2-"))).toBe(false);
 
     const off = getActiveFestivals("cn", {
       ...DEFAULT_SETTINGS,
-      packHuazhongnan: false,
+      packZhongnan: false,
       packXinan: false,
       packBeifang: false,
     });
-    expect(off.some((f) => f.pack === "huazhongnan")).toBe(false);
+    expect(off.some((f) => f.pack === "zhongnan")).toBe(false);
     expect(off.some((f) => f.pack === "xinan")).toBe(false);
     expect(off.some((f) => f.pack === "beifang")).toBe(false);
   });

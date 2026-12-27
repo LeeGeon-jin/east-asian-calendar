@@ -1,10 +1,10 @@
 [
   {
-    "id": "hz-zhuang-sanyuesan",
+    "id": "zn2-zhuang-sanyuesan",
     "traditionalMonth": 3,
     "traditionalDay": 3,
     "color": "#A0522D",
-    "image": "/festivals/hz-zhuang-sanyuesan.webp",
+    "image": "/festivals/zn2-zhuang-sanyuesan.webp",
     "titles": {
       "zh-CN": "壮族三月三",
       "zh-TW": "壯族三月三",
@@ -36,11 +36,11 @@
     "imageCredit": "Chensiyuan · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
-    "id": "hz-li-sanyuesan",
+    "id": "zn2-li-sanyuesan",
     "traditionalMonth": 3,
     "traditionalDay": 3,
     "color": "#A0522D",
-    "image": "/festivals/hz-li-sanyuesan.webp",
+    "image": "/festivals/zn2-li-sanyuesan.webp",
     "titles": {
       "zh-CN": "黎族三月三",
       "zh-TW": "黎族三月三",
@@ -72,11 +72,11 @@
     "imageCredit": "Walter Grassroot · Public domain · Wikimedia Commons"
   },
   {
-    "id": "hz-she-sanyuesan",
+    "id": "zn2-she-sanyuesan",
     "traditionalMonth": 3,
     "traditionalDay": 3,
     "color": "#A0522D",
-    "image": "/festivals/hz-she-sanyuesan.webp",
+    "image": "/festivals/zn2-she-sanyuesan.webp",
     "titles": {
       "zh-CN": "畲族三月三",
       "zh-TW": "畬族三月三",
@@ -108,11 +108,11 @@
     "imageCredit": "Walter Grassroot · Public domain · Wikimedia Commons"
   },
   {
-    "id": "hz-yao-zhuzhu",
+    "id": "zn2-yao-zhuzhu",
     "traditionalMonth": 5,
     "traditionalDay": 29,
     "color": "#A0522D",
-    "image": "/festivals/hz-yao-zhuzhu.webp",
+    "image": "/festivals/zn2-yao-zhuzhu.webp",
     "titles": {
       "zh-CN": "瑶族祝著节",
       "zh-TW": "瑤族祝著節",
@@ -144,11 +144,11 @@
     "imageCredit": "Walter Grassroot · Public domain · Wikimedia Commons"
   },
   {
-    "id": "hz-tujia-liuyueliu",
+    "id": "zn2-tujia-liuyueliu",
     "traditionalMonth": 6,
     "traditionalDay": 6,
     "color": "#A0522D",
-    "image": "/festivals/hz-tujia-liuyueliu.webp",
+    "image": "/festivals/zn2-tujia-liuyueliu.webp",
     "titles": {
       "zh-CN": "土家族六月六",
       "zh-TW": "土家族六月六",
@@ -180,11 +180,11 @@
     "imageCredit": "Popolon · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
-    "id": "hz-jing-hajie",
+    "id": "zn2-jing-hajie",
     "traditionalMonth": 6,
     "traditionalDay": 10,
     "color": "#A0522D",
-    "image": "/festivals/hz-jing-hajie.webp",
+    "image": "/festivals/zn2-jing-hajie.webp",
     "titles": {
       "zh-CN": "京族哈节",
       "zh-TW": "京族哈節",
@@ -216,11 +216,11 @@
     "imageCredit": "Cangminzho · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
-    "id": "hz-yao-panwang",
+    "id": "zn2-yao-panwang",
     "traditionalMonth": 10,
     "traditionalDay": 16,
     "color": "#A0522D",
-    "image": "/festivals/hz-yao-panwang.webp",
+    "image": "/festivals/zn2-yao-panwang.webp",
     "titles": {
       "zh-CN": "瑶族盘王节",
       "zh-TW": "瑤族盤王節",
@@ -252,11 +252,11 @@
     "imageCredit": "Pauloleong2002 · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
-    "id": "hz-tujia-guogannian",
+    "id": "zn2-tujia-guogannian",
     "traditionalMonth": 12,
     "traditionalDay": 29,
     "color": "#A0522D",
-    "image": "/festivals/hz-tujia-guogannian.webp",
+    "image": "/festivals/zn2-tujia-guogannian.webp",
     "titles": {
       "zh-CN": "土家族过赶年",
       "zh-TW": "土家族過趕年",

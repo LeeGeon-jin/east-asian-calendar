@@ -58,7 +58,7 @@ const zhCN: Record<MessageKey, string> = {
   "settings.packs.mindong": "闽东",
   "settings.packs.wuyue": "吴越",
   "settings.packs.ethnic": "中国少数民族",
-  "settings.packs.huazhongnan": "华中南",
+  "settings.packs.zhongnan": "中南",
   "settings.packs.xinan": "西南",
   "settings.packs.beifang": "北方",
   "settings.data": "数据与同步",
@@ -184,7 +184,7 @@ const zhCN: Record<MessageKey, string> = {
   "category.wuyue": "吴越",
   "category.buddhist": "大乘佛教",
   "category.daoist": "道教",
-  "category.huazhongnan": "华中南",
+  "category.zhongnan": "中南",
   "category.xinan": "西南",
   "category.beifang": "北方",
 

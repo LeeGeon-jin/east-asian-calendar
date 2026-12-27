@@ -22,7 +22,7 @@ export const FestivalPackSchema = z.enum([
   "wuyue",
   "buddhist",
   "daoist",
-  "huazhongnan",
+  "zhongnan",
   "xinan",
   "beifang",
 ]);

@@ -18,7 +18,7 @@ import mindong from "./mindong.json";
 import wuyue from "./wuyue.json";
 import buddhist from "./buddhist.json";
 import daoist from "./daoist.json";
-import huazhongnan from "./huazhongnan.json";
+import zhongnan from "./zhongnan.json";
 import xinan from "./xinan.json";
 import beifang from "./beifang.json";
 import solarTerms from "./solar-terms.json";
@@ -73,10 +73,10 @@ export const DAOIST_FESTIVALS = stampFestivalPack(
   parseAll(daoist as unknown[]),
   "daoist",
 );
-/** 华中南 ethnic-minority pack — sienna accent. */
-export const HUAZHONGNAN_FESTIVALS = stampFestivalPack(
-  parseAll(huazhongnan as unknown[]),
-  "huazhongnan",
+/** 中南 ethnic-minority pack — sienna accent. */
+export const ZHONGNAN_FESTIVALS = stampFestivalPack(
+  parseAll(zhongnan as unknown[]),
+  "zhongnan",
 );
 /** 西南 ethnic-minority pack — steel-blue accent. */
 export const XINAN_FESTIVALS = stampFestivalPack(
@@ -119,7 +119,7 @@ export function getActiveFestivals(
     | "packDaoist"
   > &
     Partial<
-      Pick<AppSettings, "packHuazhongnan" | "packXinan" | "packBeifang">
+      Pick<AppSettings, "packZhongnan" | "packXinan" | "packBeifang">
     >,
 ): FestivalEntry[] {
   const out = [...getBaseFestivals(system)];
@@ -131,7 +131,7 @@ export function getActiveFestivals(
   if (settings.packWuyue) out.push(...WUYUE_FESTIVALS);
   if (settings.packBuddhist) out.push(...BUDDHIST_FESTIVALS);
   if (settings.packDaoist) out.push(...DAOIST_FESTIVALS);
-  if (settings.packHuazhongnan) out.push(...HUAZHONGNAN_FESTIVALS);
+  if (settings.packZhongnan) out.push(...ZHONGNAN_FESTIVALS);
   if (settings.packXinan) out.push(...XINAN_FESTIVALS);
   if (settings.packBeifang) out.push(...BEIFANG_FESTIVALS);
   return out;

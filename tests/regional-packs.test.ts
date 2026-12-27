@@ -260,15 +260,15 @@ describe("Festivals tab regional folk Toggle rendering", () => {
     const ethnicSection = festivalsPanel.slice(
       festivalsPanel.indexOf('label("settings.packs.ethnic")'),
     );
-    expect(ethnicSection).toContain('label("settings.packs.huazhongnan")');
+    expect(ethnicSection).toContain('label("settings.packs.zhongnan")');
     expect(ethnicSection).toContain('label("settings.packs.xinan")');
     expect(ethnicSection).toContain('label("settings.packs.beifang")');
-    expect(ethnicSection).toContain('toggle("packHuazhongnan", v)');
+    expect(ethnicSection).toContain('toggle("packZhongnan", v)');
     expect(ethnicSection).toContain('toggle("packXinan", v)');
     expect(ethnicSection).toContain('toggle("packBeifang", v)');
     expect(ethnicSection).not.toContain("settings.packs.ethnic.hint");
     expect(
-      ethnicSection.indexOf("settings.packs.huazhongnan"),
+      ethnicSection.indexOf("settings.packs.zhongnan"),
     ).toBeLessThan(ethnicSection.indexOf("settings.packs.xinan"));
     expect(
       ethnicSection.indexOf("settings.packs.xinan"),

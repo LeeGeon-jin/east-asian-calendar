@@ -1001,11 +1001,11 @@ describe("Settings sheet side-by-side labels", () => {
       ),
     ).toBe("중국 소수민족 · 中國 少數民族");
     expect(
-      formatSettingsLabel("settings.packs.huazhongnan", "화중남", "ko", true),
-    ).toBe("화중남 · 華中南");
+      formatSettingsLabel("settings.packs.zhongnan", "중남", "ko", true),
+    ).toBe("중남 · 中南");
     expect(
-      formatEventFormLabel("category.huazhongnan", "화중남", "ko", true),
-    ).toBe("화중남 · 華中南");
+      formatEventFormLabel("category.zhongnan", "중남", "ko", true),
+    ).toBe("중남 · 中南");
     expect(
       formatSettingsLabel("settings.packs.xinan", "서남", "ko", true),
     ).toBe("서남 · 西南");
@@ -1147,15 +1147,15 @@ describe("Settings sheet side-by-side labels", () => {
     ).toBe("Dân tộc thiểu số Trung Quốc · 民族少數中國");
     expect(
       formatSettingsLabel(
-        "settings.packs.huazhongnan",
-        "Hoa Trung Nam",
+        "settings.packs.zhongnan",
+        "Trung Nam",
         "vi",
         true,
       ),
-    ).toBe("Hoa Trung Nam · 華中南");
+    ).toBe("Trung Nam · 中南");
     expect(
-      formatEventFormLabel("category.huazhongnan", "Hoa Trung Nam", "vi", true),
-    ).toBe("Hoa Trung Nam · 華中南");
+      formatEventFormLabel("category.zhongnan", "Trung Nam", "vi", true),
+    ).toBe("Trung Nam · 中南");
     expect(
       formatSettingsLabel("settings.packs.xinan", "Tây Nam", "vi", true),
     ).toBe("Tây Nam · 西南");
@@ -1329,20 +1329,20 @@ describe("Settings sheet side-by-side labels", () => {
     ).toBe("Chinese Ethnic Minorities · 中國少數民族");
     expect(
       formatSettingsLabel(
-        "settings.packs.huazhongnan",
+        "settings.packs.zhongnan",
         "Central-South China",
         "en",
         true,
       ),
-    ).toBe("Central-South China · 華中南");
+    ).toBe("Central-South China · 中南");
     expect(
       formatEventFormLabel(
-        "category.huazhongnan",
+        "category.zhongnan",
         "Central-South China",
         "en",
         true,
       ),
-    ).toBe("Central-South China · 華中南");
+    ).toBe("Central-South China · 中南");
     expect(
       formatSettingsLabel(
         "settings.packs.xinan",
