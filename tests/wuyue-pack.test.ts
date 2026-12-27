@@ -115,6 +115,7 @@ describe("Wu-Yue (吴越) regional folk pack", () => {
     expect(hehua.titles["zh-TW"]).toBe("觀蓮節");
     expect(hehua.titles.ko).toBe("연꽃 구경 명절");
     expect(hehua.hanzi.ko).toBe("연꽃 구경 名節");
+    expect(hehua.introductions.ko).toMatch(/스무나흘/);
 
     const hugong = WUYUE_FESTIVALS.find((f) => f.id === "zn-fangyan-hugong")!;
     expect(hugong.titles["zh-CN"]).toBe("胡公大帝祭");
@@ -126,6 +127,13 @@ describe("Wu-Yue (吴越) regional folk pack", () => {
     expect(shisiye.titles["zh-CN"]).toBe("十四夜元宵");
     expect(shisiye.introductions["zh-CN"]).toMatch(/台州/);
     expect(shisiye.introductions["zh-CN"]).toMatch(/宁波|寧波|石浦/);
+    expect(shisiye.introductions["zh-CN"]).toMatch(/浙东岁首灯市/);
+    expect(shisiye.introductions["zh-CN"]).not.toMatch(/吴越岁首/);
+    expect(shisiye.introductions["zh-TW"]).toMatch(/浙東歲首燈市/);
+    expect(shisiye.introductions.en).toMatch(/eastern Zhejiang/);
+    expect(shisiye.introductions.ja).toMatch(/浙東の歳首/);
+    expect(shisiye.introductions.ko).toMatch(/절동\(浙東\) 새해 등불 잔치/);
+    expect(shisiye.introductions.vi).toMatch(/Chiết Đông/);
 
     const zhongqiu = WUYUE_FESTIVALS.find(
       (f) => f.id === "wy-zhongqiu-shiliuye",
@@ -133,6 +141,9 @@ describe("Wu-Yue (吴越) regional folk pack", () => {
     expect(zhongqiu.titles["zh-CN"]).toBe("十六夜中秋");
     expect(zhongqiu.introductions["zh-CN"]).toMatch(/台州/);
     expect(zhongqiu.introductions["zh-CN"]).toMatch(/宁波|舟山/);
+    expect(zhongqiu.introductions.ko).toMatch(/이 밤에 명절을 쇠니다/);
+    expect(zhongqiu.introductions.ko).toMatch(/재계하자/);
+    expect(zhongqiu.introductions.ko).not.toMatch(/이 밤에 싶습니다|소식을 하자/);
   });
 
   it("every entry has non-empty 6-locale titles, intros, hanzi, unique webp + credit", () => {
