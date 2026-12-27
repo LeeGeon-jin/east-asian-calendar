@@ -113,10 +113,14 @@ describe("Wu-Yue (吴越) regional folk pack", () => {
     const hehua = WUYUE_FESTIVALS.find((f) => f.id === "jn-hehua-shengri")!;
     expect(hehua.titles["zh-CN"]).toBe("观莲节");
     expect(hehua.titles["zh-TW"]).toBe("觀蓮節");
+    expect(hehua.titles.ko).toBe("연꽃 구경 명절");
+    expect(hehua.hanzi.ko).toBe("연꽃 구경 名節");
 
     const hugong = WUYUE_FESTIVALS.find((f) => f.id === "zn-fangyan-hugong")!;
     expect(hugong.titles["zh-CN"]).toBe("胡公大帝祭");
     expect(hugong.titles["zh-TW"]).toBe("胡公大帝祭");
+    expect(hugong.titles.ko).toBe("호공대제 제사");
+    expect(hugong.hanzi.ko).toBe("胡公大帝 祭祀");
 
     const shisiye = WUYUE_FESTIVALS.find((f) => f.id === "wy-shisiye")!;
     expect(shisiye.titles["zh-CN"]).toBe("十四夜元宵");
@@ -290,7 +294,7 @@ describe("Wu-Yue (吴越) regional folk pack", () => {
     expect(t("zh-CN", "settings.packs.wuyue")).toBe("吴越");
     expect(t("zh-TW", "settings.packs.wuyue")).toBe("吳越");
     expect(t("ja", "settings.packs.wuyue")).toBe("呉越");
-    expect(t("ko", "settings.packs.wuyue")).toBe("오월");
+    expect(t("ko", "settings.packs.wuyue")).toBe("오월 지방");
     expect(t("vi", "settings.packs.wuyue")).toBe("Ngô Việt");
     expect(t("en", "settings.packs.wuyue")).toBe("Wu-Yue");
   });

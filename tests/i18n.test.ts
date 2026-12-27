@@ -200,7 +200,7 @@ describe("i18n key completeness", () => {
     expect(ko["settings.packs.hakka"]).toBe("객가");
     expect(ko["settings.packs.guangfu"]).toBe("광부");
     expect(ko["settings.packs.mindong"]).toBe("민동");
-    expect(ko["settings.packs.wuyue"]).toBe("오월");
+    expect(ko["settings.packs.wuyue"]).toBe("오월 지방");
     expect(ko["settings.packs.ethnic"]).toBe("중국 소수민족");
     expect(vi["settings.packs.religions"]).toBe("Tôn giáo truyền thống");
     expect(vi["settings.packs.buddhist"]).toBe("Phật giáo Đại thừa");

@@ -987,11 +987,11 @@ describe("Settings sheet side-by-side labels", () => {
       formatEventFormLabel("category.mindong", "민동", "ko", true),
     ).toBe("민동 · 閩東");
     expect(
-      formatSettingsLabel("settings.packs.wuyue", "오월", "ko", true),
-    ).toBe("오월 · 吳越");
+      formatSettingsLabel("settings.packs.wuyue", "오월 지방", "ko", true),
+    ).toBe("오월 지방 · 吳越 地方");
     expect(
-      formatEventFormLabel("category.wuyue", "오월", "ko", true),
-    ).toBe("오월 · 吳越");
+      formatEventFormLabel("category.wuyue", "오월 지방", "ko", true),
+    ).toBe("오월 지방 · 吳越 地方");
     expect(
       formatSettingsLabel(
         "settings.packs.ethnic",
@@ -1345,11 +1345,11 @@ describe("Settings sheet side-by-side labels", () => {
     expect(
       formatSettingsLabel(
         "settings.packs.wuyue",
-        "오월",
+        "오월 지방",
         "ko",
         false,
       ),
-    ).toBe("오월");
+    ).toBe("오월 지방");
     expect(
       formatSettingsLabel(
         "settings.packs.wuyue",
