@@ -299,26 +299,6 @@ export function SettingsSheet() {
               onChange={(v) => toggle("showSanfuShujiu", v)}
             />
             <Toggle
-              label={t("settings.festivals.pack.ethnic")}
-              checked={settings.packEthnic}
-              onChange={(v) => toggle("packEthnic", v)}
-            />
-            <Toggle
-              label={t("settings.festivals.pack.regional")}
-              checked={settings.packRegional}
-              onChange={(v) => toggle("packRegional", v)}
-            />
-            <Toggle
-              label={t("settings.festivals.pack.daoist")}
-              checked={settings.packDaoist}
-              onChange={(v) => toggle("packDaoist", v)}
-            />
-            <Toggle
-              label={t("settings.festivals.pack.buddhist")}
-              checked={settings.packBuddhist}
-              onChange={(v) => toggle("packBuddhist", v)}
-            />
-            <Toggle
               label={label("settings.festivals.rokuyo")}
               checked={settings.showRokuyo}
               onChange={(v) => toggle("showRokuyo", v)}
