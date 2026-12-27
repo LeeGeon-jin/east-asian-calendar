@@ -198,6 +198,7 @@ describe("Zhenan (浙南山海) regional folk pack", () => {
         packGuangfu: false,
         packMindong: false,
         packZhenan: false,
+        packJiangnan: false,
         packBuddhist: false,
         packDaoist: false,
       }),

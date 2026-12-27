@@ -31,6 +31,7 @@ const settings = {
   showRokuyo: true,
   packChaoshan: true,
   packMinnanTaiwan: true,
+  packJiangnan: false,
   packHakka: false,
   packGuangfu: false,
   packMindong: false,
@@ -194,6 +195,7 @@ describe("Search → EventDetailSheet date resolution", () => {
     const dongji = getActiveFestivals("kr", {
       packChaoshan: false,
       packMinnanTaiwan: false,
+      packJiangnan: false,
       packHakka: false,
       packGuangfu: false,
       packMindong: false,
@@ -204,6 +206,7 @@ describe("Search → EventDetailSheet date resolution", () => {
     const hansik = getActiveFestivals("kr", {
       packChaoshan: false,
       packMinnanTaiwan: false,
+      packJiangnan: false,
       packHakka: false,
       packGuangfu: false,
       packMindong: false,

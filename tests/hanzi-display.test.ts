@@ -994,6 +994,17 @@ describe("Settings sheet side-by-side labels", () => {
     ).toBe("절남 산해 · 浙南山海");
     expect(
       formatSettingsLabel(
+        "settings.packs.jiangnan",
+        "강남 수향",
+        "ko",
+        true,
+      ),
+    ).toBe("강남 수향 · 江南水鄉");
+    expect(
+      formatEventFormLabel("category.jiangnan", "강남 수향", "ko", true),
+    ).toBe("강남 수향 · 江南水鄉");
+    expect(
+      formatSettingsLabel(
         "settings.packs.ethnic",
         "중국 소수민족",
         "ko",
@@ -1119,6 +1130,22 @@ describe("Settings sheet side-by-side labels", () => {
         true,
       ),
     ).toBe("Chiết Nam Sơn Hải · 浙南山海");
+    expect(
+      formatSettingsLabel(
+        "settings.packs.jiangnan",
+        "Giang Nam Thủy Hương",
+        "vi",
+        true,
+      ),
+    ).toBe("Giang Nam Thủy Hương · 江南水鄉");
+    expect(
+      formatEventFormLabel(
+        "category.jiangnan",
+        "Giang Nam Thủy Hương",
+        "vi",
+        true,
+      ),
+    ).toBe("Giang Nam Thủy Hương · 江南水鄉");
     expect(
       formatSettingsLabel(
         "settings.packs.ethnic",
@@ -1280,6 +1307,22 @@ describe("Settings sheet side-by-side labels", () => {
     ).toBe("Southern Zhejiang · 浙南山海");
     expect(
       formatSettingsLabel(
+        "settings.packs.jiangnan",
+        "Jiangnan Water Towns",
+        "en",
+        true,
+      ),
+    ).toBe("Jiangnan Water Towns · 江南水鄉");
+    expect(
+      formatEventFormLabel(
+        "category.jiangnan",
+        "Jiangnan Water Towns",
+        "en",
+        true,
+      ),
+    ).toBe("Jiangnan Water Towns · 江南水鄉");
+    expect(
+      formatSettingsLabel(
         "settings.packs.ethnic",
         "Chinese Ethnic Minorities",
         "en",
@@ -1342,6 +1385,22 @@ describe("Settings sheet side-by-side labels", () => {
         false,
       ),
     ).toBe("민남·대만");
+    expect(
+      formatSettingsLabel(
+        "settings.packs.jiangnan",
+        "강남 수향",
+        "ko",
+        false,
+      ),
+    ).toBe("강남 수향");
+    expect(
+      formatSettingsLabel(
+        "settings.packs.jiangnan",
+        "Giang Nam Thủy Hương",
+        "vi",
+        false,
+      ),
+    ).toBe("Giang Nam Thủy Hương");
     expect(
       formatSettingsLabel(
         "settings.packs.minnanTaiwan",

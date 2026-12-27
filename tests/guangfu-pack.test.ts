@@ -166,6 +166,7 @@ describe("Guangfu regional folk pack", () => {
         packGuangfu: false,
         packMindong: false,
         packZhenan: false,
+        packJiangnan: false,
         packBuddhist: false,
         packDaoist: false,
       }),

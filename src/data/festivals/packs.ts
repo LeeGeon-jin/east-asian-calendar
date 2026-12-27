@@ -19,6 +19,7 @@ export const PACK_COLORS: Record<FestivalPackId, string> = {
   guangfu: "#B8336A",
   mindong: "#1B7A8C",
   zhenan: "#2B4C7E",
+  jiangnan: "#5B7B3A",
   buddhist: "#C99716",
   daoist: "#0F8A6B",
   ethnic: "#AC8E68",
@@ -35,6 +36,7 @@ export function packCategoryMessageKey(
   | "category.guangfu"
   | "category.mindong"
   | "category.zhenan"
+  | "category.jiangnan"
   | "category.buddhist"
   | "category.daoist"
   | "category.ethnic"
@@ -52,6 +54,8 @@ export function packCategoryMessageKey(
       return "category.mindong";
     case "zhenan":
       return "category.zhenan";
+    case "jiangnan":
+      return "category.jiangnan";
     case "buddhist":
       return "category.buddhist";
     case "daoist":

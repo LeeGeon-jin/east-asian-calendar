@@ -56,6 +56,7 @@ const en = {
   "settings.packs.guangfu": "Guangfu",
   "settings.packs.mindong": "Min Dong",
   "settings.packs.zhenan": "Southern Zhejiang",
+  "settings.packs.jiangnan": "Jiangnan Water Towns",
   "settings.packs.ethnic": "Chinese Ethnic Minorities",
   "settings.packs.ethnic.hint":
     "Related festivals will be configured here in a later update.",
@@ -186,6 +187,7 @@ const en = {
   "category.guangfu": "Guangfu",
   "category.mindong": "Min Dong",
   "category.zhenan": "Southern Zhejiang",
+  "category.jiangnan": "Jiangnan Water Towns",
   "category.buddhist": "Mahayana Buddhism",
   "category.daoist": "Taoist",
   "category.ethnic": "Chinese Ethnic Minorities",

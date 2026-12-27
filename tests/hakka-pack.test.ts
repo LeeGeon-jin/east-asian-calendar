@@ -58,6 +58,7 @@ const PACK_OFF = {
   packGuangfu: false,
   packMindong: false,
   packZhenan: false,
+  packJiangnan: false,
   packBuddhist: false,
   packDaoist: false,
 } as const;

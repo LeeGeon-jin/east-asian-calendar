@@ -189,6 +189,7 @@ describe("Mindong (闽东) regional folk pack", () => {
         packGuangfu: false,
         packMindong: false,
         packZhenan: false,
+        packJiangnan: false,
         packBuddhist: false,
         packDaoist: false,
       }),

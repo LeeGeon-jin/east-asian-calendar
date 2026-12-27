@@ -33,6 +33,7 @@ const ENABLED = {
   packChaoshan: true,
   packMinnanTaiwan: true,
   packHakka: false,
+  packJiangnan: false,
 };
 
 describe("Mahayana Buddhist pack identity on the unified registry", () => {
