@@ -108,6 +108,7 @@ describe("Chaoshan regional folk pack", () => {
         packChaoshan: false,
         packMinnanTaiwan: false,
         packBuddhist: false,
+        packDaoist: false,
       }),
     ).toEqual(
       expect.not.arrayContaining(
@@ -119,6 +120,7 @@ describe("Chaoshan regional folk pack", () => {
         packChaoshan: false,
         packMinnanTaiwan: false,
         packBuddhist: false,
+        packDaoist: false,
       }),
     ).toHaveLength(CHINESE_FESTIVALS.length);
   });

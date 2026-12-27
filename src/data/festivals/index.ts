@@ -13,6 +13,7 @@ import japanese from "./japanese.json";
 import chaoshan from "./chaoshan.json";
 import minnanTaiwan from "./minnan-taiwan.json";
 import buddhist from "./buddhist.json";
+import daoist from "./daoist.json";
 import solarTerms from "./solar-terms.json";
 import sanfuShujiu from "./sanfu-shujiu.json";
 import type { AppSettings } from "@/lib/db/schema";
@@ -40,6 +41,11 @@ export const BUDDHIST_FESTIVALS = stampFestivalPack(
   parseAll(buddhist as unknown[]),
   "buddhist",
 );
+/** Daoist pack — independent pack identity + jade teal accent. */
+export const DAOIST_FESTIVALS = stampFestivalPack(
+  parseAll(daoist as unknown[]),
+  "daoist",
+);
 export const SOLAR_TERM_FESTIVALS = parseAll(solarTerms as unknown[]);
 export const SANFU_SHUJIU_MARKERS = parseAll(sanfuShujiu as unknown[]);
 
@@ -61,13 +67,14 @@ export function getActiveFestivals(
   system: CalendarSystem,
   settings: Pick<
     AppSettings,
-    "packChaoshan" | "packMinnanTaiwan" | "packBuddhist"
+    "packChaoshan" | "packMinnanTaiwan" | "packBuddhist" | "packDaoist"
   >,
 ): FestivalEntry[] {
   const out = [...getBaseFestivals(system)];
   if (settings.packChaoshan) out.push(...CHAOSHAN_FESTIVALS);
   if (settings.packMinnanTaiwan) out.push(...MINNAN_TAIWAN_FESTIVALS);
   if (settings.packBuddhist) out.push(...BUDDHIST_FESTIVALS);
+  if (settings.packDaoist) out.push(...DAOIST_FESTIVALS);
   return out;
 }
 

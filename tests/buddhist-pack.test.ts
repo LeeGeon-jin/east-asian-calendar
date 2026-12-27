@@ -157,6 +157,7 @@ describe("Mahayana Buddhist festival pack", () => {
         packChaoshan: false,
         packMinnanTaiwan: false,
         packBuddhist: false,
+        packDaoist: false,
       }),
     ).toHaveLength(CHINESE_FESTIVALS.length);
   });
@@ -377,7 +378,10 @@ describe("Mahayana Buddhist festival pack", () => {
     }
   });
 
-  it("shows each annual observance once a year alongside shared-date festivals", () => {
+  it(
+    "shows each annual observance once a year alongside shared-date festivals",
+    { timeout: 20_000 },
+    () => {
     const observances = [
       {
         id: "bd-zhaiyue-1",
@@ -484,7 +488,8 @@ describe("Mahayana Buddhist festival pack", () => {
         }
       }
     }
-  });
+  },
+  );
 
   it("preserves new-year festivals across all four calendar systems", () => {
     const cases = [

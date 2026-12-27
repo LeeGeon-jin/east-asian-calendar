@@ -183,7 +183,7 @@ describe("expansion pack identity", () => {
     expect(packCategoryMessageKey("daoist")).toBe("category.daoist");
     expect(packCategoryMessageKey("ethnic")).toBe("category.ethnic");
     expect(PACK_COLORS.buddhist).toBe("#C99716");
-    expect(PACK_COLORS.daoist).toBeTruthy();
+    expect(PACK_COLORS.daoist).toBe("#0F8A6B");
     expect(PACK_COLORS.ethnic).toBeTruthy();
     const reserved = new Set([
       PACK_COLORS.chaoshan,

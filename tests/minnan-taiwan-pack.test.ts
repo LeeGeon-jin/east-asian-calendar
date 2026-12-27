@@ -124,6 +124,7 @@ describe("Minnan·Taiwan regional folk pack", () => {
         packChaoshan: false,
         packMinnanTaiwan: false,
         packBuddhist: false,
+        packDaoist: false,
       }),
     ).toHaveLength(
       CHINESE_FESTIVALS.length,

@@ -1,4 +1,5 @@
 import {
+  festivalAccentColor,
   getActiveFestivals,
   SANFU_SHUJIU_MARKERS,
   SOLAR_TERM_FESTIVALS,
@@ -8,6 +9,7 @@ import {
 } from "@/data/festivals";
 import {
   addGregorianDays,
+  getDayStemBranchHanzi,
   getMonthLength,
   getSolarTerms,
   sanfuShujiuOnDate,
@@ -26,9 +28,11 @@ function matchesTraditionalDay(
 ): boolean {
   if (entry.type === "solarTerm" || entry.type === "seasonalMarker") return false;
   // Festivals pinned to a solar-term instant (e.g. Korean 동지) are matched
-  // by Gregorian solar-term date, not lunar month/day.
+  // by Gregorian solar-term date, not traditional month/day.
   if (entry.solarTermIndex != null) return false;
   if (entry.flags?.daysAfterPrevWinterSolstice != null) return false;
+  if (entry.flags?.dayStemBranch != null) return false;
+  if (entry.flags?.seasonalStemBranches != null) return false;
   // Northern (腊月廿三) and Southern (腊月廿四) Xiaonian both always display.
   // Chaoshan 关孤门 / Minnan·Taiwan 关鬼门 / Buddhist 地藏·药师 use
   // lastDayOfMonth (29 or 30 depending on the year).
@@ -45,6 +49,41 @@ function matchesTraditionalDay(
     entry.traditionalDay === t.day &&
     Boolean(entry.isLeapMonth) === t.isLeapMonth
   );
+}
+
+/** Daoist 守庚申 and similar: match day pillar Hanzi (e.g. 庚申). */
+function matchesDayStemBranch(entry: FestivalEntry, ymd: string): boolean {
+  const want = entry.flags?.dayStemBranch;
+  if (!want) return false;
+  return getDayStemBranchHanzi(ymd) === want;
+}
+
+/**
+ * Daoist 天赦日: match a stem-branch only inside a solar-term season
+ * [startTerm, endTerm). Seasons may wrap across the New Year (立冬→立春).
+ */
+function matchesSeasonalStemBranch(
+  entry: FestivalEntry,
+  ymd: string,
+  terms: SolarTermMoment[],
+): boolean {
+  const rules = entry.flags?.seasonalStemBranches;
+  if (!rules?.length) return false;
+  const dayPillar = getDayStemBranchHanzi(ymd);
+  const sorted = [...terms].sort((a, b) => a.date.localeCompare(b.date));
+
+  for (const rule of rules) {
+    if (dayPillar !== rule.stemBranch) continue;
+    const starts = sorted.filter((t) => t.index === rule.startTerm);
+    for (const start of starts) {
+      const end = sorted.find(
+        (t) => t.index === rule.endTerm && t.date > start.date,
+      );
+      if (!end) continue;
+      if (ymd >= start.date && ymd < end.date) return true;
+    }
+  }
+  return false;
 }
 
 function solarTermsAroundYear(
@@ -101,20 +140,37 @@ export function itemsForGregorianDate(
   const year = Number(ymd.slice(0, 4));
   const termsAround = solarTermsAroundYear(year, system, locale);
 
+  // Stem-branch seasons (天赦) may wrap across New Year — include year+1
+  // terms only when an active entry needs them (Daoist 天赦日).
+  let termsForStemBranch: SolarTermMoment[] | undefined;
+  const stemBranchTerms = (): SolarTermMoment[] => {
+    if (!termsForStemBranch) {
+      termsForStemBranch = [
+        ...termsAround,
+        ...getSolarTerms(year + 1, system, locale),
+      ];
+    }
+    return termsForStemBranch;
+  };
+
   for (const f of getActiveFestivals(system, settings)) {
     const hit =
       f.flags?.daysAfterPrevWinterSolstice != null
         ? matchesDaysAfterPrevWinterSolstice(f, ymd, year, termsAround)
-        : f.solarTermIndex != null
-          ? matchesSolarTermLinkedFestival(f, ymd, termsAround)
-          : matchesTraditionalDay(f, t, system);
+        : f.flags?.dayStemBranch != null
+          ? matchesDayStemBranch(f, ymd)
+          : f.flags?.seasonalStemBranches != null
+            ? matchesSeasonalStemBranch(f, ymd, stemBranchTerms())
+            : f.solarTermIndex != null
+              ? matchesSolarTermLinkedFestival(f, ymd, termsAround)
+              : matchesTraditionalDay(f, t, system);
     if (!hit) continue;
     const loc = localizeFestival(f, locale);
     items.push({
       id: f.id,
       title: loc.title,
       hanzi: settings.hanziSideBySide ? loc.hanzi : undefined,
-      color: f.color,
+      color: festivalAccentColor(f),
       image: f.image,
       kind: "festival",
       pack: f.pack,

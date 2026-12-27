@@ -1,0 +1,1253 @@
+[
+  {
+    "id": "dj-tianla",
+    "traditionalMonth": 1,
+    "traditionalDay": 1,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-tianla.webp",
+    "titles": {
+      "zh-CN": "天腊之辰",
+      "zh-TW": "天臘之辰",
+      "en": "Heavenly La Festival",
+      "ja": "天臘",
+      "ko": "천랍",
+      "vi": "Thiên Lạp"
+    },
+    "hanzi": {
+      "zh-CN": "天腊之辰",
+      "zh-TW": "天臘之辰",
+      "en": "天臘之辰",
+      "ja": "天臘之辰",
+      "ko": "천랍 · 天臘",
+      "vi": "天臘"
+    },
+    "introductions": {
+      "zh-CN": "正月初一是道教五腊之首的天腊，正值中国新年。道经称此日五方五帝校定生人的神气与寿命长短，也是降注生气、添福延年的吉辰。宫观设醮祭天，信众斋戒沐浴，上香礼神并祭祀先祖，把新年的祝愿与不忘根本的孝思一同奉上。",
+      "zh-TW": "正月初一是道教五臘之首的天臘，正值中國新年。道經稱此日五方五帝校定生人的神氣與壽命長短，也是降注生氣、添福延年的吉辰。宮觀設醮祭天，信眾齋戒沐浴，上香禮神並祭祀先祖，把新年的祝願與不忘根本的孝思一同奉上。",
+      "en": "The first day of the first traditional month is the Heavenly La Festival, the first of the Daoist Five La and the day of Chinese New Year. Daoist texts say the Five Emperors review the vital energy and lifespan of the living, while fresh life-giving qi descends. Temples hold offering rites to Heaven, and devotees purify themselves, worship the gods and honor their ancestors, joining New Year hopes with filial remembrance.",
+      "ja": "正月一日は道教の五臘の最初にあたる天臘で、中国の新年でもあります。道経では、この日に五方の五帝が生者の神気と寿命を調べ、新たな生気が下ると伝えます。宮観では祭天の醮を行い、信者は斎戒沐浴して神々を拝み、祖先を祀ります。新年の願いと祖先への感謝をともに捧げる日です。",
+      "ko": "정월 초하루는 도교 오랍의 첫 번째인 천랍으로, 중국의 설날과 같습니다. 도경에서는 이날 오방의 오제가 살아 있는 사람의 신기와 수명을 살피고 새로운 생기를 내린다고 전합니다. 궁관에서는 하늘에 재초를 올리고, 신도들은 재계하고 목욕한 뒤 신들을 예배하며 조상에게 제사를 지내 새해의 소원과 효심을 함께 전합니다.",
+      "vi": "Mùng một tháng Giêng là Thiên Lạp, ngày đầu trong Ngũ Lạp của Đạo giáo, cũng là Tết Nguyên đán của Trung Hoa. Kinh Đạo chép rằng hôm ấy Ngũ Phương Đế xét thần khí và tuổi thọ của người sống, đồng thời ban sinh khí mới. Cung quán lập đàn tế trời; tín đồ trai giới, tắm gội, dâng hương lễ thần và cúng tổ tiên, gửi gắm ước nguyện năm mới cùng lòng hiếu kính."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Haldini / Sam Haldane · CC BY-SA 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "dj-juqian",
+    "traditionalMonth": 1,
+    "traditionalDay": 7,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-juqian.webp",
+    "titles": {
+      "zh-CN": "举迁赏会",
+      "zh-TW": "舉遷賞會",
+      "en": "Juqian Assembly",
+      "ja": "挙遷賞会",
+      "ko": "거천상회",
+      "vi": "Cử Thiên Thưởng Hội"
+    },
+    "hanzi": {
+      "zh-CN": "举迁赏会",
+      "zh-TW": "舉遷賞會",
+      "en": "舉遷賞會",
+      "ja": "舉遷賞會",
+      "ko": "거천상회 · 舉遷賞會",
+      "vi": "舉遷賞會"
+    },
+    "introductions": {
+      "zh-CN": "正月初七举迁赏会，是天师道一年三会的首会，与民间人日同日。陆修静《道门科略》记载，道民在这一天聚集于本治，由师长核对名籍、宣讲科戒，天官与地神共同校核功过。众人清静斋戒，不饮酒食肉，回家后再将戒律教给家人，使新岁的修行从自身延及全家。",
+      "zh-TW": "正月初七舉遷賞會，是天師道一年三會的首會，與民間人日同日。陸修靜《道門科略》記載，道民在這一天聚集於本治，由師長核對名籍、宣講科戒，天官與地神共同校核功過。眾人清靜齋戒，不飲酒食肉，回家後再將戒律教給家人，使新歲的修行從自身延及全家。",
+      "en": "The seventh day of the first traditional month is the Juqian Assembly, the first of the three annual assemblies of the Celestial Masters, coinciding with Human Day. Lu Xiujing’s Daomen Kelüe records that followers gathered at their parish, where the master updated the registers and proclaimed the precepts while heavenly and earthly spirits reviewed deeds. Everyone kept a quiet fast without meat or wine, then carried the teachings home to their families.",
+      "ja": "正月七日の挙遷賞会は、天師道の一年三会のうち最初の会で、民間の人日と同じ日です。陸修静の『道門科略』によれば、道民は所属する治に集まり、師は名簿を整えて戒律を説き、天官と地神が功過を調べました。人々は静かに斎戒して酒肉を断ち、帰宅後に家族へ教えを伝えて、新年の修行を家全体に広げました。",
+      "ko": "정월 초이렛날 거천상회는 천사도의 일 년 세 차례 모임 가운데 첫 회로, 민간의 인일과 같은 날입니다. 육수정은 『도문과략』에서 도민들이 소속 치에 모이면 스승이 명부를 고치고 계율을 선포했으며 천관과 지신이 공과를 살폈다고 전합니다. 모두 조용히 재계하며 술과 고기를 끊고, 집에 돌아가 가족에게 가르침을 전해 새해의 수행을 함께 시작했습니다.",
+      "vi": "Mùng bảy tháng Giêng là Cử Thiên Thưởng Hội, hội đầu tiên trong ba hội hằng năm của đạo Thiên Sư, trùng với ngày Nhân nhật. Lục Tu Tĩnh ghi trong Đạo Môn Khoa Lược rằng đạo dân tụ họp tại trị sở, thầy sửa lại sổ danh và giảng giới luật, trong khi thiên quan và địa thần xét công lỗi. Mọi người giữ thanh tịnh, kiêng rượu thịt, rồi về nhà truyền dạy cho người thân để việc tu đầu năm lan đến cả gia đình."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Anders Johnson · CC BY 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "dj-shangyuan",
+    "traditionalMonth": 1,
+    "traditionalDay": 15,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-shangyuan.webp",
+    "titles": {
+      "zh-CN": "上元天官赐福节·张道陵圣诞",
+      "zh-TW": "上元天官賜福節·張道陵聖誕",
+      "en": "Shangyuan · Heavenly Official and Zhang Daoling",
+      "ja": "上元天官賜福節・張道陵聖誕",
+      "ko": "상원 천관사복절·장도릉 성탄",
+      "vi": "Thượng Nguyên Thiên Quan Ban Phúc · Vía Trương Đạo Lăng"
+    },
+    "hanzi": {
+      "zh-CN": "上元天官赐福节·张道陵圣诞",
+      "zh-TW": "上元天官賜福節·張道陵聖誕",
+      "en": "上元天官賜福節·張道陵聖誕",
+      "ja": "上元天官賜福節·張道陵聖誕",
+      "ko": "상원 천관사복절·장도릉 성탄 · 上元天官賜福節·張道陵聖誕",
+      "vi": "上元天官賜福節·𤽸張道陵"
+    },
+    "introductions": {
+      "zh-CN": "正月十五上元，是三元之首，恭祝上元天官赐福大帝圣诞，同日也庆祖天师张道陵圣诞。相传天官此日下临人间，考察善恶、赐福延寿；张道陵则是东汉创立天师道的祖师。宫观诵《三官经》、建醮祈福，信众点灯上香，在元宵灯火中祈求家宅平安。",
+      "zh-TW": "正月十五上元，是三元之首，恭祝上元天官賜福大帝聖誕，同日也慶祖天師張道陵聖誕。相傳天官此日下臨人間，考察善惡、賜福延壽；張道陵則是東漢創立天師道的祖師。宮觀誦《三官經》、建醮祈福，信眾點燈上香，在元宵燈火中祈求家宅平安。",
+      "en": "The fifteenth day of the first traditional month is Shangyuan, the first of the Three Primes. It honors the Heavenly Official, who is believed to descend and bestow blessings and long life, and Zhang Daoling, the Eastern Han founder of the Celestial Masters. Temples recite the Scripture of the Three Officials and hold blessing rites, while devotees light lamps and offer incense, praying for their families amid the Lantern Festival lights.",
+      "ja": "正月十五日の上元は三元の最初で、上元天官賜福大帝の聖誕と、祖天師張道陵の聖誕を祝います。天官はこの日に地上へ降り、善悪を調べて福と長寿を授けると伝えられます。張道陵は後漢に天師道を開いた祖師です。宮観では『三官経』を誦して祈福の醮を行い、信者は灯明と香を捧げ、元宵節の灯りの中で一家の平安を祈ります。",
+      "ko": "정월 보름 상원은 삼원의 첫머리로, 상원 천관사복대제의 성탄이자 조천사 장도릉의 성탄입니다. 천관은 이날 인간 세상에 내려와 선악을 살피고 복과 장수를 내린다고 합니다. 장도릉은 후한 때 천사도를 창시한 조사입니다. 궁관에서는 『삼관경』을 읽고 기복 재초를 올리며, 신도들은 등을 밝히고 향을 피워 원소절의 불빛 속에서 가정의 평안을 빕니다.",
+      "vi": "Rằm tháng Giêng là Thượng Nguyên, ngày đầu trong Tam Nguyên, kính mừng thánh đản Thượng Nguyên Thiên Quan Ban Phúc Đại Đế và Tổ Thiên Sư Trương Đạo Lăng. Tương truyền Thiên Quan xuống trần xét điều thiện ác, ban phúc và kéo dài tuổi thọ. Trương Đạo Lăng sáng lập đạo Thiên Sư vào thời Đông Hán. Cung quán tụng Kinh Tam Quan và lập đàn cầu phúc; tín đồ thắp đèn dâng hương, cầu gia đạo bình an giữa ánh đèn Nguyên tiêu."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Haldini / Sam Haldane · CC BY-SA 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "dj-yanjiu",
+    "traditionalMonth": 1,
+    "traditionalDay": 19,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-yanjiu.webp",
+    "titles": {
+      "zh-CN": "燕九节·丘处机圣诞",
+      "zh-TW": "燕九節·丘處機聖誕",
+      "en": "Yanjiu Festival · Qiu Chuji's Birthday",
+      "ja": "燕九節・丘処機聖誕",
+      "ko": "연구절·구처기 성탄",
+      "vi": "Tiết Yến Cửu · Vía Khâu Xử Cơ"
+    },
+    "hanzi": {
+      "zh-CN": "燕九节·丘处机圣诞",
+      "zh-TW": "燕九節·丘處機聖誕",
+      "en": "燕九節·丘處機聖誕",
+      "ja": "燕九節·丘處機聖誕",
+      "ko": "연구절·구처기 성탄 · 燕九節·丘處機聖誕",
+      "vi": "燕九節·𤽸丘處機"
+    },
+    "introductions": {
+      "zh-CN": "正月十九燕九节，纪念全真道龙门派祖师丘处机圣诞。丘处机号长春子，曾西行雪山劝谏成吉思汗止杀，后住持北京白云观。每逢此日，白云观举行朝贺祖师的法会，信众上香、摸石猴祈福，庙会延续数日，热闹之中仍存着对祖师济世慈悲的敬意。",
+      "zh-TW": "正月十九燕九節，紀念全真道龍門派祖師丘處機聖誕。丘處機號長春子，曾西行雪山勸諫成吉思汗止殺，後住持北京白雲觀。每逢此日，白雲觀舉行朝賀祖師的法會，信眾上香、摸石猴祈福，廟會延續數日，熱鬧之中仍存著對祖師濟世慈悲的敬意。",
+      "en": "The nineteenth day of the first traditional month is the Yanjiu Festival, celebrating Qiu Chuji, patriarch of the Longmen lineage of Quanzhen Daoism. Known as Changchun, he traveled west and urged Genghis Khan to refrain from killing, later presiding over Beijing’s White Cloud Temple. The temple holds rites in his honor, and visitors offer incense and touch stone monkeys for good fortune at a fair that lasts several days.",
+      "ja": "正月十九日の燕九節は、全真道龍門派の祖師丘処機の聖誕を記念します。長春子と号した丘処機は西へ赴いて成吉思汗に殺生をやめるよう諫め、のちに北京の白雲観を住持しました。この日、白雲観では祖師を祝う法会が営まれ、参拝者は香を上げ、石の猿に触れて福を祈ります。数日続く廟会のにぎわいの中にも、人々を救った祖師への敬意が息づいています。",
+      "ko": "정월 열아흐렛날 연구절은 전진도 용문파의 조사 구처기의 성탄을 기립니다. 호가 장춘자인 구처기는 서쪽으로 가서 성길사한에게 살생을 멈추라 간하였고, 뒤에 북경 백운관의 주지가 되었습니다. 이날 백운관에서는 조사를 기리는 법회를 열고, 참배객은 향을 올리며 돌원숭이를 만져 복을 빕니다. 여러 날 이어지는 사당 장터의 흥겨움 속에서도 중생을 구하려 한 조사에 대한 공경이 이어집니다.",
+      "vi": "Ngày mười chín tháng Giêng là tiết Yến Cửu, kỷ niệm thánh đản Khâu Xử Cơ, tổ sư phái Long Môn của Toàn Chân. Ông hiệu Trường Xuân Tử, từng đi về phương Tây khuyên Thành Cát Tư Hãn ngừng sát hại, sau trụ trì Bạch Vân Quán ở Bắc Kinh. Vào ngày này, Bạch Vân Quán tổ chức pháp hội tưởng niệm tổ sư; người đến lễ dâng hương và sờ khỉ đá cầu phúc. Hội chùa kéo dài nhiều ngày, vẫn giữ lòng kính trọng vị tổ sư từ bi cứu đời."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Baiyun.jpg · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "dj-dila",
+    "traditionalMonth": 5,
+    "traditionalDay": 5,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-dila.webp",
+    "titles": {
+      "zh-CN": "地腊之辰",
+      "zh-TW": "地臘之辰",
+      "en": "Earthly La Festival",
+      "ja": "地臘",
+      "ko": "지랍",
+      "vi": "Địa Lạp"
+    },
+    "hanzi": {
+      "zh-CN": "地腊之辰",
+      "zh-TW": "地臘之辰",
+      "en": "地臘之辰",
+      "ja": "地臘之辰",
+      "ko": "지랍 · 地臘",
+      "vi": "地臘"
+    },
+    "introductions": {
+      "zh-CN": "五月初五地腊，是道教五腊的第二日，与端午节同日。道经称此日五帝校定生人的官爵与血肉衰盛，因此宜斋戒、朝真、祭祀祖先。宫观设醮谢神，信众供上清净的斋果，追荐先亡；民间也悬挂艾草、菖蒲以辟邪。敬地、护身与念亲，在初夏的这一天相聚。",
+      "zh-TW": "五月初五地臘，是道教五臘的第二日，與端午節同日。道經稱此日五帝校定生人的官爵與血肉衰盛，因此宜齋戒、朝真、祭祀祖先。宮觀設醮謝神，信眾供上清淨的齋果，追薦先亡；民間也懸掛艾草、菖蒲以辟邪。敬地、護身與念親，在初夏的這一天相聚。",
+      "en": "The fifth day of the fifth traditional month is the Earthly La Festival, the second of the Daoist Five La, sharing its date with the Duanwu Festival. Daoist texts say the Five Emperors review people's ranks and the waxing and waning of their bodily health, making it a fitting day for fasting, worship and ancestral offerings. Temples hold rites of thanksgiving, devotees present pure vegetarian offerings for the departed, and households hang mugwort and calamus to ward off harm.",
+      "ja": "五月五日の地臘は道教の五臘の二日目で、端午の節句と同じ日です。道経では、五帝が生者の官位と身体の盛衰を調べるとされ、斎戒、礼拝、祖先供養にふさわしい日とされます。宮観は醮を行って神に感謝し、信者は清らかな精進の供物で亡き人を弔います。民間では蓬や菖蒲を掛けて邪気を払い、大地への感謝と身の守り、先祖への思いを初夏に重ねます。",
+      "ko": "오월 초닷새 지랍은 도교 오랍의 두 번째로, 단오와 같은 날입니다. 도경에서는 오제가 살아 있는 사람의 관직과 육신의 성쇠를 살핀다고 하여 재계와 예배, 조상 제사에 알맞은 날로 여깁니다. 궁관에서는 재초로 신에게 감사하고, 신도들은 깨끗한 채식 공양으로 선망자를 천도합니다. 민간에서는 쑥과 창포를 걸어 사기를 물리치며 초여름에 대지와 몸, 조상을 함께 돌봅니다.",
+      "vi": "Mùng năm tháng Năm là Địa Lạp, ngày thứ hai trong Ngũ Lạp của Đạo giáo, trùng với Tết Đoan Ngọ. Kinh Đạo chép rằng Ngũ Đế xét quan tước và sự thịnh suy của thân thể người sống, nên đây là ngày nên trai giới, lễ thần và cúng tổ tiên. Cung quán lập đàn tạ ơn thần; tín đồ dâng lễ chay thanh sạch để cầu siêu cho người đã khuất. Dân gian cũng treo ngải cứu và xương bồ để trừ tà, gửi lòng kính đất, giữ thân và nhớ người thân vào đầu mùa hạ."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Felix Andrews (Floybix) · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "dj-leizhai-start",
+    "traditionalMonth": 6,
+    "traditionalDay": 1,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-leizhai-start.webp",
+    "titles": {
+      "zh-CN": "雷斋月启",
+      "zh-TW": "雷齋月啟",
+      "en": "Opening of the Thunder Fast",
+      "ja": "雷斎の始まり",
+      "ko": "뇌재월계",
+      "vi": "Ngày khởi trai Lôi"
+    },
+    "hanzi": {
+      "zh-CN": "雷斋月启",
+      "zh-TW": "雷齋月啟",
+      "en": "雷齋月啟",
+      "ja": "雷齋月啟",
+      "ko": "뇌재월계 · 雷齋月啟",
+      "vi": "𣈜起齋雷"
+    },
+    "introductions": {
+      "zh-CN": "六月初一开启雷斋，斋期持续至六月二十四雷祖示现日。信众尊奉统领雷部的九天应元雷声普化天尊，期间茹素、戒酒及五辛，诵持《玉枢宝经》或雷祖圣号。道教的斋不仅在饮食，也重在清心寡欲、谨言慎行；许多人借这二十多天反省过失、多做善事。",
+      "zh-TW": "六月初一開啟雷齋，齋期持續至六月二十四雷祖示現日。信眾尊奉統領雷部的九天應元雷聲普化天尊，期間茹素、戒酒及五辛，誦持《玉樞寶經》或雷祖聖號。道教的齋不僅在飲食，也重在清心寡慾、謹言慎行；許多人借這二十多天反省過失、多做善事。",
+      "en": "The first day of the sixth traditional month opens the Thunder Fast, which lasts until the manifestation of the Thunder Patriarch on the twenty-fourth. Devotees honor the Heavenly Worthy of Universal Thunder, ruler of the thunder ministry, by eating vegetarian food, avoiding wine and pungent plants, and reciting the Precious Scripture of the Jade Pivot or his sacred name. The fast also calls for a quiet mind, restrained desires and careful speech, and many use these weeks to reflect and do good deeds.",
+      "ja": "六月一日に雷斎が始まり、六月二十四日の雷祖示現の日まで続きます。信者は雷部を統べる九天応元雷声普化天尊を敬い、精進料理を食べて酒と五辛を断ち、『玉枢宝経』や雷祖の聖号を唱えます。道教の斎は食事だけでなく、心を清めて欲を抑え、言葉と行いを慎むことも重んじます。多くの人がこの二十余日を反省と善行の日々として過ごします。",
+      "ko": "유월 초하루에는 뇌재가 시작되어 유월 스무나흘 뇌조 시현일까지 이어집니다. 신도들은 뇌부를 다스리는 구천응원뇌성보화천존을 받들며 채식하고 술과 오신채를 끊으며, 『옥추보경』이나 뇌조의 성호를 외웁니다. 도교의 재계는 음식뿐 아니라 마음을 맑게 하고 욕심을 줄이며 말과 행동을 삼가는 일을 중시합니다. 많은 이가 이 기간에 잘못을 돌아보고 선행을 쌓습니다.",
+      "vi": "Mùng một tháng Sáu mở đầu kỳ trai Lôi, kéo dài đến ngày hai mươi bốn tháng Sáu, khi Lôi Tổ thị hiện. Tín đồ tôn kính Cửu Thiên Ứng Nguyên Lôi Thanh Phổ Hóa Thiên Tôn, vị chủ quản Lôi bộ, bằng cách ăn chay, kiêng rượu và ngũ tân, tụng Ngọc Xu Bảo Kinh hoặc thánh hiệu Lôi Tổ. Việc trai giới của Đạo giáo còn chú trọng giữ tâm thanh tịnh, giảm ham muốn, thận trọng lời nói và việc làm. Nhiều người dành hơn hai mươi ngày này để tự xét lỗi và làm việc thiện."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Unknown authorUnknown author · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "dj-tiankuang",
+    "traditionalMonth": 6,
+    "traditionalDay": 6,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-tiankuang.webp",
+    "titles": {
+      "zh-CN": "天贶节·开天门",
+      "zh-TW": "天貺節·開天門",
+      "en": "Tiankuang Festival · Opening of Heaven's Gate",
+      "ja": "天貺節・開天門",
+      "ko": "천황절·개천문",
+      "vi": "Tiết Thiên Huống · Khai Thiên Môn"
+    },
+    "hanzi": {
+      "zh-CN": "天贶节·开天门",
+      "zh-TW": "天貺節·開天門",
+      "en": "天貺節·開天門",
+      "ja": "天貺節·開天門",
+      "ko": "천황절·개천문 · 天貺節·開天門",
+      "vi": "天貺節·開天門"
+    },
+    "introductions": {
+      "zh-CN": "六月初六天贶节，「贶」意为赐予。此节始于宋真宗时纪念天书下降，民间相传这天玉皇上帝打开天门，向人间赐福，故又称开天门。信众在子时前后到宫观上香，请道士诵经补运、消灾祈福；各地还有晒书、晒衣的习俗，让盛夏的阳光带走潮气。",
+      "zh-TW": "六月初六天貺節，「貺」意為賜予。此節始於宋真宗時紀念天書下降，民間相傳這天玉皇上帝打開天門，向人間賜福，故又稱開天門。信眾在子時前後到宮觀上香，請道士誦經補運、消災祈福；各地還有曬書、曬衣的習俗，讓盛夏的陽光帶走潮氣。",
+      "en": "The sixth day of the sixth traditional month is the Tiankuang Festival, whose name means a gift from Heaven. It began under Emperor Zhenzong of Song to commemorate the descent of a heavenly text, and folk tradition holds that the Jade Emperor opens Heaven's gate on this day to bless the world. Around midnight, devotees offer incense at temples and ask priests to chant for renewed fortune and protection, while many households air books and clothing in the summer sun.",
+      "ja": "六月六日は天貺節で、「貺」は授けるという意味です。宋の真宗の時代に天書の降下を記念して始まり、民間では玉皇上帝が天門を開いて福を授ける日と伝えられるため、開天門とも呼ばれます。信者は子の刻前後に宮観で香を上げ、道士に誦経を頼んで運を補い、災いを除くよう祈ります。各地では書物や衣服を夏の日差しに干し、湿気を払う風習もあります。",
+      "ko": "유월 초엿새는 천황절로, 황은 하늘이 내려 준다는 뜻입니다. 송나라 진종 때 하늘에서 내려온 글을 기념하며 시작되었고, 민간에서는 옥황상제가 천문을 열어 복을 내린다고 전하여 개천문이라고도 합니다. 신도들은 자시 무렵 궁관에 향을 올리고 도사에게 독경을 청하여 운을 보충하고 재앙을 물리치기를 빕니다. 곳곳에서는 책과 옷을 여름 햇볕에 말려 습기를 없애는 풍습도 있습니다.",
+      "vi": "Mùng sáu tháng Sáu là tiết Thiên Huống, với nghĩa là trời ban tặng. Tiết này bắt đầu từ thời Tống Chân Tông để kỷ niệm sách trời giáng xuống. Dân gian tin rằng hôm ấy Ngọc Hoàng mở cửa trời ban phúc cho nhân gian, nên còn gọi là ngày mở cửa trời. Khoảng giờ Tý, tín đồ đến cung quán dâng hương, nhờ đạo sĩ tụng kinh bổ vận, tiêu tai cầu phúc. Nhiều nơi còn có tục phơi sách và quần áo dưới nắng hè để trừ ẩm."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "xiquinhosilva · CC BY 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "dj-leizu",
+    "traditionalMonth": 6,
+    "traditionalDay": 24,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-leizu.webp",
+    "titles": {
+      "zh-CN": "雷祖示现日·雷斋圆满",
+      "zh-TW": "雷祖示現日·雷齋圓滿",
+      "en": "Manifestation of the Thunder Patriarch",
+      "ja": "雷祖示現日・雷斎円満",
+      "ko": "뇌조 시현일·뇌재 원만",
+      "vi": "Ngày Lôi Tổ thị hiện · Viên mãn trai Lôi"
+    },
+    "hanzi": {
+      "zh-CN": "雷祖示现日·雷斋圆满",
+      "zh-TW": "雷祖示現日·雷齋圓滿",
+      "en": "雷祖示現日·雷齋圓滿",
+      "ja": "雷祖示現日·雷齋圓滿",
+      "ko": "뇌조 시현일·뇌재 원만 · 雷祖示現日·雷齋圓滿",
+      "vi": "𣈜雷祖示現·圓滿齋雷"
+    },
+    "introductions": {
+      "zh-CN": "六月二十四是九天应元雷声普化天尊示现之日，也是雷斋圆满之时。雷祖总司五雷，道教视雷霆为上天赏善罚恶、驱邪扶正的力量，《明史》亦载此日遣官祭祀。宫观建醮礼谢雷祖，信众诵经回向，感谢二十多日斋戒中的护佑，并愿将清净之心带回日常生活。",
+      "zh-TW": "六月二十四是九天應元雷聲普化天尊示現之日，也是雷齋圓滿之時。雷祖總司五雷，道教視雷霆為上天賞善罰惡、驅邪扶正的力量，《明史》亦載此日遣官祭祀。宮觀建醮禮謝雷祖，信眾誦經迴向，感謝二十多日齋戒中的護佑，並願將清淨之心帶回日常生活。",
+      "en": "The twenty-fourth day of the sixth traditional month marks the manifestation of the Heavenly Worthy of Universal Thunder and completes the Thunder Fast. The Thunder Patriarch commands the Five Thunders, which Daoists regard as Heaven's power to reward good, punish evil and drive away harmful forces; the History of Ming also records official sacrifices on this day. Temples hold thanksgiving rites, and devotees dedicate their recitations, hoping to carry the purity gained during the fast into daily life.",
+      "ja": "六月二十四日は九天応元雷声普化天尊が姿を現した日であり、雷斎が円満となる日です。雷祖は五雷を統べ、道教では雷霆を善を賞し悪を罰し、邪を退ける天の力と考えます。『明史』にもこの日に官を遣わして祀った記録があります。宮観では雷祖に感謝する醮を行い、信者は誦経の功徳を捧げて、斎戒で得た清らかな心を日々の暮らしへ持ち帰ります。",
+      "ko": "유월 스무나흘은 구천응원뇌성보화천존이 모습을 나타낸 날이자 뇌재가 원만히 끝나는 날입니다. 뇌조는 오뢰를 총괄하며, 도교에서는 우레를 선에 상을 주고 악을 벌하며 사악한 것을 물리치는 하늘의 힘으로 봅니다. 『명사』에도 이날 관리를 보내 제사했다는 기록이 있습니다. 궁관에서는 뇌조에게 감사하는 재초를 올리고, 신도들은 독경의 공덕을 회향하며 재계로 얻은 맑은 마음을 일상으로 가져갑니다.",
+      "vi": "Ngày hai mươi bốn tháng Sáu là ngày Cửu Thiên Ứng Nguyên Lôi Thanh Phổ Hóa Thiên Tôn thị hiện, cũng là lúc kỳ trai Lôi viên mãn. Lôi Tổ thống lĩnh ngũ lôi; Đạo giáo xem sấm sét là sức mạnh của trời thưởng thiện phạt ác, trừ tà giúp chính. Minh Sử cũng ghi việc cử quan đến tế vào ngày này. Cung quán lập đàn tạ ơn Lôi Tổ, tín đồ tụng kinh hồi hướng, mong giữ tâm thanh tịnh của những ngày trai giới trong cuộc sống thường ngày."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Gan Bozong (Tang period, 618-907) · CC BY 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "dj-daodela",
+    "traditionalMonth": 7,
+    "traditionalDay": 7,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-daodela.webp",
+    "titles": {
+      "zh-CN": "道德腊之辰",
+      "zh-TW": "道德臘之辰",
+      "en": "Daode La Festival",
+      "ja": "道徳臘",
+      "ko": "도덕랍",
+      "vi": "Đạo Đức Lạp"
+    },
+    "hanzi": {
+      "zh-CN": "道德腊之辰",
+      "zh-TW": "道德臘之辰",
+      "en": "道德臘之辰",
+      "ja": "道德臘之辰",
+      "ko": "도덕랍 · 道德臘",
+      "vi": "道德臘"
+    },
+    "introductions": {
+      "zh-CN": "七月初七道德腊，是道教五腊之一，与七夕同日。道经称此日五帝校定生人骨体的枯盛，信众宜斋戒沐浴、朝真行道。宫观诵经礼忏，有的道友诵读《道德经》，体会清静无为、积德修身的教导；家中也设净供追思先祖，在初秋表达感恩。",
+      "zh-TW": "七月初七道德臘，是道教五臘之一，與七夕同日。道經稱此日五帝校定生人骨體的枯盛，信眾宜齋戒沐浴、朝真行道。宮觀誦經禮懺，有的道友誦讀《道德經》，體會清靜無為、積德修身的教導；家中也設淨供追思先祖，在初秋表達感恩。",
+      "en": "The seventh day of the seventh traditional month is the Daode La Festival, one of the Daoist Five La, falling on the same day as Qixi. Daoist texts say the Five Emperors examine the strength or decline of people's bones and bodies, so devotees fast, bathe and worship. Temples recite scriptures and perform repentance rites; some read the Daodejing and reflect on quietude, non-forcing and the cultivation of virtue, while families set out pure offerings in memory of their ancestors.",
+      "ja": "七月七日の道徳臘は道教の五臘の一つで、七夕と同じ日です。道経では五帝が生者の骨や身体の盛衰を調べるとされ、信者は斎戒沐浴して神々を拝み、道を修めます。宮観では誦経と礼懺が行われ、『道徳経』を読んで清静無為と積徳修身の教えを味わう人もいます。家庭では清らかな供物を備えて祖先を偲び、初秋に感謝を表します。",
+      "ko": "칠월 초이렛날 도덕랍은 도교 오랍의 하나로 칠석과 같은 날입니다. 도경에서는 오제가 살아 있는 사람의 뼈와 몸의 성쇠를 살핀다고 하므로, 신도들은 재계하고 목욕하며 신들을 예배하고 도를 닦습니다. 궁관에서는 독경과 예참을 올리고, 『도덕경』을 읽으며 청정무위와 덕을 쌓는 가르침을 되새기기도 합니다. 가정에서는 정갈한 제물을 차려 조상을 기리며 초가을의 감사를 전합니다.",
+      "vi": "Mùng bảy tháng Bảy là Đạo Đức Lạp, một ngày trong Ngũ Lạp của Đạo giáo, trùng với Thất Tịch. Kinh Đạo chép rằng Ngũ Đế xét sự khỏe suy của xương cốt và thân thể người sống, nên tín đồ trai giới, tắm gội, lễ thần và hành đạo. Cung quán tụng kinh lễ sám; có người đọc Đạo Đức Kinh để thấm lời dạy về thanh tĩnh vô vi và tích đức sửa mình. Trong gia đình, người ta bày lễ vật thanh sạch tưởng nhớ tổ tiên, bày tỏ lòng biết ơn vào đầu thu."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Daderot · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "dj-qingsheng",
+    "traditionalMonth": 7,
+    "traditionalDay": 7,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-qingsheng.webp",
+    "titles": {
+      "zh-CN": "庆生中会",
+      "zh-TW": "慶生中會",
+      "en": "Qingsheng Middle Assembly",
+      "ja": "慶生中会",
+      "ko": "경생중회",
+      "vi": "Khánh Sinh Trung Hội"
+    },
+    "hanzi": {
+      "zh-CN": "庆生中会",
+      "zh-TW": "慶生中會",
+      "en": "慶生中會",
+      "ja": "慶生中會",
+      "ko": "경생중회 · 慶生中會",
+      "vi": "慶生中會"
+    },
+    "introductions": {
+      "zh-CN": "七月初七庆生中会，是天师道一年三会中的中会，与道德腊同日而各有来源。早期道民在这一天回到所属治所，更新户籍，聆听师长宣讲科戒；三官也在三会日考核功过。众人持斋上章，祈求福佑，并把戒律带回家中，体现了道团重视共同修行与互相劝善的传统。",
+      "zh-TW": "七月初七慶生中會，是天師道一年三會中的中會，與道德臘同日而各有來源。早期道民在這一天回到所屬治所，更新戶籍，聆聽師長宣講科戒；三官也在三會日考核功過。眾人持齋上章，祈求福佑，並把戒律帶回家中，體現了道團重視共同修行與互相勸善的傳統。",
+      "en": "The seventh day of the seventh traditional month is the Qingsheng Middle Assembly, the middle of the three annual assemblies of the Celestial Masters. It shares its date with the Daode La Festival but has a distinct origin. Early followers returned to their parish to update household registers and hear the precepts, while the Three Officials examined merits and faults. The assembly fasted and submitted petitions for blessings, then took the precepts home, reflecting the community's tradition of shared practice and mutual encouragement.",
+      "ja": "七月七日の慶生中会は、天師道の一年三会の中間にあたる会で、道徳臘と同じ日ですが由来は異なります。初期の道民はこの日に所属する治へ戻り、戸籍を改めて師から戒律を聞きました。三官も三会の日に功過を調べるとされます。人々は斎戒して上章し福を祈り、戒律を家へ持ち帰りました。共に修行し、互いに善を勧める教団の伝統が表れています。",
+      "ko": "칠월 초이렛날 경생중회는 천사도의 일 년 세 차례 모임 가운데 중간 회로, 도덕랍과 날짜는 같지만 유래가 다릅니다. 초기 도민들은 이날 소속 치로 돌아가 호적을 고치고 스승에게 계율을 들었으며, 삼관도 삼회일에 공과를 살폈다고 합니다. 모두 재계하고 상소문을 올려 복을 빈 뒤 계율을 집으로 가져갔습니다. 함께 수행하고 서로 선을 권하던 교단의 전통이 드러납니다.",
+      "vi": "Mùng bảy tháng Bảy là Khánh Sinh Trung Hội, hội giữa trong ba hội hằng năm của đạo Thiên Sư. Hội này cùng ngày với Đạo Đức Lạp nhưng có nguồn gốc riêng. Đạo dân thời đầu trở về trị sở để cập nhật hộ tịch và nghe thầy giảng giới luật; Tam Quan cũng xét công lỗi vào các ngày hội. Mọi người giữ trai, dâng sớ cầu phúc rồi mang giới luật về nhà, thể hiện truyền thống cùng tu hành và khuyên nhau làm thiện của cộng đồng."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "MNXANL · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "dj-zhongyuan",
+    "traditionalMonth": 7,
+    "traditionalDay": 15,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-zhongyuan.webp",
+    "titles": {
+      "zh-CN": "中元地官赦罪节",
+      "zh-TW": "中元地官赦罪節",
+      "en": "Zhongyuan · Earthly Official's Pardon",
+      "ja": "中元地官赦罪節",
+      "ko": "중원 지관사죄절",
+      "vi": "Trung Nguyên Địa Quan Xá Tội"
+    },
+    "hanzi": {
+      "zh-CN": "中元地官赦罪节",
+      "zh-TW": "中元地官赦罪節",
+      "en": "中元地官赦罪節",
+      "ja": "中元地官赦罪節",
+      "ko": "중원 지관사죄절 · 中元地官赦罪節",
+      "vi": "中元地官赦罪節"
+    },
+    "introductions": {
+      "zh-CN": "七月十五中元，是三元中的第二节，恭祝中元地官赦罪大帝圣诞。相传地官此日考校人间善恶，赦免知错悔改者的罪过。宫观举行中元斋醮，诵《救苦经》、礼忏，并为祖先与孤魂设坛超度；信众也在家祭祖、放河灯，以孝思和慈悲告慰逝者。",
+      "zh-TW": "七月十五中元，是三元中的第二節，恭祝中元地官赦罪大帝聖誕。相傳地官此日考校人間善惡，赦免知錯悔改者的罪過。宮觀舉行中元齋醮，誦《救苦經》、禮懺，並為祖先與孤魂設壇超度；信眾也在家祭祖、放河燈，以孝思和慈悲告慰逝者。",
+      "en": "The fifteenth day of the seventh traditional month is Zhongyuan, the second of the Three Primes, honoring the Earthly Official who pardons sins. He is believed to review human deeds and forgive those who recognize their faults and repent. Temples hold fasting rites, recite the Scripture of Salvation from Suffering and perform deliverance for ancestors and wandering souls. Devotees also make ancestral offerings at home and float river lanterns, expressing filial love and compassion for the departed.",
+      "ja": "七月十五日の中元は三元の二番目で、中元地官赦罪大帝の聖誕を祝います。地官はこの日に人々の善悪を調べ、過ちを認めて悔い改める者を赦すと伝えられます。宮観では中元の斎醮を行い、『救苦経』を誦して礼懺し、祖先や無縁の魂を済度します。信者も家で祖先を祀り、川に灯籠を流して、孝心と慈しみをもって亡き人を慰めます。",
+      "ko": "칠월 보름 중원은 삼원의 두 번째로, 중원 지관사죄대제의 성탄을 기립니다. 지관은 이날 사람들의 선악을 살피고 잘못을 깨닫고 뉘우치는 이를 용서한다고 전합니다. 궁관에서는 중원 재초를 열어 『구고경』을 읽고 예참하며 조상과 의지할 곳 없는 혼령을 천도합니다. 신도들도 집에서 조상에게 제사하고 강에 등불을 띄워 효심과 자비로 떠난 이를 위로합니다.",
+      "vi": "Rằm tháng Bảy là Trung Nguyên, tiết thứ hai trong Tam Nguyên, kính mừng thánh đản Trung Nguyên Địa Quan Xá Tội Đại Đế. Tương truyền Địa Quan xét điều thiện ác và tha tội cho người biết lỗi, ăn năn. Cung quán tổ chức trai đàn Trung Nguyên, tụng Kinh Cứu Khổ, lễ sám và siêu độ tổ tiên cùng cô hồn. Tín đồ cũng cúng tổ tiên tại nhà và thả đèn trên sông, lấy lòng hiếu thảo và từ bi an ủi người đã khuất."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Halazhang · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "dj-jiuhuang-start",
+    "traditionalMonth": 9,
+    "traditionalDay": 1,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-jiuhuang-start.webp",
+    "titles": {
+      "zh-CN": "九皇斋启·北斗礼斗",
+      "zh-TW": "九皇齋啟·北斗禮斗",
+      "en": "Opening of the Nine Emperor Fast",
+      "ja": "九皇斎の始まり・北斗礼拝",
+      "ko": "구황재계·북두예두",
+      "vi": "Ngày khởi trai Cửu Hoàng · Lễ Bắc Đẩu"
+    },
+    "hanzi": {
+      "zh-CN": "九皇斋启·北斗礼斗",
+      "zh-TW": "九皇齋啟·北斗禮斗",
+      "en": "九皇齋啟·北斗禮斗",
+      "ja": "九皇齋啟·北斗禮斗",
+      "ko": "구황재계·북두예두 · 九皇齋啟·北斗禮斗",
+      "vi": "𣈜起齋九皇·禮北斗"
+    },
+    "introductions": {
+      "zh-CN": "九月初一九皇斋开始，信众自此礼敬北斗九皇，直至初九。北斗在道教中主掌生死寿夭，九皇信仰在华南及东南亚尤为兴盛。斋期内许多人茹素、戒酒，身着白衣或素色衣，早晚焚香诵《北斗经》、点斗灯，祈求消灾延寿、家人平安。",
+      "zh-TW": "九月初一九皇齋開始，信眾自此禮敬北斗九皇，直至初九。北斗在道教中主掌生死壽夭，九皇信仰在華南及東南亞尤為興盛。齋期內許多人茹素、戒酒，身著白衣或素色衣，早晚焚香誦《北斗經》、點斗燈，祈求消災延壽、家人平安。",
+      "en": "The first day of the ninth traditional month opens the Nine Emperor Fast, during which devotees honor the Nine Emperors of the Northern Dipper until the ninth. In Daoism the Northern Dipper governs life, death and longevity, and devotion to the Nine Emperors flourishes especially in southern China and Southeast Asia. Many eat vegetarian food, abstain from wine and wear white or plain clothing, burning incense morning and evening, reciting the Northern Dipper Scripture and lighting star lamps for protection and long life.",
+      "ja": "九月一日に九皇斎が始まり、信者は九日まで北斗九皇を礼拝します。道教では北斗が生死と寿命を司るとされ、九皇信仰は華南や東南亜細亜で特に盛んです。斎の期間、多くの人は精進料理を食べ、酒を断ち、白や控えめな色の衣を着ます。朝夕に香を焚いて『北斗経』を誦し、斗灯をともして、災厄消除と延寿、家族の平安を祈ります。",
+      "ko": "구월 초하루에는 구황재가 시작되어 신도들이 초아흐레까지 북두구황을 예배합니다. 도교에서 북두는 생사와 수명을 주관하며, 구황 신앙은 중국 남부와 남양에서 특히 성합니다. 재계 기간에 많은 사람이 채식하고 술을 끊으며 흰옷이나 소박한 색의 옷을 입습니다. 아침저녁으로 향을 피우고 『북두경』을 읽으며 두등을 밝혀 재앙을 없애고 수명을 늘리며 가족이 평안하기를 빕니다.",
+      "vi": "Mùng một tháng Chín bắt đầu kỳ trai Cửu Hoàng, tín đồ lễ Cửu Hoàng Bắc Đẩu cho đến mùng chín. Trong Đạo giáo, Bắc Đẩu chủ quản sinh tử và tuổi thọ; tín ngưỡng Cửu Hoàng đặc biệt thịnh hành ở miền Nam Trung Hoa và Đông Nam Á. Trong kỳ trai, nhiều người ăn chay, kiêng rượu, mặc áo trắng hoặc áo màu giản dị, sớm tối thắp hương, tụng Kinh Bắc Đẩu và thắp đèn sao để cầu tiêu tai, kéo dài tuổi thọ và gia đình bình an."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "B-Doumou.JPG · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "dj-jiuhuang-end",
+    "traditionalMonth": 9,
+    "traditionalDay": 9,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-jiuhuang-end.webp",
+    "titles": {
+      "zh-CN": "九皇会圆满·斗姆圣诞",
+      "zh-TW": "九皇會圓滿·斗姆聖誕",
+      "en": "Nine Emperor Fast Concludes · Doumu's Birthday",
+      "ja": "九皇会円満・斗姆聖誕",
+      "ko": "구황회 원만·두모 성탄",
+      "vi": "Viên mãn Cửu Hoàng · Vía Đẩu Mẫu"
+    },
+    "hanzi": {
+      "zh-CN": "九皇会圆满·斗姆圣诞",
+      "zh-TW": "九皇會圓滿·斗姆聖誕",
+      "en": "九皇會圓滿·斗姆聖誕",
+      "ja": "九皇會圓滿·斗姆聖誕",
+      "ko": "구황회 원만·두모 성탄 · 九皇會圓滿·斗姆聖誕",
+      "vi": "圓滿九皇·𤽸斗姆"
+    },
+    "introductions": {
+      "zh-CN": "九月初九重阳，九皇会圆满，同日恭祝斗姆元君圣诞，并纪念真武大帝飞升。斗姆元君被尊为北斗众星之母，信众点灯拜斗，祈求消灾延寿；武当山等地也礼拜真武，感念其修真成道。东南亚一些宫庙还举行送九皇的仪式，在香烟中送别星君。",
+      "zh-TW": "九月初九重陽，九皇會圓滿，同日恭祝斗姆元君聖誕，並紀念真武大帝飛昇。斗姆元君被尊為北斗眾星之母，信眾點燈拜斗，祈求消災延壽；武當山等地也禮拜真武，感念其修真成道。東南亞一些宮廟還舉行送九皇的儀式，在香煙中送別星君。",
+      "en": "The ninth day of the ninth traditional month, the Double Ninth, completes the Nine Emperor Assembly. It is also the birthday of Doumu, revered Mother of the Northern Dipper stars, and commemorates the ascension of Emperor Zhenwu. Devotees light lamps and worship the Dipper for protection and longevity, while Wudang Mountain and other sites honor Zhenwu's attainment of the Dao. Some temples in Southeast Asia hold farewell rites, sending the star deities off amid incense.",
+      "ja": "九月九日の重陽に九皇会が円満となり、同じ日に斗姆元君の聖誕を祝い、真武大帝の飛昇を記念します。斗姆元君は北斗の星々の母として尊ばれ、信者は灯明をともして北斗を拝み、災厄消除と延寿を祈ります。武当山などでは真武の修行と成道を偲びます。東南亜細亜の宮廟では、香煙の中で九皇を見送る儀式も行われます。",
+      "ko": "구월 초아흐레 중양에 구황회가 원만히 끝나며, 같은 날 두모원군의 성탄을 경축하고 진무대제의 비승을 기념합니다. 두모원군은 북두 별들의 어머니로 받들어져, 신도들이 등을 밝히고 북두에 절하며 재앙을 없애고 장수하기를 빕니다. 무당산 등지에서는 진무가 도를 이룬 일을 기립니다. 남양의 일부 궁묘에서는 향 연기 속에 구황을 배웅하는 의식도 행합니다.",
+      "vi": "Mùng chín tháng Chín, ngày Trùng Dương, hội Cửu Hoàng viên mãn. Cùng ngày kính mừng thánh đản Đẩu Mẫu Nguyên Quân và tưởng niệm Chân Vũ Đại Đế phi thăng. Đẩu Mẫu được tôn là mẹ của các sao Bắc Đẩu; tín đồ thắp đèn lễ sao cầu tiêu tai kéo dài tuổi thọ. Tại núi Võ Đương và nhiều nơi khác, người ta lễ Chân Vũ, nhớ công tu hành thành đạo của ngài. Một số cung miếu ở Đông Nam Á còn làm lễ tiễn Cửu Hoàng trong làn khói hương."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "阿文 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "dj-minsuila",
+    "traditionalMonth": 10,
+    "traditionalDay": 1,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-minsuila.webp",
+    "titles": {
+      "zh-CN": "民岁腊之辰",
+      "zh-TW": "民歲臘之辰",
+      "en": "Minsui La Festival",
+      "ja": "民歳臘",
+      "ko": "민세랍",
+      "vi": "Dân Tuế Lạp"
+    },
+    "hanzi": {
+      "zh-CN": "民岁腊之辰",
+      "zh-TW": "民歲臘之辰",
+      "en": "民歲臘之辰",
+      "ja": "民歲臘之辰",
+      "ko": "민세랍 · 民歲臘",
+      "vi": "民歲臘"
+    },
+    "introductions": {
+      "zh-CN": "十月初一民岁腊，是道教五腊之一。道经称此日五帝校定生人的禄位与官爵，信众斋戒沐浴，设醮祭祀，追荐祖先。民间同日多过寒衣节，为先人送寒衣；秋收已毕，冬寒渐近，人们在宫观与家中献上清供，感谢一年来的衣食，也祈求来岁安稳。",
+      "zh-TW": "十月初一民歲臘，是道教五臘之一。道經稱此日五帝校定生人的祿位與官爵，信眾齋戒沐浴，設醮祭祀，追薦祖先。民間同日多過寒衣節，為先人送寒衣；秋收已畢，冬寒漸近，人們在宮觀與家中獻上清供，感謝一年來的衣食，也祈求來歲安穩。",
+      "en": "The first day of the tenth traditional month is the Minsui La Festival, one of the Daoist Five La. Daoist texts say the Five Emperors review people's livelihood and official ranks, so devotees fast, bathe, hold offering rites and pray for their ancestors. Many folk communities observe the Winter Clothing Festival on the same day, sending warm clothes to the departed. With the harvest gathered and winter approaching, pure offerings at temples and homes express gratitude for the year's sustenance and hope for peace ahead.",
+      "ja": "十月一日の民歳臘は道教の五臘の一つです。道経では五帝が生者の禄と官位を調べるとされ、信者は斎戒沐浴して醮を行い、祖先を供養します。民間では同じ日に寒衣節を迎え、亡き人へ冬の衣を贈る所も多くあります。収穫が終わり寒さが近づくころ、人々は宮観や家に清らかな供物を捧げ、一年の衣食に感謝し、来る年の平安を祈ります。",
+      "ko": "시월 초하루 민세랍은 도교 오랍의 하나입니다. 도경에서는 오제가 살아 있는 사람의 녹봉과 관직을 살핀다고 하여, 신도들은 재계하고 목욕한 뒤 재초를 올려 조상을 천도합니다. 민간에서는 같은 날 한의절을 맞아 떠난 이에게 겨울옷을 보내는 곳이 많습니다. 추수가 끝나고 추위가 다가오면 궁관과 가정에 정갈한 제물을 올려 한 해의 의식에 감사하고 앞으로의 평안을 빕니다.",
+      "vi": "Mùng một tháng Mười là Dân Tuế Lạp, một ngày trong Ngũ Lạp của Đạo giáo. Kinh Đạo chép rằng Ngũ Đế xét bổng lộc và quan tước của người sống, nên tín đồ trai giới, tắm gội, lập đàn cúng tế và cầu siêu cho tổ tiên. Dân gian nhiều nơi cùng ngày đón tiết Hàn Y, gửi áo ấm cho người đã khuất. Mùa gặt đã xong, mùa đông dần đến; người ta dâng lễ thanh sạch ở cung quán và trong nhà để tạ ơn cơm áo một năm và cầu những ngày tới yên ổn."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "​沙畹 · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "dj-jiansheng",
+    "traditionalMonth": 10,
+    "traditionalDay": 5,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-jiansheng.webp",
+    "titles": {
+      "zh-CN": "建生大会",
+      "zh-TW": "建生大會",
+      "en": "Jiansheng Grand Assembly",
+      "ja": "建生大会",
+      "ko": "건생대회",
+      "vi": "Kiến Sinh Đại Hội"
+    },
+    "hanzi": {
+      "zh-CN": "建生大会",
+      "zh-TW": "建生大會",
+      "en": "建生大會",
+      "ja": "建生大會",
+      "ko": "건생대회 · 建生大會",
+      "vi": "建生大會"
+    },
+    "introductions": {
+      "zh-CN": "十月初五建生大会，是天师道一年三会的最后一会。依照早期天师道的规矩，道民齐集本治，师长登记新生者、除去已故者，核对名籍，并三宣五令，讲解科戒。三官在这一天考核功过，众人斋戒清静，受符箓者上章祈福；会后各家重温教戒，为岁末的修行作准备。",
+      "zh-TW": "十月初五建生大會，是天師道一年三會的最後一會。依照早期天師道的規矩，道民齊集本治，師長登記新生者、除去已故者，核對名籍，並三宣五令，講解科戒。三官在這一天考核功過，眾人齋戒清靜，受符籙者上章祈福；會後各家重溫教戒，為歲末的修行作準備。",
+      "en": "The fifth day of the tenth traditional month is the Jiansheng Grand Assembly, the last of the three annual assemblies of the Celestial Masters. Under early rules, followers gathered at their parish, where the master recorded births, removed the deceased, checked the registers and proclaimed the precepts. The Three Officials examined merits and faults that day. The community kept a quiet fast, recipients of talismans and registers submitted petitions, and families afterward reviewed the teachings in preparation for the end of the year.",
+      "ja": "十月五日の建生大会は、天師道の一年三会の最後の会です。初期の天師道の定めでは、道民が所属する治に集まり、師が生まれた人を記し、亡くなった人を除いて名簿を確かめ、戒律を繰り返し説きました。三官はこの日に功過を調べ、人々は静かに斎戒し、符籙を受けた者は上章して福を祈りました。会の後、各家庭で教えを確かめ直し、歳末の修行に備えました。",
+      "ko": "시월 초닷새 건생대회는 천사도의 일 년 세 차례 모임 가운데 마지막 회입니다. 초기 천사도의 규정에 따라 도민들이 소속 치에 모이면 스승이 새로 태어난 사람을 적고 죽은 사람을 빼서 명부를 확인한 뒤 계율을 거듭 선포했습니다. 삼관이 이날 공과를 살피므로 모두 조용히 재계하였고, 부록을 받은 이는 상소문을 올려 복을 빌었습니다. 모임이 끝나면 집집마다 가르침을 되새기며 세밑의 수행을 준비했습니다.",
+      "vi": "Mùng năm tháng Mười là Kiến Sinh Đại Hội, hội cuối cùng trong ba hội hằng năm của đạo Thiên Sư. Theo quy định thời đầu, đạo dân tụ họp tại trị sở; thầy ghi tên người mới sinh, bỏ tên người đã mất, kiểm tra sổ danh và nhiều lần tuyên giảng giới luật. Tam Quan xét công lỗi vào ngày này. Mọi người thanh tịnh giữ trai, người đã nhận phù lục dâng sớ cầu phúc; sau hội, các gia đình ôn lại lời dạy để chuẩn bị tu hành cuối năm."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Anders Johnson · CC BY 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "dj-xiayuan",
+    "traditionalMonth": 10,
+    "traditionalDay": 15,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-xiayuan.webp",
+    "titles": {
+      "zh-CN": "下元水官解厄节",
+      "zh-TW": "下元水官解厄節",
+      "en": "Xiayuan · Water Official Relieves Hardship",
+      "ja": "下元水官解厄節",
+      "ko": "하원 수관해액절",
+      "vi": "Hạ Nguyên Thủy Quan Giải Ách"
+    },
+    "hanzi": {
+      "zh-CN": "下元水官解厄节",
+      "zh-TW": "下元水官解厄節",
+      "en": "下元水官解厄節",
+      "ja": "下元水官解厄節",
+      "ko": "하원 수관해액절 · 下元水官解厄節",
+      "vi": "下元水官解厄節"
+    },
+    "introductions": {
+      "zh-CN": "十月十五下元，是三元的最后一节，恭祝下元水官解厄大帝圣诞。相传水官此日下临人间，考校善恶，为众生解除厄难。宫观建下元醮，诵《三官经》，信众以清水、香花供奉，反省一年来的言行，祈求消除灾病、水路平安，在初冬放下忧虑。",
+      "zh-TW": "十月十五下元，是三元的最後一節，恭祝下元水官解厄大帝聖誕。相傳水官此日下臨人間，考校善惡，為眾生解除厄難。宮觀建下元醮，誦《三官經》，信眾以清水、香花供奉，反省一年來的言行，祈求消除災病、水路平安，在初冬放下憂慮。",
+      "en": "The fifteenth day of the tenth traditional month is Xiayuan, the last of the Three Primes, celebrating the Water Official who relieves hardship. He is believed to descend on this day to examine good and evil and free all beings from adversity. Temples hold Xiayuan rites and recite the Scripture of the Three Officials. Devotees offer clear water, incense and flowers, reflecting on their words and deeds over the year and praying to be freed from illness and danger on the waterways as early winter begins.",
+      "ja": "十月十五日の下元は三元の最後で、下元水官解厄大帝の聖誕を祝います。水官はこの日に地上へ降り、善悪を調べて人々の厄難を解くと伝えられます。宮観では下元の醮を行い、『三官経』を誦します。信者は清水、香、花を供え、一年の言行を振り返って、病や災いが除かれ、水上の旅が平安であるよう祈り、初冬に不安を手放します。",
+      "ko": "시월 보름 하원은 삼원의 마지막 절로, 하원 수관해액대제의 성탄을 경축합니다. 수관은 이날 인간 세상에 내려와 선악을 살피고 중생의 액난을 풀어 준다고 전합니다. 궁관에서는 하원 재초를 열고 『삼관경』을 읽습니다. 신도들은 맑은 물과 향, 꽃을 바치며 한 해의 말과 행동을 돌아보고, 재난과 병이 사라지며 물길이 평안하기를 빌어 초겨울에 근심을 내려놓습니다.",
+      "vi": "Rằm tháng Mười là Hạ Nguyên, tiết cuối trong Tam Nguyên, kính mừng thánh đản Hạ Nguyên Thủy Quan Giải Ách Đại Đế. Tương truyền Thủy Quan xuống trần xét điều thiện ác và giải tai ách cho chúng sinh. Cung quán lập đàn Hạ Nguyên, tụng Kinh Tam Quan; tín đồ dâng nước trong, hương và hoa, tự xét lời nói việc làm trong năm, cầu tiêu trừ bệnh tai và đường sông bình an, nhẹ lòng buông nỗi lo khi đầu đông tới."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "源義信 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "dj-wanghoula",
+    "traditionalMonth": 12,
+    "traditionalDay": 8,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-wanghoula.webp",
+    "titles": {
+      "zh-CN": "王侯腊之辰",
+      "zh-TW": "王侯臘之辰",
+      "en": "Wanghou La Festival",
+      "ja": "王侯臘",
+      "ko": "왕후랍",
+      "vi": "Vương Hầu Lạp"
+    },
+    "hanzi": {
+      "zh-CN": "王侯腊之辰",
+      "zh-TW": "王侯臘之辰",
+      "en": "王侯臘之辰",
+      "ja": "王侯臘之辰",
+      "ko": "왕후랍 · 王侯臘",
+      "vi": "王侯臘"
+    },
+    "introductions": {
+      "zh-CN": "腊月初八王侯腊，是道教一年五腊的最后一日，与民间腊八节同日。道经称此日五帝校定生人的居处与受禄分野，酆都北阴大帝也考校鬼魂。宫观设醮谢神、超荐祖先，信众斋戒反省，回顾一年善恶；许多人也会分享腊八粥，在寒冬里感受温情。",
+      "zh-TW": "臘月初八王侯臘，是道教一年五臘的最後一日，與民間臘八節同日。道經稱此日五帝校定生人的居處與受祿分野，酆都北陰大帝也考校鬼魂。宮觀設醮謝神、超薦祖先，信眾齋戒反省，回顧一年善惡；許多人也會分享臘八粥，在寒冬裡感受溫情。",
+      "en": "The eighth day of the twelfth traditional month is the Wanghou La Festival, the last of the Daoist Five La, coinciding with the folk Laba Festival. Daoist texts say the Five Emperors review people's dwelling places and allotted livelihood, while the Great Emperor of Fengdu examines the spirits of the dead. Temples hold thanksgiving rites and deliverance for ancestors, and devotees fast and reflect on the year's deeds. Many also share warm Laba porridge, finding comfort in the depths of winter.",
+      "ja": "十二月八日の王侯臘は、道教の一年の五臘を締めくくる日で、民間の臘八節と同じ日です。道経では五帝が生者の住まいと受ける禄を調べ、酆都北陰大帝も亡魂を考査すると伝えます。宮観では神に感謝する醮と祖先の供養を行い、信者は斎戒して一年の善悪を振り返ります。温かい臘八粥を分かち合い、寒冬の中で温もりを感じる人も多くいます。",
+      "ko": "섣달 초여드렛날 왕후랍은 도교의 한 해 오랍을 마무리하는 날로, 민간의 납팔절과 같습니다. 도경에서는 오제가 살아 있는 사람의 거처와 받을 녹을 살피고 풍도북음대제도 혼령을 살핀다고 전합니다. 궁관에서는 신에게 감사하는 재초를 올리고 조상을 천도하며, 신도들은 재계하며 한 해의 선악을 돌아봅니다. 많은 이가 따뜻한 납팔죽을 나누며 추운 겨울에 정을 느낍니다.",
+      "vi": "Mùng tám tháng Chạp là Vương Hầu Lạp, ngày cuối trong Ngũ Lạp hằng năm của Đạo giáo, trùng với tiết Lạp Bát dân gian. Kinh Đạo chép rằng Ngũ Đế xét nơi ở và bổng lộc của người sống, còn Phong Đô Bắc Âm Đại Đế xét các hồn. Cung quán lập đàn tạ ơn thần và cầu siêu cho tổ tiên; tín đồ trai giới, nhìn lại điều thiện ác trong năm. Nhiều người cũng chia nhau cháo Lạp Bát nóng, cảm nhận hơi ấm giữa mùa đông lạnh."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Haldini / Sam Haldane · CC BY-SA 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "dj-yuhuang-xuntian",
+    "traditionalMonth": 12,
+    "traditionalDay": 25,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-yuhuang-xuntian.webp",
+    "titles": {
+      "zh-CN": "玉皇巡天日·接玉皇",
+      "zh-TW": "玉皇巡天日·接玉皇",
+      "en": "Jade Emperor's Inspection · Welcoming the Jade Emperor",
+      "ja": "玉皇巡天日・接玉皇",
+      "ko": "옥황순천일·접옥황",
+      "vi": "Ngày Ngọc Hoàng tuần thiên · Đón Ngọc Hoàng"
+    },
+    "hanzi": {
+      "zh-CN": "玉皇巡天日·接玉皇",
+      "zh-TW": "玉皇巡天日·接玉皇",
+      "en": "玉皇巡天日·接玉皇",
+      "ja": "玉皇巡天日·接玉皇",
+      "ko": "옥황순천일·접옥황 · 玉皇巡天日·接玉皇",
+      "vi": "𣈜玉皇巡天·接玉皇"
+    },
+    "introductions": {
+      "zh-CN": "腊月二十五是玉皇巡天日，相传玉皇上帝在这一天下察人间善恶，因此家家设香案迎接，称为接玉皇。明代《帝京景物略》记载，北京人于五更焚香接玉皇。信众供奉清茶、斋果，持斋慎言，回顾岁末的言行，祈求玉皇赐福，迎接新的一年。",
+      "zh-TW": "臘月二十五是玉皇巡天日，相傳玉皇上帝在這一天下察人間善惡，因此家家設香案迎接，稱為接玉皇。明代《帝京景物略》記載，北京人於五更焚香接玉皇。信眾供奉清茶、齋果，持齋慎言，回顧歲末的言行，祈求玉皇賜福，迎接新的一年。",
+      "en": "The twenty-fifth day of the twelfth traditional month is the day the Jade Emperor inspects the world. He is believed to descend and observe human good and evil, so households set out incense tables to welcome him. The Ming-dynasty work on Beijing's scenery records residents burning incense before dawn for this purpose. Devotees offer plain tea and vegetarian foods, keep a fast and watch their speech, reviewing the closing year and asking the Jade Emperor to bless the year ahead.",
+      "ja": "十二月二十五日は玉皇巡天日です。玉皇上帝が地上に降りて人々の善悪を見ると伝えられ、家々は香案を設けて迎えるため、接玉皇とも呼ばれます。明代の『帝京景物略』には、北京の人々が夜明け前に香を焚いて玉皇を迎えたことが記されています。信者は清茶と精進の供物を捧げ、斎戒して言葉を慎み、一年を振り返って新年の福を祈ります。",
+      "ko": "섣달 스무닷새는 옥황순천일입니다. 옥황상제가 이날 내려와 인간 세상의 선악을 살핀다고 전하여, 집집마다 향안을 차려 맞이하므로 접옥황이라고도 합니다. 명나라의 『제경경물략』에는 북경 사람들이 새벽녘에 향을 피워 옥황을 맞이했다고 기록되어 있습니다. 신도들은 맑은 차와 채식 공양을 올리고 재계하며 말을 삼가고, 한 해를 돌아보며 새해의 복을 빕니다.",
+      "vi": "Ngày hai mươi lăm tháng Chạp là ngày Ngọc Hoàng tuần thiên. Tương truyền Ngọc Hoàng Thượng Đế xuống xem điều thiện ác của nhân gian, nên nhà nhà bày bàn hương đón tiếp. Sách Đế Kinh Cảnh Vật Lược đời Minh ghi rằng người Bắc Kinh đốt hương đón Ngọc Hoàng từ lúc canh năm. Tín đồ dâng trà trong và lễ chay, giữ trai, thận trọng lời nói, nhìn lại năm cũ và cầu Ngọc Hoàng ban phúc cho năm mới."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "AnonymousUnknown author · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "dj-tianshe",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-tianshe.webp",
+    "titles": {
+      "zh-CN": "四季天赦日",
+      "zh-TW": "四季天赦日",
+      "en": "Seasonal Days of Heavenly Pardon",
+      "ja": "四季の天赦日",
+      "ko": "사계 천사일",
+      "vi": "Ngày Thiên Xá tứ thời"
+    },
+    "hanzi": {
+      "zh-CN": "四季天赦日",
+      "zh-TW": "四季天赦日",
+      "en": "四季天赦日",
+      "ja": "四季天赦日",
+      "ko": "사계 천사일 · 四季天赦日",
+      "vi": "𣈜天赦四時"
+    },
+    "introductions": {
+      "zh-CN": "天赦日随四季而定：立春至立夏前逢戊寅日，立夏至立秋前逢甲午日，立秋至立冬前逢戊申日，立冬至立春前逢甲子日。传统认为这是上天赦免罪过、施行恩德的吉日。信众在这一天斋戒、焚香、礼忏，向玉皇上帝悔过并祈求改过自新，也以行善回应上天的宽宥。",
+      "zh-TW": "天赦日隨四季而定：立春至立夏前逢戊寅日，立夏至立秋前逢甲午日，立秋至立冬前逢戊申日，立冬至立春前逢甲子日。傳統認為這是上天赦免罪過、施行恩德的吉日。信眾在這一天齋戒、焚香、禮懺，向玉皇上帝悔過並祈求改過自新，也以行善回應上天的寬宥。",
+      "en": "Days of Heavenly Pardon follow the seasons: Wuyin days from the Start of Spring until the Start of Summer, Jiawu days from the Start of Summer until the Start of Autumn, Wushen days from the Start of Autumn until the Start of Winter, and Jiazi days from the Start of Winter until the Start of Spring. Tradition regards them as auspicious days when Heaven pardons faults and bestows grace. Devotees fast, burn incense and perform repentance before the Jade Emperor, resolving to begin anew and answering Heaven's mercy with good deeds.",
+      "ja": "天赦日は季節によって定まります。立春から立夏の前日までは戊寅、立夏から立秋の前日までは甲午、立秋から立冬の前日までは戊申、立冬から立春の前日までは甲子の日です。天が罪過を赦し、恵みを施す吉日とされます。信者はこの日に斎戒し、香を焚いて礼懺し、玉皇上帝に過ちを悔いて新たな心を誓い、善行によって天の寛容に応えます。",
+      "ko": "천사일은 계절에 따라 정해집니다. 입춘부터 입하 전까지는 무인일, 입하부터 입추 전까지는 갑오일, 입추부터 입동 전까지는 무신일, 입동부터 입춘 전까지는 갑자일입니다. 하늘이 죄를 용서하고 은덕을 베푸는 길일로 여깁니다. 신도들은 이날 재계하고 향을 피우며 예참하고, 옥황상제 앞에서 잘못을 뉘우쳐 새로워지기를 다짐하며 선행으로 하늘의 자비에 보답합니다.",
+      "vi": "Ngày Thiên Xá được định theo bốn mùa: ngày Mậu Dần từ Lập xuân đến trước Lập hạ, ngày Giáp Ngọ từ Lập hạ đến trước Lập thu, ngày Mậu Thân từ Lập thu đến trước Lập đông, và ngày Giáp Tý từ Lập đông đến trước Lập xuân. Truyền thống xem đây là ngày lành trời tha tội và ban ơn. Tín đồ trai giới, thắp hương, lễ sám, sám hối trước Ngọc Hoàng Thượng Đế và nguyện sửa mình, đồng thời làm việc thiện để đáp lại lòng khoan dung của trời."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {
+      "seasonalStemBranches": [
+        {
+          "startTerm": 21,
+          "endTerm": 3,
+          "stemBranch": "戊寅"
+        },
+        {
+          "startTerm": 3,
+          "endTerm": 9,
+          "stemBranch": "甲午"
+        },
+        {
+          "startTerm": 9,
+          "endTerm": 15,
+          "stemBranch": "戊申"
+        },
+        {
+          "startTerm": 15,
+          "endTerm": 21,
+          "stemBranch": "甲子"
+        }
+      ]
+    },
+    "imageCredit": "David Stanley from Nanaimo, Canada · CC BY 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "dj-gengshen",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-gengshen.webp",
+    "titles": {
+      "zh-CN": "守庚申日",
+      "zh-TW": "守庚申日",
+      "en": "Gengshen Vigil",
+      "ja": "守庚申",
+      "ko": "수경신일",
+      "vi": "Ngày giữ Canh Thân"
+    },
+    "hanzi": {
+      "zh-CN": "守庚申日",
+      "zh-TW": "守庚申日",
+      "en": "守庚申日",
+      "ja": "守庚申日",
+      "ko": "수경신일 · 守庚申日",
+      "vi": "𣈜守庚申"
+    },
+    "introductions": {
+      "zh-CN": "守庚申在六十甲子中每逢庚申日举行，约两个月一次。道教相传人体内有上、中、下三尸，庚申之夜趁人熟睡上天禀报其过失。为了养身延寿，修道者彻夜不眠，或静坐存思，或诵经礼忏，反省自己的过错。这一习俗也传入日本，形成了当地的庚申信仰。",
+      "zh-TW": "守庚申在六十甲子中每逢庚申日舉行，約兩個月一次。道教相傳人體內有上、中、下三尸，庚申之夜趁人熟睡上天稟報其過失。為了養身延壽，修道者徹夜不眠，或靜坐存思，或誦經禮懺，反省自己的過錯。這一習俗也傳入日本，形成了當地的庚申信仰。",
+      "en": "The Gengshen Vigil takes place on every Gengshen day of the sixty-day cycle, about once every two months. Daoist tradition tells of three corporeal spirits within the body that ascend to Heaven on this night while a person sleeps and report their faults. To preserve health and prolong life, practitioners stay awake all night, meditating, visualizing inner deities, reciting scriptures and repenting. The custom also spread to Japan, where it developed into the local observance of Kōshin.",
+      "ja": "守庚申は六十干支の庚申の日ごとに行い、およそ二か月に一度めぐってきます。道教では、体内に上・中・下の三尸がいて、庚申の夜に人が眠っている間に天へ昇り、その過ちを告げるといいます。身を養い長寿を得るため、修行者は夜通し眠らず、静坐や存思、誦経や礼懺を行い、自らの過ちを省みます。この習俗は日本にも伝わり、各地の庚申信仰となりました。",
+      "ko": "수경신은 육십갑자의 경신일마다 행하여 약 두 달에 한 번 돌아옵니다. 도교에서는 몸속에 상·중·하의 삼시가 있어 경신일 밤에 사람이 깊이 잠든 사이 하늘에 올라가 잘못을 아뢴다고 전합니다. 몸을 기르고 수명을 늘리기 위해 수행자는 밤새 자지 않고 정좌하거나 몸속 신을 관상하며, 독경과 예참으로 자신의 잘못을 돌아봅니다. 이 풍습은 일본에도 전해져 그곳의 경신 신앙이 되었습니다.",
+      "vi": "Giữ Canh Thân được thực hiện vào mỗi ngày Canh Thân trong vòng sáu mươi hoa giáp, khoảng hai tháng một lần. Đạo giáo truyền rằng trong thân người có tam thi thượng, trung, hạ; đêm Canh Thân, chúng thừa lúc người ngủ say lên trời tâu lỗi. Để dưỡng thân kéo dài tuổi thọ, người tu thức suốt đêm, tĩnh tọa tồn tư, tụng kinh lễ sám và tự xét lỗi mình. Tập tục này cũng truyền sang Nhật Bản và trở thành tín ngưỡng Canh Thân ở đó."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {
+      "dayStemBranch": "庚申"
+    },
+    "imageCredit": "Nikolaj Potanin from Russia · CC BY-SA 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "dj-yuhuang",
+    "traditionalMonth": 1,
+    "traditionalDay": 9,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-yuhuang.webp",
+    "titles": {
+      "zh-CN": "玉皇上帝圣诞·玉皇会",
+      "zh-TW": "玉皇上帝聖誕·玉皇會",
+      "en": "Birthday of the Jade Emperor",
+      "ja": "玉皇上帝聖誕・玉皇会",
+      "ko": "옥황상제 성탄·옥황회",
+      "vi": "Vía Ngọc Hoàng Thượng Đế"
+    },
+    "hanzi": {
+      "zh-CN": "玉皇上帝圣诞·玉皇会",
+      "zh-TW": "玉皇上帝聖誕·玉皇會",
+      "en": "玉皇上帝聖誕·玉皇會",
+      "ja": "玉皇上帝聖誕·玉皇會",
+      "ko": "옥황상제 성탄·옥황회 · 玉皇上帝聖誕·玉皇會",
+      "vi": "𤽸玉皇上帝"
+    },
+    "introductions": {
+      "zh-CN": "正月初九是昊天金阙玉皇上帝圣诞，宫观举行玉皇会。《高上玉皇本行集经》讲述玉皇历经长久修行、济度众生而证得帝位的故事。信众斋戒沐浴，诵《玉皇经》，在庭院或殿前供奉香花清果；闽南、台湾等地也在此日拜天公，祈求国泰民安。",
+      "zh-TW": "正月初九是昊天金闕玉皇上帝聖誕，宮觀舉行玉皇會。《高上玉皇本行集經》講述玉皇歷經長久修行、濟度眾生而證得帝位的故事。信眾齋戒沐浴，誦《玉皇經》，在庭院或殿前供奉香花清果；閩南、臺灣等地也在此日拜天公，祈求國泰民安。",
+      "en": "The ninth day of the first traditional month is the birthday of the Jade Emperor, when temples hold the Jade Emperor Assembly. The Scripture of the Jade Emperor's Former Lives tells how he attained his throne through long cultivation and the salvation of living beings. Devotees purify themselves, recite his scripture and offer incense, flowers and fruit in courtyards or before temple halls. In southern Fujian, Taiwan and elsewhere, families worship Heaven on this day and pray for peace throughout the land.",
+      "ja": "正月九日は昊天金闕玉皇上帝の聖誕で、宮観では玉皇会が開かれます。『高上玉皇本行集経』は、玉皇が長い修行を重ね、衆生を救って帝位を得た物語を伝えます。信者は斎戒沐浴して『玉皇経』を誦し、庭や殿前に香、花、果物を供えます。閩南や台湾などでもこの日に天公を拝み、国と民の平安を祈ります。",
+      "ko": "정월 초아흐레는 호천금궐옥황상제의 성탄으로, 궁관에서 옥황회를 엽니다. 『고상옥황본행집경』은 옥황이 오랜 수행을 거치고 중생을 구제하여 제위에 오른 이야기를 전합니다. 신도들은 재계하고 목욕한 뒤 『옥황경』을 읽으며 뜰이나 전각 앞에 향과 꽃, 과일을 바칩니다. 민남과 대만 등지에서도 이날 천공에게 절하며 나라와 백성의 평안을 빕니다.",
+      "vi": "Mùng chín tháng Giêng là thánh đản Hạo Thiên Kim Khuyết Ngọc Hoàng Thượng Đế, cung quán tổ chức hội Ngọc Hoàng. Cao Thượng Ngọc Hoàng Bản Hạnh Tập Kinh kể chuyện Ngọc Hoàng trải qua quá trình tu hành lâu dài, cứu độ chúng sinh mà chứng ngôi đế. Tín đồ trai giới, tắm gội, tụng Kinh Ngọc Hoàng, dâng hương hoa và trái cây trước sân hoặc điện thờ. Ở miền Nam Phúc Kiến, Đài Loan và nhiều nơi khác, gia đình cũng bái Thiên Công, cầu nước nhà yên vui."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Saimmx · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "dj-wenchang",
+    "traditionalMonth": 2,
+    "traditionalDay": 3,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-wenchang.webp",
+    "titles": {
+      "zh-CN": "文昌帝君圣诞",
+      "zh-TW": "文昌帝君聖誕",
+      "en": "Birthday of Wenchang",
+      "ja": "文昌帝君聖誕",
+      "ko": "문창제군 성탄",
+      "vi": "Vía Văn Xương Đế Quân"
+    },
+    "hanzi": {
+      "zh-CN": "文昌帝君圣诞",
+      "zh-TW": "文昌帝君聖誕",
+      "en": "文昌帝君聖誕",
+      "ja": "文昌帝君聖誕",
+      "ko": "문창제군 성탄 · 文昌帝君聖誕",
+      "vi": "𤽸文昌帝君"
+    },
+    "introductions": {
+      "zh-CN": "二月初三恭祝文昌帝君圣诞。文昌帝君又称梓潼帝君，信仰源于四川梓潼，后与文昌星相结合，主掌文运、功名与士人禄籍。学子和家长在这一天到文昌宫上香，诵《文昌帝君阴骘文》，祈求智慧与学业进步。经文劝人广行阴德，提醒求学者以德为本。",
+      "zh-TW": "二月初三恭祝文昌帝君聖誕。文昌帝君又稱梓潼帝君，信仰源於四川梓潼，後與文昌星相結合，主掌文運、功名與士人祿籍。學子和家長在這一天到文昌宮上香，誦《文昌帝君陰騭文》，祈求智慧與學業進步。經文勸人廣行陰德，提醒求學者以德為本。",
+      "en": "The third day of the second traditional month honors Wenchang, also known as the Lord of Zitong. His worship arose in Zitong, Sichuan, and later joined with the Wenchang stars, making him patron of literature, examinations and scholarly fortune. Students and parents offer incense at his temples and recite Wenchang's Tract on Hidden Virtue, praying for wisdom and progress in study. The text urges people to do good unseen, reminding learners that virtue is the foundation of learning.",
+      "ja": "二月三日は文昌帝君の聖誕です。梓潼帝君とも呼ばれ、四川梓潼に始まった信仰が文昌星と結びつき、学問、科挙、文人の禄を司るようになりました。この日、学ぶ人と父母は文昌宮に香を上げ、『文昌帝君陰騭文』を誦して知恵と学業の進歩を祈ります。人知れず徳を積むよう勧めるその教えは、学ぶ者に徳を根本とするよう諭します。",
+      "ko": "이월 초사흘은 문창제군의 성탄입니다. 자통제군이라고도 하며, 사천 자통에서 시작된 신앙이 문창성과 결합하여 학문과 과거, 선비의 녹을 주관하게 되었습니다. 이날 학생과 부모는 문창궁에 향을 올리고 『문창제군음즐문』을 읽으며 지혜와 학업의 진보를 빕니다. 남몰래 덕을 쌓으라고 권하는 이 글은 배우는 이에게 덕이 근본임을 일깨웁니다.",
+      "vi": "Mùng ba tháng Hai kính mừng thánh đản Văn Xương Đế Quân, còn gọi là Tử Đồng Đế Quân. Tín ngưỡng khởi nguồn từ Tử Đồng, Tứ Xuyên, về sau kết hợp với sao Văn Xương, chủ quản văn học, khoa cử và bổng lộc của người đọc sách. Vào ngày này, học trò và cha mẹ đến cung Văn Xương dâng hương, tụng Văn Xương Đế Quân Âm Chất Văn, cầu trí tuệ và tiến bộ trong học tập. Lời kinh khuyên làm nhiều điều thiện thầm lặng, nhắc người học lấy đạo đức làm gốc."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Photo Dharma from Sadao, Thailand · CC BY 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "dj-daode",
+    "traditionalMonth": 2,
+    "traditionalDay": 15,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-daode.webp",
+    "titles": {
+      "zh-CN": "道德天尊圣诞·道教节",
+      "zh-TW": "道德天尊聖誕·道教節",
+      "en": "Birthday of Taishang Laojun · Daoism Day",
+      "ja": "道徳天尊聖誕・道教節",
+      "ko": "도덕천존 성탄·도교절",
+      "vi": "Vía Đạo Đức Thiên Tôn · Tiết Đạo Giáo"
+    },
+    "hanzi": {
+      "zh-CN": "道德天尊圣诞·道教节",
+      "zh-TW": "道德天尊聖誕·道教節",
+      "en": "道德天尊聖誕·道教節",
+      "ja": "道德天尊聖誕·道教節",
+      "ko": "도덕천존 성탄·도교절 · 道德天尊聖誕·道教節",
+      "vi": "𤽸道德天尊·道教節"
+    },
+    "introductions": {
+      "zh-CN": "二月十五是三清之一道德天尊圣诞，即太上老君圣诞，也被定为道教节。道教尊老子为道的化身，传其著《道德经》，以道法自然、清静无为教化世人。宫观举行隆重法会，诵经朝礼太清境的老君；信众也在家读经、静坐，体会慈、俭、不敢为天下先的三宝。",
+      "zh-TW": "二月十五是三清之一道德天尊聖誕，即太上老君聖誕，也被定為道教節。道教尊老子為道的化身，傳其著《道德經》，以道法自然、清靜無為教化世人。宮觀舉行隆重法會，誦經朝禮太清境的老君；信眾也在家讀經、靜坐，體會慈、儉、不敢為天下先的三寶。",
+      "en": "The fifteenth day of the second traditional month is the birthday of the Heavenly Worthy of the Dao and Its Virtue, Taishang Laojun, one of the Three Pure Ones, and is observed as Daoism Day. Daoists revere Laozi as a manifestation of the Dao and honor the Daodejing attributed to him, which teaches naturalness, quietude and non-forcing. Temples hold grand rites for the Lord of the Great Clarity, while devotees read and meditate at home, reflecting on his three treasures: compassion, frugality and not placing oneself ahead of the world.",
+      "ja": "二月十五日は三清の一つ、道徳天尊すなわち太上老君の聖誕で、道教節とも定められています。道教は老子を道の化身として尊び、老子が著したと伝える『道徳経』の道法自然、清静無為の教えを受け継いできました。宮観では盛大な法会を開き、太清境の老君を礼拝します。信者も家で経を読み静坐して、慈しみ、倹約、天下に先んじようとしないことの三宝を味わいます。",
+      "ko": "이월 보름은 삼청의 하나인 도덕천존, 곧 태상노군의 성탄이며 도교절로도 정해져 있습니다. 도교는 노자를 도의 화신으로 받들며, 그가 지었다고 전하는 『도덕경』의 도법자연과 청정무위의 가르침을 따릅니다. 궁관에서는 성대한 법회를 열어 태청경의 노군을 예배합니다. 신도들도 집에서 경전을 읽고 정좌하며 자애와 검소함, 천하에 앞서려 하지 않는다는 세 가지 보물을 되새깁니다.",
+      "vi": "Rằm tháng Hai là thánh đản Đạo Đức Thiên Tôn, tức Thái Thượng Lão Quân, một vị trong Tam Thanh, và cũng được chọn làm tiết Đạo Giáo. Đạo giáo tôn Lão Tử là hiện thân của Đạo, truyền dạy Đạo Đức Kinh với lẽ đạo thuận tự nhiên, thanh tĩnh vô vi. Cung quán tổ chức pháp hội trang nghiêm lễ Lão Quân ở cảnh Thái Thanh. Tín đồ cũng đọc kinh, tĩnh tọa tại nhà, suy ngẫm ba báu: từ ái, tiết kiệm và không dám đứng trước thiên hạ."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "No machine-readable author provided. Elijahmeeks~commonswiki assumed (based on c · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "dj-zhenwu",
+    "traditionalMonth": 3,
+    "traditionalDay": 3,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-zhenwu.webp",
+    "titles": {
+      "zh-CN": "真武大帝圣诞",
+      "zh-TW": "真武大帝聖誕",
+      "en": "Birthday of Emperor Zhenwu",
+      "ja": "真武大帝聖誕",
+      "ko": "진무대제 성탄",
+      "vi": "Vía Chân Vũ Đại Đế"
+    },
+    "hanzi": {
+      "zh-CN": "真武大帝圣诞",
+      "zh-TW": "真武大帝聖誕",
+      "en": "真武大帝聖誕",
+      "ja": "真武大帝聖誕",
+      "ko": "진무대제 성탄 · 真武大帝聖誕",
+      "vi": "𤽸真武大帝"
+    },
+    "introductions": {
+      "zh-CN": "三月初三恭祝真武大帝圣诞，真武又称玄天上帝，是镇守北方的大神。相传他在武当山苦修得道，形象多为披发跣足、仗剑踏龟蛇。武当山与各地玄天上帝庙在这一天举行朝贺法会，信众进香朝圣，祈求驱邪镇宅、消灾免难，也感念真武坚忍不拔的修行精神。",
+      "zh-TW": "三月初三恭祝真武大帝聖誕，真武又稱玄天上帝，是鎮守北方的大神。相傳他在武當山苦修得道，形象多為披髮跣足、仗劍踏龜蛇。武當山與各地玄天上帝廟在這一天舉行朝賀法會，信眾進香朝聖，祈求驅邪鎮宅、消災免難，也感念真武堅忍不拔的修行精神。",
+      "en": "The third day of the third traditional month is the birthday of Emperor Zhenwu, also called the Supreme Emperor of the Dark Heaven and guardian of the north. Tradition says he attained the Dao through arduous cultivation on Wudang Mountain; he is usually depicted with loose hair and bare feet, holding a sword and standing upon a turtle and snake. Wudang and Zhenwu temples everywhere hold celebratory rites, and pilgrims offer incense for protection of their homes and relief from disaster, remembering his perseverance.",
+      "ja": "三月三日は真武大帝の聖誕です。真武は玄天上帝とも呼ばれ、北方を守る大神です。武当山で厳しい修行をして道を得たと伝えられ、髪を振り乱し裸足で剣を持ち、亀と蛇を踏む姿で表されます。武当山や各地の玄天上帝廟では祝賀の法会が行われ、信者は参詣して家の守りと災厄消除を祈り、真武のたゆまぬ修行の心を偲びます。",
+      "ko": "삼월 초사흘은 진무대제의 성탄입니다. 진무는 현천상제라고도 하며 북쪽을 지키는 큰 신입니다. 무당산에서 고된 수행 끝에 도를 얻었다고 전하며, 주로 머리를 풀어 헤치고 맨발로 검을 든 채 거북과 뱀을 밟은 모습으로 나타납니다. 무당산과 각지의 현천상제묘에서는 경축 법회를 열고, 신도들은 참배하며 집안의 수호와 재앙 소멸을 빌고 진무의 굳건한 수행 정신을 기립니다.",
+      "vi": "Mùng ba tháng Ba kính mừng thánh đản Chân Vũ Đại Đế, còn gọi là Huyền Thiên Thượng Đế, vị đại thần trấn giữ phương Bắc. Tương truyền ngài khổ tu thành đạo trên núi Võ Đương; hình tượng thường thấy là tóc xõa, chân trần, cầm kiếm, đứng trên rùa và rắn. Núi Võ Đương cùng các miếu Huyền Thiên Thượng Đế tổ chức pháp hội chúc mừng. Tín đồ dâng hương hành hương, cầu trừ tà, giữ nhà và tiêu tai, đồng thời ghi nhớ tinh thần tu hành bền bỉ của ngài."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "猫猫的日记本 · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "dj-zhaogongming",
+    "traditionalMonth": 3,
+    "traditionalDay": 15,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-zhaogongming.webp",
+    "titles": {
+      "zh-CN": "财神赵公明圣诞",
+      "zh-TW": "財神趙公明聖誕",
+      "en": "Birthday of Zhao Gongming, God of Wealth",
+      "ja": "財神趙公明聖誕",
+      "ko": "재신 조공명 성탄",
+      "vi": "Vía Thần Tài Triệu Công Minh"
+    },
+    "hanzi": {
+      "zh-CN": "财神赵公明圣诞",
+      "zh-TW": "財神趙公明聖誕",
+      "en": "財神趙公明聖誕",
+      "ja": "財神趙公明聖誕",
+      "ko": "재신 조공명 성탄 · 財神趙公明聖誕",
+      "vi": "𤽸神財趙公明"
+    },
+    "introductions": {
+      "zh-CN": "三月十五恭祝财神赵公明圣诞。赵公明又称赵玄坛、赵公元帅，道教尊其为正一玄坛元帅，常见形象黑面浓须，手执铁鞭，骑黑虎。他既能招财赐福，也守护公正、驱除邪祟。商家与信众在这一天焚香献果，感谢生意顺利，并提醒自己取财有道、乐善好施。",
+      "zh-TW": "三月十五恭祝財神趙公明聖誕。趙公明又稱趙玄壇、趙公元帥，道教尊其為正一玄壇元帥，常見形象黑面濃鬚，手執鐵鞭，騎黑虎。他既能招財賜福，也守護公正、驅除邪祟。商家與信眾在這一天焚香獻果，感謝生意順利，並提醒自己取財有道、樂善好施。",
+      "en": "The fifteenth day of the third traditional month is the birthday of Zhao Gongming, the God of Wealth. Also known as Marshal Zhao of the Dark Altar, he is commonly depicted with a dark face and thick beard, carrying an iron whip and riding a black tiger. He brings wealth and blessings while also defending justice and driving away evil. Merchants and devotees offer incense and fruit in gratitude for their livelihood, reminding themselves to earn honestly and give generously.",
+      "ja": "三月十五日は財神趙公明の聖誕です。趙公明は趙玄壇、趙公元帥とも呼ばれ、道教では正一玄壇元帥として尊ばれます。黒い顔に濃いひげ、鉄の鞭を手に黒虎に乗る姿がよく知られています。富と福をもたらすとともに、公正を守り邪気を退けます。商人や信者はこの日に香と果物を供えて生業への感謝を表し、正しい道で財を得て、喜んで人に施すことを心に刻みます。",
+      "ko": "삼월 보름은 재신 조공명의 성탄입니다. 조공명은 조현단, 조공원수라고도 하며 도교에서는 정일현단원수로 받듭니다. 검은 얼굴에 짙은 수염을 기르고 철편을 든 채 검은 호랑이를 탄 모습으로 자주 그려집니다. 재물과 복을 가져오는 한편 공정함을 지키고 사악한 것을 물리칩니다. 상인과 신도들은 이날 향과 과일을 바쳐 생업에 감사하고, 바르게 재물을 얻고 기꺼이 나누어야 함을 되새깁니다.",
+      "vi": "Rằm tháng Ba kính mừng thánh đản Thần Tài Triệu Công Minh. Ông còn được gọi là Triệu Huyền Đàn, Triệu Công Nguyên Soái, và được Đạo giáo tôn là Chính Nhất Huyền Đàn Nguyên Soái. Hình tượng thường thấy có mặt đen, râu rậm, tay cầm roi sắt, cưỡi hổ đen. Ngài ban tài lộc và phúc lành, đồng thời bảo vệ lẽ công bằng, trừ tà. Người buôn bán và tín đồ dâng hương, trái cây để tạ ơn công việc thuận lợi, tự nhắc mình làm giàu chính đáng và vui lòng giúp người."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "瑞丽江的河水 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "dj-dongyue",
+    "traditionalMonth": 3,
+    "traditionalDay": 28,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-dongyue.webp",
+    "titles": {
+      "zh-CN": "东岳大帝圣诞",
+      "zh-TW": "東岳大帝聖誕",
+      "en": "Birthday of the Great Emperor of the Eastern Peak",
+      "ja": "東岳大帝聖誕",
+      "ko": "동악대제 성탄",
+      "vi": "Vía Đông Nhạc Đại Đế"
+    },
+    "hanzi": {
+      "zh-CN": "东岳大帝圣诞",
+      "zh-TW": "東岳大帝聖誕",
+      "en": "東岳大帝聖誕",
+      "ja": "東岳大帝聖誕",
+      "ko": "동악대제 성탄 · 東岳大帝聖誕",
+      "vi": "𤽸東岳大帝"
+    },
+    "introductions": {
+      "zh-CN": "三月二十八恭祝东岳大帝圣诞。东岳大帝是五岳之首泰山的神灵，道教尊其为东岳天齐仁圣大帝，主掌人间生死寿夭与赏罚。泰山岱庙及各地东岳庙在这一天举行祭祀，信众上香诵经，为生者祈福、为亡者超荐。泰山脚下的香火，寄托着人们对生命的敬畏与珍惜。",
+      "zh-TW": "三月二十八恭祝東岳大帝聖誕。東岳大帝是五岳之首泰山的神靈，道教尊其為東岳天齊仁聖大帝，主掌人間生死壽夭與賞罰。泰山岱廟及各地東岳廟在這一天舉行祭祀，信眾上香誦經，為生者祈福、為亡者超薦。泰山腳下的香火，寄託著人們對生命的敬畏與珍惜。",
+      "en": "The twenty-eighth day of the third traditional month is the birthday of the Great Emperor of the Eastern Peak. He is the deity of Mount Tai, foremost of the Five Sacred Mountains, and in Daoism governs life, death, longevity, reward and punishment. The Dai Temple at Mount Tai and Eastern Peak temples elsewhere hold sacrifices, while devotees offer incense and recite scriptures to bless the living and deliver the dead. The incense at the foot of Mount Tai expresses reverence for life and gratitude for its preciousness.",
+      "ja": "三月二十八日は東岳大帝の聖誕です。東岳大帝は五岳の首位である泰山の神で、道教では東岳天斉仁聖大帝と尊ばれ、人の生死、寿命、賞罰を司ります。この日、泰山の岱廟や各地の東岳廟で祭祀が行われ、信者は香を上げ経を誦して、生者の福と亡き人の済度を祈ります。泰山のふもとに立ち上る香煙には、命への畏敬と慈しみが込められています。",
+      "ko": "삼월 스무여드렛날은 동악대제의 성탄입니다. 동악대제는 오악의 으뜸인 태산의 신으로, 도교에서는 동악천제인성대제로 받들며 인간의 생사와 수명, 상벌을 주관합니다. 이날 태산의 대묘와 각지의 동악묘에서 제사를 올리고, 신도들은 향을 피우고 경을 읽어 산 사람의 복과 죽은 사람의 천도를 빕니다. 태산 아래에 피어오르는 향에는 생명에 대한 경외와 소중함이 담겨 있습니다.",
+      "vi": "Ngày hai mươi tám tháng Ba kính mừng thánh đản Đông Nhạc Đại Đế. Ngài là thần của núi Thái Sơn, đứng đầu Ngũ Nhạc, được Đạo giáo tôn là Đông Nhạc Thiên Tề Nhân Thánh Đại Đế, chủ quản sinh tử, tuổi thọ và thưởng phạt của con người. Miếu Đại ở Thái Sơn cùng các miếu Đông Nhạc khắp nơi tổ chức tế lễ. Tín đồ dâng hương tụng kinh cầu phúc cho người sống và siêu độ người mất. Khói hương dưới chân Thái Sơn gửi gắm lòng kính sợ và trân quý sự sống."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Anagoria · CC BY 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "dj-lvzu",
+    "traditionalMonth": 4,
+    "traditionalDay": 14,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-lvzu.webp",
+    "titles": {
+      "zh-CN": "吕洞宾圣诞·纯阳帝君",
+      "zh-TW": "呂洞賓聖誕·純陽帝君",
+      "en": "Birthday of Lü Dongbin",
+      "ja": "呂洞賓聖誕・純陽帝君",
+      "ko": "여동빈 성탄·순양제군",
+      "vi": "Vía Lữ Động Tân · Thuần Dương Đế Quân"
+    },
+    "hanzi": {
+      "zh-CN": "吕洞宾圣诞·纯阳帝君",
+      "zh-TW": "呂洞賓聖誕·純陽帝君",
+      "en": "呂洞賓聖誕·純陽帝君",
+      "ja": "呂洞賓聖誕·純陽帝君",
+      "ko": "여동빈 성탄·순양제군 · 呂洞賓聖誕·純陽帝君",
+      "vi": "𤽸呂洞賓·純陽帝君"
+    },
+    "introductions": {
+      "zh-CN": "四月十四恭祝吕洞宾祖师圣诞。吕洞宾号纯阳子，尊称纯阳帝君，是八仙之一，也被全真道尊为北五祖之一。相传他得钟离权点化，悟道后游历人间，济世度人。宫观在这一天诵经朝贺，信众讲述黄粱梦等故事，体会放下名利、修炼内丹与积德行善的道理。",
+      "zh-TW": "四月十四恭祝呂洞賓祖師聖誕。呂洞賓號純陽子，尊稱純陽帝君，是八仙之一，也被全真道尊為北五祖之一。相傳他得鍾離權點化，悟道後遊歷人間，濟世度人。宮觀在這一天誦經朝賀，信眾講述黃粱夢等故事，體會放下名利、修煉內丹與積德行善的道理。",
+      "en": "The fourteenth day of the fourth traditional month is the birthday of Patriarch Lü Dongbin, known as Pure Yang and honored as the Lord of Pure Yang. One of the Eight Immortals, he is also revered by Quanzhen Daoism as one of the Five Northern Patriarchs. Enlightened by Zhongli Quan, he is said to have wandered the world helping and guiding others. Temples chant in his honor, and devotees retell stories such as the Yellow Millet Dream, reflecting on letting go of fame and wealth, cultivating inner alchemy and accumulating virtue.",
+      "ja": "四月十四日は呂洞賓祖師の聖誕です。呂洞賓は純陽子と号し、純陽帝君と尊称される八仙の一人で、全真道では北五祖の一人としても敬われます。鍾離権の導きで悟りを開き、その後世を巡って人々を救ったと伝えられます。宮観では誦経して祝い、信者は邯鄲の夢などの物語を語り、名利を手放し、内丹を修め、徳を積むことの大切さを味わいます。",
+      "ko": "사월 열나흘은 여동빈 조사의 성탄입니다. 여동빈은 호가 순양자이고 순양제군으로 불리며, 팔선 가운데 하나이자 전진도에서 받드는 북오조 가운데 하나입니다. 종리권의 깨우침을 받은 뒤 세상을 두루 다니며 사람들을 구제했다고 전합니다. 궁관에서는 독경으로 경축하고, 신도들은 한단지몽 같은 이야기를 나누며 명예와 이익을 내려놓고 내단을 닦으며 덕을 쌓는 이치를 새깁니다.",
+      "vi": "Ngày mười bốn tháng Tư kính mừng thánh đản tổ sư Lữ Động Tân. Ông hiệu Thuần Dương Tử, được tôn xưng là Thuần Dương Đế Quân, là một vị trong Bát Tiên và cũng là một trong Bắc Ngũ Tổ của Toàn Chân. Tương truyền được Chung Ly Quyền điểm hóa, sau khi ngộ đạo ông đi khắp nhân gian cứu giúp và dẫn dắt mọi người. Cung quán tụng kinh chúc mừng; tín đồ kể lại những chuyện như giấc mộng Hoàng Lương để hiểu lẽ buông bỏ danh lợi, tu luyện nội đan và tích đức làm thiện."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "anonymous · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "dj-bixia",
+    "traditionalMonth": 4,
+    "traditionalDay": 18,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-bixia.webp",
+    "titles": {
+      "zh-CN": "碧霞元君圣诞",
+      "zh-TW": "碧霞元君聖誕",
+      "en": "Birthday of Bixia Yuanjun",
+      "ja": "碧霞元君聖誕",
+      "ko": "벽하원군 성탄",
+      "vi": "Vía Bích Hà Nguyên Quân"
+    },
+    "hanzi": {
+      "zh-CN": "碧霞元君圣诞",
+      "zh-TW": "碧霞元君聖誕",
+      "en": "碧霞元君聖誕",
+      "ja": "碧霞元君聖誕",
+      "ko": "벽하원군 성탄 · 碧霞元君聖誕",
+      "vi": "𤽸碧霞元君"
+    },
+    "introductions": {
+      "zh-CN": "四月十八恭祝碧霞元君圣诞。碧霞元君又称泰山娘娘，是泰山信仰中广受敬爱的女神，民间相传她护佑妇女、儿童，赐子保婴，也庇佑行旅平安。泰山碧霞祠与北京妙峰山等地在此前后举办庙会，信众登山进香，献花还愿，把对家人安康的牵挂化作一路虔诚。",
+      "zh-TW": "四月十八恭祝碧霞元君聖誕。碧霞元君又稱泰山娘娘，是泰山信仰中廣受敬愛的女神，民間相傳她護佑婦女、兒童，賜子保嬰，也庇佑行旅平安。泰山碧霞祠與北京妙峰山等地在此前後舉辦廟會，信眾登山進香，獻花還願，把對家人安康的牽掛化作一路虔誠。",
+      "en": "The eighteenth day of the fourth traditional month is the birthday of Bixia Yuanjun, also known as the Goddess of Mount Tai. Beloved in the worship of Mount Tai, she is believed to protect women and children, bless families with healthy infants and safeguard travelers. Around this day, temple fairs are held at the Bixia Shrine on Mount Tai and at Miaofeng Mountain near Beijing. Pilgrims climb the mountains with incense and flowers to fulfill vows, turning their concern for loved ones into a devoted journey.",
+      "ja": "四月十八日は碧霞元君の聖誕です。碧霞元君は泰山娘娘とも呼ばれ、泰山信仰で広く敬愛される女神です。女性や子どもを守り、子宝や赤子の健やかな成長を授け、旅人の平安も守ると伝えられます。このころ泰山の碧霞祠や北京の妙峰山などで廟会が開かれ、信者は山に登って香や花を捧げ、願を返します。家族の健やかさを願う思いが、参詣の道のりに込められています。",
+      "ko": "사월 열여드렛날은 벽하원군의 성탄입니다. 벽하원군은 태산낭낭이라고도 하며 태산 신앙에서 널리 사랑받는 여신입니다. 여성과 어린이를 보호하고 자녀를 점지하며 아기를 지키고 길손의 평안도 보살핀다고 전합니다. 이 무렵 태산의 벽하사와 북경의 묘봉산 등지에서 사당 장터가 열리고, 신도들은 산에 올라 향과 꽃을 바치며 서원을 갚습니다. 가족의 건강을 바라는 마음이 경건한 순례길에 담깁니다.",
+      "vi": "Ngày mười tám tháng Tư kính mừng thánh đản Bích Hà Nguyên Quân, còn gọi là Thái Sơn Nương Nương, vị nữ thần được kính yêu rộng rãi trong tín ngưỡng Thái Sơn. Dân gian tin rằng bà che chở phụ nữ và trẻ em, ban con, giữ gìn trẻ nhỏ và phù hộ người đi đường. Vào dịp này, từ đường Bích Hà trên Thái Sơn và núi Diệu Phong ở Bắc Kinh mở hội chùa. Tín đồ lên núi dâng hương, dâng hoa tạ lễ, biến nỗi lo cho sức khỏe người thân thành chuyến hành hương thành kính."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "xiquinhosilva · CC BY 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "dj-lingbao",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-lingbao.webp",
+    "titles": {
+      "zh-CN": "灵宝天尊圣诞",
+      "zh-TW": "靈寶天尊聖誕",
+      "en": "Birthday of Lingbao Tianzun",
+      "ja": "霊宝天尊聖誕",
+      "ko": "영보천존 성탄",
+      "vi": "Vía Linh Bảo Thiên Tôn"
+    },
+    "hanzi": {
+      "zh-CN": "灵宝天尊圣诞",
+      "zh-TW": "靈寶天尊聖誕",
+      "en": "靈寶天尊聖誕",
+      "ja": "靈寶天尊聖誕",
+      "ko": "영보천존 성탄 · 靈寶天尊聖誕",
+      "vi": "𤽸靈寶天尊"
+    },
+    "introductions": {
+      "zh-CN": "夏至日恭祝灵宝天尊圣诞。灵宝天尊是三清之一，又称太上道君，居上清境，道教相传其一气化三清，灵宝天尊随元始天尊化生，传出灵宝经法。夏至阳气至盛而一阴始生，宫观在这一天礼诵灵宝经典，如《度人经》，信众祈愿普度众生、阴阳调和。",
+      "zh-TW": "夏至日恭祝靈寶天尊聖誕。靈寶天尊是三清之一，又稱太上道君，居上清境，道教相傳其一氣化三清，靈寶天尊隨元始天尊化生，傳出靈寶經法。夏至陽氣至盛而一陰始生，宮觀在這一天禮誦靈寶經典，如《度人經》，信眾祈願普度眾生、陰陽調和。",
+      "en": "On the Summer Solstice, Daoists celebrate the birthday of Lingbao Tianzun, the Heavenly Worthy of Numinous Treasure. One of the Three Pure Ones, also called the Supreme Dao Lord, he dwells in the realm of Upper Clarity and is said to have transmitted the Lingbao scriptures. At the solstice, yang reaches its height and yin begins to arise. Temples recite Lingbao scriptures such as the Scripture of Universal Salvation, and devotees pray for the deliverance of all beings and harmony between yin and yang.",
+      "ja": "夏至の日は霊宝天尊の聖誕を祝います。霊宝天尊は三清の一つで、太上道君とも呼ばれ、上清境に住みます。一気が三清に化し、霊宝天尊は元始天尊に続いて生じて霊宝の経法を伝えたとされます。夏至は陽気が極まり、陰気が初めて生じる時です。宮観では『度人経』などの霊宝経典を誦し、信者はすべての生きものの済度と陰陽の調和を祈ります。",
+      "ko": "하지에는 영보천존의 성탄을 경축합니다. 영보천존은 삼청의 하나로 태상도군이라고도 하며 상청경에 거합니다. 하나의 기운이 삼청으로 화할 때 영보천존이 원시천존에 이어 나타나 영보 경전을 전했다고 합니다. 하지는 양기가 가장 성하고 음기가 처음 생기는 때입니다. 궁관에서는 『도인경』 등 영보 경전을 읽고, 신도들은 모든 중생의 구제와 음양의 조화를 빕니다.",
+      "vi": "Vào ngày Hạ chí, Đạo giáo kính mừng thánh đản Linh Bảo Thiên Tôn. Ngài là một vị trong Tam Thanh, còn gọi là Thái Thượng Đạo Quân, ngự ở cảnh Thượng Thanh. Tương truyền một khí hóa thành Tam Thanh, Linh Bảo Thiên Tôn sinh ra tiếp theo Nguyên Thủy Thiên Tôn và truyền dạy kinh pháp Linh Bảo. Hạ chí là lúc dương khí cực thịnh và âm khí bắt đầu sinh. Cung quán tụng các kinh Linh Bảo như Kinh Độ Nhân; tín đồ cầu cho chúng sinh được cứu độ và âm dương điều hòa."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Daderot · Public domain · Wikimedia Commons",
+    "solarTermIndex": 6
+  },
+  {
+    "id": "dj-guandi",
+    "traditionalMonth": 6,
+    "traditionalDay": 24,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-guandi.webp",
+    "titles": {
+      "zh-CN": "关圣帝君圣诞",
+      "zh-TW": "關聖帝君聖誕",
+      "en": "Birthday of Lord Guan",
+      "ja": "関聖帝君聖誕",
+      "ko": "관성제군 성탄",
+      "vi": "Vía Quan Thánh Đế Quân"
+    },
+    "hanzi": {
+      "zh-CN": "关圣帝君圣诞",
+      "zh-TW": "關聖帝君聖誕",
+      "en": "關聖帝君聖誕",
+      "ja": "關聖帝君聖誕",
+      "ko": "관성제군 성탄 · 關聖帝君聖誕",
+      "vi": "𤽸關聖帝君"
+    },
+    "introductions": {
+      "zh-CN": "六月二十四恭祝关圣帝君圣诞。关圣帝君即三国蜀汉名将关羽，因忠义精神受到后世尊崇，道教奉其为护法神，民间也称关帝、关公。各地关帝庙在这一天举行祝寿法会，有些地方还有巡境、演戏酬神；信众上香祈愿，感念他诚信守义、扶正祛邪的品格。",
+      "zh-TW": "六月二十四恭祝關聖帝君聖誕。關聖帝君即三國蜀漢名將關羽，因忠義精神受到後世尊崇，道教奉其為護法神，民間也稱關帝、關公。各地關帝廟在這一天舉行祝壽法會，有些地方還有巡境、演戲酬神；信眾上香祈願，感念他誠信守義、扶正祛邪的品格。",
+      "en": "The twenty-fourth day of the sixth traditional month is the birthday of Lord Guan. Originally Guan Yu, a renowned general of Shu Han during the Three Kingdoms, he came to be revered for his loyalty and righteousness. Daoism honors him as a guardian deity, and he is popularly known as Emperor Guan. Guan temples hold birthday rites, and some places organize processions and opera performances. Devotees offer incense and prayers, remembering his honesty, faithfulness and defense of justice.",
+      "ja": "六月二十四日は関聖帝君の聖誕です。関聖帝君は三国時代の蜀漢の名将関羽で、忠義の心から後世に尊ばれ、道教では護法神として、民間では関帝、関公として親しまれています。各地の関帝廟ではこの日に祝寿の法会が行われ、巡行や奉納の芝居を催す地方もあります。信者は香を上げて祈り、信義を守り正義を助けるその人柄を偲びます。",
+      "ko": "유월 스무나흘은 관성제군의 성탄입니다. 관성제군은 삼국 시대 촉한의 명장 관우로, 충의의 정신으로 후세의 존경을 받았습니다. 도교에서는 호법신으로 받들며 민간에서는 관제, 관공이라고도 부릅니다. 각지의 관제묘에서는 이날 축수 법회를 열고, 일부 지역에서는 행렬을 벌이거나 신에게 감사하는 연극을 올립니다. 신도들은 향을 피우며 그의 신의와 정의를 지키는 성품을 기립니다.",
+      "vi": "Ngày hai mươi bốn tháng Sáu kính mừng thánh đản Quan Thánh Đế Quân. Ngài vốn là Quan Vũ, danh tướng nước Thục Hán thời Tam Quốc, được hậu thế tôn kính vì lòng trung nghĩa. Đạo giáo tôn ngài làm thần hộ pháp; dân gian còn gọi là Quan Đế, Quan Công. Các miếu Quan Đế tổ chức pháp hội mừng thọ vào ngày này, có nơi còn rước kiệu và diễn tuồng tạ ơn thần. Tín đồ dâng hương cầu nguyện, ghi nhớ phẩm chất giữ chữ tín, trọng nghĩa và giúp điều chính của ngài."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Ngguls · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "dj-xiwangmu",
+    "traditionalMonth": 7,
+    "traditionalDay": 18,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-xiwangmu.webp",
+    "titles": {
+      "zh-CN": "西王母圣诞·王母娘娘",
+      "zh-TW": "西王母聖誕·王母娘娘",
+      "en": "Birthday of the Queen Mother of the West",
+      "ja": "西王母聖誕・王母娘娘",
+      "ko": "서왕모 성탄·왕모낭낭",
+      "vi": "Vía Tây Vương Mẫu"
+    },
+    "hanzi": {
+      "zh-CN": "西王母圣诞·王母娘娘",
+      "zh-TW": "西王母聖誕·王母娘娘",
+      "en": "西王母聖誕·王母娘娘",
+      "ja": "西王母聖誕·王母娘娘",
+      "ko": "서왕모 성탄·왕모낭낭 · 西王母聖誕·王母娘娘",
+      "vi": "𤽸西王母"
+    },
+    "introductions": {
+      "zh-CN": "七月十八恭祝西王母圣诞，民间尊称她为王母娘娘，道教也称瑶池金母。相传她居住在昆仑山瑶池，trông coi不死仙药与蟠桃，统领女仙。宫观在这一天设蟠桃会，信众供奉桃果、鲜花，诵经祝寿，祈求长寿康宁；仙桃的甜美也象征着福寿绵长。",
+      "zh-TW": "七月十八恭祝西王母聖誕，民間尊稱她為王母娘娘，道教也稱瑤池金母。相傳她居住在崑崙山瑤池，trông coi不死仙藥與蟠桃，統領女仙。宮觀在這一天設蟠桃會，信眾供奉桃果、鮮花，誦經祝壽，祈求長壽康寧；仙桃的甜美也象徵著福壽綿長。",
+      "en": "The eighteenth day of the seventh traditional month is the birthday of the Queen Mother of the West, popularly called Wangmu Niangniang and also known in Daoism as the Golden Mother of the Jade Pool. She is said to dwell by the Jade Pool in the Kunlun Mountains, guarding the elixir and peaches of immortality and leading the female immortals. Temples hold Peach Banquets, where devotees offer peaches and flowers and chant birthday prayers for long life and health, the sweet peaches symbolizing enduring blessings.",
+      "ja": "七月十八日は西王母の聖誕です。民間では王母娘娘と尊称され、道教では瑶池金母とも呼ばれます。崑崙山の瑶池に住み、不老不死の仙薬と蟠桃を司り、女仙を統べると伝えられます。この日、宮観では蟠桃会が開かれ、信者は桃や花を供えて誦経し、長寿と健やかさを祈ります。桃の甘美さは、福と寿が長く続くことを表しています。",
+      "ko": "칠월 열여드렛날은 서왕모의 성탄입니다. 민간에서는 왕모낭낭으로 높여 부르고 도교에서는 요지금모라고도 합니다. 곤륜산 요지에 살며 불사의 선약과 불사의 복숭아를 주관하고 여자 신선들을 이끈다고 전합니다. 이날 궁관에서는 반도복숭아 잔치를 열고, 신도들은 복숭아와 꽃을 바치며 독경으로 장수와 건강을 빕니다. 달콤한 복숭아는 복과 수명이 오래 이어지기를 바라는 마음을 나타냅니다.",
+      "vi": "Ngày mười tám tháng Bảy kính mừng thánh đản Tây Vương Mẫu, dân gian tôn gọi là Vương Mẫu Nương Nương, Đạo giáo còn gọi là Dao Trì Kim Mẫu. Tương truyền bà ngự bên ao Dao Trì trên núi Côn Lôn,trông coi thuốc tiên trường sinh và đào tiên, thống lĩnh các nữ tiên. Vào ngày này, cung quán tổ chức hội Bàn Đào; tín đồ dâng đào và hoa tươi, tụng kinh chúc thọ, cầu sống lâu khỏe mạnh. Vị ngọt của đào tiên cũng tượng trưng cho phúc thọ lâu dài."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "anonymous · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "dj-taiyi",
+    "traditionalMonth": 11,
+    "traditionalDay": 11,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-taiyi.webp",
+    "titles": {
+      "zh-CN": "太乙救苦天尊圣诞",
+      "zh-TW": "太乙救苦天尊聖誕",
+      "en": "Birthday of Taiyi, Savior from Suffering",
+      "ja": "太乙救苦天尊聖誕",
+      "ko": "태을구고천존 성탄",
+      "vi": "Vía Thái Ất Cứu Khổ Thiên Tôn"
+    },
+    "hanzi": {
+      "zh-CN": "太乙救苦天尊圣诞",
+      "zh-TW": "太乙救苦天尊聖誕",
+      "en": "太乙救苦天尊聖誕",
+      "ja": "太乙救苦天尊聖誕",
+      "ko": "태을구고천존 성탄 · 太乙救苦天尊聖誕",
+      "vi": "𤽸太乙救苦天尊"
+    },
+    "introductions": {
+      "zh-CN": "十一月十一恭祝太乙救苦天尊圣诞。太乙救苦天尊居东方长乐世界，又称东极青玄上帝，以慈悲誓愿救拔三界 chịu khổ众生，常显化于幽冥，引领亡魂脱离苦难。宫观在这一天诵《太乙救苦护身妙经》，举行超度法会；信众也为亡亲祈福，感念天尊寻声救苦的恩德。",
+      "zh-TW": "十一月十一恭祝太乙救苦天尊聖誕。太乙救苦天尊居東方長樂世界，又稱東極青玄上帝，以慈悲誓願救拔三界 chịu khổ眾生，常顯化於幽冥，引領亡魂脫離苦難。宮觀在這一天誦《太乙救苦護身妙經》，舉行超度法會；信眾也為亡親祈福，感念天尊尋聲救苦的恩德。",
+      "en": "The eleventh day of the eleventh traditional month is the birthday of Taiyi, the Heavenly Worthy who saves from suffering. Dwelling in the World of Eternal Joy in the east, he is also called the Azure Emperor of the Eastern Pole. He vowed to rescue suffering beings throughout the Three Realms and often appears in the underworld to lead departed souls out of misery. Temples recite his protective scripture and hold deliverance rites, while devotees pray for deceased relatives in gratitude for his response to every cry for help.",
+      "ja": "十一月十一日は太乙救苦天尊の聖誕です。太乙救苦天尊は東方の長楽世界に住み、東極青玄上帝とも呼ばれます。三界で苦しむ生きものを救うと誓い、しばしば冥界に現れて亡魂を苦しみから導きます。この日、宮観では『太乙救苦護身妙経』を誦して済度の法会を行い、信者も亡き親族のために祈り、救いを求める声に応える天尊の恩徳に感謝します。",
+      "ko": "동짓달 열하루는 태을구고천존의 성탄입니다. 태을구고천존은 동방의 장락세계에 거하며 동극청현상제라고도 합니다. 삼계에서 고통받는 중생을 구하겠다고 서원하였고, 자주 저승에 나타나 죽은 혼령을 고통에서 이끌어 냅니다. 이날 궁관에서는 『태을구고호신묘경』을 읽고 천도 법회를 열며, 신도들도 떠난 친족을 위해 기도하고 부르짖는 소리를 듣고 구원하는 천존의 은덕에 감사드립니다.",
+      "vi": "Ngày mười một tháng Mười Một kính mừng thánh đản Thái Ất Cứu Khổ Thiên Tôn. Ngài ngự ở thế giới Trường Lạc phương Đông, còn gọi là Đông Cực Thanh Huyền Thượng Đế. Ngài phát nguyện cứu chúng sinh chịu khổ trong tam giới và thường hiện xuống cõi âm dẫn dắt vong hồn thoát khổ. Vào ngày này, cung quán tụng Thái Ất Cứu Khổ Hộ Thân Diệu Kinh và tổ chức pháp hội siêu độ; tín đồ cũng cầu phúc cho thân nhân đã mất, biết ơn đức cứu khổ của Thiên Tôn mỗi khi nghe tiếng kêu cầu."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Photo Dharma from Penang, Malaysia · CC BY 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "dj-yuanshi",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-yuanshi.webp",
+    "titles": {
+      "zh-CN": "元始天尊圣诞",
+      "zh-TW": "元始天尊聖誕",
+      "en": "Birthday of Yuanshi Tianzun",
+      "ja": "元始天尊聖誕",
+      "ko": "원시천존 성탄",
+      "vi": "Vía Nguyên Thủy Thiên Tôn"
+    },
+    "hanzi": {
+      "zh-CN": "元始天尊圣诞",
+      "zh-TW": "元始天尊聖誕",
+      "en": "元始天尊聖誕",
+      "ja": "元始天尊聖誕",
+      "ko": "원시천존 성탄 · 元始天尊聖誕",
+      "vi": "𤽸元始天尊"
+    },
+    "introductions": {
+      "zh-CN": "冬至日恭祝元始天尊圣诞。元始天尊位居三清之首，住玉清境，道教认为他生于天地未分之前，开劫度人，传授道法。冬至白昼最短，此后一阳复生，宫观在这一天举行朝贺法会，诵经礼敬元始天尊；修道者也借此静坐养气，在漫长冬夜里迎接生机初萌。",
+      "zh-TW": "冬至日恭祝元始天尊聖誕。元始天尊位居三清之首，住玉清境，道教認為他生於天地未分之前，開劫度人，傳授道法。冬至白晝最短，此後一陽復生，宮觀在這一天舉行朝賀法會，誦經禮敬元始天尊；修道者也藉此靜坐養氣，在漫長冬夜裡迎接生機初萌。",
+      "en": "On the Winter Solstice, Daoists celebrate the birthday of Yuanshi Tianzun, the Heavenly Worthy of the Primordial Beginning. Foremost of the Three Pure Ones, he dwells in the realm of Jade Clarity and is believed to have existed before Heaven and Earth separated, opening cosmic cycles and transmitting the Dao. The solstice has the shortest day, after which yang is reborn. Temples hold celebratory rites and recite scriptures, while practitioners sit in meditation and nurture their qi, welcoming the first stirrings of life during the long winter night.",
+      "ja": "冬至の日は元始天尊の聖誕を祝います。元始天尊は三清の首位で玉清境に住み、天地が分かれる前から存在し、世の始まりごとに人々を救って道を伝えたとされます。冬至は昼が最も短く、その後に陽気が再び生じます。宮観では祝賀の法会を開いて誦経し、元始天尊を礼拝します。修行者も静坐して気を養い、長い冬の夜に芽生える生気を迎えます。",
+      "ko": "동지에는 원시천존의 성탄을 경축합니다. 원시천존은 삼청의 으뜸으로 옥청경에 거하며, 천지가 나뉘기 전부터 존재하여 세상이 열릴 때마다 사람들을 구제하고 도를 전했다고 합니다. 동지는 낮이 가장 짧고 이후 양기가 다시 살아납니다. 궁관에서는 이날 경축 법회를 열어 독경하며 원시천존을 예배하고, 수행자들은 정좌하여 기를 기르며 긴 겨울밤에 처음 싹트는 생기를 맞이합니다.",
+      "vi": "Vào ngày Đông chí, Đạo giáo kính mừng thánh đản Nguyên Thủy Thiên Tôn. Ngài đứng đầu Tam Thanh, ngự ở cảnh Ngọc Thanh. Đạo giáo tin rằng ngài có trước khi trời đất phân chia, mở ra các chu kỳ vũ trụ để cứu độ con người và truyền dạy đạo pháp. Đông chí có ngày ngắn nhất, sau đó dương khí tái sinh. Cung quán tổ chức pháp hội chúc mừng, tụng kinh lễ Nguyên Thủy Thiên Tôn; người tu cũng tĩnh tọa dưỡng khí, đón mầm sống đầu tiên trong đêm đông dài."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Unknown authorUnknown author · Public domain · Wikimedia Commons",
+    "solarTermIndex": 18
+  },
+  {
+    "id": "dj-wangchongyang",
+    "traditionalMonth": 12,
+    "traditionalDay": 22,
+    "color": "#0F8A6B",
+    "image": "/festivals/dj-wangchongyang.webp",
+    "titles": {
+      "zh-CN": "王重阳祖师圣诞",
+      "zh-TW": "王重陽祖師聖誕",
+      "en": "Birthday of Patriarch Wang Chongyang",
+      "ja": "王重陽祖師聖誕",
+      "ko": "왕중양 조사 성탄",
+      "vi": "Vía Tổ Sư Vương Trùng Dương"
+    },
+    "hanzi": {
+      "zh-CN": "王重阳祖师圣诞",
+      "zh-TW": "王重陽祖師聖誕",
+      "en": "王重陽祖師聖誕",
+      "ja": "王重陽祖師聖誕",
+      "ko": "왕중양 조사 성탄 · 王重陽祖師聖誕",
+      "vi": "𤽸王重陽祖師"
+    },
+    "introductions": {
+      "zh-CN": "腊月二十二恭祝王重阳祖师圣诞。王重阳名喆，金代于终南山一带修道，后东行山东，创立全真道，倡导儒、释、道三教合一，重视真功真行与清修。他的弟子马钰、丘处机等合称全真七子。全真宫观在这一天礼祖诵经，追思祖师以苦修教化世人的一生。",
+      "zh-TW": "臘月二十二恭祝王重陽祖師聖誕。王重陽名喆，金代於終南山一帶修道，後東行山東，創立全真道，倡導儒、釋、道三教合一，重視真功真行與清修。他的弟子馬鈺、丘處機等合稱全真七子。全真宮觀在這一天禮祖誦經，追思祖師以苦修教化世人的一生。",
+      "en": "The twenty-second day of the twelfth traditional month is the birthday of Patriarch Wang Chongyang. Named Wang Zhe, he cultivated the Dao near the Zhongnan Mountains during the Jin dynasty and later traveled east to Shandong, where he founded Quanzhen Daoism. He taught the unity of Confucianism, Buddhism and Daoism and emphasized genuine inner cultivation and good deeds. His disciples, including Ma Yu and Qiu Chuji, are known as the Seven Masters of Quanzhen. Quanzhen temples honor him with scripture recitation, remembering his life of austere practice and teaching.",
+      "ja": "十二月二十二日は王重陽祖師の聖誕です。王重陽は名を喆といい、金代に終南山の辺りで道を修め、のち東の山東へ赴いて全真道を開きました。儒教、仏教、道教の一致を説き、真の修行と善行、清らかな生活を重んじました。馬鈺や丘処機ら弟子は全真七子と呼ばれます。全真の宮観ではこの日に祖師を拝み経を誦して、厳しい修行をもって人々を導いた生涯を偲びます。",
+      "ko": "섣달 스무이틀은 왕중양 조사의 성탄입니다. 왕중양은 이름이 철이며, 금나라 때 종남산 일대에서 도를 닦다가 동쪽 산동으로 가서 전진도를 창시했습니다. 유교와 불교, 도교의 일치를 내세우고 참된 수행과 선행, 청정한 생활을 중시했습니다. 마옥과 구처기 등 그의 제자들을 전진칠자라고 합니다. 전진 궁관에서는 이날 조사에게 예배하고 독경하며 고된 수행으로 세상을 가르친 그의 생애를 기립니다.",
+      "vi": "Ngày hai mươi hai tháng Chạp kính mừng thánh đản tổ sư Vương Trùng Dương. Ông tên là Vương Triết, tu đạo ở vùng núi Chung Nam dưới triều Kim, sau đi về phía đông đến Sơn Đông sáng lập Toàn Chân. Ông chủ trương hợp nhất Nho, Phật và Đạo, coi trọng công phu chân thật, việc thiện và đời sống thanh tu. Các đệ tử của ông, gồm Mã Ngọc và Khâu Xử Cơ, được gọi là Toàn Chân Thất Tử. Cung quán Toàn Chân vào ngày này lễ tổ, tụng kinh, tưởng nhớ cuộc đời khổ tu và giáo hóa mọi người của tổ sư."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Photo taken by User:Vmenkov. Painter's name is not known to the photographer. Al · Public domain · Wikimedia Commons"
+  }
+]

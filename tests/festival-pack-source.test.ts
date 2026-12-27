@@ -63,7 +63,12 @@ describe("Mahayana Buddhist pack identity on the unified registry", () => {
     }
   });
 
-  it("DayItem and markdown export keep the independent pack label and color", () => {
+  it(
+    "DayItem and markdown export keep the independent pack label and color",
+    // 4 systems × 31 festivals × 6 locales exceeds the default 5s budget
+    // when the suite runs under parallel load.
+    { timeout: 20_000 },
+    () => {
     for (const system of SYSTEMS) {
       for (const f of BUDDHIST_FESTIVALS) {
         const year = 2027;
@@ -119,5 +124,6 @@ describe("Mahayana Buddhist pack identity on the unified registry", () => {
         }
       }
     }
-  });
+  },
+  );
 });
