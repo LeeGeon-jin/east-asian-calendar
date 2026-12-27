@@ -1,5 +1,6 @@
 import type { FestivalEntry } from "@/data/festivals";
 import {
+  findNthStemDayOnOrAfter,
   getHansikGregorianDate,
   getMonthLength,
   getSanfuForYear,
@@ -51,6 +52,18 @@ export function gregorianYmdForFestivalEntry(
     try {
       const terms = getSolarTerms(gregorianYear, system);
       return terms.find((t) => t.index === entry.solarTermIndex)?.date ?? null;
+    } catch {
+      return null;
+    }
+  }
+
+  const nthStem = entry.flags?.nthHeavenlyStemOnOrAfterTerm;
+  if (nthStem) {
+    try {
+      const terms = getSolarTerms(gregorianYear, system);
+      const start = terms.find((t) => t.index === nthStem.solarTermIndex);
+      if (!start) return null;
+      return findNthStemDayOnOrAfter(start.date, nthStem.stem, nthStem.n);
     } catch {
       return null;
     }

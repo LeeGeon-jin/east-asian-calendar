@@ -13,6 +13,9 @@ import japanese from "./japanese.json";
 import chaoshan from "./chaoshan.json";
 import minnanTaiwan from "./minnan-taiwan.json";
 import jiangnan from "./jiangnan.json";
+import hakka from "./hakka.json";
+import guangfu from "./guangfu.json";
+import mindong from "./mindong.json";
 import buddhist from "./buddhist.json";
 import daoist from "./daoist.json";
 import solarTerms from "./solar-terms.json";
@@ -41,6 +44,21 @@ export const MINNAN_TAIWAN_FESTIVALS = stampFestivalPack(
 export const JIANGNAN_FESTIVALS = stampFestivalPack(
   parseAll(jiangnan as unknown[]),
   "jiangnan",
+);
+/** Hakka folk pack — independent pack identity + indigo-violet accent. */
+export const HAKKA_FESTIVALS = stampFestivalPack(
+  parseAll(hakka as unknown[]),
+  "hakka",
+);
+/** Guangfu folk pack — independent pack identity + kapok crimson accent. */
+export const GUANGFU_FESTIVALS = stampFestivalPack(
+  parseAll(guangfu as unknown[]),
+  "guangfu",
+);
+/** Mindong (闽东) folk pack — independent pack identity + Minjiang sea-cyan. */
+export const MINDONG_FESTIVALS = stampFestivalPack(
+  parseAll(mindong as unknown[]),
+  "mindong",
 );
 /** Mahayana Buddhist pack — independent pack identity + saffron accent. */
 export const BUDDHIST_FESTIVALS = stampFestivalPack(
@@ -76,6 +94,9 @@ export function getActiveFestivals(
     | "packChaoshan"
     | "packMinnanTaiwan"
     | "packJiangnan"
+    | "packHakka"
+    | "packGuangfu"
+    | "packMindong"
     | "packBuddhist"
     | "packDaoist"
   >,
@@ -84,6 +105,9 @@ export function getActiveFestivals(
   if (settings.packChaoshan) out.push(...CHAOSHAN_FESTIVALS);
   if (settings.packMinnanTaiwan) out.push(...MINNAN_TAIWAN_FESTIVALS);
   if (settings.packJiangnan) out.push(...JIANGNAN_FESTIVALS);
+  if (settings.packHakka) out.push(...HAKKA_FESTIVALS);
+  if (settings.packGuangfu) out.push(...GUANGFU_FESTIVALS);
+  if (settings.packMindong) out.push(...MINDONG_FESTIVALS);
   if (settings.packBuddhist) out.push(...BUDDHIST_FESTIVALS);
   if (settings.packDaoist) out.push(...DAOIST_FESTIVALS);
   return out;

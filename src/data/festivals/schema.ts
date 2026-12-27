@@ -17,6 +17,9 @@ export const FestivalPackSchema = z.enum([
   "chaoshan",
   "minnan-taiwan",
   "jiangnan",
+  "hakka",
+  "guangfu",
+  "mindong",
   "buddhist",
   "daoist",
   "ethnic",
@@ -71,6 +74,17 @@ export const FestivalEntrySchema = z.object({
             stemBranch: z.string().min(2),
           }),
         )
+        .optional(),
+      /**
+       * N-th day with heavenly stem `stem` on or after a solar term
+       * (inclusive). Used for Autumn She Day 秋社: 立秋后第五个戊日.
+       */
+      nthHeavenlyStemOnOrAfterTerm: z
+        .object({
+          stem: z.string().min(1).max(1),
+          n: z.number().int().positive(),
+          solarTermIndex: z.number().int().min(0).max(23),
+        })
         .optional(),
     })
     .default({}),

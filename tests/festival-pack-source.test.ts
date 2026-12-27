@@ -32,6 +32,7 @@ const ENABLED = {
   packBuddhist: true,
   packChaoshan: true,
   packMinnanTaiwan: true,
+  packHakka: false,
   packJiangnan: false,
 };
 

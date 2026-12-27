@@ -9,6 +9,7 @@ import {
 } from "@/data/festivals";
 import {
   addGregorianDays,
+  findNthStemDayOnOrAfter,
   getDayStemBranchHanzi,
   getMonthLength,
   getSolarTerms,
@@ -33,6 +34,7 @@ function matchesTraditionalDay(
   if (entry.flags?.daysAfterPrevWinterSolstice != null) return false;
   if (entry.flags?.dayStemBranch != null) return false;
   if (entry.flags?.seasonalStemBranches != null) return false;
+  if (entry.flags?.nthHeavenlyStemOnOrAfterTerm != null) return false;
   // Northern (腊月廿三) and Southern (腊月廿四) Xiaonian both always display.
   // Chaoshan 关孤门 / Minnan·Taiwan 关鬼门 / Buddhist 地藏·药师 use
   // lastDayOfMonth (29 or 30 depending on the year).
@@ -128,6 +130,31 @@ function matchesDaysAfterPrevWinterSolstice(
   return addGregorianDays(prevSolstice.date, days) === ymd;
 }
 
+/**
+ * Autumn She (秋社) and similar: N-th heavenly-stem day on/after a solar term.
+ * Terms list should cover year-1 and year so late-year anchors still resolve.
+ */
+function matchesNthHeavenlyStemOnOrAfterTerm(
+  entry: FestivalEntry,
+  ymd: string,
+  year: number,
+  terms: SolarTermMoment[],
+): boolean {
+  const rule = entry.flags?.nthHeavenlyStemOnOrAfterTerm;
+  if (!rule) return false;
+  const yearPrefix = String(year);
+  const start = terms.find(
+    (term) =>
+      term.index === rule.solarTermIndex && term.date.startsWith(yearPrefix),
+  );
+  if (!start) return false;
+  try {
+    return findNthStemDayOnOrAfter(start.date, rule.stem, rule.n) === ymd;
+  } catch {
+    return false;
+  }
+}
+
 export function itemsForGregorianDate(
   ymd: string,
   system: CalendarSystem,
@@ -157,13 +184,15 @@ export function itemsForGregorianDate(
     const hit =
       f.flags?.daysAfterPrevWinterSolstice != null
         ? matchesDaysAfterPrevWinterSolstice(f, ymd, year, termsAround)
-        : f.flags?.dayStemBranch != null
-          ? matchesDayStemBranch(f, ymd)
-          : f.flags?.seasonalStemBranches != null
-            ? matchesSeasonalStemBranch(f, ymd, stemBranchTerms())
-            : f.solarTermIndex != null
-              ? matchesSolarTermLinkedFestival(f, ymd, termsAround)
-              : matchesTraditionalDay(f, t, system);
+        : f.flags?.nthHeavenlyStemOnOrAfterTerm != null
+          ? matchesNthHeavenlyStemOnOrAfterTerm(f, ymd, year, termsAround)
+          : f.flags?.dayStemBranch != null
+            ? matchesDayStemBranch(f, ymd)
+            : f.flags?.seasonalStemBranches != null
+              ? matchesSeasonalStemBranch(f, ymd, stemBranchTerms())
+              : f.solarTermIndex != null
+                ? matchesSolarTermLinkedFestival(f, ymd, termsAround)
+                : matchesTraditionalDay(f, t, system);
     if (!hit) continue;
     const loc = localizeFestival(f, locale);
     items.push({

@@ -1,8 +1,11 @@
 import { describe, expect, it } from "vitest";
 import {
   CHAOSHAN_FESTIVALS,
-  JIANGNAN_FESTIVALS,
   MINNAN_TAIWAN_FESTIVALS,
+  JIANGNAN_FESTIVALS,
+  HAKKA_FESTIVALS,
+  GUANGFU_FESTIVALS,
+  MINDONG_FESTIVALS,
   PACK_COLORS,
   festivalAccentColor,
   festivalCategoryMessageKey,
@@ -31,13 +34,19 @@ const ENABLED = {
   packChaoshan: true,
   packMinnanTaiwan: true,
   packJiangnan: true,
+  packHakka: true,
+  packGuangfu: true,
+  packMindong: true,
 };
 
 describe("expansion pack identity", () => {
-  it("stamps every Chaoshan / Minnan·Taiwan / Jiangnan entry with its own pack id", () => {
+  it("stamps every Chaoshan / Minnan·Taiwan / Jiangnan / Hakka / Guangfu / Mindong entry with its own pack id", () => {
     expect(CHAOSHAN_FESTIVALS.length).toBeGreaterThan(0);
     expect(MINNAN_TAIWAN_FESTIVALS.length).toBeGreaterThan(0);
     expect(JIANGNAN_FESTIVALS.length).toBeGreaterThan(0);
+    expect(HAKKA_FESTIVALS.length).toBeGreaterThan(0);
+    expect(GUANGFU_FESTIVALS.length).toBeGreaterThan(0);
+    expect(MINDONG_FESTIVALS.length).toBeGreaterThan(0);
     for (const f of CHAOSHAN_FESTIVALS) {
       expect(f.pack).toBe("chaoshan");
     }
@@ -47,17 +56,46 @@ describe("expansion pack identity", () => {
     for (const f of JIANGNAN_FESTIVALS) {
       expect(f.pack).toBe("jiangnan");
     }
+    for (const f of HAKKA_FESTIVALS) {
+      expect(f.pack).toBe("hakka");
+    }
+    for (const f of GUANGFU_FESTIVALS) {
+      expect(f.pack).toBe("guangfu");
+    }
+    for (const f of MINDONG_FESTIVALS) {
+      expect(f.pack).toBe("mindong");
+    }
   });
 
   it("uses distinct pack accent colors, separate from base regional accents", () => {
     const baseAccents = new Set(["#FF375F", "#30D158", "#FF9F0A"]);
     expect(PACK_COLORS.chaoshan).not.toEqual(PACK_COLORS["minnan-taiwan"]);
     expect(PACK_COLORS.jiangnan).toBe("#5B7B3A");
+    expect(PACK_COLORS.hakka).toBe("#6D4C9E");
+    expect(PACK_COLORS.guangfu).toBe("#B8336A");
+    expect(PACK_COLORS.mindong).toBe("#1B7A8C");
     expect(PACK_COLORS.jiangnan).not.toEqual(PACK_COLORS.chaoshan);
     expect(PACK_COLORS.jiangnan).not.toEqual(PACK_COLORS["minnan-taiwan"]);
+    expect(PACK_COLORS.jiangnan).not.toEqual(PACK_COLORS.hakka);
+    expect(PACK_COLORS.jiangnan).not.toEqual(PACK_COLORS.guangfu);
+    expect(PACK_COLORS.jiangnan).not.toEqual(PACK_COLORS.mindong);
+    expect(PACK_COLORS.hakka).not.toEqual(PACK_COLORS.chaoshan);
+    expect(PACK_COLORS.hakka).not.toEqual(PACK_COLORS["minnan-taiwan"]);
+    expect(PACK_COLORS.hakka).not.toEqual(PACK_COLORS.guangfu);
+    expect(PACK_COLORS.hakka).not.toEqual(PACK_COLORS.mindong);
+    expect(PACK_COLORS.guangfu).not.toEqual(PACK_COLORS.mindong);
+    expect(PACK_COLORS.hakka).not.toEqual(PACK_COLORS.buddhist);
+    expect(PACK_COLORS.hakka).not.toEqual(PACK_COLORS.daoist);
+    expect(PACK_COLORS.mindong).not.toEqual(PACK_COLORS.chaoshan);
+    expect(PACK_COLORS.mindong).not.toEqual(PACK_COLORS["minnan-taiwan"]);
+    expect(PACK_COLORS.mindong).not.toEqual(PACK_COLORS.buddhist);
+    expect(PACK_COLORS.mindong).not.toEqual(PACK_COLORS.daoist);
     expect(baseAccents.has(PACK_COLORS.chaoshan)).toBe(false);
     expect(baseAccents.has(PACK_COLORS["minnan-taiwan"])).toBe(false);
     expect(baseAccents.has(PACK_COLORS.jiangnan)).toBe(false);
+    expect(baseAccents.has(PACK_COLORS.hakka)).toBe(false);
+    expect(baseAccents.has(PACK_COLORS.guangfu)).toBe(false);
+    expect(baseAccents.has(PACK_COLORS.mindong)).toBe(false);
 
     for (const f of CHAOSHAN_FESTIVALS) {
       expect(f.color).toBe(PACK_COLORS.chaoshan);
@@ -70,6 +108,18 @@ describe("expansion pack identity", () => {
     for (const f of JIANGNAN_FESTIVALS) {
       expect(f.color).toBe(PACK_COLORS.jiangnan);
       expect(festivalAccentColor(f)).toBe(PACK_COLORS.jiangnan);
+    }
+    for (const f of HAKKA_FESTIVALS) {
+      expect(f.color).toBe(PACK_COLORS.hakka);
+      expect(festivalAccentColor(f)).toBe(PACK_COLORS.hakka);
+    }
+    for (const f of GUANGFU_FESTIVALS) {
+      expect(f.color).toBe(PACK_COLORS.guangfu);
+      expect(festivalAccentColor(f)).toBe(PACK_COLORS.guangfu);
+    }
+    for (const f of MINDONG_FESTIVALS) {
+      expect(f.color).toBe(PACK_COLORS.mindong);
+      expect(festivalAccentColor(f)).toBe(PACK_COLORS.mindong);
     }
   });
 
@@ -90,6 +140,21 @@ describe("expansion pack identity", () => {
         expect(key).toBe("category.jiangnan");
         expect(BASE_CATEGORY_KEYS).not.toContain(key);
       }
+      for (const f of HAKKA_FESTIVALS) {
+        const key = festivalCategoryMessageKey(f, system);
+        expect(key).toBe("category.hakka");
+        expect(BASE_CATEGORY_KEYS).not.toContain(key);
+      }
+      for (const f of GUANGFU_FESTIVALS) {
+        const key = festivalCategoryMessageKey(f, system);
+        expect(key).toBe("category.guangfu");
+        expect(BASE_CATEGORY_KEYS).not.toContain(key);
+      }
+      for (const f of MINDONG_FESTIVALS) {
+        const key = festivalCategoryMessageKey(f, system);
+        expect(key).toBe("category.mindong");
+        expect(BASE_CATEGORY_KEYS).not.toContain(key);
+      }
     }
   });
 
@@ -103,6 +168,15 @@ describe("expansion pack identity", () => {
       );
       expect(t(locale, "category.jiangnan")).toBe(
         t(locale, "settings.packs.jiangnan"),
+      );
+      expect(t(locale, "category.hakka")).toBe(
+        t(locale, "settings.packs.hakka"),
+      );
+      expect(t(locale, "category.guangfu")).toBe(
+        t(locale, "settings.packs.guangfu"),
+      );
+      expect(t(locale, "category.mindong")).toBe(
+        t(locale, "settings.packs.mindong"),
       );
       expect(t(locale, "category.buddhist")).toBe(
         t(locale, "settings.packs.buddhist"),
@@ -120,10 +194,13 @@ describe("expansion pack identity", () => {
     const sampleCs = CHAOSHAN_FESTIVALS[0]!;
     const sampleMt = MINNAN_TAIWAN_FESTIVALS[0]!;
     const sampleJn = JIANGNAN_FESTIVALS[0]!;
+    const sampleHk = HAKKA_FESTIVALS[0]!;
+    const sampleGf = GUANGFU_FESTIVALS[0]!;
+    const sampleMd = MINDONG_FESTIVALS[0]!;
     for (const system of SYSTEMS) {
       for (const locale of LOCALES) {
         for (const sideBySide of [false, true] as const) {
-          for (const f of [sampleCs, sampleMt, sampleJn]) {
+          for (const f of [sampleCs, sampleMt, sampleJn, sampleHk, sampleGf, sampleMd]) {
             const key = festivalCategoryMessageKey(f, system);
             const label = formatEventFormLabel(
               key,
@@ -162,12 +239,21 @@ describe("expansion pack identity", () => {
       const cs = active.find((f) => f.id === "cs-chuhuayuan");
       const mt = active.find((f) => f.id === "mt-jieshen");
       const jn = active.find((f) => f.id === "jn-jielutou");
+      const hk = active.find((f) => f.id === "hk-tianchuan");
+      const gf = active.find((f) => f.id === "gf-kainian");
+      const md = active.find((f) => f.id === "md-cuoci");
       expect(cs?.pack).toBe("chaoshan");
       expect(mt?.pack).toBe("minnan-taiwan");
       expect(jn?.pack).toBe("jiangnan");
+      expect(hk?.pack).toBe("hakka");
+      expect(gf?.pack).toBe("guangfu");
+      expect(md?.pack).toBe("mindong");
       expect(cs?.color).toBe(PACK_COLORS.chaoshan);
       expect(mt?.color).toBe(PACK_COLORS["minnan-taiwan"]);
       expect(jn?.color).toBe(PACK_COLORS.jiangnan);
+      expect(hk?.color).toBe(PACK_COLORS.hakka);
+      expect(gf?.color).toBe(PACK_COLORS.guangfu);
+      expect(md?.color).toBe(PACK_COLORS.mindong);
     }
 
     // Concrete DayItem color/pack for Chaoshan 出花园 on traditional 7/7.
@@ -204,12 +290,17 @@ describe("expansion pack identity", () => {
     expect(jieshenItem!.color).toBe(PACK_COLORS["minnan-taiwan"]);
   });
 
-  it("packCategoryMessageKey stays extensible for jiangnan / buddhist / daoist / ethnic", () => {
+  it("packCategoryMessageKey stays extensible for jiangnan / hakka / mindong / buddhist / daoist / ethnic", () => {
     expect(packCategoryMessageKey("jiangnan")).toBe("category.jiangnan");
+    expect(packCategoryMessageKey("hakka")).toBe("category.hakka");
+    expect(packCategoryMessageKey("mindong")).toBe("category.mindong");
     expect(packCategoryMessageKey("buddhist")).toBe("category.buddhist");
     expect(packCategoryMessageKey("daoist")).toBe("category.daoist");
     expect(packCategoryMessageKey("ethnic")).toBe("category.ethnic");
     expect(PACK_COLORS.jiangnan).toBe("#5B7B3A");
+    expect(PACK_COLORS.hakka).toBe("#6D4C9E");
+    expect(PACK_COLORS.guangfu).toBe("#B8336A");
+    expect(PACK_COLORS.mindong).toBe("#1B7A8C");
     expect(PACK_COLORS.buddhist).toBe("#C99716");
     expect(PACK_COLORS.daoist).toBe("#0F8A6B");
     expect(PACK_COLORS.ethnic).toBeTruthy();
@@ -217,6 +308,9 @@ describe("expansion pack identity", () => {
       PACK_COLORS.chaoshan,
       PACK_COLORS["minnan-taiwan"],
       PACK_COLORS.jiangnan,
+      PACK_COLORS.hakka,
+      PACK_COLORS.guangfu,
+      PACK_COLORS.mindong,
       "#FF375F",
       "#30D158",
       "#FF9F0A",

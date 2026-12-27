@@ -28,6 +28,8 @@ export interface IcsEventInput {
   /** For non-repeating: explicit Gregorian date */
   gregorianDate?: string;
   color?: string;
+  category?: string;
+  pack?: string;
 }
 
 function fold(line: string): string {
@@ -93,6 +95,9 @@ function vevent(opts: {
   endTime?: string;
   reminderMinutes?: number | null;
   reminderText?: string;
+  category?: string;
+  color?: string;
+  pack?: string;
 }): string {
   const lines: string[] = ["BEGIN:VEVENT", `UID:${opts.uid}`, `DTSTAMP:${stampUtc()}`];
   if (opts.allDay) {
@@ -106,6 +111,11 @@ function vevent(opts: {
   }
   lines.push(fold(`SUMMARY:${escapeText(opts.title)}`));
   if (opts.notes) lines.push(fold(`DESCRIPTION:${escapeText(opts.notes)}`));
+  if (opts.category) lines.push(fold(`CATEGORIES:${escapeText(opts.category)}`));
+  if (opts.pack) {
+    lines.push(fold(`X-FESTIVAL-PACK:${escapeText(opts.pack)}`));
+    if (opts.color) lines.push(fold(`X-APPLE-CALENDAR-COLOR:${opts.color}`));
+  }
   const reminder = exportReminderMinutes(opts.reminderMinutes, opts.allDay);
   if (reminder != null) {
     lines.push(buildAlarm(reminder, opts.allDay, opts.reminderText));
@@ -221,6 +231,9 @@ export function exportToIcs(
           endTime: ev.endTime,
           reminderMinutes: ev.reminderMinutes,
           reminderText: options?.reminderText,
+          category: ev.category,
+          color: ev.color,
+          pack: ev.pack,
         }),
       );
     }
