@@ -27,10 +27,12 @@ import {
   type UserEvent,
 } from "@/lib/db/schema";
 import {
+  defaultShowRokuyo,
   defaultShowSanfuShujiu,
   defaultSystemForLocale,
 } from "@/lib/calendar-engine";
 import { withLinkedSanfuShujiu } from "@/lib/sanfu-shujiu-setting";
+import { withLinkedRokuyo } from "@/lib/rokuyo-setting";
 import { defaultWeekStartForLocale } from "@/lib/week-start";
 
 export type ViewMode = "month" | "year" | "week";
@@ -122,12 +124,15 @@ export function AppProvider({ children }: { children: ReactNode }) {
         if (s.calendarSystem === "cn" && loc !== "en" && loc !== "zh-CN" && loc !== "zh-TW") {
           s.calendarSystem = defaultSystemForLocale(loc);
         }
-        // No persisted row yet (shared DEFAULT_SETTINGS singleton) → seed weekStart
-        // and 数伏/数九 from the linked calendar system.
+        // No persisted row yet (shared DEFAULT_SETTINGS singleton) → seed weekStart,
+        // 数伏/数九, and Rokuyo from the linked calendar system.
         if (s === DEFAULT_SETTINGS) {
           s.weekStart = defaultWeekStartForLocale(loc);
           if (!s.showSanfuShujiuManual) {
             s.showSanfuShujiu = defaultShowSanfuShujiu(s.calendarSystem);
+          }
+          if (!s.showRokuyoManual) {
+            s.showRokuyo = defaultShowRokuyo(s.calendarSystem);
           }
         }
         s.locale = loc;
@@ -164,8 +169,9 @@ export function AppProvider({ children }: { children: ReactNode }) {
       const linkedWeek = defaultWeekStartForLocale(loc);
       if (!patch.weekStart) patch = { ...patch, weekStart: linkedWeek };
     }
-    // Calendar system → 数伏/数九 default unless the user manually overrode it
+    // Calendar system → 数伏/数九 & Rokuyo defaults unless manually overridden
     patch = withLinkedSanfuShujiu(settings, patch);
+    patch = withLinkedRokuyo(settings, patch);
     const next = await saveSettings(patch);
     setSettings(next);
   }, [settings]);

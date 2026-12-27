@@ -4,6 +4,8 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useApp } from "@/app/providers";
 import {
   formatGregorianDayNumber,
+  formatRokuyoCompact,
+  formatRokuyoForDate,
   formatSolarDateWithDayStem,
   formatTraditionalDateTitle,
   formatTraditionalDay,
@@ -68,6 +70,7 @@ type StripPaneProps = {
   system: CalendarSystem;
   locale: Locale;
   sideBySide: boolean;
+  showRokuyo: boolean;
   t: Translate;
   onSelectDay: (ymd: string) => void;
 };
@@ -80,6 +83,7 @@ function WeekStripPane({
   system,
   locale,
   sideBySide,
+  showRokuyo,
   t,
   onSelectDay,
 }: StripPaneProps) {
@@ -95,6 +99,8 @@ function WeekStripPane({
         const dow = headerOrder[i];
         const circle = dayCircleClass(isSel, isToday);
         const contrastOnCircle = isSel;
+        // Compact strip cells use the 2-char Japanese form (no truncation).
+        const rokuyo = showRokuyo ? formatRokuyoCompact(ymd, system) : null;
         return (
           <button
             key={ymd}
@@ -152,6 +158,11 @@ function WeekStripPane({
                 {formatGregorianDayNumber(tr.solarDate)}
               </span>
             </span>
+            {rokuyo ? (
+              <span className="max-w-full truncate text-[9px] leading-none text-[color:var(--foreground-secondary)]">
+                {rokuyo}
+              </span>
+            ) : null}
           </button>
         );
       })}
@@ -199,6 +210,9 @@ function DayPane({
   const timed = dayItems.filter((i) => !i.allDay);
   const localMinutes = now.getHours() * 60 + now.getMinutes();
   const showNow = ymd === today;
+  const rokuyoLabel = settings.showRokuyo
+    ? formatRokuyoForDate(ymd, system, locale, sideBySide)
+    : null;
   const scrollRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
@@ -259,6 +273,7 @@ function DayPane({
           {formatSolarDateWithDayStem(trad.solarDate, locale, {
             showGanZhi: settings.showGanZhi,
             sideBySide,
+            rokuyo: rokuyoLabel,
           })}
         </div>
       </div>
@@ -462,6 +477,7 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
               system={system}
               locale={locale}
               sideBySide={sideBySide}
+              showRokuyo={settings.showRokuyo}
               t={t}
               onSelectDay={setSelectedYmd}
             />

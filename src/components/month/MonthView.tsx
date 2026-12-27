@@ -15,6 +15,7 @@ import {
   formatMonthSectionTitle,
   formatTraditionalDayCell,
   formatYearStemBranch,
+  formatRokuyoCompact,
   mondayBasedWeekday,
   monthTitleParts,
   todayInSystem,
@@ -402,6 +403,11 @@ export function MonthView({
                       : locale === "vi"
                         ? formatGregorianDayNumber(gregorian.day)
                         : String(gregorian.day);
+                  // Compact cells always use the 2-char Japanese form so
+                  // English romanizations (e.g. Butsumetsu) do not truncate.
+                  const rokuyo = settings.showRokuyo
+                    ? formatRokuyoCompact(ymd, system)
+                    : null;
                   return (
                     <button
                       key={ymd}
@@ -451,6 +457,11 @@ export function MonthView({
                           {gLabel}
                         </span>
                       </div>
+                      {rokuyo ? (
+                        <span className="mt-0.5 max-w-full truncate text-[9px] leading-none text-[color:var(--foreground-secondary)]">
+                          {rokuyo}
+                        </span>
+                      ) : null}
                       <div className="mt-0.5 flex w-full min-w-0 flex-col gap-0.5">
                         {dayItems.map((item) => (
                           <div

@@ -12,6 +12,7 @@ import {
 import {
   formatDetailDateLine,
   formatEventFormLabel,
+  formatRokuyoForDate,
   toTraditional,
 } from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
@@ -120,17 +121,21 @@ export function EventDetailSheet() {
             )}
           </div>
           <div className="mt-1 text-[15px]">
-            {formatDetailDateLine({
-              year: trad.year,
-              month: trad.month,
-              day: trad.day,
-              isLeapMonth: trad.isLeapMonth,
-              locale,
-              gregorianYmd: selectedYmd,
-              // Built-in traditional festivals omit the leading traditional year;
-              // solar terms and custom user events keep it.
-              includeTraditionalYear: item?.kind !== "festival",
-            })}
+            {(() => {
+              const line = formatDetailDateLine({
+                year: trad.year,
+                month: trad.month,
+                day: trad.day,
+                isLeapMonth: trad.isLeapMonth,
+                locale,
+                gregorianYmd: selectedYmd,
+                // Built-in traditional festivals omit the leading traditional year;
+                // solar terms and custom user events keep it.
+                includeTraditionalYear: item?.kind !== "festival",
+              });
+              if (!settings.showRokuyo) return line;
+              return `${line} · ${formatRokuyoForDate(selectedYmd, system, locale, sideBySide)}`;
+            })()}
           </div>
           <div
             className={`text-[14px] text-[color:var(--foreground-secondary)]${locale === "vi" && sideBySide ? " font-nom" : ""}`}
