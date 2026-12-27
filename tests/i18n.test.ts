@@ -107,16 +107,22 @@ describe("i18n key completeness", () => {
 
   it("settings tab labels match all 6 locales with no English fallback", () => {
     expect(en["settings.tab.general"]).toBe("General");
+    expect(en["settings.tab.festivals"]).toBe("Festivals");
     expect(en["settings.tab.appearance"]).toBe("Appearance");
     expect(zhCN["settings.tab.general"]).toBe("通用");
+    expect(zhCN["settings.tab.festivals"]).toBe("节日");
     expect(zhCN["settings.tab.appearance"]).toBe("外观");
     expect(zhTW["settings.tab.general"]).toBe("一般");
+    expect(zhTW["settings.tab.festivals"]).toBe("節日");
     expect(zhTW["settings.tab.appearance"]).toBe("外觀");
     expect(ja["settings.tab.general"]).toBe("一般");
+    expect(ja["settings.tab.festivals"]).toBe("祭日");
     expect(ja["settings.tab.appearance"]).toBe("外観");
     expect(ko["settings.tab.general"]).toBe("일반");
+    expect(ko["settings.tab.festivals"]).toBe("명절");
     expect(ko["settings.tab.appearance"]).toBe("화면");
     expect(vi["settings.tab.general"]).toBe("Chung");
+    expect(vi["settings.tab.festivals"]).toBe("Lễ hội");
     expect(vi["settings.tab.appearance"]).toBe("Sắc thái");
 
     for (const locale of LOCALES) {
@@ -124,9 +130,58 @@ describe("i18n key completeness", () => {
       expect(tables[locale]["settings.tab.general"]).not.toBe(
         en["settings.tab.general"],
       );
+      expect(tables[locale]["settings.tab.festivals"]).not.toBe(
+        en["settings.tab.festivals"],
+      );
       expect(tables[locale]["settings.tab.appearance"]).not.toBe(
         en["settings.tab.appearance"],
       );
     }
+  });
+
+  it("festivals tab three-section keys exist without Lunar or empty copy", () => {
+    const packKeys = [
+      "settings.packs.religions",
+      "settings.packs.buddhist",
+      "settings.packs.daoist",
+      "settings.packs.regional",
+      "settings.packs.regional.hint",
+      "settings.packs.ethnic",
+      "settings.packs.ethnic.hint",
+    ] as const;
+    for (const key of packKeys) {
+      expect(en[key].length).toBeGreaterThan(0);
+      expect(en[key]).not.toMatch(/\bLunar\b/);
+      for (const locale of LOCALES) {
+        expect(tables[locale][key].length).toBeGreaterThan(0);
+      }
+    }
+    expect(zhCN["settings.packs.religions"]).toBe("传统宗教");
+    expect(zhCN["settings.packs.buddhist"]).toBe("大乘佛教");
+    expect(zhCN["settings.packs.daoist"]).toBe("道教");
+    expect(zhCN["settings.packs.regional"]).toBe("华夏地方民俗");
+    expect(zhCN["settings.packs.ethnic"]).toBe("中国少数民族");
+    expect(zhTW["settings.packs.religions"]).toBe("傳統宗教");
+    expect(zhTW["settings.packs.regional"]).toBe("華夏地方民俗");
+    expect(zhTW["settings.packs.ethnic"]).toBe("中國少數民族");
+    expect(ja["settings.packs.religions"]).toBe("伝統宗教");
+    expect(ja["settings.packs.buddhist"]).toBe("大乗仏教");
+    expect(ja["settings.packs.regional"]).toBe("華夏地方民俗");
+    expect(ja["settings.packs.ethnic"]).toBe("中国少数民族");
+    expect(ko["settings.packs.religions"]).toBe("전통 종교");
+    expect(ko["settings.packs.buddhist"]).toBe("대승불교");
+    expect(ko["settings.packs.daoist"]).toBe("도교");
+    expect(ko["settings.packs.regional"]).toBe("화하 지역 민속");
+    expect(ko["settings.packs.ethnic"]).toBe("중국 소수민족");
+    expect(vi["settings.packs.religions"]).toBe("Tôn giáo truyền thống");
+    expect(vi["settings.packs.buddhist"]).toBe("Phật giáo Đại thừa");
+    expect(vi["settings.packs.daoist"]).toBe("Đạo giáo");
+    expect(vi["settings.packs.regional"]).toBe("Dân gian địa phương Hoa Hạ");
+    expect(vi["settings.packs.ethnic"]).toBe("Dân tộc thiểu số Trung Quốc");
+    expect(en["settings.packs.religions"]).toBe("Traditional Religions");
+    expect(en["settings.packs.buddhist"]).toBe("Mahayana Buddhist");
+    expect(en["settings.packs.daoist"]).toBe("Taoist");
+    expect(en["settings.packs.regional"]).toBe("Chinese Regional Folk");
+    expect(en["settings.packs.ethnic"]).toBe("Chinese Ethnic Minorities");
   });
 });

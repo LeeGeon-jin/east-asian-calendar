@@ -521,17 +521,23 @@ const UI_LABEL_SIDE: Partial<
     "category.jp": "曆舊日本",
     settings: "掑達", // Cài đặt — cài=掑, đặt=達 (Wiktionary)
     "settings.tab.general": "終", // Chung
+    "settings.tab.festivals": "禮會", // Lễ hội
     "settings.tab.appearance": "色態", // Sắc thái
     "settings.language": "言語顯示", // Ngôn ngữ hiển thị
     "settings.theme": "色態交面", // Sắc thái giao diện
     "settings.calendarSystem": "系曆", // Hệ lịch
     "settings.weekStart": "𣈜頭旬", // Ngày đầu tuần
-    "settings.festivals": "禮會 & 文化", // Lễ hội & văn hóa
+    "settings.festivals": "曆注傳統", // Lịch chú truyền thống
     "settings.festivals.solarTerms": "𠄩𨒒四節氣",
     "settings.festivals.ganZhi": "日干支",
     "settings.festivals.hanziSideBySide": "顯示𡨸漢 / 喃雙雙",
     "settings.festivals.sanfuShujiu": "數伏與數九",
     "settings.festivals.rokuyo": "六曜日本",
+    "settings.packs.religions": "宗教傳統", // Tôn giáo truyền thống
+    "settings.packs.buddhist": "佛教大乘", // Phật giáo Đại thừa
+    "settings.packs.daoist": "道教", // Đạo giáo
+    "settings.packs.regional": "民間地方華夏", // Dân gian địa phương Hoa Hạ
+    "settings.packs.ethnic": "民族少數中國", // Dân tộc thiểu số Trung Quốc
     "category.sanfuShujiu": "數伏與數九",
     "settings.data": "抄留與料",
     "settings.background": "形𡋂", // Hình nền — nền=𡋂
@@ -556,6 +562,7 @@ const UI_LABEL_SIDE: Partial<
     "category.solarTerm": "二十四節氣",
     settings: "設定",
     "settings.tab.general": "一般",
+    "settings.tab.festivals": "節慶",
     "settings.tab.appearance": "外觀",
     "settings.language": "顯示語言",
     "settings.theme": "主題",
@@ -563,10 +570,15 @@ const UI_LABEL_SIDE: Partial<
     "settings.weekStart": "一週起始日",
     "settings.weekStart.monday": "周一",
     "settings.weekStart.sunday": "周日",
-    "settings.festivals": "節慶與文化",
+    "settings.festivals": "傳統曆注",
     "settings.festivals.solarTerms": "二十四節氣",
     "settings.festivals.ganZhi": "日干支",
     "settings.festivals.sanfuShujiu": "數伏與數九",
+    "settings.packs.religions": "傳統宗教",
+    "settings.packs.buddhist": "大乘佛教",
+    "settings.packs.daoist": "道教",
+    "settings.packs.regional": "華夏地方民俗",
+    "settings.packs.ethnic": "中國少數民族",
     "category.sanfuShujiu": "數伏與數九",
     "settings.data": "資料",
     "settings.background": "背景",
@@ -602,6 +614,7 @@ const UI_LABEL_SIDE: Partial<
     "category.jp": "日本 舊曆",
     settings: "設定",
     "settings.tab.general": "一般",
+    "settings.tab.festivals": "名節",
     "settings.tab.appearance": "畫面",
     "settings.language": "表示 言語",
     "settings.theme": "畫面 色調",
@@ -609,12 +622,17 @@ const UI_LABEL_SIDE: Partial<
     "settings.weekStart": "週 始作 曜日",
     "settings.weekStart.monday": "月曜日",
     "settings.weekStart.sunday": "日曜日",
-    "settings.festivals": "名節과 文化",
+    "settings.festivals": "傳統曆註",
     "settings.festivals.solarTerms": "二十四節氣",
     "settings.festivals.ganZhi": "日干支",
     "settings.festivals.hanziSideBySide": "傳統 漢字 倂記",
     "settings.festivals.sanfuShujiu": "三伏·數九",
     "settings.festivals.rokuyo": "日本 六曜",
+    "settings.packs.religions": "傳統 宗教",
+    "settings.packs.buddhist": "大乘佛教",
+    "settings.packs.daoist": "道教",
+    "settings.packs.regional": "華夏 地域 民俗",
+    "settings.packs.ethnic": "中國 少數民族",
     "category.sanfuShujiu": "三伏·數九",
     "settings.data": "資料 保管",
     "settings.background": "背景",
