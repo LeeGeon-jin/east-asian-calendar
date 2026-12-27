@@ -4,7 +4,9 @@ import { describe, expect, it } from "vitest";
 import {
   CHAOSHAN_FESTIVALS,
   CHINESE_FESTIVALS,
+  HAKKA_FESTIVALS,
   GUANGFU_FESTIVALS,
+  MINDONG_FESTIVALS,
   MINNAN_TAIWAN_FESTIVALS,
   PACK_COLORS,
   getActiveFestivals,
@@ -251,7 +253,9 @@ describe("Guangfu regional folk pack", () => {
       CHINESE_FESTIVALS.length +
         CHAOSHAN_FESTIVALS.length +
         MINNAN_TAIWAN_FESTIVALS.length +
-        23,
+        HAKKA_FESTIVALS.length +
+        GUANGFU_FESTIVALS.length +
+        MINDONG_FESTIVALS.length,
     );
   });
 

@@ -208,7 +208,6 @@ describe("Hakka regional folk pack", () => {
       calendarSystem: "cn" as const,
       packHakka: true,
       packGuangfu: false,
-      packGuangfu: false,
       packMindong: false,
       packChaoshan: true,
       packMinnanTaiwan: true,

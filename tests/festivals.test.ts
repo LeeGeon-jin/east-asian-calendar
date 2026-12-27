@@ -1,3 +1,4 @@
+import { describe, expect, it } from "vitest";
 import {
   CHINESE_FESTIVALS,
   KOREAN_FESTIVALS,

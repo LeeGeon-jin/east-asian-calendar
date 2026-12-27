@@ -1,3 +1,7 @@
+import { describe, expect, it } from "vitest";
+import ja from "@/i18n/messages/ja";
+import ko from "@/i18n/messages/ko";
+import vi from "@/i18n/messages/vi";
 import {
   CHINESE_FESTIVALS,
   KOREAN_FESTIVALS,
