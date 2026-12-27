@@ -5,8 +5,10 @@ import chinese from "./chinese.json";
 import korean from "./korean.json";
 import vietnamese from "./vietnamese.json";
 import japanese from "./japanese.json";
+import chaoshan from "./chaoshan.json";
 import solarTerms from "./solar-terms.json";
 import sanfuShujiu from "./sanfu-shujiu.json";
+import type { AppSettings } from "@/lib/db/schema";
 
 function parseAll(raw: unknown[]): FestivalEntry[] {
   return raw.map((r) => FestivalEntrySchema.parse(r));
@@ -16,6 +18,7 @@ export const CHINESE_FESTIVALS = parseAll(chinese as unknown[]);
 export const KOREAN_FESTIVALS = parseAll(korean as unknown[]);
 export const VIETNAMESE_FESTIVALS = parseAll(vietnamese as unknown[]);
 export const JAPANESE_FESTIVALS = parseAll(japanese as unknown[]);
+export const CHAOSHAN_FESTIVALS = parseAll(chaoshan as unknown[]);
 export const SOLAR_TERM_FESTIVALS = parseAll(solarTerms as unknown[]);
 export const SANFU_SHUJIU_MARKERS = parseAll(sanfuShujiu as unknown[]);
 
@@ -30,6 +33,16 @@ export function getBaseFestivals(system: CalendarSystem): FestivalEntry[] {
     case "jp":
       return JAPANESE_FESTIVALS;
   }
+}
+
+/** Base pack plus optional regional folk packs enabled in settings. */
+export function getActiveFestivals(
+  system: CalendarSystem,
+  settings: Pick<AppSettings, "packChaoshan">,
+): FestivalEntry[] {
+  const out = [...getBaseFestivals(system)];
+  if (settings.packChaoshan) out.push(...CHAOSHAN_FESTIVALS);
+  return out;
 }
 
 export function localizeFestival(entry: FestivalEntry, locale: Locale) {

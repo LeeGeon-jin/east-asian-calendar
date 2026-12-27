@@ -1,5 +1,5 @@
 import {
-  getBaseFestivals,
+  getActiveFestivals,
   SANFU_SHUJIU_MARKERS,
   SOLAR_TERM_FESTIVALS,
   localizeFestival,
@@ -30,9 +30,13 @@ function matchesTraditionalDay(
   if (entry.solarTermIndex != null) return false;
   if (entry.flags?.daysAfterPrevWinterSolstice != null) return false;
   // Northern (腊月廿三) and Southern (腊月廿四) Xiaonian both always display.
-  if (entry.flags?.lastDayOfMonth12) {
-    if (t.month !== 12 || t.isLeapMonth) return false;
-    const len = getMonthLength(t.year, 12, false, system);
+  // Chaoshan 关孤门 uses lastDayOfMonth: 7 (29 or 30 by year).
+  const lastDayMonth = entry.flags?.lastDayOfMonth12
+    ? 12
+    : entry.flags?.lastDayOfMonth;
+  if (lastDayMonth != null) {
+    if (t.month !== lastDayMonth || t.isLeapMonth) return false;
+    const len = getMonthLength(t.year, lastDayMonth, false, system);
     return t.day === len;
   }
   return (
@@ -96,7 +100,7 @@ export function itemsForGregorianDate(
   const year = Number(ymd.slice(0, 4));
   const termsAround = solarTermsAroundYear(year, system, locale);
 
-  for (const f of getBaseFestivals(system)) {
+  for (const f of getActiveFestivals(system, settings)) {
     const hit =
       f.flags?.daysAfterPrevWinterSolstice != null
         ? matchesDaysAfterPrevWinterSolstice(f, ymd, year, termsAround)

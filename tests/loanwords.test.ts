@@ -7,6 +7,7 @@ import {
   KOREAN_FESTIVALS,
   VIETNAMESE_FESTIVALS,
   JAPANESE_FESTIVALS,
+  CHAOSHAN_FESTIVALS,
   SOLAR_TERM_FESTIVALS,
   SANFU_SHUJIU_MARKERS,
 } from "@/data/festivals";
@@ -87,6 +88,7 @@ function festivalLocaleBlob(
     ...KOREAN_FESTIVALS,
     ...VIETNAMESE_FESTIVALS,
     ...JAPANESE_FESTIVALS,
+    ...CHAOSHAN_FESTIVALS,
     ...SOLAR_TERM_FESTIVALS,
     ...SANFU_SHUJIU_MARKERS,
   ];
@@ -167,6 +169,7 @@ describe("ja / ko / vi strict traditional vocabulary", () => {
         ...KOREAN_FESTIVALS,
         ...VIETNAMESE_FESTIVALS,
         ...JAPANESE_FESTIVALS,
+        ...CHAOSHAN_FESTIVALS,
         ...SOLAR_TERM_FESTIVALS,
       ].flatMap((f) => [
         [`${f.id}.title`, f.titles.ja],

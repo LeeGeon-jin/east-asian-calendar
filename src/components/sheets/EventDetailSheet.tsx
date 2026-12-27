@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { useApp } from "@/app/providers";
 import { BottomSheet } from "./BottomSheet";
 import {
-  getBaseFestivals,
+  getActiveFestivals,
   SANFU_SHUJIU_MARKERS,
   SOLAR_TERM_FESTIVALS,
   localizeFestival,
@@ -46,7 +46,7 @@ export function EventDetailSheet() {
   const item = items.find((i) => i.id === detailId);
   const user = events.find((e) => e.id === detailId);
   const festival =
-    getBaseFestivals(system).find((f) => f.id === detailId) ||
+    getActiveFestivals(system, settings).find((f) => f.id === detailId) ||
     SOLAR_TERM_FESTIVALS.find((f) => f.id === detailId) ||
     SANFU_SHUJIU_MARKERS.find((f) => f.id === detailId);
 
