@@ -155,14 +155,29 @@ describe("i18n key completeness", () => {
         expect(tables[locale][key].length).toBeGreaterThan(0);
       }
     }
-    expect(zhCN["settings.packs.ethnic"]).toBe("少数民族节日");
-    expect(zhCN["settings.packs.regional"]).toBe("地方民俗节日");
-    expect(zhCN["settings.packs.daoist"]).toBe("道教节日");
-    expect(zhCN["settings.packs.buddhist"]).toBe("大乘佛教节日");
-    expect(zhTW["settings.packs.buddhist"]).toBe("大乘佛教節日");
-    expect(ja["settings.packs.buddhist"]).toBe("大乗仏教の祭日");
-    expect(ko["settings.packs.buddhist"]).toBe("대승불교 명절");
-    expect(vi["settings.packs.buddhist"]).toBe("Lễ hội Phật giáo Đại thừa");
-    expect(en["settings.packs.buddhist"]).toBe("Mahayana Buddhist festivals");
+    expect(zhCN["settings.packs.ethnic"]).toBe("少数民族");
+    expect(zhCN["settings.packs.regional"]).toBe("地方民俗");
+    expect(zhCN["settings.packs.daoist"]).toBe("道教");
+    expect(zhCN["settings.packs.buddhist"]).toBe("大乘佛教");
+    expect(zhTW["settings.packs.ethnic"]).toBe("少數民族");
+    expect(zhTW["settings.packs.regional"]).toBe("地方民俗");
+    expect(zhTW["settings.packs.daoist"]).toBe("道教");
+    expect(zhTW["settings.packs.buddhist"]).toBe("大乘佛教");
+    expect(ja["settings.packs.ethnic"]).toBe("少数民族");
+    expect(ja["settings.packs.regional"]).toBe("地方民俗");
+    expect(ja["settings.packs.daoist"]).toBe("道教");
+    expect(ja["settings.packs.buddhist"]).toBe("大乗仏教");
+    expect(ko["settings.packs.ethnic"]).toBe("소수민족");
+    expect(ko["settings.packs.regional"]).toBe("지역 민속");
+    expect(ko["settings.packs.daoist"]).toBe("도교");
+    expect(ko["settings.packs.buddhist"]).toBe("대승불교");
+    expect(vi["settings.packs.ethnic"]).toBe("Dân tộc thiểu số");
+    expect(vi["settings.packs.regional"]).toBe("Dân gian địa phương");
+    expect(vi["settings.packs.daoist"]).toBe("Đạo giáo");
+    expect(vi["settings.packs.buddhist"]).toBe("Phật giáo Đại thừa");
+    expect(en["settings.packs.ethnic"]).toBe("Ethnic minorities");
+    expect(en["settings.packs.regional"]).toBe("Regional folk");
+    expect(en["settings.packs.daoist"]).toBe("Taoist");
+    expect(en["settings.packs.buddhist"]).toBe("Mahayana Buddhist");
   });
 });

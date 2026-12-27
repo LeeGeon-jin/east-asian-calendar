@@ -485,10 +485,10 @@ const UI_LABEL_SIDE: Partial<
     "settings.festivals.sanfuShujiu": "數伏與數九",
     "settings.festivals.rokuyo": "六曜日本",
     "settings.packs": "包禮會開張", // Gói lễ hội mở rộng
-    "settings.packs.ethnic": "禮會民族少數", // Lễ hội dân tộc thiểu số
-    "settings.packs.regional": "禮會地方", // Lễ hội địa phương
-    "settings.packs.daoist": "禮會道教", // Lễ hội Đạo giáo
-    "settings.packs.buddhist": "禮會佛教大乘", // Lễ hội Phật giáo Đại thừa
+    "settings.packs.ethnic": "民族少數", // Dân tộc thiểu số
+    "settings.packs.regional": "民間地方", // Dân gian địa phương
+    "settings.packs.daoist": "道教", // Đạo giáo
+    "settings.packs.buddhist": "佛教大乘", // Phật giáo Đại thừa
     "category.sanfuShujiu": "數伏與數九",
     "settings.data": "抄留與料",
     "settings.background": "形𡋂", // Hình nền — nền=𡋂
@@ -526,10 +526,10 @@ const UI_LABEL_SIDE: Partial<
     "settings.festivals.ganZhi": "日干支",
     "settings.festivals.sanfuShujiu": "數伏與數九",
     "settings.packs": "擴充節慶",
-    "settings.packs.ethnic": "少數民族節慶",
-    "settings.packs.regional": "地方民俗節慶",
-    "settings.packs.daoist": "道教節慶",
-    "settings.packs.buddhist": "大乘佛教節日",
+    "settings.packs.ethnic": "少數民族",
+    "settings.packs.regional": "地方民俗",
+    "settings.packs.daoist": "道教",
+    "settings.packs.buddhist": "大乘佛教",
     "category.sanfuShujiu": "數伏與數九",
     "settings.data": "資料",
     "settings.background": "背景",
@@ -580,10 +580,10 @@ const UI_LABEL_SIDE: Partial<
     "settings.festivals.sanfuShujiu": "三伏·數九",
     "settings.festivals.rokuyo": "日本 六曜",
     "settings.packs": "擴張 名節 묶음",
-    "settings.packs.ethnic": "少數民族 名節",
-    "settings.packs.regional": "地方 民俗 名節",
-    "settings.packs.daoist": "道敎 名節",
-    "settings.packs.buddhist": "大乘佛教 名節",
+    "settings.packs.ethnic": "少數民族",
+    "settings.packs.regional": "地域 民俗",
+    "settings.packs.daoist": "道教",
+    "settings.packs.buddhist": "大乘佛教",
     "category.sanfuShujiu": "三伏·數九",
     "settings.data": "資料 保管",
     "settings.background": "背景",
