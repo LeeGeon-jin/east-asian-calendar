@@ -344,12 +344,12 @@ describe("Chinese ethnic-minority expansion packs", () => {
   });
 
   it("packs stay independent: each toggle only activates its own entries", () => {
-    const sampleHz = toGregorian(
+    const sampleDate = toGregorian(
       { year: 2026, month: 5, day: 29, isLeapMonth: false },
       "cn",
     );
     const onlyZn2 = itemsForGregorianDate(
-      sampleHz.date,
+      sampleDate.date,
       "cn",
       "zh-CN",
       { ...DEFAULT_SETTINGS, packZhongnan: true },
@@ -390,5 +390,63 @@ describe("Chinese ethnic-minority expansion packs", () => {
       expect(loc.color).toBe(PACK_COLORS[f.pack!]);
       expect(loc.title.length).toBeGreaterThan(0);
     }
+  });
+  it("uses natural Vietnamese titles with matching Hán-Nôm and consistent translations", () => {
+    for (const f of ALL_ETHNIC) {
+      expect(f.titles.vi, f.id).toMatch(/^.+ của người .+$/);
+      expect(f.hanzi.vi, f.id).toMatch(/^.+𧵑𠊚.+$/);
+      expect(Array.from(f.hanzi.vi.replace(/\s/g, "")).length, f.id).toBe(
+        f.titles.vi.trim().split(/\s+/).length,
+      );
+      expect(f.introductions.ko, f.id).not.toMatch(/\p{Script=Han}/u);
+      const ko = `${f.titles.ko}\n${f.introductions.ko}`;
+      expect(ko, f.id).not.toMatch(
+        /나시족|거라오족|부이족|푸미족|다우르족|시버족|어원커족|미콰루|판왕|목뇌/,
+      );
+      for (const loc of LOCALES6) {
+        expect(f.introductions[loc], `${f.id} ${loc}`).not.toMatch(
+          /它是本民族的新年，但不在正月初一|看你取舍|未收录/,
+        );
+      }
+    }
+    const byId = new Map(ALL_ETHNIC.map((f) => [f.id, f]));
+    expect(byId.get("zn2-zhuang-sanyuesan")!.titles.vi).toBe(
+      "Lễ Tam nguyệt tam của người Tráng",
+    );
+    expect(byId.get("zn2-jing-hajie")!.titles.ko).toBe("경족 합절");
+    expect(byId.get("zn2-yao-panwang")!.titles.ko).toBe("요족 반왕절");
+    const english: Record<string, string> = {
+      "zn2-zhuang-sanyuesan": "Zhuang Third of the Third Month",
+      "zn2-li-sanyuesan": "Li Third of the Third Month",
+      "zn2-she-sanyuesan": "She Third of the Third Month",
+      "xn-buyi-sanyuesan": "Buyei Third of the Third Month",
+      "xn-miao-siyueba": "Miao Eighth of the Fourth Month",
+      "zn2-tujia-liuyueliu": "Tujia Sixth of the Sixth Month",
+      "xn-buyi-liuyueliu": "Buyei Sixth of the Sixth Month",
+      "xn-bai-sanyuejie": "Bai Third-Month Fair",
+    };
+    for (const [id, title] of Object.entries(english)) {
+      expect(byId.get(id)!.titles.en, id).toBe(title);
+    }
+  });
+
+  it("uses the Zhongnan name and zn2- identifiers in every locale", () => {
+    const labels = {
+      "zh-CN": "中南",
+      "zh-TW": "中南",
+      ja: "中南",
+      ko: "중남",
+      vi: "Trung Nam",
+      en: "Central-South China",
+    } as const;
+    for (const loc of LOCALES6) {
+      expect(t(loc, "settings.packs.zhongnan")).toBe(labels[loc]);
+      expect(t(loc, "category.zhongnan")).toBe(labels[loc]);
+    }
+    for (const f of ZHONGNAN_FESTIVALS) {
+      expect(f.id).toMatch(/^zn2-/);
+      expect(f.image).toBe(`/festivals/${f.id}.webp`);
+    }
+    expect(DEFAULT_SETTINGS.packZhongnan).toBe(false);
   });
 });
