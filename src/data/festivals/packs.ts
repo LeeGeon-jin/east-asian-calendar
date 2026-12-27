@@ -7,12 +7,16 @@ import type { FestivalEntry, FestivalPackId } from "./schema";
  * Kept separate from the four base regional calendars
  * (cn mixed / kr #FF375F / vi #30D158 / jp #FF9F0A).
  * Hakka uses traditional indigo-violet `#6D4C9E`.
+ * Guangfu uses kapok crimson `#B8336A`.
+ * Mindong uses Minjiang sea-cyan `#1B7A8C`.
  * Mahayana Buddhist uses warm saffron/amber gold `#C99716`.
  */
 export const PACK_COLORS: Record<FestivalPackId, string> = {
   chaoshan: "#C45C26",
   "minnan-taiwan": "#2F6FED",
   hakka: "#6D4C9E",
+  guangfu: "#B8336A",
+  mindong: "#1B7A8C",
   buddhist: "#C99716",
   daoist: "#0F8A6B",
   ethnic: "#AC8E68",
@@ -26,6 +30,8 @@ export function packCategoryMessageKey(
   | "category.chaoshan"
   | "category.minnanTaiwan"
   | "category.hakka"
+  | "category.guangfu"
+  | "category.mindong"
   | "category.buddhist"
   | "category.daoist"
   | "category.ethnic"
@@ -37,6 +43,10 @@ export function packCategoryMessageKey(
       return "category.minnanTaiwan";
     case "hakka":
       return "category.hakka";
+    case "guangfu":
+      return "category.guangfu";
+    case "mindong":
+      return "category.mindong";
     case "buddhist":
       return "category.buddhist";
     case "daoist":

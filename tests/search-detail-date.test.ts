@@ -31,6 +31,9 @@ const settings = {
   showRokuyo: true,
   packChaoshan: true,
   packMinnanTaiwan: true,
+  packHakka: false,
+  packGuangfu: false,
+  packMindong: false,
   packBuddhist: true,
 };
 
@@ -176,6 +179,15 @@ describe("Search → EventDetailSheet date resolution", () => {
     expect(open?.ymd).toBe(ymd);
     const items = itemsForGregorianDate(ymd!, "cn", "zh-CN", settings, []);
     expect(items.map((i) => i.id)).toContain("cs-guangumen");
+
+    const qinglong = active.find((f) => f.id === "cs-qinglong-miaohui");
+    expect(qinglong).toBeTruthy();
+    const qYmd = gregorianYmdForFestivalEntry(qinglong!, TODAY, "cn");
+    expect(qYmd).not.toBe(TODAY);
+    expect(searchDetailOpenForFestival(qinglong!, TODAY, "cn")?.ymd).toBe(qYmd);
+    expect(
+      itemsForGregorianDate(qYmd!, "cn", "zh-CN", settings, []).map((i) => i.id),
+    ).toContain("cs-qinglong-miaohui");
   });
 
   it("keeps Korean Dongji / Hansik rules when resolving from Search", () => {
@@ -183,6 +195,8 @@ describe("Search → EventDetailSheet date resolution", () => {
       packChaoshan: false,
       packMinnanTaiwan: false,
       packHakka: false,
+      packGuangfu: false,
+      packMindong: false,
       packBuddhist: false,
       packDaoist: false,
     }).find((f) => f.id === "kr-dongji")!;
@@ -190,6 +204,8 @@ describe("Search → EventDetailSheet date resolution", () => {
       packChaoshan: false,
       packMinnanTaiwan: false,
       packHakka: false,
+      packGuangfu: false,
+      packMindong: false,
       packBuddhist: false,
       packDaoist: false,
     }).find((f) => f.id === "kr-hansik")!;

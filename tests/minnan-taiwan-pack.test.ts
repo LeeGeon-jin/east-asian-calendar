@@ -124,6 +124,8 @@ describe("Minnan·Taiwan regional folk pack", () => {
         packChaoshan: false,
         packMinnanTaiwan: false,
         packHakka: false,
+        packGuangfu: false,
+        packMindong: false,
         packBuddhist: false,
         packDaoist: false,
       }),

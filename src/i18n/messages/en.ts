@@ -53,6 +53,8 @@ const en = {
   "settings.packs.chaoshan": "Chaoshan",
   "settings.packs.minnanTaiwan": "Minnan · Taiwan",
   "settings.packs.hakka": "Hakka",
+  "settings.packs.guangfu": "Guangfu",
+  "settings.packs.mindong": "Min Dong",
   "settings.packs.ethnic": "Chinese Ethnic Minorities",
   "settings.packs.ethnic.hint":
     "Related festivals will be configured here in a later update.",
@@ -180,6 +182,8 @@ const en = {
   "category.chaoshan": "Chaoshan",
   "category.minnanTaiwan": "Minnan · Taiwan",
   "category.hakka": "Hakka",
+  "category.guangfu": "Guangfu",
+  "category.mindong": "Min Dong",
   "category.buddhist": "Mahayana Buddhism",
   "category.daoist": "Taoist",
   "category.ethnic": "Chinese Ethnic Minorities",

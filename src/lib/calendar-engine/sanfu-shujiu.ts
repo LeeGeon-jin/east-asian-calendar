@@ -4,6 +4,10 @@ import type { CalendarSystem } from "./types";
 
 /** Heavenly stem 庚 — Sanfu Geng-day rule (every 10 days). */
 const GENG = "庚";
+/** Heavenly stem 戊 — Autumn/Spring She Day (社日) rule. */
+const WU = "戊";
+/** 立秋 solar-term index (am-lich). */
+const LIQIU_INDEX = 9;
 
 const SANFU_IDS = ["ss-chufu", "ss-zhongfu", "ss-mofu"] as const;
 const SHUJIU_IDS = [
@@ -38,8 +42,33 @@ export interface SanfuShujiuOccurrence {
   date: string;
 }
 
-function isGengDay(ymd: string): boolean {
-  return getDayStemBranchHanzi(ymd).startsWith(GENG);
+function dayStartsWithStem(ymd: string, stem: string): boolean {
+  return getDayStemBranchHanzi(ymd).startsWith(stem);
+}
+
+/**
+ * N-th day whose heavenly stem equals `stem`, on or after `startYmd`
+ * (inclusive). If `startYmd` itself matches, it counts as the 1st.
+ */
+export function findNthStemDayOnOrAfter(
+  startYmd: string,
+  stem: string,
+  n: number,
+): string {
+  if (n < 1) throw new Error(`n must be >= 1, got ${n}`);
+  if (!stem) throw new Error("stem must be non-empty");
+  let ymd = startYmd;
+  let count = 0;
+  for (let i = 0; i < 80; i++) {
+    if (dayStartsWithStem(ymd, stem)) {
+      count += 1;
+      if (count === n) return ymd;
+    }
+    ymd = addGregorianDays(ymd, 1);
+  }
+  throw new Error(
+    `No ${n}-th ${stem} day within 80 days of ${startYmd}`,
+  );
 }
 
 /**
@@ -47,17 +76,20 @@ function isGengDay(ymd: string): boolean {
  * If `startYmd` itself is a Geng day, it counts as the 1st.
  */
 export function findNthGengDayOnOrAfter(startYmd: string, n: number): string {
-  if (n < 1) throw new Error(`n must be >= 1, got ${n}`);
-  let ymd = startYmd;
-  let count = 0;
-  for (let i = 0; i < 80; i++) {
-    if (isGengDay(ymd)) {
-      count += 1;
-      if (count === n) return ymd;
-    }
-    ymd = addGregorianDays(ymd, 1);
+  return findNthStemDayOnOrAfter(startYmd, GENG, n);
+}
+
+/**
+ * Autumn She Day (秋社): the 5th 戊 day on or after Beginning of Autumn
+ * (立秋, solar-term index 9) in the given Gregorian year / calendar TZ.
+ */
+export function getAutumnSheDay(year: number, system: CalendarSystem): string {
+  const terms = getSolarTerms(year, system);
+  const liqiu = terms.find((t) => t.index === LIQIU_INDEX);
+  if (!liqiu) {
+    throw new Error(`立秋 missing for ${year} (${system})`);
   }
-  throw new Error(`No ${n}-th Geng day within 80 days of ${startYmd}`);
+  return findNthStemDayOnOrAfter(liqiu.date, WU, 5);
 }
 
 function daysBetween(a: string, b: string): number {

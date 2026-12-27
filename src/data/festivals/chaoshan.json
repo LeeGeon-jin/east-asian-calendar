@@ -36,6 +36,42 @@
     "imageCredit": "storyvillegirl · CC BY-SA 2.0 · Wikimedia Commons"
   },
   {
+    "id": "cs-yangmei-huoba",
+    "traditionalMonth": 1,
+    "traditionalDay": 6,
+    "color": "#FF9F0A",
+    "image": "/festivals/cs-yangmei-huoba.webp",
+    "titles": {
+      "zh-CN": "阳美火把节",
+      "zh-TW": "陽美火把節",
+      "en": "Yangmei Torch Festival",
+      "ja": "陽美の火把節",
+      "ko": "양미 화파절",
+      "vi": "Lễ hội đuốc Dương Mỹ"
+    },
+    "hanzi": {
+      "zh-CN": "阳美火把节",
+      "zh-TW": "陽美火把節",
+      "en": "陽美火把節",
+      "ja": "陽美火把節",
+      "ko": "陽美火把節",
+      "vi": "節火把陽美"
+    },
+    "introductions": {
+      "zh-CN": "阳美火把节在正月初六（初五至初六尤盛），揭阳省级非遗，传承三百余年。万众擎火把接力巡村，以火驱邪祈福。岁首灯火连成龙，把合境平安写进春夜。",
+      "zh-TW": "陽美火把節在正月初六（初五至初六尤盛），揭陽省級非遺，傳承三百餘年。萬眾擎火把接力巡村，以火驅邪祈福。歲首燈火連成龍，把合境平安寫進春夜。",
+      "en": "Yangmei Torch Festival peaks on the sixth of the first traditional month (fifth to sixth). A Guangdong provincial ICH of Jieyang with three centuries of history, crowds pass torches village to village to drive out ill and pray for blessing. New-year flames form a living dragon and write peace into the spring night.",
+      "ja": "陽美の火把節は正月六日（五日〜六日が最盛）で、掲陽の省級無形文化遺産、三百年余りの伝統です。万人が松明を継いで村を巡り、火で邪を払い福を祈ります。歳首の灯火が龍のように連なり、境の平安を春の夜に記します。",
+      "ko": "양미 화파절은 정월 엿새（초닷새〜엿새가 가장 성함）로, 게양 성급 무형문화유산이며 삼백여 년의 전통입니다. 만인이 횃불을 이어 마을을 돌며 불로 사악을 쫓고 복을 빕니다. 세수 등불이 용처럼 이어져 경내 평안을 봄밤에 적습니다.",
+      "vi": "Lễ hội đuốc Dương Mỹ nhằm mùng sáu tháng Giêng (mùng năm–sáu nhất thịnh), di sản văn hóa phi vật thể cấp tỉnh ở Yết Dương, hơn ba trăm năm. Muôn người nối đuốc tuần thôn, lấy lửa trừ tà cầu phúc. Đuốc đầu năm nối thành rồng, ghi bình an cả cảnh vào đêm xuân."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Zhangmoon618 · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
     "id": "cs-renri",
     "traditionalMonth": 1,
     "traditionalDay": 7,
@@ -108,6 +144,42 @@
     "imageCredit": "Anonymous · Public domain · Wikimedia Commons"
   },
   {
+    "id": "cs-qiaolin-shaolong",
+    "traditionalMonth": 1,
+    "traditionalDay": 10,
+    "color": "#FF375F",
+    "image": "/festivals/cs-qiaolin-shaolong.webp",
+    "titles": {
+      "zh-CN": "乔林烟花火龙",
+      "zh-TW": "喬林煙花火龍",
+      "en": "Qiaolin Fireworks Dragon",
+      "ja": "喬林の煙花火龍",
+      "ko": "교림 연화화룡",
+      "vi": "Rồng pháo hoa Kiều Lâm"
+    },
+    "hanzi": {
+      "zh-CN": "乔林烟花火龙",
+      "zh-TW": "喬林煙花火龍",
+      "en": "喬林煙花火龍",
+      "ja": "喬林煙花火龍",
+      "ko": "喬林煙花火龍",
+      "vi": "煙花火龍喬林"
+    },
+    "introductions": {
+      "zh-CN": "乔林烟花火龙（烧龙）在正月初十晚，揭阳国家级非遗，六百余年。巨型烟花火龙燃放巡游，火树银花照夜空。龙腾岁首，把吉庆与勇气写进元宵前的狂欢。",
+      "zh-TW": "喬林煙花火龍（燒龍）在正月初十晚，揭陽國家級非遺，六百餘年。巨型煙花火龍燃放巡遊，火樹銀花照夜空。龍騰歲首，把吉慶與勇氣寫進元宵前的狂歡。",
+      "en": "Qiaolin’s fireworks dragon (“burning the dragon”) lights the night of the tenth of the first traditional month. A national ICH of Jieyang spanning six centuries, a giant pyrotechnic dragon is set ablaze and paraded, filling the sky with sparks. The dragon rises at year’s opening and writes festivity and courage into the revel before Yuanxiao.",
+      "ja": "喬林の煙花火龍（焼龍）は正月十日の夜。掲陽の国家級無形文化遺産で六百年余り。巨大な花火の龍を燃やし巡遊し、火樹銀花が夜空を照らします。歳首に龍が舞い、元宵前の賑わいに吉と勇気を記します。",
+      "ko": "교림 연화화룡（소룡）은 정월 열흘 밤입니다. 게양 국가급 무형문화유산으로 육백여 년. 거대한 불꽃 용을 피워 순행하며 불꽃이 밤하늘을 밝힙니다. 세수에 용이 올라, 원소 전 흥성함에 길함과 용기를 적습니다.",
+      "vi": "Rồng pháo hoa Kiều Lâm («đốt rồng») vào tối mùng mười tháng Giêng — di sản cấp quốc gia ở Yết Dương, hơn sáu trăm năm. Rồng pháo khổng lồ đốt tuần du, lửa hoa soi trời đêm. Rồng bay đầu năm, ghi cát khánh và dũng khí vào hội trước Nguyên tiêu."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "kevinmcgill · CC BY-SA 2.0 · Wikimedia Commons"
+  },
+  {
     "id": "cs-yinglaoye",
     "traditionalMonth": 1,
     "traditionalDay": 11,
@@ -144,6 +216,366 @@
     "imageCredit": "Zoemonday · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
+    "id": "cs-xingcaiqiao",
+    "traditionalMonth": 1,
+    "traditionalDay": 11,
+    "color": "#64D2FF",
+    "image": "/festivals/cs-xingcaiqiao.webp",
+    "titles": {
+      "zh-CN": "行彩桥·摸石狮",
+      "zh-TW": "行彩橋·摸石獅",
+      "en": "Walking the Colored Bridge · Touching the Stone Lion",
+      "ja": "彩橋を行く・石獅を撫でる",
+      "ko": "채교 걷기·석사자 만지기",
+      "vi": "Đi cầu màu · Sờ sư tử đá"
+    },
+    "hanzi": {
+      "zh-CN": "行彩桥·摸石狮",
+      "zh-TW": "行彩橋·摸石獅",
+      "en": "行彩橋·摸石獅",
+      "ja": "行彩橋・摸石獅",
+      "ko": "行彩橋·摸石獅",
+      "vi": "行彩橋·摸石獅"
+    },
+    "introductions": {
+      "zh-CN": "行彩桥在正月十一至十六，尤以十一「头彩」最盛，揭阳省级非遗。乡人踏彩桥、摸石狮祈子求顺。桥上行春，把新年的热闹与心愿叠在一步一步上。",
+      "zh-TW": "行彩橋在正月十一至十六，尤以十一「頭彩」最盛，揭陽省級非遺。鄉人踏彩橋、摸石獅祈子求順。橋上行春，把新年的熱鬧與心願疊在一步一步上。",
+      "en": "Walking the Colored Bridge runs from the eleventh to the sixteenth of the first traditional month, peaking on the eleventh “first bloom,” a provincial ICH of Jieyang. Villagers cross decorated bridges and touch stone lions to seek children and smooth fortune. Spring steps on the bridge stack New Year bustle and wishes one pace at a time.",
+      "ja": "行彩橋は正月十一日から十六日、とくに十一日の「頭彩」が最も盛んで、掲陽の省級無形文化遺産です。郷人は彩橋を渡り石獅を撫で、子授けと順調を祈ります。橋の上の春が、新年の賑わいと願いを一歩ずつ重ねます。",
+      "ko": "채교 걷기는 정월 열하루부터 열엿새, 특히 열하루 「두채」가 가장 성하며 게양 성급 무형문화유산입니다. 향인이 채색 다리를 건너 석사자를 만져 자손과 순조로움을 빕니다. 다리 위 봄이 새해 흥성과 소원을 한 걸음씩 겹칩니다.",
+      "vi": "Đi cầu màu từ mùng mười một đến mười sáu tháng Giêng, nhất là mười một «đầu thái» thịnh nhất — di sản cấp tỉnh Yết Dương. Hương dân bước cầu màu, sờ sư tử đá cầu tự cầu thuận. Xuân trên cầu xếp không khí năm mới và nguyện ước từng bước."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "CundiP · CC0 · Wikimedia Commons"
+  },
+  {
+    "id": "cs-dachanglong-hedeng",
+    "traditionalMonth": 1,
+    "traditionalDay": 15,
+    "color": "#FFD60A",
+    "image": "/festivals/cs-dachanglong-hedeng.webp",
+    "titles": {
+      "zh-CN": "大长陇贺灯",
+      "zh-TW": "大長隴賀燈",
+      "en": "Dachanglong Lantern Procession",
+      "ja": "大長隴の賀燈",
+      "ko": "대장롱 하등",
+      "vi": "Mừng đèn Đại Trường Lũng"
+    },
+    "hanzi": {
+      "zh-CN": "大长陇贺灯",
+      "zh-TW": "大長隴賀燈",
+      "en": "大長隴賀燈",
+      "ja": "大長隴賀燈",
+      "ko": "大長隴賀燈",
+      "vi": "賀燈大長隴"
+    },
+    "introductions": {
+      "zh-CN": "大长陇贺灯在正月十五，是潮汕百村元宵「营灯」的代表。万盏灯笼结成长龙巡村，祈添丁兴旺。灯火如龙，把元宵的喜庆写满巷陌。",
+      "zh-TW": "大長隴賀燈在正月十五，是潮汕百村元宵「營燈」的代表。萬盞燈籠結成長龍巡村，祈添丁興旺。燈火如龍，把元宵的喜慶寫滿巷陌。",
+      "en": "Dachanglong’s lantern greeting on the fifteenth of the first traditional month stands for Chaoshan’s hundred-village Yuanxiao “ying deng” processions. Thousands of lanterns form a long dragon touring the village to pray for more sons and prosperity. Lights like a dragon fill every lane with Yuanxiao joy.",
+      "ja": "大長隴の賀燈は正月十五日で、潮汕百村の元宵「営燈」を代表します。万の灯籠が長龍となり村を巡り、子孫繁盛を祈ります。灯火の龍が、元宵の喜びを巷に満します。",
+      "ko": "대장롱 하등은 정월 보름으로, 조산 백 마을 원소 「영등」을 대표합니다. 만 개의 등롱이 긴 용이 되어 마을을 돌며 자손 번성을 빕니다. 등불 용이 원소의 기쁨을 골목에 가득 채웁니다.",
+      "vi": "Mừng đèn Đại Trường Lũng nhằm rằm tháng Giêng — đại diện «doanh đăng» Nguyên tiêu trăm thôn Triều Sán. Vạn lồng đèn kết thành rồng dài tuần thôn, cầu thêm đinh hưng vượng. Đèn như rồng viết niềm vui Nguyên tiêu đầy ngõ."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Thyj · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "cs-chuanzhexiang",
+    "traditionalMonth": 1,
+    "traditionalDay": 16,
+    "color": "#30D158",
+    "image": "/festivals/cs-chuanzhexiang.webp",
+    "titles": {
+      "zh-CN": "穿蔗巷",
+      "zh-TW": "穿蔗巷",
+      "en": "Walking the Sugarcane Alley",
+      "ja": "蔗巷を穿つ",
+      "ko": "저항 통과",
+      "vi": "Chui hẻm mía"
+    },
+    "hanzi": {
+      "zh-CN": "穿蔗巷",
+      "zh-TW": "穿蔗巷",
+      "en": "穿蔗巷",
+      "ja": "穿蔗巷",
+      "ko": "穿蔗巷",
+      "vi": "穿蔗巷"
+    },
+    "introductions": {
+      "zh-CN": "穿蔗巷在正月十六，潮安溪口等村以甘蔗搭巷、挂灯笼，乡人穿巷祈福。寓意日子节节高。蔗香灯影里，把新年的步步高升写进巷道。",
+      "zh-TW": "穿蔗巷在正月十六，潮安溪口等村以甘蔗搭巷、掛燈籠，鄉人穿巷祈福。寓意日子節節高。蔗香燈影裡，把新年的步步高升寫進巷道。",
+      "en": "Walking the Sugarcane Alley falls on the sixteenth of the first traditional month. In Chao’an Xikou and like villages, canes form alleys hung with lanterns; neighbors pass through for blessing, wishing days that rise joint by joint like cane. Scent and lamplight write step-by-step ascent into the New Year lane.",
+      "ja": "穿蔗巷は正月十六日。潮安渓口などの村で甘蔗で巷を組み灯籠を掛け、郷人が巷を通って祈福します。日々が節ごとに高くなる願いです。蔗の香りと灯影の中、新年の歩みの高まりを巷に記します。",
+      "ko": "저항 통과는 정월 열엿새입니다. 조안 계구 등 마을에서 사탕수수로 골목을 세우고 등롱을 달며, 향인이 골목을 지나 복을 빕니다. 날이 마디마다 높아지길 바라는 뜻입니다. 수수 향과 등불 그림자에 새해 한 걸음 한 걸음 오름을 골목에 적습니다.",
+      "vi": "Chui hẻm mía nhằm mười sáu tháng Giêng. Thôn Khê Khẩu Triều An và làng lân cận dựng hẻm bằng mía, treo lồng đèn; hương dân xuyên hẻm cầu phúc, ví ngày tháng đốt đốt cao. Hương mía bóng đèn ghi bước cao dần năm mới vào ngõ."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Thamizhpparithi Maari · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "cs-saidazhu",
+    "traditionalMonth": 1,
+    "traditionalDay": 17,
+    "color": "#FF2D55",
+    "image": "/festivals/cs-saidazhu.webp",
+    "titles": {
+      "zh-CN": "冠山赛大猪",
+      "zh-TW": "冠山賽大豬",
+      "en": "Guanshan Grand Pig Contest",
+      "ja": "冠山の賽大豬",
+      "ko": "관산 시대저",
+      "vi": "Hội thi heo lớn Quán Sơn"
+    },
+    "hanzi": {
+      "zh-CN": "冠山赛大猪",
+      "zh-TW": "冠山賽大豬",
+      "en": "冠山賽大豬",
+      "ja": "冠山賽大豬",
+      "ko": "冠山賽大豬",
+      "vi": "賽大豬冠山"
+    },
+    "introductions": {
+      "zh-CN": "冠山赛大猪在正月十七，澄海自清同治年间传承至今。数百头披红戴花大猪列阵祭祖庆丰。牲礼如山，把对祖先与年成的敬意摆上村埕。",
+      "zh-TW": "冠山賽大豬在正月十七，澄海自清同治年間傳承至今。數百頭披紅戴花大豬列陣祭祖慶豐。牲禮如山，把對祖先與年成的敬意擺上村埕。",
+      "en": "Guanshan’s grand pig contest on the seventeenth of the first traditional month has continued in Chenghai since the Tongzhi years of Qing. Hundreds of pigs draped in red and flowers line up for ancestral rites and harvest thanks. Offerings pile like hills, setting reverence for ancestors and the year’s yield on the village ground.",
+      "ja": "冠山の賽大豬は正月十七日。澄海では清の同治年間から今に伝わります。数百頭の紅と花を着けた大豚が列をなし、祖先を祭り豊年を祝います。牲礼が山のようで、祖先と年成への敬意を村の広場に並べます。",
+      "ko": "관산 시대저는 정월 열이렛날입니다. 징해에서는 청 동치 연간부터 오늘까지 이어집니다. 수백 마리 붉은 천과 꽃을 단 큰 돼지가 줄 지어 조상을 제사하고 풍년을 축하합니다. 생례가 산처럼 쌓여, 조상과 한 해 소출에 대한 공경을 마을 마당에 올립니다.",
+      "vi": "Hội thi heo lớn Quán Sơn nhằm mười bảy tháng Giêng — Trừng Hải truyền từ niên hiệu Đồng Trị nhà Thanh đến nay. Hàng trăm heo lớn phủ đỏ đội hoa xếp hàng tế tổ mừng được mùa. Lễ sinh như núi, đặt lòng kính tổ tiên và năm được mùa lên sân làng."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Sin-siōng · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "cs-yanzao-tuoshen",
+    "traditionalMonth": 1,
+    "traditionalDay": 21,
+    "color": "#BF5AF2",
+    "image": "/festivals/cs-yanzao-tuoshen.webp",
+    "titles": {
+      "zh-CN": "盐灶拖神",
+      "zh-TW": "鹽竈拖神",
+      "en": "Yanzao Deity Dragging",
+      "ja": "塩竈の拖神",
+      "ko": "염조 타신",
+      "vi": "Kéo thần Diêm Táo"
+    },
+    "hanzi": {
+      "zh-CN": "盐灶拖神",
+      "zh-TW": "鹽竈拖神",
+      "en": "鹽竈拖神",
+      "ja": "塩竈拖神",
+      "ko": "鹽竈拖神",
+      "vi": "拖神鹽竈"
+    },
+    "introductions": {
+      "zh-CN": "盐灶拖神（辑老爷）在正月廿一至廿二，澄海闻名海内外的潮汕武营奇观。青壮年合力拖神轿祈福护境。锣鼓与号子里，把勇气与信仰拖进新岁。",
+      "zh-TW": "鹽竈拖神（輯老爺）在正月廿一至廿二，澄海聞名海內外的潮汕武營奇觀。青壯年合力拖神轎祈福護境。鑼鼓與號子裡，把勇氣與信仰拖進新歲。",
+      "en": "Yanzao deity dragging (“gathering the lords”) on the twenty-first to twenty-second of the first traditional month is Chenghai’s famed martial Chaoshan spectacle. Young men haul the god sedan for blessing and protection. In gongs and work chants, courage and faith are dragged into the new year.",
+      "ja": "塩竈の拖神（輯老爷）は正月二十一〜二十二日。澄海の海内外に名高い潮汕の武営の奇観です。青壮年が力を合わせ神轎を曳き、福を祈り境を護ります。鑼鼓と掛け声の中、勇気と信仰を新歳へ曳きます。",
+      "ko": "염조 타신（집노야）은 정월 스무하루〜스무이틀입니다. 징해에서 해내외에 이름난 조산 무영의 장관입니다. 청장년이 힘을 모아 신교를 끌어 복을 빌고 경계를 지킵니다. 징북과 구호 속에 용기와 신앙을 새해로 끌어들입니다.",
+      "vi": "Kéo thần Diêm Táo («tập Lão Gia») nhằm hai mươi mốt–hai mươi hai tháng Giêng — kỳ quan võ doanh Triều Sán nổi tiếng trong ngoài ở Trừng Hải. Trai tráng hợp lực kéo kiệu thần cầu phúc hộ cảnh. Trong trống chiêng và hô hiệu, kéo dũng khí và tín ngưỡng vào năm mới."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Kbseah · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "cs-jieyang-chenghuang",
+    "traditionalMonth": 1,
+    "traditionalDay": 23,
+    "color": "#AF52DE",
+    "image": "/festivals/cs-jieyang-chenghuang.webp",
+    "titles": {
+      "zh-CN": "揭阳城隍出巡",
+      "zh-TW": "揭陽城隍出巡",
+      "en": "Jieyang City God Procession",
+      "ja": "掲陽城隍の出巡",
+      "ko": "게양 성황 출순",
+      "vi": "Thành Hoàng Yết Dương xuất tuần"
+    },
+    "hanzi": {
+      "zh-CN": "揭阳城隍出巡",
+      "zh-TW": "揭陽城隍出巡",
+      "en": "揭陽城隍出巡",
+      "ja": "掲陽城隍出巡",
+      "ko": "揭陽城隍出巡",
+      "vi": "出巡城隍揭陽"
+    },
+    "introductions": {
+      "zh-CN": "揭阳城隍老爷出巡在正月廿三，榕城城隍庙盛大巡游，贯穿进贤门与古城街巷。城隍护城，把一方秩序与平安抬进春日人潮。",
+      "zh-TW": "揭陽城隍老爺出巡在正月廿三，榕城城隍廟盛大巡遊，貫穿進賢門與古城街巷。城隍護城，把一方秩序與平安抬進春日人潮。",
+      "en": "Jieyang’s City God procession on the twenty-third of the first traditional month leaves Rongcheng’s City God Temple in grand tour through Jinxian Gate and the old-city lanes. The City God guards the walls and carries local order and peace into the spring crowds.",
+      "ja": "掲陽城隍老爷の出巡は正月二十三日。榕城の城隍廟から盛大に巡り、進賢門と古城の街巷を貫きます。城隍が城を護り、一方の秩序と平安を春の人波へ舁きます。",
+      "ko": "게양 성황 출순은 정월 스무사흗날입니다. 용성 성황묘에서 성대히 순행하며 진현문과 고성 골목을 관통합니다. 성황이 성을 지켜, 한 지역의 질서와 평안을 봄 인파로 메고 갑니다.",
+      "vi": "Thành Hoàng Yết Dương xuất tuần nhằm hai mươi ba tháng Giêng. Miếu Thành Hoàng Dung Thành tuần du lớn, xuyên cửa Tiến Hiền và phố cổ. Thành Hoàng hộ thành, khiêng trật tự và bình an một phương vào dòng người mùa xuân."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Thyj · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "cs-qinglong-miaohui",
+    "traditionalMonth": 1,
+    "traditionalDay": 24,
+    "color": "#5856D6",
+    "image": "/festivals/cs-qinglong-miaohui.webp",
+    "titles": {
+      "zh-CN": "青龙古庙庙会",
+      "zh-TW": "青龍古廟廟會",
+      "en": "Qinglong Ancient Temple Fair",
+      "ja": "青龍古廟の廟会",
+      "ko": "청룡고묘 묘회",
+      "vi": "Hội miếu Thanh Long cổ"
+    },
+    "hanzi": {
+      "zh-CN": "青龙古庙庙会",
+      "zh-TW": "青龍古廟廟會",
+      "en": "青龍古廟廟會",
+      "ja": "青龍古廟廟會",
+      "ko": "青龍古廟廟會",
+      "vi": "廟會青龍古廟"
+    },
+    "introductions": {
+      "zh-CN": "青龙古庙庙会（营大老爷）在正月廿四，广东省非遗，海内外潮人最盛大庙会之一，奉安济圣王。锣鼓神轿连天，把乡情与护境之心聚到韩江之畔。",
+      "zh-TW": "青龍古廟廟會（營大老爺）在正月廿四，廣東省非遺，海內外潮人最盛大廟會之一，奉安濟聖王。鑼鼓神轎連天，把鄉情與護境之心聚到韓江之畔。",
+      "en": "Qinglong Ancient Temple Fair (“ying the great lord”) on the twenty-fourth of the first traditional month is Guangdong ICH and among the greatest temple fairs for Chaoshan people worldwide, honoring Anji Shengwang. Gongs and god sedans fill the sky, gathering homesickness and the will to guard the land beside the Han River.",
+      "ja": "青龍古廟の廟会（営大老爷）は正月二十四日。広東省の無形文化遺産で、海内外の潮人にとって最も盛大な廟会の一つ、安済聖王を奉じます。鑼鼓と神轎が天を連ね、郷愁と護境の心を韓江のほとりに集めます。",
+      "ko": "청룡고묘 묘회（영대노야）는 정월 스무나흘입니다. 광둥성 무형문화유산으로, 해내외 조인에게 가장 성대한 묘회 중 하나이며 안제성왕을 받듭니다. 징북과 신교가 하늘을 이어, 향수와 호경의 마음을 한강 기슭에 모읍니다.",
+      "vi": "Hội miếu Thanh Long cổ («doanh đại Lão Gia») nhằm hai mươi bốn tháng Giêng — di sản Quảng Đông, một trong những hội miếu lớn nhất của người Triều trong ngoài, phụng An Tế Thánh Vương. Trống chiêng kiệu thần nối trời, tụ lòng hương và hộ cảnh bên sông Hàn."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Zhangzhugang · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "cs-touya",
+    "traditionalMonth": 2,
+    "traditionalDay": 2,
+    "color": "#AC8E68",
+    "image": "/festivals/cs-touya.webp",
+    "titles": {
+      "zh-CN": "头牙·伯爷生",
+      "zh-TW": "頭牙·伯爺生",
+      "en": "First Ya · Earth Uncle’s Birthday",
+      "ja": "頭牙・伯爺生",
+      "ko": "두아·백야생",
+      "vi": "Đầu Nha · Sinh nhật Bá Gia"
+    },
+    "hanzi": {
+      "zh-CN": "头牙·伯爷生",
+      "zh-TW": "頭牙·伯爺生",
+      "en": "頭牙·伯爺生",
+      "ja": "頭牙・伯爺生",
+      "ko": "頭牙·伯爺生",
+      "vi": "頭牙·生伯爺"
+    },
+    "introductions": {
+      "zh-CN": "头牙在二月初二，亦称伯爷生，潮汕商铺与各乡土地伯公诞辰。备三牲粿品开牙祭，祈生意兴隆、合境平安。牙祭开春，把对土地与营生的敬意摆上案。",
+      "zh-TW": "頭牙在二月初二，亦稱伯爺生，潮汕商鋪與各鄉土地伯公誕辰。備三牲粿品開牙祭，祈生意興隆、合境平安。牙祭開春，把對土地與營生的敬意擺上案。",
+      "en": "First Ya on the second of the second traditional month — also Earth Uncle’s birthday — honors Chaoshan shop and village Tudigong. Meat, kueh and the year’s first ya rite seek thriving trade and neighborhood peace. Spring’s opening ya sets reverence for land and livelihood on the altar.",
+      "ja": "頭牙は二月二日、伯爺生ともいい、潮汕の商舗と各郷の土地伯公の誕辰です。三牲と粿を備え牙祭を開き、商売繁盛と境の平安を祈ります。春の初めの牙祭が、土地と生業への敬意を案に載せます。",
+      "ko": "두아는 이월 초이틀, 백야생이라고도 하며 조산 상점과 마을 토지백공의 탄신입니다. 삼생과 떡을 올리고 아제를 열어 장사 흥성과 경내 평안을 빕니다. 봄을 여는 아제가 토지와 생업에 대한 공경을 상 위에 올립니다.",
+      "vi": "Đầu Nha nhằm mùng hai tháng Hai, cũng gọi sinh nhật Bá Gia — đản thổ địa bá công cửa hàng và các hương Triều Sán. Bày tam sinh bánh mở nha tế, cầu làm ăn hưng thịnh và bình an cả cảnh. Nha tế mở xuân đặt lòng kính đất và sinh kế lên án."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "David Boté Estrada · CC BY-SA 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "cs-shuangzhong",
+    "traditionalMonth": 2,
+    "traditionalDay": 10,
+    "color": "#FF453A",
+    "image": "/festivals/cs-shuangzhong.webp",
+    "titles": {
+      "zh-CN": "双忠圣王巡游",
+      "zh-TW": "雙忠聖王巡遊",
+      "en": "Shuangzhong Sage Kings Procession",
+      "ja": "雙忠聖王の巡遊",
+      "ko": "쌍충성왕 순유",
+      "vi": "Tuần du Song Trung Thánh Vương"
+    },
+    "hanzi": {
+      "zh-CN": "双忠圣王巡游",
+      "zh-TW": "雙忠聖王巡遊",
+      "en": "雙忠聖王巡遊",
+      "ja": "雙忠聖王巡遊",
+      "ko": "雙忠聖王巡遊",
+      "vi": "巡遊雙忠聖王"
+    },
+    "introductions": {
+      "zh-CN": "双忠圣王巡游在二月初十，潮阳棉城核心信仰张巡、许远，盛大巡游配英歌舞。忠烈护境，把家国气节写进春日锣鼓。",
+      "zh-TW": "雙忠聖王巡遊在二月初十，潮陽棉城核心信仰張巡、許遠，盛大巡遊配英歌舞。忠烈護境，把家國氣節寫進春日鑼鼓。",
+      "en": "The Shuangzhong Sage Kings procession on the tenth of the second traditional month centers Chaoyang Miancheng’s faith in Zhang Xun and Xu Yuan, with grand touring and Yingge dance. Loyal martyrs guard the land and write civic courage into spring gongs and drums.",
+      "ja": "雙忠聖王の巡遊は二月十日。潮陽棉城の核となる信仰・張巡と許遠を、盛大な巡遊と英歌舞で奉じます。忠烈が境を護り、家国の気節を春の鑼鼓に記します。",
+      "ko": "쌍충성왕 순유는 이월 초열흘입니다. 조양 면성의 핵심 신앙 장순·허원을 성대한 순행과 영가무로 모십니다. 충렬이 경계를 지켜, 나라와 집의 기개를 봄 징북에 적습니다.",
+      "vi": "Tuần du Song Trung Thánh Vương nhằm mùng mười tháng Hai — tín ngưỡng cốt lõi miên thành Triều Dương với Trương Tuần, Hứa Viễn; tuần du lớn kèm Anh Ca. Trung liệt hộ cảnh, ghi khí tiết nhà nước vào trống chiêng mùa xuân."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Ixioini · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "cs-guanyin",
+    "traditionalMonth": 2,
+    "traditionalDay": 19,
+    "color": "#5AC8FA",
+    "image": "/festivals/cs-guanyin.webp",
+    "titles": {
+      "zh-CN": "观音生·阿娘生",
+      "zh-TW": "觀音生·阿娘生",
+      "en": "Guanyin’s Birthday · A-Niang’s Day",
+      "ja": "観音生・阿娘生",
+      "ko": "관음성·아낭생",
+      "vi": "Sinh nhật Quan Âm · Ngày A Nương"
+    },
+    "hanzi": {
+      "zh-CN": "观音生·阿娘生",
+      "zh-TW": "觀音生·阿娘生",
+      "en": "觀音生·阿娘生",
+      "ja": "観音生・阿娘生",
+      "ko": "觀音生·阿娘生",
+      "vi": "生觀音·生阿娘"
+    },
+    "introductions": {
+      "zh-CN": "观音生在二月十九，潮汕妇孺最重视的「阿娘生」。备斋果香花拜观音，祈慈航普度、家宅安宁。一炷清香，把慈悲与守护托付给阿娘。",
+      "zh-TW": "觀音生在二月十九，潮汕婦孺最重視的「阿娘生」。備齋果香花拜觀音，祈慈航普度、家宅安寧。一炷清香，把慈悲與守護託付給阿娘。",
+      "en": "Guanyin’s birthday on the nineteenth of the second traditional month is Chaoshan women’s and children’s treasured “A-Niang’s day.” Fruit, incense and flowers honor Guanyin for compassionate ferrying and household calm. One stick of pure incense entrusts mercy and protection to A-Niang.",
+      "ja": "観音生は二月十九日。潮汕の婦女子が最も大切にする「阿娘生」です。斎果と香花を備え観音を拝み、慈航普度と家宅の安寧を祈ります。一炷の清香が、慈悲と守護を阿娘に託します。",
+      "ko": "관음성은 이월 열아흐레로, 조산 부녀와 아이가 가장 중히 여기는 「아낭생」입니다. 재과와 향화로 관음을 배알하며 자항보도와 집안 안녕을 빕니다. 맑은 향 한 줄기가 자비와 수호를 아낭께 맡깁니다.",
+      "vi": "Sinh nhật Quan Âm nhằm mười chín tháng Hai — «ngày A Nương» phụ nữ trẻ em Triều Sán coi trọng nhất. Bày trái chay hương hoa bái Quan Âm, cầu từ hàng phổ độ và nhà yên. Một nén hương trong gửi từ bi và che chở cho A Nương."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Thyj · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
     "id": "cs-sanshan-1",
     "traditionalMonth": 2,
     "traditionalDay": 25,
@@ -178,6 +610,42 @@
     "isLeapMonth": false,
     "flags": {},
     "imageCredit": "三猎 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "cs-dadaogong",
+    "traditionalMonth": 3,
+    "traditionalDay": 15,
+    "color": "#34C759",
+    "image": "/festivals/cs-dadaogong.webp",
+    "titles": {
+      "zh-CN": "保生大帝诞·大道公生",
+      "zh-TW": "保生大帝誕·大道公生",
+      "en": "Baosheng Emperor’s Birthday · Dadao Gong",
+      "ja": "保生大帝誕・大道公生",
+      "ko": "보생대제탄·대도공생",
+      "vi": "Đản Bảo Sinh Đại Đế · Sinh nhật Đại Đạo Công"
+    },
+    "hanzi": {
+      "zh-CN": "保生大帝诞·大道公生",
+      "zh-TW": "保生大帝誕·大道公生",
+      "en": "保生大帝誕·大道公生",
+      "ja": "保生大帝誕・大道公生",
+      "ko": "保生大帝誕·大道公生",
+      "vi": "誕保生大帝·生大道公"
+    },
+    "introductions": {
+      "zh-CN": "保生大帝诞在三月十五，潮汕尊称「大道公」，医神信仰极盛。备香花药茶酬神，祈祛病延年。春深医香，把对健康的托付放在大道公案前。",
+      "zh-TW": "保生大帝誕在三月十五，潮汕尊稱「大道公」，醫神信仰極盛。備香花藥茶酬神，祈祛病延年。春深醫香，把對健康的託付放在大道公案前。",
+      "en": "Baosheng Emperor’s birthday on the fifteenth of the third traditional month — Chaoshan’s revered “Dadao Gong” — is a flourishing medicine-god feast. Flowers and herbal tea repay the deity and seek health and long years. Deep-spring medicinal scent sets trust in wellness before Dadao Gong’s altar.",
+      "ja": "保生大帝誕は三月十五日。潮汕では「大道公」と尊び、医神信仰が極めて盛んです。香花と薬茶を備え神に報い、病を去り年を延べることを祈ります。春深い医香が、健康への託しを大道公の案前に置きます。",
+      "ko": "보생대제탄은 삼월 보름입니다. 조산에서는 「대도공」이라 높이며 의신 신앙이 매우 성합니다. 향화와 약차로 신에 보답하고 병 없앰과 장수를 빕니다. 깊은 봄 의향이 건강에 대한 부탁을 대도공 상 앞에 둡니다.",
+      "vi": "Đản Bảo Sinh Đại Đế nhằm rằm tháng Ba — Triều Sán tôn «Đại Đạo Công», tín ngưỡng y thần cực thịnh. Bày hương hoa trà thuốc đáp thần, cầu trừ bệnh kéo tuổi. Hương thuốc giữa xuân gửi lòng nhờ sức khỏe trước án Đại Đạo Công."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Suzuki1314 · CC BY 3.0 · Wikimedia Commons"
   },
   {
     "id": "cs-taiyanggong",
@@ -324,6 +792,42 @@
     "imageCredit": "Auongkinghe · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
+    "id": "cs-guanye",
+    "traditionalMonth": 5,
+    "traditionalDay": 13,
+    "color": "#FF9F0A",
+    "image": "/festivals/cs-guanye.webp",
+    "titles": {
+      "zh-CN": "关爷生",
+      "zh-TW": "關爺生",
+      "en": "Lord Guan’s Birthday",
+      "ja": "関爺生",
+      "ko": "관야생",
+      "vi": "Sinh nhật Quan Gia"
+    },
+    "hanzi": {
+      "zh-CN": "关爷生",
+      "zh-TW": "關爺生",
+      "en": "關爺生",
+      "ja": "関爺生",
+      "ko": "關爺生",
+      "vi": "生關爺"
+    },
+    "introductions": {
+      "zh-CN": "关爷生在五月十三，潮汕商帮与乡里极为隆重的关帝诞。演戏酬神、备三牲，祈忠义护佑、行商顺利。夏日香火，把义气与信用托付给关爷。",
+      "zh-TW": "關爺生在五月十三，潮汕商幫與鄉里極為隆重的關帝誕。演戲酬神、備三牲，祈忠義護佑、行商順利。夏日香火，把義氣與信用託付給關爺。",
+      "en": "Lord Guan’s birthday on the thirteenth of the fifth traditional month is among Chaoshan merchants’ and villages’ grandest Guandi feasts. Opera, meat offerings and prayers seek loyal protection and smooth trade. Summer incense entrusts honor and credit to Lord Guan.",
+      "ja": "関爺生は五月十三日。潮汕の商幇と郷里で極めて鄭重な関帝誕です。芝居で神に報い三牲を備え、忠義の加護と商いの順調を祈ります。夏の香火が、義気と信用を関爺に託します。",
+      "ko": "관야생은 오월 열사흘로, 조산 상방과 향리에서 매우 성대한 관제탄입니다. 연희로 신에 보답하고 삼생을 올리며 충의의 가호와 장사의 순조로움을 빕니다. 여름 향화가 의기와 신용을 관야께 맡깁니다.",
+      "vi": "Sinh nhật Quan Gia nhằm mười ba tháng Năm — vía Quan Đế thương bang và hương lý Triều Sán rất trọng. Diễn tuồng đáp thần, bày tam sinh, cầu trung nghĩa hộ trì và buôn bán thuận. Hương hỏa mùa hạ gửi nghĩa khí và tín dụng cho Quan Gia."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Ixioini · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
     "id": "cs-wugu",
     "traditionalMonth": 6,
     "traditionalDay": 15,
@@ -358,6 +862,42 @@
     "isLeapMonth": false,
     "flags": {},
     "imageCredit": "Mo son · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "cs-bannianjie",
+    "traditionalMonth": 6,
+    "traditionalDay": 15,
+    "color": "#FFD60A",
+    "image": "/festivals/cs-bannianjie.webp",
+    "titles": {
+      "zh-CN": "半年节·吃半年圆",
+      "zh-TW": "半年節·吃半年圓",
+      "en": "Half-Year Festival · Half-Year Round Dumplings",
+      "ja": "半年節・半年圓",
+      "ko": "반년절·반년원",
+      "vi": "Tết nửa năm · Bánh tròn nửa năm"
+    },
+    "hanzi": {
+      "zh-CN": "半年节·半年圆",
+      "zh-TW": "半年節·半年圓",
+      "en": "半年節·半年圓",
+      "ja": "半年節・半年圓",
+      "ko": "半年節·半年圓",
+      "vi": "節半年·圓半年"
+    },
+    "introductions": {
+      "zh-CN": "半年节在六月十五，潮汕特有岁时节，与五谷母生同日。家家煮甜丸「半年圆」庆一年过半，祈下半年顺遂。甜圆入口，把岁半的团圆与盼望咽下肚。",
+      "zh-TW": "半年節在六月十五，潮汕特有歲時節，與五穀母生同日。家家煮甜丸「半年圓」慶一年過半，祈下半年順遂。甜圓入口，把歲半的團圓與盼望嚥下肚。",
+      "en": "Half-Year Festival on the fifteenth of the sixth traditional month is a Chaoshan seasonal feast, sharing the day with the Grain Mother’s birthday. Families cook sweet “half-year rounds” to mark the year’s midpoint and pray for a smooth second half. Sweet dumplings swallow reunion and hope at midyear.",
+      "ja": "半年節は六月十五日。潮汕特有の歳時の節で、五穀母生と同日です。家ごとに甘い「半年圓」を煮て一年の半ばを祝い、後半の順調を祈ります。甘い圓が、歳半の団らんと願いを腹に収めます。",
+      "ko": "반년절은 유월 보름으로, 조산 특유의 세시 명절이며 오곡모생과 같은 날입니다. 집집마다 단맛 「반년원」을 삶아 한 해의 절반을 축하하고 하반기의 순조로움을 빕니다. 단 환이 세반의 단란과 바람을 뱃속에 담습니다.",
+      "vi": "Tết nửa năm nhằm rằm tháng Sáu — tiết tuổi thời đặc hữu Triều Sán, cùng ngày với sinh nhật Mẫu Ngũ Cốc. Nhà nhà nấu viên ngọt «bánh tròn nửa năm» mừng nửa năm qua, cầu nửa sau thuận. Viên ngọt nuốt đoàn viên và mong chờ giữa năm."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "LHD · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
     "id": "cs-sanshan-2",
@@ -578,6 +1118,42 @@
     "imageCredit": "Lybil BER · CC BY-SA 3.0 · Wikimedia Commons"
   },
   {
+    "id": "cs-jiuhuangye",
+    "traditionalMonth": 9,
+    "traditionalDay": 9,
+    "color": "#8E8E93",
+    "image": "/festivals/cs-jiuhuangye.webp",
+    "titles": {
+      "zh-CN": "九皇爷诞·九皇斋",
+      "zh-TW": "九皇爺誕·九皇齋",
+      "en": "Nine Emperor Gods’ Birthday · Nine Emperor Fast",
+      "ja": "九皇爺誕・九皇斎",
+      "ko": "구황야탄·구황재",
+      "vi": "Đản Cửu Hoàng Gia · Trai Cửu Hoàng"
+    },
+    "hanzi": {
+      "zh-CN": "九皇爷诞·九皇斋",
+      "zh-TW": "九皇爺誕·九皇齋",
+      "en": "九皇爺誕·九皇齋",
+      "ja": "九皇爺誕・九皇斎",
+      "ko": "九皇爺誕·九皇齋",
+      "vi": "誕九皇爺·齋九皇"
+    },
+    "introductions": {
+      "zh-CN": "九皇爷诞以九月初九为高潮，潮汕与东南亚潮人多自初一持素礼斗至初九。九皇斋祈消灾延寿。素香灯火里，把一整月的清净与敬畏收到重阳前后。",
+      "zh-TW": "九皇爺誕以九月初九為高潮，潮汕與東南亞潮人多自初一持素禮斗至初九。九皇齋祈消災延壽。素香燈火裡，把一整月的清淨與敬畏收到重陽前後。",
+      "en": "Nine Emperor Gods’ feast crests on the ninth of the ninth traditional month; Chaoshan and Southeast Asian Teochew often keep vegetarian Dou rites from the first through the ninth. The Nine Emperor Fast seeks to clear calamity and lengthen life. Vegetarian incense gathers a month’s purity and awe around Double Ninth.",
+      "ja": "九皇爺誕は九月九日が高潮。潮汕と南洋の潮人は多く初一日から初九日まで持素し礼斗します。九皇斎は災を消し寿を延べる祈りです。精進の香と灯火の中、一月の清浄と畏れを重陽の前後に収めます。",
+      "ko": "구황야탄은 구월 초아흐레가 절정입니다. 조산과 동남아 조인은 흔히 초하루부터 초아흐레까지 채식을 지키며 예두합니다. 구황재는 재앙을 없애고 수를 늘리길 빕니다. 소식 향과 등불 속에 한 달의 청정과 경외를 중양 전후에 거둡니다.",
+      "vi": "Đản Cửu Hoàng Gia lấy mùng chín tháng Chín làm cao trào; người Triều Sán và Đông Nam Á thường giữ chay lễ Đẩu từ mùng một đến mùng chín. Trai Cửu Hoàng cầu tiêu tai kéo thọ. Hương chay đèn lửa thu thanh tịnh và kính sợ cả tháng quanh Trùng Dương."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Marufish · CC BY-SA 2.0 · Wikimedia Commons"
+  },
+  {
     "id": "cs-sanshan-3",
     "traditionalMonth": 9,
     "traditionalDay": 25,
@@ -649,6 +1225,42 @@
     "flags": {},
     "imageCredit": "GT#4 · CC0 · Wikimedia Commons",
     "solarTermIndex": 18
+  },
+  {
+    "id": "cs-dafeng",
+    "traditionalMonth": 10,
+    "traditionalDay": 29,
+    "color": "#30D158",
+    "image": "/festivals/cs-dafeng.webp",
+    "titles": {
+      "zh-CN": "大峰祖师诞",
+      "zh-TW": "大峰祖師誕",
+      "en": "Patriarch Dafeng’s Birthday",
+      "ja": "大峰祖師誕",
+      "ko": "대봉조사탄",
+      "vi": "Đản Tổ sư Đại Phong"
+    },
+    "hanzi": {
+      "zh-CN": "大峰祖师诞",
+      "zh-TW": "大峰祖師誕",
+      "en": "大峰祖師誕",
+      "ja": "大峰祖師誕",
+      "ko": "大峰祖師誕",
+      "vi": "誕大峰祖師"
+    },
+    "introductions": {
+      "zh-CN": "大峰祖师诞在十月廿九，潮阳和平大峰祖师圣诞，潮汕三百余座「善堂」鼻祖。行善施医的精神象征，乡里设斋普济。冬初香火，把慈悲与公益写进善堂传统。",
+      "zh-TW": "大峰祖師誕在十月廿九，潮陽和平大峰祖師聖誕，潮汕三百餘座「善堂」鼻祖。行善施醫的精神象徵，鄉里設齋普濟。冬初香火，把慈悲與公益寫進善堂傳統。",
+      "en": "Patriarch Dafeng’s birthday on the twenty-ninth of the tenth traditional month is celebrated at Heping in Chaoyang, root of Chaoshan’s three-hundred-odd “shantang” charity halls. Symbol of doing good and giving medicine, villages set vegetarian relief. Early-winter incense writes compassion and public good into the shantang tradition.",
+      "ja": "大峰祖師誕は十月二十九日。潮陽和平の大峰祖師の聖誕で、潮汕三百余の「善堂」の鼻祖です。行善と施医の精神の象徴で、郷里は斎を設け普済します。冬の初めの香火が、慈悲と公益を善堂の伝統に記します。",
+      "ko": "대봉조사탄은 시월 스무아흐레입니다. 조양 화평 대봉조사 성탄으로, 조산 삼백여 「선당」의 비조입니다. 선행과 시음의 정신 상징이며, 향리가 재를 베풀어 보제합니다. 초겨울 향화가 자비와 공익을 선당 전통에 적습니다.",
+      "vi": "Đản Tổ sư Đại Phong nhằm hai mươi chín tháng Mười — thánh đản ở Hòa Bình Triều Dương, tổ của hơn ba trăm «thiện đường» Triều Sán. Biểu tượng hành thiện thí y; hương lý lập trai phổ tế. Hương hỏa đầu đông ghi từ bi và công ích vào truyền thống thiện đường."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Ixioini · CC BY-SA 3.0 · Wikimedia Commons"
   },
   {
     "id": "cs-shenshangtian",

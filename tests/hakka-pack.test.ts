@@ -55,6 +55,8 @@ const PACK_OFF = {
   packChaoshan: false,
   packMinnanTaiwan: false,
   packHakka: false,
+  packGuangfu: false,
+  packMindong: false,
   packBuddhist: false,
   packDaoist: false,
 } as const;
@@ -171,6 +173,8 @@ describe("Hakka regional folk pack", () => {
       ...DEFAULT_SETTINGS,
       calendarSystem: "cn" as const,
       packHakka: true,
+      packGuangfu: false,
+      packMindong: false,
     };
     expect(getActiveFestivals("cn", settings)).toHaveLength(
       CHINESE_FESTIVALS.length + 22,
@@ -203,6 +207,8 @@ describe("Hakka regional folk pack", () => {
       ...DEFAULT_SETTINGS,
       calendarSystem: "cn" as const,
       packHakka: true,
+      packGuangfu: false,
+      packMindong: false,
       packChaoshan: true,
       packMinnanTaiwan: true,
       showSolarTerms: true,
