@@ -193,8 +193,13 @@ def merge_scaled_glyphs(
         if glyph_name not in order:
             order.append(glyph_name)
         for table in dst["cmap"].tables:
-            if table.isUnicode():
-                table.cmap[cp] = glyph_name
+            if not table.isUnicode():
+                continue
+            # Format 4 (BMP-only) cannot hold non-BMP Ext-B+ codepoints.
+            fmt = getattr(table, "format", None)
+            if cp > 0xFFFF and fmt == 4:
+                continue
+            table.cmap[cp] = glyph_name
         added += 1
 
     dst.setGlyphOrder(order)
@@ -241,6 +246,12 @@ def main() -> None:
         default=DEFAULT_FALLBACK,
         help="CJK font used to fill UI glyphs absent from NomNaTong (scaled)",
     )
+    ap.add_argument(
+        "--ext-fallback",
+        type=pathlib.Path,
+        default=pathlib.Path("/tmp/nomfont/BabelStoneHan.ttf"),
+        help="Font used to fill Ext-B+ festival glyphs absent from NomNaTong",
+    )
     args = ap.parse_args()
 
     unicodes: set[int] = set()
@@ -282,7 +293,7 @@ def main() -> None:
         f"codepoints from {HANZI_DISPLAY.name} + {len(pack_files)} festival packs"
     )
 
-    # Rare Ext-B/C+ characters (e.g. Hakka 𪹚, Mindong  occult) need cmap coverage.
+    # Rare Ext-B/C+ characters (e.g. Hakka 𪹚, Mindong 𥻵) need cmap coverage.
     for festival in pack_festivals:
         texts = [festival.get("imageCredit", "")]
         for field in ("hanzi", "titles", "introductions"):
@@ -291,12 +302,33 @@ def main() -> None:
             required.update(ord(ch) for ch in text if 0x20000 <= ord(ch) <= 0x323AF)
 
     source_cps = cmap_codepoints(args.source)
-    missing_required = sorted(cp for cp in required if cp not in source_cps)
+    missing_required = {cp for cp in required if cp not in source_cps}
+    ext_need_fallback: set[int] = set()
     if missing_required:
-        print("ERROR: NomNaTong source missing required glyphs:", file=sys.stderr)
-        for cp in missing_required:
-            print(f"  U+{cp:04X} {chr(cp)}", file=sys.stderr)
-        raise SystemExit(1)
+        if not args.ext_fallback.exists():
+            print("ERROR: NomNaTong source missing required glyphs:", file=sys.stderr)
+            for cp in sorted(missing_required):
+                print(f"  U+{cp:04X} {chr(cp)}", file=sys.stderr)
+            raise SystemExit(1)
+        ext_cps = cmap_codepoints(args.ext_fallback)
+        still_missing = sorted(cp for cp in missing_required if cp not in ext_cps)
+        if still_missing:
+            print(
+                "ERROR: required glyphs absent from NomNaTong and "
+                f"{args.ext_fallback.name}:",
+                file=sys.stderr,
+            )
+            for cp in still_missing:
+                print(f"  U+{cp:04X} {chr(cp)}", file=sys.stderr)
+            raise SystemExit(1)
+        ext_need_fallback = set(missing_required)
+        print(
+            f"Ext-B+ glyphs absent from NomNaTong "
+            f"(will merge from {args.ext_fallback.name}):"
+        )
+        for cp in sorted(ext_need_fallback):
+            print(f"  U+{cp:04X} {chr(cp)}")
+        required -= ext_need_fallback
 
     ui_in_source = {cp for cp in optional_ui if cp in source_cps}
     ui_need_fallback = optional_ui - ui_in_source
@@ -311,9 +343,10 @@ def main() -> None:
     unicodes |= required | ui_in_source
     build(args.source, unicodes, args.out)
     merge_scaled_glyphs(args.out, args.fallback, ui_need_fallback)
+    merge_scaled_glyphs(args.out, args.ext_fallback, ext_need_fallback)
 
     out_cps = cmap_codepoints(args.out)
-    must_check = required | optional_ui
+    must_check = required | optional_ui | ext_need_fallback
     missing_out = sorted(cp for cp in must_check if cp not in out_cps)
     if missing_out:
         print("ERROR: subset missing required glyphs:", file=sys.stderr)
