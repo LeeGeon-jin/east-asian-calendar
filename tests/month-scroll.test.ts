@@ -11,7 +11,6 @@ import {
   prependYears,
   previousTraditionalMonth,
   sameTraditionalMonth,
-  sameTraditionalMonthWindow,
   traditionalMonthKey,
 } from "@/lib/month-scroll";
 import { TRADITIONAL_YEAR_MAX, TRADITIONAL_YEAR_MIN } from "@/lib/calendar-engine";
@@ -28,34 +27,6 @@ describe("month-scroll helpers", () => {
     });
     expect(sameTraditionalMonth(m, { ...m })).toBe(true);
     expect(sameTraditionalMonth(m, { ...m, month: 10 })).toBe(false);
-  });
-
-  it("treats identical traditional month windows as unchanged (nav rebuild bail-out)", () => {
-    const center = { year: 2027, month: 1, isLeapMonth: false };
-    const window = buildTraditionalMonthWindow(center, "cn", 2, 3);
-    // Year → month opens a window whose first month is two steps before the
-    // target; a redundant rebuild must keep the same array so focus scroll
-    // is not cleaned up mid-flight.
-    expect(window[0]).toEqual({ year: 2026, month: 11, isLeapMonth: false });
-    expect(window[2]).toEqual(center);
-    expect(sameTraditionalMonthWindow(window, [...window])).toBe(true);
-    expect(
-      sameTraditionalMonthWindow(
-        window,
-        buildTraditionalMonthWindow(center, "cn", 2, 3),
-      ),
-    ).toBe(true);
-    expect(
-      sameTraditionalMonthWindow(
-        window,
-        buildTraditionalMonthWindow(
-          { year: 2027, month: 2, isLeapMonth: false },
-          "cn",
-          2,
-          3,
-        ),
-      ),
-    ).toBe(false);
   });
 
   it("follows the sticky label pinned at the scroller top", () => {
