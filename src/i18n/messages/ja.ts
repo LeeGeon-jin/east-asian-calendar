@@ -164,6 +164,11 @@ const ja: Record<MessageKey, string> = {
   "category.kr": "韓国の伝統",
   "category.vi": "越南の伝統",
   "category.jp": "日本旧暦",
+  "category.chaoshan": "潮汕",
+  "category.minnanTaiwan": "閩南・台湾",
+  "category.buddhist": "大乗仏教",
+  "category.daoist": "道教",
+  "category.ethnic": "中国少数民族",
   "common.loading": "読み込み中…",
   "common.error": "処理に失敗しました",
 };

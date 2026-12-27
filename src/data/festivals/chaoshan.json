@@ -1,10 +1,9 @@
 [
   {
     "id": "cs-shenluotian",
-    "pack": "chaoshan",
     "traditionalMonth": 1,
     "traditionalDay": 4,
-    "color": "#159A9C",
+    "color": "#FF453A",
     "image": "/festivals/cs-shenluotian.webp",
     "titles": {
       "zh-CN": "神落天",
@@ -38,10 +37,9 @@
   },
   {
     "id": "cs-renri",
-    "pack": "chaoshan",
     "traditionalMonth": 1,
     "traditionalDay": 7,
-    "color": "#159A9C",
+    "color": "#30D158",
     "image": "/festivals/cs-renri.webp",
     "titles": {
       "zh-CN": "人日·吃七样羹",
@@ -75,10 +73,9 @@
   },
   {
     "id": "cs-tiangong",
-    "pack": "chaoshan",
     "traditionalMonth": 1,
     "traditionalDay": 9,
-    "color": "#159A9C",
+    "color": "#FFD60A",
     "image": "/festivals/cs-tiangong.webp",
     "titles": {
       "zh-CN": "天公生",
@@ -112,10 +109,9 @@
   },
   {
     "id": "cs-yinglaoye",
-    "pack": "chaoshan",
     "traditionalMonth": 1,
     "traditionalDay": 11,
-    "color": "#159A9C",
+    "color": "#FF9F0A",
     "image": "/festivals/cs-yinglaoye.webp",
     "titles": {
       "zh-CN": "营老爷",
@@ -149,10 +145,9 @@
   },
   {
     "id": "cs-sanshan-1",
-    "pack": "chaoshan",
     "traditionalMonth": 2,
     "traditionalDay": 25,
-    "color": "#159A9C",
+    "color": "#BF5AF2",
     "image": "/festivals/cs-sanshan-1.webp",
     "titles": {
       "zh-CN": "三山国王大王诞",
@@ -186,10 +181,9 @@
   },
   {
     "id": "cs-taiyanggong",
-    "pack": "chaoshan",
     "traditionalMonth": 3,
     "traditionalDay": 19,
-    "color": "#159A9C",
+    "color": "#FF9F0A",
     "image": "/festivals/cs-taiyanggong.webp",
     "titles": {
       "zh-CN": "太阳公生",
@@ -223,10 +217,9 @@
   },
   {
     "id": "cs-mazu",
-    "pack": "chaoshan",
     "traditionalMonth": 3,
     "traditionalDay": 23,
-    "color": "#159A9C",
+    "color": "#64D2FF",
     "image": "/festivals/cs-mazu.webp",
     "titles": {
       "zh-CN": "妈祖生",
@@ -260,10 +253,9 @@
   },
   {
     "id": "cs-bogong",
-    "pack": "chaoshan",
     "traditionalMonth": 3,
     "traditionalDay": 29,
-    "color": "#159A9C",
+    "color": "#AC8E68",
     "image": "/festivals/cs-bogong.webp",
     "titles": {
       "zh-CN": "伯公生",
@@ -297,10 +289,9 @@
   },
   {
     "id": "cs-zhusheng",
-    "pack": "chaoshan",
     "traditionalMonth": 4,
     "traditionalDay": 18,
-    "color": "#159A9C",
+    "color": "#FF375F",
     "image": "/festivals/cs-zhusheng.webp",
     "titles": {
       "zh-CN": "注生娘娘生",
@@ -334,10 +325,9 @@
   },
   {
     "id": "cs-wugu",
-    "pack": "chaoshan",
     "traditionalMonth": 6,
     "traditionalDay": 15,
-    "color": "#159A9C",
+    "color": "#34C759",
     "image": "/festivals/cs-wugu.webp",
     "titles": {
       "zh-CN": "五谷母生",
@@ -371,10 +361,9 @@
   },
   {
     "id": "cs-sanshan-2",
-    "pack": "chaoshan",
     "traditionalMonth": 6,
     "traditionalDay": 25,
-    "color": "#159A9C",
+    "color": "#AF52DE",
     "image": "/festivals/cs-sanshan-2.webp",
     "titles": {
       "zh-CN": "三山国王二王诞",
@@ -408,10 +397,9 @@
   },
   {
     "id": "cs-kaigumen",
-    "pack": "chaoshan",
     "traditionalMonth": 7,
     "traditionalDay": 1,
-    "color": "#159A9C",
+    "color": "#8E8E93",
     "image": "/festivals/cs-kaigumen.webp",
     "titles": {
       "zh-CN": "开孤门",
@@ -445,10 +433,9 @@
   },
   {
     "id": "cs-chuhuayuan",
-    "pack": "chaoshan",
     "traditionalMonth": 7,
     "traditionalDay": 7,
-    "color": "#159A9C",
+    "color": "#FF2D55",
     "image": "/festivals/cs-chuhuayuan.webp",
     "titles": {
       "zh-CN": "出花园·公婆母生",
@@ -482,10 +469,9 @@
   },
   {
     "id": "cs-shigu",
-    "pack": "chaoshan",
     "traditionalMonth": 7,
     "traditionalDay": 15,
-    "color": "#159A9C",
+    "color": "#636366",
     "image": "/festivals/cs-shigu.webp",
     "titles": {
       "zh-CN": "中元施孤",
@@ -519,10 +505,9 @@
   },
   {
     "id": "cs-guangumen",
-    "pack": "chaoshan",
     "traditionalMonth": 7,
     "traditionalDay": 30,
-    "color": "#159A9C",
+    "color": "#8E8E93",
     "image": "/festivals/cs-guangumen.webp",
     "titles": {
       "zh-CN": "关孤门",
@@ -558,10 +543,9 @@
   },
   {
     "id": "cs-baiyueniang",
-    "pack": "chaoshan",
     "traditionalMonth": 8,
     "traditionalDay": 15,
-    "color": "#159A9C",
+    "color": "#FFD60A",
     "image": "/festivals/cs-baiyueniang.webp",
     "titles": {
       "zh-CN": "拜月娘",
@@ -595,10 +579,9 @@
   },
   {
     "id": "cs-sanshan-3",
-    "pack": "chaoshan",
     "traditionalMonth": 9,
     "traditionalDay": 25,
-    "color": "#159A9C",
+    "color": "#5856D6",
     "image": "/festivals/cs-sanshan-3.webp",
     "titles": {
       "zh-CN": "三山国王三王诞",
@@ -632,10 +615,9 @@
   },
   {
     "id": "cs-dongjie",
-    "pack": "chaoshan",
     "traditionalMonth": 0,
     "traditionalDay": 0,
-    "color": "#159A9C",
+    "color": "#5AC8FA",
     "image": "/festivals/cs-dongjie.webp",
     "titles": {
       "zh-CN": "冬节",
@@ -670,10 +652,9 @@
   },
   {
     "id": "cs-shenshangtian",
-    "pack": "chaoshan",
     "traditionalMonth": 12,
     "traditionalDay": 24,
-    "color": "#159A9C",
+    "color": "#FF453A",
     "image": "/festivals/cs-shenshangtian.webp",
     "titles": {
       "zh-CN": "神上天",

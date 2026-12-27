@@ -1,7 +1,6 @@
 [
   {
     "id": "bd-mile",
-    "pack": "buddhist",
     "traditionalMonth": 1,
     "traditionalDay": 1,
     "color": "#C99716",
@@ -38,7 +37,6 @@
   },
   {
     "id": "bd-zhaiyue-1",
-    "pack": "buddhist",
     "traditionalMonth": 1,
     "traditionalDay": 1,
     "color": "#C99716",
@@ -75,7 +73,6 @@
   },
   {
     "id": "bd-chujia",
-    "pack": "buddhist",
     "traditionalMonth": 2,
     "traditionalDay": 8,
     "color": "#C99716",
@@ -112,7 +109,6 @@
   },
   {
     "id": "bd-huineng",
-    "pack": "buddhist",
     "traditionalMonth": 2,
     "traditionalDay": 9,
     "color": "#C99716",
@@ -149,7 +145,6 @@
   },
   {
     "id": "bd-niepan",
-    "pack": "buddhist",
     "traditionalMonth": 2,
     "traditionalDay": 15,
     "color": "#C99716",
@@ -186,7 +181,6 @@
   },
   {
     "id": "bd-guanyin-sheng",
-    "pack": "buddhist",
     "traditionalMonth": 2,
     "traditionalDay": 19,
     "color": "#C99716",
@@ -223,7 +217,6 @@
   },
   {
     "id": "bd-puxian",
-    "pack": "buddhist",
     "traditionalMonth": 2,
     "traditionalDay": 21,
     "color": "#C99716",
@@ -260,7 +253,6 @@
   },
   {
     "id": "bd-zhunti",
-    "pack": "buddhist",
     "traditionalMonth": 3,
     "traditionalDay": 16,
     "color": "#C99716",
@@ -297,7 +289,6 @@
   },
   {
     "id": "bd-wenshu",
-    "pack": "buddhist",
     "traditionalMonth": 4,
     "traditionalDay": 4,
     "color": "#C99716",
@@ -334,7 +325,6 @@
   },
   {
     "id": "bd-fodian",
-    "pack": "buddhist",
     "traditionalMonth": 4,
     "traditionalDay": 8,
     "color": "#C99716",
@@ -371,7 +361,6 @@
   },
   {
     "id": "bd-jiexia",
-    "pack": "buddhist",
     "traditionalMonth": 4,
     "traditionalDay": 15,
     "color": "#C99716",
@@ -408,7 +397,6 @@
   },
   {
     "id": "bd-yaowang",
-    "pack": "buddhist",
     "traditionalMonth": 4,
     "traditionalDay": 28,
     "color": "#C99716",
@@ -445,7 +433,6 @@
   },
   {
     "id": "bd-zhaiyue-5",
-    "pack": "buddhist",
     "traditionalMonth": 5,
     "traditionalDay": 1,
     "color": "#C99716",
@@ -482,7 +469,6 @@
   },
   {
     "id": "bd-qielan",
-    "pack": "buddhist",
     "traditionalMonth": 5,
     "traditionalDay": 13,
     "color": "#C99716",
@@ -519,7 +505,6 @@
   },
   {
     "id": "bd-weituo",
-    "pack": "buddhist",
     "traditionalMonth": 6,
     "traditionalDay": 3,
     "color": "#C99716",
@@ -556,7 +541,6 @@
   },
   {
     "id": "bd-fanjing",
-    "pack": "buddhist",
     "traditionalMonth": 6,
     "traditionalDay": 6,
     "color": "#C99716",
@@ -593,7 +577,6 @@
   },
   {
     "id": "bd-guanyin-chengdao",
-    "pack": "buddhist",
     "traditionalMonth": 6,
     "traditionalDay": 19,
     "color": "#C99716",
@@ -630,7 +613,6 @@
   },
   {
     "id": "bd-dashizhi",
-    "pack": "buddhist",
     "traditionalMonth": 7,
     "traditionalDay": 13,
     "color": "#C99716",
@@ -667,7 +649,6 @@
   },
   {
     "id": "bd-yulanpen",
-    "pack": "buddhist",
     "traditionalMonth": 7,
     "traditionalDay": 15,
     "color": "#C99716",
@@ -704,7 +685,6 @@
   },
   {
     "id": "bd-longshu",
-    "pack": "buddhist",
     "traditionalMonth": 7,
     "traditionalDay": 24,
     "color": "#C99716",
@@ -741,7 +721,6 @@
   },
   {
     "id": "bd-dizang",
-    "pack": "buddhist",
     "traditionalMonth": 7,
     "traditionalDay": 30,
     "color": "#C99716",
@@ -780,7 +759,6 @@
   },
   {
     "id": "bd-yueguang",
-    "pack": "buddhist",
     "traditionalMonth": 8,
     "traditionalDay": 15,
     "color": "#C99716",
@@ -817,7 +795,6 @@
   },
   {
     "id": "bd-randeng",
-    "pack": "buddhist",
     "traditionalMonth": 8,
     "traditionalDay": 22,
     "color": "#C99716",
@@ -854,7 +831,6 @@
   },
   {
     "id": "bd-zhaiyue-9",
-    "pack": "buddhist",
     "traditionalMonth": 9,
     "traditionalDay": 1,
     "color": "#C99716",
@@ -891,7 +867,6 @@
   },
   {
     "id": "bd-guanyin-chujia",
-    "pack": "buddhist",
     "traditionalMonth": 9,
     "traditionalDay": 19,
     "color": "#C99716",
@@ -928,7 +903,6 @@
   },
   {
     "id": "bd-yaoshi",
-    "pack": "buddhist",
     "traditionalMonth": 9,
     "traditionalDay": 30,
     "color": "#C99716",
@@ -967,7 +941,6 @@
   },
   {
     "id": "bd-damo",
-    "pack": "buddhist",
     "traditionalMonth": 10,
     "traditionalDay": 5,
     "color": "#C99716",
@@ -1004,7 +977,6 @@
   },
   {
     "id": "bd-jiedong",
-    "pack": "buddhist",
     "traditionalMonth": 10,
     "traditionalDay": 15,
     "color": "#C99716",
@@ -1041,7 +1013,6 @@
   },
   {
     "id": "bd-amituo",
-    "pack": "buddhist",
     "traditionalMonth": 11,
     "traditionalDay": 17,
     "color": "#C99716",
@@ -1078,7 +1049,6 @@
   },
   {
     "id": "bd-riguang",
-    "pack": "buddhist",
     "traditionalMonth": 11,
     "traditionalDay": 19,
     "color": "#C99716",
@@ -1115,7 +1085,6 @@
   },
   {
     "id": "bd-chengdao",
-    "pack": "buddhist",
     "traditionalMonth": 12,
     "traditionalDay": 8,
     "color": "#C99716",

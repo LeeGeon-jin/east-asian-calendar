@@ -5,7 +5,7 @@ import { useApp } from "@/app/providers";
 import { BottomSheet } from "@/components/sheets/BottomSheet";
 import { itemsForGregorianDate } from "@/lib/day-items";
 import { exportColoredMarkdown } from "@/lib/export/markdown";
-import { formatPackLabel, getItemPack } from "@/lib/festival-source";
+import { packCategoryMessageKey } from "@/data/festivals";
 import {
   clampDayForMonth,
   decodeMonthValue,
@@ -332,12 +332,13 @@ export function ArchiveSheet() {
                     locale,
                   )}
                   {!i.allDay && i.startTime ? ` (${i.startTime})` : ""}
-                  {getItemPack(i) ? (
+                  {i.pack ? (
                     <span>
                       {" "}
                       (
-                      {formatPackLabel(
-                        getItemPack(i)!,
+                      {formatSettingsLabel(
+                        packCategoryMessageKey(i.pack),
+                        t(packCategoryMessageKey(i.pack)),
                         locale,
                         settings.hanziSideBySide,
                       )}

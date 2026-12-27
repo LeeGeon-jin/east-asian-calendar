@@ -117,6 +117,7 @@ export function itemsForGregorianDate(
       color: f.color,
       image: f.image,
       kind: "festival",
+      pack: f.pack,
       allDay: true,
       introduction: loc.introduction,
       source: f,

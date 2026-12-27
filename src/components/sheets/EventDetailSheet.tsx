@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { useApp } from "@/app/providers";
 import { BottomSheet } from "./BottomSheet";
 import {
+  festivalCategoryMessageKey,
   getActiveFestivals,
   SANFU_SHUJIU_MARKERS,
   SOLAR_TERM_FESTIVALS,
@@ -16,7 +17,6 @@ import {
   toTraditional,
 } from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
-import { resolveFestivalSource } from "@/lib/festival-source";
 import { SideBySideTitle } from "@/components/ui/SideBySideTitle";
 
 export function EventDetailSheet() {
@@ -59,17 +59,7 @@ export function EventDetailSheet() {
     item?.kind === "user"
       ? undefined
       : (item?.hanzi ?? (sideBySide ? localized?.hanzi : undefined));
-  const calendarSource = resolveFestivalSource({
-    item,
-    festival,
-    isUser: Boolean(user),
-    system,
-    locale,
-    sideBySide,
-  });
-  const color = calendarSource.pack
-    ? calendarSource.color
-    : item?.color || user?.color || festival?.color || "#007AFF";
+  const color = item?.color || user?.color || festival?.color || "#007AFF";
   const intro =
     item?.introduction ||
     user?.notes ||
@@ -100,7 +90,8 @@ export function EventDetailSheet() {
           <div className="flex items-start justify-between gap-2">
             <SideBySideTitle
               as="h2"
-              className="text-[28px] font-bold leading-tight"
+              wrapLongText
+              className="min-w-0 flex-1 text-[28px] font-bold leading-tight"
               title={rawTitle}
               hanzi={rawHanzi}
               enabled={sideBySide}
@@ -182,7 +173,33 @@ export function EventDetailSheet() {
               locale === "vi" && sideBySide ? "font-nom" : undefined
             }
           >
-            {calendarSource.label}
+            {item?.kind === "user"
+              ? formatEventFormLabel(
+                  "category.user",
+                  t("category.user"),
+                  locale,
+                  sideBySide,
+                )
+              : (() => {
+                  const categoryKey = festival
+                    ? festivalCategoryMessageKey(festival, system)
+                    : item?.pack
+                      ? festivalCategoryMessageKey(
+                          { pack: item.pack, type: "festival" },
+                          system,
+                        )
+                      : item?.kind === "solarTerm"
+                        ? ("category.solarTerm" as const)
+                        : item?.kind === "seasonalMarker"
+                          ? ("category.sanfuShujiu" as const)
+                          : (`category.${system}` as const);
+                  return formatEventFormLabel(
+                    categoryKey,
+                    t(categoryKey),
+                    locale,
+                    sideBySide,
+                  );
+                })()}
           </span>
         </div>
       </div>

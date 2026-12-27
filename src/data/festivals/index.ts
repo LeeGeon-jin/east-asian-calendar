@@ -1,7 +1,11 @@
 import type { CalendarSystem } from "@/lib/calendar-engine";
 import type { Locale } from "@/i18n";
-import { FestivalEntrySchema, type FestivalEntry } from "./schema";
-import { FESTIVAL_PACKS } from "./packs";
+import {
+  FestivalEntrySchema,
+  type FestivalEntry,
+  type FestivalPackId,
+} from "./schema";
+import { festivalAccentColor, stampFestivalPack } from "./packs";
 import chinese from "./chinese.json";
 import korean from "./korean.json";
 import vietnamese from "./vietnamese.json";
@@ -14,21 +18,28 @@ import sanfuShujiu from "./sanfu-shujiu.json";
 import type { AppSettings } from "@/lib/db/schema";
 
 function parseAll(raw: unknown[]): FestivalEntry[] {
-  return raw.map((r) => {
-    const entry = FestivalEntrySchema.parse(r);
-    return entry.pack
-      ? { ...entry, color: FESTIVAL_PACKS[entry.pack].color }
-      : entry;
-  });
+  return raw.map((r) => FestivalEntrySchema.parse(r));
 }
 
 export const CHINESE_FESTIVALS = parseAll(chinese as unknown[]);
 export const KOREAN_FESTIVALS = parseAll(korean as unknown[]);
 export const VIETNAMESE_FESTIVALS = parseAll(vietnamese as unknown[]);
 export const JAPANESE_FESTIVALS = parseAll(japanese as unknown[]);
-export const CHAOSHAN_FESTIVALS = parseAll(chaoshan as unknown[]);
-export const MINNAN_TAIWAN_FESTIVALS = parseAll(minnanTaiwan as unknown[]);
-export const BUDDHIST_FESTIVALS = parseAll(buddhist as unknown[]);
+/** Chaoshan folk pack — independent pack identity + accent, not 中华传统. */
+export const CHAOSHAN_FESTIVALS = stampFestivalPack(
+  parseAll(chaoshan as unknown[]),
+  "chaoshan",
+);
+/** Minnan·Taiwan folk pack — independent pack identity + accent. */
+export const MINNAN_TAIWAN_FESTIVALS = stampFestivalPack(
+  parseAll(minnanTaiwan as unknown[]),
+  "minnan-taiwan",
+);
+/** Mahayana Buddhist pack — independent pack identity + saffron accent. */
+export const BUDDHIST_FESTIVALS = stampFestivalPack(
+  parseAll(buddhist as unknown[]),
+  "buddhist",
+);
 export const SOLAR_TERM_FESTIVALS = parseAll(solarTerms as unknown[]);
 export const SANFU_SHUJIU_MARKERS = parseAll(sanfuShujiu as unknown[]);
 
@@ -65,11 +76,12 @@ export function localizeFestival(entry: FestivalEntry, locale: Locale) {
     title: entry.titles[locale],
     hanzi: entry.hanzi[locale],
     introduction: entry.introductions[locale],
-    color: entry.pack ? FESTIVAL_PACKS[entry.pack].color : entry.color,
+    color: festivalAccentColor(entry),
     image: entry.image,
     imageCredit: entry.imageCredit,
     id: entry.id,
     type: entry.type,
+    pack: entry.pack,
   };
 }
 
@@ -80,10 +92,19 @@ export type DayItem = {
   color: string;
   image?: string;
   kind: "festival" | "solarTerm" | "seasonalMarker" | "user";
+  /** Expansion pack identity when the item comes from an optional pack. */
+  pack?: FestivalPackId;
   allDay: boolean;
   startTime?: string;
   introduction?: string;
   source: FestivalEntry | { type: "user"; id: string };
 };
 
-export type { FestivalEntry };
+export type { FestivalEntry, FestivalPackId };
+export {
+  PACK_COLORS,
+  festivalAccentColor,
+  festivalCategoryMessageKey,
+  packCategoryMessageKey,
+  stampFestivalPack,
+} from "./packs";

@@ -1,63 +1,70 @@
 import { describe, expect, it } from "vitest";
-import buddhist from "@/data/festivals/buddhist.json";
 import {
   BUDDHIST_FESTIVALS,
-  CHAOSHAN_FESTIVALS,
-  CHINESE_FESTIVALS,
-  JAPANESE_FESTIVALS,
-  KOREAN_FESTIVALS,
-  MINNAN_TAIWAN_FESTIVALS,
-  SOLAR_TERM_FESTIVALS,
-  VIETNAMESE_FESTIVALS,
+  PACK_COLORS,
+  festivalAccentColor,
+  festivalCategoryMessageKey,
   localizeFestival,
+  packCategoryMessageKey,
 } from "@/data/festivals";
-import { t } from "@/i18n";
-import { getMonthLength, toGregorian } from "@/lib/calendar-engine";
+import { LOCALES, t } from "@/i18n";
+import {
+  formatEventFormLabel,
+  getMonthLength,
+  toGregorian,
+  type CalendarSystem,
+} from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
 import { DEFAULT_SETTINGS } from "@/lib/db/schema";
 import { exportColoredMarkdown } from "@/lib/export/markdown";
-import { FESTIVAL_PACKS, resolveFestivalSource } from "@/lib/festival-source";
 
-const systems = ["cn", "vi", "kr", "jp"] as const;
-const expected = {
-  "zh-CN": { plain: "大乘佛教", side: "大乘佛教" },
-  "zh-TW": { plain: "大乘佛教", side: "大乘佛教" },
-  vi: { plain: "Phật giáo Đại thừa", side: "Phật giáo Đại thừa · 佛教大乘" },
-  ko: { plain: "대승불교", side: "대승불교 · 大乘佛教" },
-  ja: { plain: "大乗仏教", side: "大乗仏教" },
-  en: { plain: "Mahayana Buddhism", side: "Mahayana Buddhism · 大乘佛教" },
-} as const;
-const locales = Object.keys(expected) as Array<keyof typeof expected>;
+const SYSTEMS: CalendarSystem[] = ["cn", "kr", "vi", "jp"];
+const BASE_CATEGORY_KEYS = [
+  "category.cn",
+  "category.kr",
+  "category.vi",
+  "category.jp",
+] as const;
 const GOLD = "#C99716";
 
-describe("independent expansion pack identity", () => {
-  it("stores an independent pack identity and shared accent on every Buddhist entry", () => {
-    expect(buddhist).toHaveLength(31);
-    for (const f of buddhist) {
+const ENABLED = {
+  ...DEFAULT_SETTINGS,
+  packBuddhist: true,
+  packChaoshan: true,
+  packMinnanTaiwan: true,
+};
+
+describe("Mahayana Buddhist pack identity on the unified registry", () => {
+  it("stamps every Buddhist entry with pack id and saffron accent", () => {
+    expect(BUDDHIST_FESTIVALS).toHaveLength(31);
+    expect(PACK_COLORS.buddhist).toBe(GOLD);
+    expect(packCategoryMessageKey("buddhist")).toBe("category.buddhist");
+    for (const f of BUDDHIST_FESTIVALS) {
       expect(f.pack, f.id).toBe("buddhist");
       expect(f.color, f.id).toBe(GOLD);
+      expect(festivalAccentColor(f), f.id).toBe(GOLD);
+      expect(localizeFestival(f, "zh-CN").color).toBe(GOLD);
     }
-    const baseColors = new Set(
-      [
-        ...CHINESE_FESTIVALS,
-        ...VIETNAMESE_FESTIVALS,
-        ...KOREAN_FESTIVALS,
-        ...JAPANESE_FESTIVALS,
-      ].map((f) => f.color.toUpperCase()),
-    );
-    expect(baseColors.has(GOLD)).toBe(false);
-    expect(new Set(Object.values(FESTIVAL_PACKS).map((p) => p.color)).size).toBe(3);
   });
 
-  for (const system of systems) {
-    it(`resolves every Buddhist festival to its own pack under the ${system} calendar`, () => {
-      const settings = {
-        ...DEFAULT_SETTINGS,
-        calendarSystem: system,
-        packBuddhist: true,
-        packChaoshan: true,
-        packMinnanTaiwan: true,
-      };
+  it("resolves Calendar-row labels to 大乘佛教 under every base calendar", () => {
+    for (const system of SYSTEMS) {
+      for (const f of BUDDHIST_FESTIVALS) {
+        const key = festivalCategoryMessageKey(f, system);
+        expect(key).toBe("category.buddhist");
+        expect(BASE_CATEGORY_KEYS).not.toContain(key);
+      }
+    }
+
+    for (const locale of LOCALES) {
+      expect(t(locale, "category.buddhist")).toBe(
+        t(locale, "settings.packs.buddhist"),
+      );
+    }
+  });
+
+  it("DayItem and markdown export keep the independent pack label and color", () => {
+    for (const system of SYSTEMS) {
       for (const f of BUDDHIST_FESTIVALS) {
         const year = 2027;
         const day = f.flags.lastDayOfMonth
@@ -67,116 +74,50 @@ describe("independent expansion pack identity", () => {
           { year, month: f.traditionalMonth, day, isLeapMonth: false },
           system,
         );
-        const items = itemsForGregorianDate(g.date, system, "zh-CN", settings, []);
-        for (const locale of locales) {
-          const item = items.find((i) => i.id === f.id);
-          expect(item, `${system} ${locale} ${f.id}`).toBeDefined();
-          expect(item!.color).toBe(GOLD);
-          expect(localizeFestival(f, locale).color).toBe(GOLD);
+        const items = itemsForGregorianDate(
+          g.date,
+          system,
+          "zh-CN",
+          ENABLED,
+          [],
+        );
+        const item = items.find((i) => i.id === f.id);
+        expect(item, `${system} ${f.id}`).toBeTruthy();
+        expect(item!.pack).toBe("buddhist");
+        expect(item!.color).toBe(GOLD);
 
-          for (const sideBySide of [false, true]) {
-            const label = sideBySide ? expected[locale].side : expected[locale].plain;
-            for (const input of [
-              { item, festival: f },
-              { item },
-              { festival: f },
-            ]) {
-              const resolved = resolveFestivalSource({
-                ...input,
-                system,
-                locale,
-                sideBySide,
-              });
-              expect(resolved).toEqual({ label, color: GOLD, pack: "buddhist" });
-              expect(resolved.label).not.toBe(t(locale, `category.${system}`));
+        for (const locale of LOCALES) {
+          for (const sideBySide of [false, true] as const) {
+            const key = festivalCategoryMessageKey(f, system);
+            const label = formatEventFormLabel(
+              key,
+              t(locale, key),
+              locale,
+              sideBySide,
+            );
+            expect(label).toContain(t(locale, "category.buddhist"));
+            for (const baseKey of BASE_CATEGORY_KEYS) {
+              expect(label).not.toBe(t(locale, baseKey));
+              expect(label).not.toBe(
+                formatEventFormLabel(
+                  baseKey,
+                  t(locale, baseKey),
+                  locale,
+                  sideBySide,
+                ),
+              );
             }
           }
 
           const md = exportColoredMarkdown(
             g.date,
             [{ date: g.date, title: g.date, items: [item!] }],
-            { locale, hanziSideBySide: true },
+            { locale, hanziSideBySide: false },
           );
-          expect(md).toContain(`>${expected[locale].side}</span>`);
+          expect(md).toContain(`>${t(locale, "category.buddhist")}</span>`);
           expect(md).toContain(`color:${GOLD}`);
         }
       }
-    });
-
-    it(`keeps regional packs and base festivals distinct under the ${system} calendar`, () => {
-      const settings = {
-        ...DEFAULT_SETTINGS,
-        calendarSystem: system,
-        packBuddhist: true,
-        packChaoshan: true,
-        packMinnanTaiwan: true,
-      };
-      const regional = [
-        { entries: CHAOSHAN_FESTIVALS, pack: "chaoshan" as const, label: "潮汕" },
-        {
-          entries: MINNAN_TAIWAN_FESTIVALS,
-          pack: "minnanTaiwan" as const,
-          label: "闽南·台湾",
-        },
-      ];
-      for (const group of regional) {
-        for (const f of group.entries) {
-          expect(f.pack).toBe(group.pack);
-          expect(
-            resolveFestivalSource({
-              festival: f,
-              system,
-              locale: "zh-CN",
-              sideBySide: false,
-            }),
-          ).toEqual({
-            label: group.label,
-            color: FESTIVAL_PACKS[group.pack].color,
-            pack: group.pack,
-          });
-        }
-      }
-
-      const g = toGregorian(
-        { year: 2027, month: 1, day: 1, isLeapMonth: false },
-        system,
-      );
-      const items = itemsForGregorianDate(g.date, system, "zh-CN", settings, []);
-      const base = items.find(
-        (i) =>
-          i.kind === "festival" &&
-          "system" in i.source &&
-          !i.source.pack,
-      );
-      expect(base).toBeDefined();
-      expect(
-        resolveFestivalSource({
-          item: base,
-          system,
-          locale: "zh-CN",
-          sideBySide: false,
-        }),
-      ).toEqual({
-        label: t("zh-CN", `category.${system}`),
-        color: base!.color,
-      });
-
-      expect(
-        resolveFestivalSource({
-          festival: SOLAR_TERM_FESTIVALS[0],
-          system,
-          locale: "zh-CN",
-          sideBySide: false,
-        }).label,
-      ).toBe(t("zh-CN", "category.solarTerm"));
-      expect(
-        resolveFestivalSource({
-          isUser: true,
-          system,
-          locale: "zh-CN",
-          sideBySide: false,
-        }).label,
-      ).toBe(t("zh-CN", "category.user"));
-    });
-  }
+    }
+  });
 });

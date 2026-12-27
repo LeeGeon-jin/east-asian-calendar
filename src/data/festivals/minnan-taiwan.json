@@ -1,10 +1,9 @@
 [
   {
     "id": "mt-jieshen",
-    "pack": "minnanTaiwan",
     "traditionalMonth": 1,
     "traditionalDay": 4,
-    "color": "#8E6BBE",
+    "color": "#FF453A",
     "image": "/festivals/mt-jieshen.webp",
     "titles": {
       "zh-CN": "接神日",
@@ -34,14 +33,13 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "storyvillegirl · CC BY-SA 2.0 · Wikimedia Commons"
+    "imageCredit": "請神拜拜及辦一場歌仔戲 - panoramio.jpg · Tianmu peter · CC BY 3.0 · Wikimedia Commons"
   },
   {
     "id": "mt-qingshui",
-    "pack": "minnanTaiwan",
     "traditionalMonth": 1,
     "traditionalDay": 6,
-    "color": "#8E6BBE",
+    "color": "#0A84FF",
     "image": "/festivals/mt-qingshui.webp",
     "titles": {
       "zh-CN": "清水祖师诞",
@@ -71,14 +69,13 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "Sanxia Qingshui Zushi Temple.jpg · Wikimedia Commons"
+    "imageCredit": "Sanxia Qingshui Zushi Temple.jpg · Rutger van der Maar · CC BY 2.0 · Wikimedia Commons"
   },
   {
     "id": "mt-tiangong",
-    "pack": "minnanTaiwan",
     "traditionalMonth": 1,
     "traditionalDay": 9,
-    "color": "#8E6BBE",
+    "color": "#FFD60A",
     "image": "/festivals/mt-tiangong.webp",
     "titles": {
       "zh-CN": "天公生",
@@ -108,14 +105,13 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "Anonymous · Public domain · Wikimedia Commons"
+    "imageCredit": "Interior of Kaiji Yuhuang Temple-01.2024-03-27.jpg · 阿道 · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
     "id": "mt-yuanxiao",
-    "pack": "minnanTaiwan",
     "traditionalMonth": 1,
     "traditionalDay": 15,
-    "color": "#8E6BBE",
+    "color": "#FF9F0A",
     "image": "/festivals/mt-yuanxiao.webp",
     "titles": {
       "zh-CN": "闽台元宵",
@@ -145,14 +141,13 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "Wei-Te Wong · CC BY 2.0 · Wikimedia Commons"
+    "imageCredit": "Pingxi Sky Lantern Festival 2014 in Taiwan.jpg · Jirka Matousek · CC BY 2.0 · Wikimedia Commons"
   },
   {
     "id": "mt-touya",
-    "pack": "minnanTaiwan",
     "traditionalMonth": 2,
     "traditionalDay": 2,
-    "color": "#8E6BBE",
+    "color": "#AC8E68",
     "image": "/festivals/mt-touya.webp",
     "titles": {
       "zh-CN": "头牙·土地公生",
@@ -182,14 +177,13 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "Outlookxp · CC BY 4.0 · Wikimedia Commons"
+    "imageCredit": "澎湖福德祠｜土地公 & 土地婆.jpg · 雲角 · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
     "id": "mt-kaizhang",
-    "pack": "minnanTaiwan",
     "traditionalMonth": 2,
     "traditionalDay": 15,
-    "color": "#8E6BBE",
+    "color": "#BF5AF2",
     "image": "/festivals/mt-kaizhang.webp",
     "titles": {
       "zh-CN": "开漳圣王诞",
@@ -219,14 +213,13 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "四張犁開漳聖王廟 11.jpg · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "四張犁開漳聖王廟 11.jpg · 舟集 Boattoad · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
     "id": "mt-guangze-spring",
-    "pack": "minnanTaiwan",
     "traditionalMonth": 2,
     "traditionalDay": 22,
-    "color": "#8E6BBE",
+    "color": "#AF52DE",
     "image": "/festivals/mt-guangze-spring.webp",
     "titles": {
       "zh-CN": "广泽尊王诞",
@@ -256,14 +249,13 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "全臺永華宮奉祀開基廣澤尊王.jpg · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "全臺永華宮奉祀開基廣澤尊王.jpg · Ynto5304 · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
     "id": "mt-baosheng",
-    "pack": "minnanTaiwan",
     "traditionalMonth": 3,
     "traditionalDay": 15,
-    "color": "#8E6BBE",
+    "color": "#30D158",
     "image": "/festivals/mt-baosheng.webp",
     "titles": {
       "zh-CN": "保生大帝诞",
@@ -293,14 +285,13 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "學甲慈濟宮.jpg · Wikimedia Commons"
+    "imageCredit": "學甲慈濟宮.jpg · Guan Zhen Chen · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
     "id": "mt-zhusheng",
-    "pack": "minnanTaiwan",
     "traditionalMonth": 3,
     "traditionalDay": 20,
-    "color": "#8E6BBE",
+    "color": "#FF375F",
     "image": "/festivals/mt-zhusheng.webp",
     "titles": {
       "zh-CN": "注生娘娘诞",
@@ -330,14 +321,13 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "Auongkinghe · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "註生娘娘.jpg · Flaviano · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
     "id": "mt-mazu",
-    "pack": "minnanTaiwan",
     "traditionalMonth": 3,
     "traditionalDay": 23,
-    "color": "#8E6BBE",
+    "color": "#64D2FF",
     "image": "/festivals/mt-mazu.webp",
     "titles": {
       "zh-CN": "妈祖诞",
@@ -367,14 +357,13 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "Dajia Mazu Temple 1.jpg · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "Dajia Dajia Mazu Temple 1.jpg · Zairon · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
     "id": "mt-chenghuang",
-    "pack": "minnanTaiwan",
     "traditionalMonth": 5,
     "traditionalDay": 13,
-    "color": "#8E6BBE",
+    "color": "#FF9F0A",
     "image": "/festivals/mt-chenghuang.webp",
     "titles": {
       "zh-CN": "霞海城隍祭",
@@ -404,14 +393,13 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "Xiahai City God Temple offerings · Wikimedia Commons"
+    "imageCredit": "Still Life with Fruit and Napkins - Xiahai City God Temple - Dihua Street - Taipei - Taiwan (40907276983).jpg · Adam Jones from Kelowna, BC, Canada · CC BY-SA 2.0 · Wikimedia Commons"
   },
   {
     "id": "mt-bannian",
-    "pack": "minnanTaiwan",
     "traditionalMonth": 6,
     "traditionalDay": 15,
-    "color": "#8E6BBE",
+    "color": "#5AC8FA",
     "image": "/festivals/mt-bannian.webp",
     "titles": {
       "zh-CN": "半年节",
@@ -441,14 +429,13 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "GT#4 · CC0 · Wikimedia Commons"
+    "imageCredit": "圓仔.jpg · Sebastian Mary · CC BY-SA 2.0 · Wikimedia Commons"
   },
   {
     "id": "mt-kaiguimen",
-    "pack": "minnanTaiwan",
     "traditionalMonth": 7,
     "traditionalDay": 1,
-    "color": "#8E6BBE",
+    "color": "#8E8E93",
     "image": "/festivals/mt-kaiguimen.webp",
     "titles": {
       "zh-CN": "开鬼门",
@@ -478,14 +465,13 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "Paul Louis · CC BY-SA 3.0 · Wikimedia Commons"
+    "imageCredit": "2025.09.05 2025乙巳鷄籠中元祭活動 01.jpg · KOKUYO · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
     "id": "mt-qiniang",
-    "pack": "minnanTaiwan",
     "traditionalMonth": 7,
     "traditionalDay": 7,
-    "color": "#8E6BBE",
+    "color": "#FF2D55",
     "image": "/festivals/mt-qiniang.webp",
     "titles": {
       "zh-CN": "七娘妈生·做十六岁",
@@ -515,14 +501,13 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "Qingshuiyan Temple in Anxi County.jpg · Wikimedia Commons"
+    "imageCredit": "Tâi-lâm Khai-liông-kiong, Tsò-tsa̍p-la̍k-huè-01.jpg · Sin-siōng · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
     "id": "mt-shuifeng",
-    "pack": "minnanTaiwan",
     "traditionalMonth": 7,
     "traditionalDay": 14,
-    "color": "#8E6BBE",
+    "color": "#64D2FF",
     "image": "/festivals/mt-shuifeng.webp",
     "titles": {
       "zh-CN": "放水灯",
@@ -552,14 +537,13 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "2019 Keelung water-lantern parade · Wikimedia Commons"
+    "imageCredit": "2025.09.05 2025乙巳鷄籠中元祭活動 02.jpg · KOKUYO · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
     "id": "mt-pudu",
-    "pack": "minnanTaiwan",
     "traditionalMonth": 7,
     "traditionalDay": 15,
-    "color": "#8E6BBE",
+    "color": "#636366",
     "image": "/festivals/mt-pudu.webp",
     "titles": {
       "zh-CN": "中元普度",
@@ -589,14 +573,13 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "Keelung Mid-Summer Festival 2007 001.jpg · Wikimedia Commons"
+    "imageCredit": "Keelung Mid-Summer Festival 2007 001.jpg · 大摩 Bigmorr · CC BY-SA 3.0 · Wikimedia Commons"
   },
   {
     "id": "mt-yimin",
-    "pack": "minnanTaiwan",
     "traditionalMonth": 7,
     "traditionalDay": 20,
-    "color": "#8E6BBE",
+    "color": "#FF453A",
     "image": "/festivals/mt-yimin.webp",
     "titles": {
       "zh-CN": "义民节",
@@ -626,14 +609,13 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "新埔褒忠亭.jpg · CC BY-SA 3.0 · Wikimedia Commons"
+    "imageCredit": "新埔褒忠亭.jpg · Nobutaka67 · CC BY-SA 3.0 · Wikimedia Commons"
   },
   {
     "id": "mt-guanguimen",
-    "pack": "minnanTaiwan",
     "traditionalMonth": 7,
     "traditionalDay": 30,
-    "color": "#8E6BBE",
+    "color": "#8E8E93",
     "image": "/festivals/mt-guanguimen.webp",
     "titles": {
       "zh-CN": "关鬼门",
@@ -665,14 +647,13 @@
     "flags": {
       "lastDayOfMonth": 7
     },
-    "imageCredit": "2022壬寅雞籠中元祭開燈放彩活動.jpg · Wikimedia Commons"
+    "imageCredit": "2022壬寅雞籠中元祭開燈放彩活動.jpg · 總統府 · CC BY 2.0 · Wikimedia Commons"
   },
   {
     "id": "mt-bobing",
-    "pack": "minnanTaiwan",
     "traditionalMonth": 8,
     "traditionalDay": 15,
-    "color": "#8E6BBE",
+    "color": "#FFD60A",
     "image": "/festivals/mt-bobing.webp",
     "titles": {
       "zh-CN": "中秋博饼",
@@ -702,14 +683,13 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "2023年和美鎮博餅活動 · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "2023年彰化縣和美鎮博餅活動 13.jpg · 鐵路1 · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
     "id": "mt-guangze-autumn",
-    "pack": "minnanTaiwan",
     "traditionalMonth": 8,
     "traditionalDay": 22,
-    "color": "#8E6BBE",
+    "color": "#AF52DE",
     "image": "/festivals/mt-guangze-autumn.webp",
     "titles": {
       "zh-CN": "广泽尊王秋祭",
@@ -739,14 +719,13 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "板橋江子翠鳳山寺廣澤尊王 · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "板橋江子翠鳳山寺廣澤尊王 20250617.jpg · 阿道 · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
     "id": "mt-mazu-feisheng",
-    "pack": "minnanTaiwan",
     "traditionalMonth": 9,
     "traditionalDay": 9,
-    "color": "#8E6BBE",
+    "color": "#FF9F0A",
     "image": "/festivals/mt-mazu-feisheng.webp",
     "titles": {
       "zh-CN": "妈祖飞升日",
@@ -776,14 +755,13 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "中壇元帥.jpg · Wikimedia Commons"
+    "imageCredit": "2021年台南大天后宮.jpg · Mrmarkertw · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
     "id": "mt-weiya",
-    "pack": "minnanTaiwan",
     "traditionalMonth": 12,
     "traditionalDay": 16,
-    "color": "#8E6BBE",
+    "color": "#FF453A",
     "image": "/festivals/mt-weiya.webp",
     "titles": {
       "zh-CN": "尾牙",
@@ -813,14 +791,13 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "Taiwanese burger .jpg · CC BY-SA 3.0 · Wikimedia Commons"
+    "imageCredit": "Taiwanese burger .jpg · Misaochan · CC BY-SA 3.0 · Wikimedia Commons"
   },
   {
     "id": "mt-songshen",
-    "pack": "minnanTaiwan",
     "traditionalMonth": 12,
     "traditionalDay": 24,
-    "color": "#8E6BBE",
+    "color": "#FF453A",
     "image": "/festivals/mt-songshen.webp",
     "titles": {
       "zh-CN": "送神日",
@@ -850,6 +827,6 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "Slabain258 · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "利澤簡廣惠宮的灶君神像.jpg · Outlookxp · CC BY-SA 4.0 · Wikimedia Commons"
   }
 ]
