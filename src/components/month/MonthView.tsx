@@ -403,8 +403,10 @@ export function MonthView({
                       : locale === "vi"
                         ? formatGregorianDayNumber(gregorian.day)
                         : String(gregorian.day);
+                  // Compact cells always use the 2-char Japanese form so
+                  // English romanizations (e.g. Butsumetsu) do not truncate.
                   const rokuyo = settings.showRokuyo
-                    ? getRokuyo(ymd, system, locale).name
+                    ? getRokuyo(ymd, system, "ja").name
                     : null;
                   return (
                     <button

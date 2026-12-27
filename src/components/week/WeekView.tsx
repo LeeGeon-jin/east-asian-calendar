@@ -98,7 +98,8 @@ function WeekStripPane({
         const dow = headerOrder[i];
         const circle = dayCircleClass(isSel, isToday);
         const contrastOnCircle = isSel;
-        const rokuyo = showRokuyo ? getRokuyo(ymd, system, locale).name : null;
+        // Compact strip cells use the 2-char Japanese form (no truncation).
+        const rokuyo = showRokuyo ? getRokuyo(ymd, system, "ja").name : null;
         return (
           <button
             key={ymd}
