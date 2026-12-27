@@ -1,10 +1,14 @@
 import { dayPillar, yearPillar } from "@nhatnguyet/am-lich";
-import type { AppLocale, GregorianDate } from "./types";
+import type { AppLocale, CalendarSystem, GregorianDate } from "./types";
 import {
   formatGregorianDate,
   formatTraditionalDay,
   formatTraditionalMonth,
   formatYmd,
+  getRokuyo,
+  rokuyoCompactName,
+  rokuyoHanzi,
+  rokuyoName,
 } from "./adapter";
 
 /** Locales that benefit from traditional Hanzi / Han-Nom side-by-side (CJK UIs already are Hanzi). */
@@ -171,8 +175,45 @@ export function formatDayStemBranch(
 }
 
 /**
+ * Locale-aware Rokuyo label. When `hanziSideBySide` is on for ko / vi / en,
+ * pairs the primary with traditional Hanzi via ` · ` (no parentheses):
+ * `대안 · 大安` / `Đại An · 大安` / `Taian · 大安`.
+ */
+export function formatRokuyo(
+  index: number,
+  locale: AppLocale,
+  sideBySide: boolean,
+): string {
+  const primary = rokuyoName(index, locale);
+  if (!sideBySide || !localeShowsHanziSideBySide(locale)) return primary;
+  const hanzi = rokuyoHanzi(index);
+  if (hanzi === primary) return primary;
+  return joinWithHanzi(primary, hanzi);
+}
+
+/** Rokuyo label for a Gregorian date (locale + optional Hanzi side-by-side). */
+export function formatRokuyoForDate(
+  date: string | GregorianDate,
+  system: CalendarSystem,
+  locale: AppLocale,
+  sideBySide: boolean,
+): string {
+  const { index } = getRokuyo(date, system, locale);
+  return formatRokuyo(index, locale, sideBySide);
+}
+
+/** Compact 2-char Japanese Rokuyo glyph for crowded month / week cells. */
+export function formatRokuyoCompact(
+  date: string | GregorianDate,
+  system: CalendarSystem,
+): string {
+  const { index } = getRokuyo(date, system, "ja");
+  return rokuyoCompactName(index);
+}
+
+/**
  * Gregorian date line with optional day stem-branch and/or Rokuyo:
- * `26-12-2026 · Giáp Tuất 甲戌 · 仏滅` / `2026-12-26 · 大安`.
+ * `26-12-2026 · Giáp Tuất 甲戌 · Phật Diệt · 佛滅` / `2026-12-26 · 大安`.
  */
 export function formatSolarDateWithDayStem(
   date: string | GregorianDate,
@@ -865,12 +906,15 @@ export function formatSettingsLabel(
 export function vietnameseNomGlyphCorpus(): string {
   const ui = Object.values(UI_LABEL_SIDE.vi ?? {}).join("");
   const stemsAndBranches = "甲乙丙丁戊己庚辛壬癸子丑寅卯辰巳午未申酉戌亥";
+  // Rokuyo Hanzi paired in vi `hanziSideBySide` (佛滅, not Japanese 仏滅).
+  const rokuyoHanzi = "大安赤口先勝友引先負佛滅";
   return [
     ...DAY_NOM_VI,
     ...MONTH_NOM_VI,
     ...WEEKDAY_NOM_VI,
     ui,
     stemsAndBranches,
+    rokuyoHanzi,
     "潤",
   ].join("");
 }

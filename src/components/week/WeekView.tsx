@@ -4,11 +4,12 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useApp } from "@/app/providers";
 import {
   formatGregorianDayNumber,
+  formatRokuyoCompact,
+  formatRokuyoForDate,
   formatSolarDateWithDayStem,
   formatTraditionalDateTitle,
   formatTraditionalDay,
   formatTraditionalDayCell,
-  getRokuyo,
   mondayBasedWeekday,
   todayInSystem,
   toTraditional,
@@ -99,7 +100,7 @@ function WeekStripPane({
         const circle = dayCircleClass(isSel, isToday);
         const contrastOnCircle = isSel;
         // Compact strip cells use the 2-char Japanese form (no truncation).
-        const rokuyo = showRokuyo ? getRokuyo(ymd, system, "ja").name : null;
+        const rokuyo = showRokuyo ? formatRokuyoCompact(ymd, system) : null;
         return (
           <button
             key={ymd}
@@ -209,8 +210,8 @@ function DayPane({
   const timed = dayItems.filter((i) => !i.allDay);
   const localMinutes = now.getHours() * 60 + now.getMinutes();
   const showNow = ymd === today;
-  const rokuyoName = settings.showRokuyo
-    ? getRokuyo(ymd, system, locale).name
+  const rokuyoLabel = settings.showRokuyo
+    ? formatRokuyoForDate(ymd, system, locale, sideBySide)
     : null;
   const scrollRef = useRef<HTMLDivElement | null>(null);
 
@@ -272,7 +273,7 @@ function DayPane({
           {formatSolarDateWithDayStem(trad.solarDate, locale, {
             showGanZhi: settings.showGanZhi,
             sideBySide,
-            rokuyo: rokuyoName,
+            rokuyo: rokuyoLabel,
           })}
         </div>
       </div>

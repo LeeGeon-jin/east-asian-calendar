@@ -4,9 +4,9 @@ import { useMemo } from "react";
 import { useApp } from "@/app/providers";
 import {
   formatGregorianDate,
+  formatRokuyoForDate,
   formatTraditionalMonthDay,
   formatYmd,
-  getRokuyo,
   parseYmd,
   todayInSystem,
   toTraditional,
@@ -88,7 +88,7 @@ export function ListMode({ onOpenDetail }: ListModeProps) {
               </div>
               <div className="text-[13px] text-[color:var(--foreground-secondary)]">
                 {settings.showRokuyo
-                  ? `${formatGregorianDate(ymd, locale)} · ${getRokuyo(ymd, system, locale).name}`
+                  ? `${formatGregorianDate(ymd, locale)} · ${formatRokuyoForDate(ymd, system, locale, sideBySide)}`
                   : formatGregorianDate(ymd, locale)}
               </div>
             </div>

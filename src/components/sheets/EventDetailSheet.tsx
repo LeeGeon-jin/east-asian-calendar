@@ -12,7 +12,7 @@ import {
 import {
   formatDetailDateLine,
   formatEventFormLabel,
-  getRokuyo,
+  formatRokuyoForDate,
   toTraditional,
 } from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
@@ -134,7 +134,7 @@ export function EventDetailSheet() {
                 includeTraditionalYear: item?.kind !== "festival",
               });
               if (!settings.showRokuyo) return line;
-              return `${line} · ${getRokuyo(selectedYmd, system, locale).name}`;
+              return `${line} · ${formatRokuyoForDate(selectedYmd, system, locale, sideBySide)}`;
             })()}
           </div>
           <div

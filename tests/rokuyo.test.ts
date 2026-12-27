@@ -1,12 +1,18 @@
 import { describe, expect, it } from "vitest";
 import {
   defaultShowRokuyo,
+  formatRokuyo,
+  formatRokuyoCompact,
+  formatRokuyoForDate,
   formatSolarDateWithDayStem,
   getRokuyo,
+  rokuyoCompactName,
+  rokuyoHanzi,
   rokuyoIndex,
   rokuyoName,
   toGregorian,
   toTraditional,
+  vietnameseNomGlyphCorpus,
   type CalendarSystem,
 } from "@/lib/calendar-engine";
 import {
@@ -34,6 +40,12 @@ describe("Rokuyo calculation", () => {
     expect(rokuyoName(5, "ja")).toBe("仏滅");
     expect(rokuyoName(5, "en")).toBe("Butsumetsu");
     expect(rokuyoName(1, "en")).toBe("Shakku");
+    expect(rokuyoName(0, "ko")).toBe("대안");
+    expect(rokuyoName(5, "ko")).toBe("불멸");
+    expect(rokuyoName(0, "vi")).toBe("Đại An");
+    expect(rokuyoName(5, "vi")).toBe("Phật Diệt");
+    expect(rokuyoHanzi(5)).toBe("佛滅");
+    expect(rokuyoCompactName(5)).toBe("仏滅");
   });
 
   it.each([
@@ -131,6 +143,90 @@ describe("Rokuyo display visibility", () => {
     expect(en["settings.festivals.rokuyo"]).not.toMatch(/\bLunar\b/);
     expect(zhCN["settings.festivals.rokuyo"]).toBe("日本六曜");
     expect(ja["settings.festivals.rokuyo"]).toBe("六曜");
+  });
+
+  it("keeps compact month/week cells as 2-char Japanese glyphs", () => {
+    expect(formatRokuyoCompact(ymd, "jp")).toBe("仏滅");
+    expect(formatRokuyoCompact("2026-02-17", "jp")).toBe("先勝");
+  });
+});
+
+describe("Rokuyo hanziSideBySide (ko / vi)", () => {
+  const expected = [
+    ["대안", "Đại An", "大安"],
+    ["적구", "Xích Khẩu", "赤口"],
+    ["선승", "Tiên Thắng", "先勝"],
+    ["우인", "Hữu Dẫn", "友引"],
+    ["선부", "Tiên Phụ", "先負"],
+    ["불멸", "Phật Diệt", "佛滅"],
+  ] as const;
+
+  it("pairs Hangul with Hanja via · when hanziSideBySide is on", () => {
+    for (let i = 0; i < 6; i++) {
+      const [ko, , hanzi] = expected[i];
+      expect(formatRokuyo(i, "ko", true)).toBe(`${ko} · ${hanzi}`);
+      expect(formatRokuyo(i, "ko", true)).not.toMatch(/[()（）]/);
+    }
+  });
+
+  it("uses pure Hangul when hanziSideBySide is off", () => {
+    for (let i = 0; i < 6; i++) {
+      expect(formatRokuyo(i, "ko", false)).toBe(expected[i][0]);
+    }
+  });
+
+  it("pairs quốc ngữ with Hán via · when hanziSideBySide is on", () => {
+    for (let i = 0; i < 6; i++) {
+      const [, vi, hanzi] = expected[i];
+      expect(formatRokuyo(i, "vi", true)).toBe(`${vi} · ${hanzi}`);
+      expect(formatRokuyo(i, "vi", true)).not.toMatch(/[()（）]/);
+    }
+  });
+
+  it("uses pure quốc ngữ when hanziSideBySide is off", () => {
+    for (let i = 0; i < 6; i++) {
+      expect(formatRokuyo(i, "vi", false)).toBe(expected[i][1]);
+    }
+  });
+
+  it("keeps ja / zh as Japanese glyphs regardless of sideBySide", () => {
+    expect(formatRokuyo(5, "ja", true)).toBe("仏滅");
+    expect(formatRokuyo(5, "zh-CN", true)).toBe("仏滅");
+    expect(formatRokuyo(5, "zh-TW", false)).toBe("仏滅");
+  });
+
+  it("pairs English romanization with Hanzi when sideBySide is on", () => {
+    expect(formatRokuyo(0, "en", true)).toBe("Taian · 大安");
+    expect(formatRokuyo(5, "en", true)).toBe("Butsumetsu · 佛滅");
+    expect(formatRokuyo(5, "en", false)).toBe("Butsumetsu");
+  });
+
+  it("formatRokuyoForDate respects locale + sideBySide on a real date", () => {
+    // 2026-12-26 → 仏滅 / 불멸 / Phật Diệt
+    expect(formatRokuyoForDate("2026-12-26", "jp", "ko", true)).toBe(
+      "불멸 · 佛滅",
+    );
+    expect(formatRokuyoForDate("2026-12-26", "jp", "ko", false)).toBe("불멸");
+    expect(formatRokuyoForDate("2026-12-26", "jp", "vi", true)).toBe(
+      "Phật Diệt · 佛滅",
+    );
+    expect(formatRokuyoForDate("2026-12-26", "jp", "vi", false)).toBe(
+      "Phật Diệt",
+    );
+    expect(
+      formatSolarDateWithDayStem("2026-12-26", "vi", {
+        showGanZhi: false,
+        sideBySide: true,
+        rokuyo: formatRokuyoForDate("2026-12-26", "jp", "vi", true),
+      }),
+    ).toBe("26-12-2026 · Phật Diệt · 佛滅");
+  });
+
+  it("includes Rokuyo Hanzi in the Vietnamese glyph corpus", () => {
+    const corpus = vietnameseNomGlyphCorpus();
+    for (const ch of "大安赤口先勝友引先負佛滅") {
+      expect(corpus).toContain(ch);
+    }
   });
 });
 

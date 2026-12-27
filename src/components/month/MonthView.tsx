@@ -15,7 +15,7 @@ import {
   formatMonthSectionTitle,
   formatTraditionalDayCell,
   formatYearStemBranch,
-  getRokuyo,
+  formatRokuyoCompact,
   mondayBasedWeekday,
   monthTitleParts,
   todayInSystem,
@@ -406,7 +406,7 @@ export function MonthView({
                   // Compact cells always use the 2-char Japanese form so
                   // English romanizations (e.g. Butsumetsu) do not truncate.
                   const rokuyo = settings.showRokuyo
-                    ? getRokuyo(ymd, system, "ja").name
+                    ? formatRokuyoCompact(ymd, system)
                     : null;
                   return (
                     <button
