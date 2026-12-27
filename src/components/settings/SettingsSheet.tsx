@@ -24,7 +24,13 @@ import {
 } from "@/lib/calendar-engine";
 import type { MessageKey } from "@/i18n/messages/en";
 
-type SettingsTab = "general" | "appearance";
+type SettingsTab = "general" | "festivals" | "appearance";
+
+const SETTINGS_TABS: readonly SettingsTab[] = [
+  "general",
+  "festivals",
+  "appearance",
+];
 
 export function SettingsSheet() {
   const { sheet, closeSheet, t, settings, updateSettings, events, locale } =
@@ -180,9 +186,15 @@ export function SettingsSheet() {
             aria-label={label("settings")}
             className="settings-segmented"
             onKeyDown={(e) => {
+              const index = SETTINGS_TABS.indexOf(tab);
               let next: SettingsTab;
-              if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
-                next = tab === "general" ? "appearance" : "general";
+              if (e.key === "ArrowLeft") {
+                next =
+                  SETTINGS_TABS[
+                    (index - 1 + SETTINGS_TABS.length) % SETTINGS_TABS.length
+                  ]!;
+              } else if (e.key === "ArrowRight") {
+                next = SETTINGS_TABS[(index + 1) % SETTINGS_TABS.length]!;
               } else if (e.key === "Home") {
                 next = "general";
               } else if (e.key === "End") {
@@ -199,13 +211,13 @@ export function SettingsSheet() {
               aria-hidden="true"
               className="settings-segmented-thumb"
               style={{
-                transform:
-                  tab === "appearance" ? "translateX(100%)" : "translateX(0)",
+                transform: `translateX(${SETTINGS_TABS.indexOf(tab) * 100}%)`,
               }}
             />
             {(
               [
                 ["general", "settings.tab.general"],
+                ["festivals", "settings.tab.festivals"],
                 ["appearance", "settings.tab.appearance"],
               ] as const
             ).map(([id, labelKey]) => {
@@ -348,6 +360,33 @@ export function SettingsSheet() {
             >
               {t("settings.icsExport")}
             </button>
+          </Section>
+        </div>
+      ) : tab === "festivals" ? (
+        <div
+          role="tabpanel"
+          id="settings-panel-festivals"
+          aria-labelledby="settings-tab-festivals"
+        >
+          <Section title={label("settings.packs")}>
+            <p className="border-t border-[color:var(--separator)] py-3 text-[15px] leading-relaxed text-[color:var(--foreground-secondary)]">
+              {t("settings.packs.hint")}
+            </p>
+            {(
+              [
+                "settings.packs.ethnic",
+                "settings.packs.regional",
+                "settings.packs.daoist",
+                "settings.packs.buddhist",
+              ] as const
+            ).map((key) => (
+              <div
+                key={key}
+                className="border-t border-[color:var(--separator)] py-3 text-[15px] leading-snug"
+              >
+                {t(key)}
+              </div>
+            ))}
           </Section>
         </div>
       ) : (

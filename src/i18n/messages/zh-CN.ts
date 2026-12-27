@@ -25,6 +25,7 @@ const zhCN: Record<MessageKey, string> = {
   overflowMore: "+{n}",
 
   "settings.tab.general": "通用",
+  "settings.tab.festivals": "节日",
   "settings.tab.appearance": "外观",
   "settings.language": "显示语言",
   "settings.language.system": "跟随系统",
@@ -46,6 +47,13 @@ const zhCN: Record<MessageKey, string> = {
   "settings.festivals.hanziSideBySide": "并列显示传统汉字 / 汉喃字",
   "settings.festivals.sanfuShujiu": "数伏、数九",
   "settings.festivals.rokuyo": "日本六曜",
+  "settings.packs": "扩展节日包",
+  "settings.packs.hint":
+    "以下可选节日包将在此配置，功能稍后完善。",
+  "settings.packs.ethnic": "少数民族节日",
+  "settings.packs.regional": "地方民俗节日",
+  "settings.packs.daoist": "道教节日",
+  "settings.packs.buddhist": "汉传佛教节日",
   "settings.data": "数据与同步",
   "settings.backup": "备份 JSON",
   "settings.restore": "恢复 JSON",

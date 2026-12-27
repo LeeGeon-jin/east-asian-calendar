@@ -24,6 +24,7 @@ const en = {
 
   // Settings
   "settings.tab.general": "General",
+  "settings.tab.festivals": "Festivals",
   "settings.tab.appearance": "Appearance",
   "settings.language": "Display language",
   "settings.language.system": "System default",
@@ -45,6 +46,13 @@ const en = {
   "settings.festivals.hanziSideBySide": "Show traditional Hanzi / Han-Nom side-by-side",
   "settings.festivals.sanfuShujiu": "Sanfu & Shujiu",
   "settings.festivals.rokuyo": "Japanese Rokuyo",
+  "settings.packs": "Expansion packs",
+  "settings.packs.hint":
+    "Optional festival packs will be configured here in a later update.",
+  "settings.packs.ethnic": "Ethnic minority festivals",
+  "settings.packs.regional": "Regional folk festivals",
+  "settings.packs.daoist": "Daoist festivals",
+  "settings.packs.buddhist": "Mahayana Buddhist festivals",
   "settings.data": "Data & sync",
   "settings.backup": "Backup JSON",
   "settings.restore": "Restore JSON",

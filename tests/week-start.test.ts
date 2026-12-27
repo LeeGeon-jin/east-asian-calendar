@@ -104,7 +104,7 @@ describe("Settings general tab section order", () => {
     );
     const generalPanel = source.slice(
       source.indexOf('id="settings-panel-general"'),
-      source.indexOf('id="settings-panel-appearance"'),
+      source.indexOf('id="settings-panel-festivals"'),
     );
     const sectionKeys = [
       ...generalPanel.matchAll(

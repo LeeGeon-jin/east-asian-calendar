@@ -107,16 +107,22 @@ describe("i18n key completeness", () => {
 
   it("settings tab labels match all 6 locales with no English fallback", () => {
     expect(en["settings.tab.general"]).toBe("General");
+    expect(en["settings.tab.festivals"]).toBe("Festivals");
     expect(en["settings.tab.appearance"]).toBe("Appearance");
     expect(zhCN["settings.tab.general"]).toBe("通用");
+    expect(zhCN["settings.tab.festivals"]).toBe("节日");
     expect(zhCN["settings.tab.appearance"]).toBe("外观");
     expect(zhTW["settings.tab.general"]).toBe("一般");
+    expect(zhTW["settings.tab.festivals"]).toBe("節日");
     expect(zhTW["settings.tab.appearance"]).toBe("外觀");
     expect(ja["settings.tab.general"]).toBe("一般");
+    expect(ja["settings.tab.festivals"]).toBe("祭日");
     expect(ja["settings.tab.appearance"]).toBe("外観");
     expect(ko["settings.tab.general"]).toBe("일반");
+    expect(ko["settings.tab.festivals"]).toBe("명절");
     expect(ko["settings.tab.appearance"]).toBe("화면");
     expect(vi["settings.tab.general"]).toBe("Chung");
+    expect(vi["settings.tab.festivals"]).toBe("Lễ hội");
     expect(vi["settings.tab.appearance"]).toBe("Sắc thái");
 
     for (const locale of LOCALES) {
@@ -124,9 +130,34 @@ describe("i18n key completeness", () => {
       expect(tables[locale]["settings.tab.general"]).not.toBe(
         en["settings.tab.general"],
       );
+      expect(tables[locale]["settings.tab.festivals"]).not.toBe(
+        en["settings.tab.festivals"],
+      );
       expect(tables[locale]["settings.tab.appearance"]).not.toBe(
         en["settings.tab.appearance"],
       );
     }
+  });
+
+  it("festivals tab pack placeholder keys exist without Lunar or empty copy", () => {
+    const packKeys = [
+      "settings.packs",
+      "settings.packs.hint",
+      "settings.packs.ethnic",
+      "settings.packs.regional",
+      "settings.packs.daoist",
+      "settings.packs.buddhist",
+    ] as const;
+    for (const key of packKeys) {
+      expect(en[key].length).toBeGreaterThan(0);
+      expect(en[key]).not.toMatch(/\bLunar\b/);
+      for (const locale of LOCALES) {
+        expect(tables[locale][key].length).toBeGreaterThan(0);
+      }
+    }
+    expect(zhCN["settings.packs.ethnic"]).toBe("少数民族节日");
+    expect(zhCN["settings.packs.regional"]).toBe("地方民俗节日");
+    expect(zhCN["settings.packs.daoist"]).toBe("道教节日");
+    expect(zhCN["settings.packs.buddhist"]).toBe("汉传佛教节日");
   });
 });

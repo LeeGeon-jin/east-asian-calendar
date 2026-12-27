@@ -888,6 +888,9 @@ describe("Settings sheet side-by-side labels", () => {
       formatSettingsLabel("settings.tab.general", "일반", "ko", true),
     ).toBe("일반 · 一般");
     expect(
+      formatSettingsLabel("settings.tab.festivals", "명절", "ko", true),
+    ).toBe("명절 · 名節");
+    expect(
       formatSettingsLabel("settings.tab.appearance", "화면", "ko", true),
     ).toBe("화면 · 畫面");
     expect(
@@ -920,6 +923,9 @@ describe("Settings sheet side-by-side labels", () => {
     expect(
       formatSettingsLabel("settings.tab.general", "Chung", "vi", true),
     ).toBe("Chung · 終");
+    expect(
+      formatSettingsLabel("settings.tab.festivals", "Lễ hội", "vi", true),
+    ).toBe("Lễ hội · 禮會");
     expect(
       formatSettingsLabel("settings.language", "Ngôn ngữ hiển thị", "vi", true),
     ).toBe("Ngôn ngữ hiển thị · 言語顯示");
