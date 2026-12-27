@@ -40,7 +40,7 @@ const ko: Record<MessageKey, string> = {
   "settings.weekStart": "주 시작 요일",
   "settings.weekStart.monday": "월요일",
   "settings.weekStart.sunday": "일요일",
-  "settings.festivals": "달력 표시",
+  "settings.festivals": "전통 역주",
   "settings.festivals.solarTerms": "이십사절기",
   "settings.festivals.ganZhi": "일간지",
   "settings.festivals.hanziSideBySide": "전통 한자 병기",

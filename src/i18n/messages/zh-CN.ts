@@ -41,7 +41,7 @@ const zhCN: Record<MessageKey, string> = {
   "settings.weekStart": "一周起始日",
   "settings.weekStart.monday": "周一",
   "settings.weekStart.sunday": "周日",
-  "settings.festivals": "历法显示",
+  "settings.festivals": "传统历注",
   "settings.festivals.solarTerms": "二十四节气",
   "settings.festivals.ganZhi": "日干支",
   "settings.festivals.hanziSideBySide": "并列显示传统汉字 / 汉喃字",

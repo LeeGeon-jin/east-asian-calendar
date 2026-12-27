@@ -40,7 +40,7 @@ const zhTW: Record<MessageKey, string> = {
   "settings.weekStart": "一週起始日",
   "settings.weekStart.monday": "週一",
   "settings.weekStart.sunday": "週日",
-  "settings.festivals": "曆法顯示",
+  "settings.festivals": "傳統曆注",
   "settings.festivals.solarTerms": "二十四節氣",
   "settings.festivals.ganZhi": "日干支",
   "settings.festivals.hanziSideBySide": "並列顯示傳統漢字 / 漢喃字",

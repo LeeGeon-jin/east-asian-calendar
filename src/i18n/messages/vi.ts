@@ -40,7 +40,7 @@ const vi: Record<MessageKey, string> = {
   "settings.weekStart": "Ngày đầu tuần",
   "settings.weekStart.monday": "Thứ Hai",
   "settings.weekStart.sunday": "Chủ Nhật",
-  "settings.festivals": "Hiển thị lịch",
+  "settings.festivals": "Lịch chú truyền thống",
   "settings.festivals.solarTerms": "Hai mươi tư tiết khí",
   "settings.festivals.ganZhi": "Can Chi ngày",
   "settings.festivals.hanziSideBySide": "Hiển thị chữ Hán / Nôm song song",

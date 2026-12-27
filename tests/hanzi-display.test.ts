@@ -909,8 +909,8 @@ describe("Settings sheet side-by-side labels", () => {
       formatSettingsLabel("settings.weekStart.sunday", "일요일", "ko", true),
     ).toBe("일요일 · 日曜日");
     expect(
-      formatSettingsLabel("settings.festivals", "달력 표시", "ko", true),
-    ).toBe("달력 표시 · 달曆 表示");
+      formatSettingsLabel("settings.festivals", "전통 역주", "ko", true),
+    ).toBe("전통 역주 · 傳統 曆注");
     expect(formatSettingsLabel("settings", "설정", "ko", true)).not.toMatch(
       /[（）()]/,
     );
