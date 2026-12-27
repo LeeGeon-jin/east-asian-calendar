@@ -1,6 +1,11 @@
 import type { CalendarSystem } from "@/lib/calendar-engine";
 import type { Locale } from "@/i18n";
-import { FestivalEntrySchema, type FestivalEntry } from "./schema";
+import {
+  FestivalEntrySchema,
+  type FestivalEntry,
+  type FestivalPackId,
+} from "./schema";
+import { stampFestivalPack } from "./packs";
 import chinese from "./chinese.json";
 import korean from "./korean.json";
 import vietnamese from "./vietnamese.json";
@@ -19,8 +24,16 @@ export const CHINESE_FESTIVALS = parseAll(chinese as unknown[]);
 export const KOREAN_FESTIVALS = parseAll(korean as unknown[]);
 export const VIETNAMESE_FESTIVALS = parseAll(vietnamese as unknown[]);
 export const JAPANESE_FESTIVALS = parseAll(japanese as unknown[]);
-export const CHAOSHAN_FESTIVALS = parseAll(chaoshan as unknown[]);
-export const MINNAN_TAIWAN_FESTIVALS = parseAll(minnanTaiwan as unknown[]);
+/** Chaoshan folk pack — independent pack identity + accent, not 中华传统. */
+export const CHAOSHAN_FESTIVALS = stampFestivalPack(
+  parseAll(chaoshan as unknown[]),
+  "chaoshan",
+);
+/** Minnan·Taiwan folk pack — independent pack identity + accent. */
+export const MINNAN_TAIWAN_FESTIVALS = stampFestivalPack(
+  parseAll(minnanTaiwan as unknown[]),
+  "minnan-taiwan",
+);
 export const SOLAR_TERM_FESTIVALS = parseAll(solarTerms as unknown[]);
 export const SANFU_SHUJIU_MARKERS = parseAll(sanfuShujiu as unknown[]);
 
@@ -58,6 +71,7 @@ export function localizeFestival(entry: FestivalEntry, locale: Locale) {
     imageCredit: entry.imageCredit,
     id: entry.id,
     type: entry.type,
+    pack: entry.pack,
   };
 }
 
@@ -68,10 +82,19 @@ export type DayItem = {
   color: string;
   image?: string;
   kind: "festival" | "solarTerm" | "seasonalMarker" | "user";
+  /** Expansion pack identity when the item comes from an optional pack. */
+  pack?: FestivalPackId;
   allDay: boolean;
   startTime?: string;
   introduction?: string;
   source: FestivalEntry | { type: "user"; id: string };
 };
 
-export type { FestivalEntry };
+export type { FestivalEntry, FestivalPackId };
+export {
+  PACK_COLORS,
+  festivalAccentColor,
+  festivalCategoryMessageKey,
+  packCategoryMessageKey,
+  stampFestivalPack,
+} from "./packs";

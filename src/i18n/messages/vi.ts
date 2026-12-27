@@ -165,6 +165,11 @@ const vi: Record<MessageKey, string> = {
   "category.kr": "Truyền thống Hàn Quốc",
   "category.vi": "Truyền thống Việt Nam",
   "category.jp": "Lịch cũ Nhật Bản",
+  "category.chaoshan": "Triều Sán",
+  "category.minnanTaiwan": "Mân Nam · Đài Loan",
+  "category.buddhist": "Phật giáo Đại thừa",
+  "category.daoist": "Đạo giáo",
+  "category.ethnic": "Dân tộc thiểu số Trung Quốc",
   "common.loading": "Đang tải…",
   "common.error": "Đã xảy ra lỗi",
 };

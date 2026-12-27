@@ -175,6 +175,12 @@ const en = {
   "category.kr": "Korean traditional",
   "category.vi": "Vietnamese traditional",
   "category.jp": "Japanese old calendar",
+  // Expansion packs — mirror settings.packs.* exactly
+  "category.chaoshan": "Chaoshan",
+  "category.minnanTaiwan": "Minnan · Taiwan",
+  "category.buddhist": "Mahayana Buddhist",
+  "category.daoist": "Taoist",
+  "category.ethnic": "Chinese Ethnic Minorities",
 
   "common.loading": "Loading…",
   "common.error": "Something went wrong",

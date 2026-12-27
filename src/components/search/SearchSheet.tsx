@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import { useApp } from "@/app/providers";
 import { BottomSheet } from "@/components/sheets/BottomSheet";
 import {
+  festivalCategoryMessageKey,
   getActiveFestivals,
   SANFU_SHUJIU_MARKERS,
   SOLAR_TERM_FESTIVALS,
@@ -137,8 +138,9 @@ export function SearchSheet() {
       const loc = localizeFestival(f, locale);
       const blob = `${loc.title} ${loc.hanzi} ${loc.introduction}`.toLowerCase();
       if (blob.includes(query)) {
-        const categoryKey =
-          f.type === "solarTerm"
+        const categoryKey = f.pack
+          ? festivalCategoryMessageKey(f, settings.calendarSystem)
+          : f.type === "solarTerm"
             ? "category.solarTerm"
             : f.type === "seasonalMarker"
               ? "category.sanfuShujiu"

@@ -543,6 +543,11 @@ const UI_LABEL_SIDE: Partial<
     "category.kr": "傳統韓國",
     "category.vi": "傳統越南",
     "category.jp": "曆舊日本",
+    "category.chaoshan": "潮汕", // Triều Sán
+    "category.minnanTaiwan": "閩南·臺灣", // Mân Nam · Đài Loan
+    "category.buddhist": "佛教大乘", // Phật giáo Đại thừa
+    "category.daoist": "道教", // Đạo giáo
+    "category.ethnic": "民族少數中國", // Dân tộc thiểu số Trung Quốc
     settings: "掑達", // Cài đặt — cài=掑, đặt=達 (Wiktionary)
     "settings.tab.general": "終", // Chung
     "settings.tab.festivals": "禮會", // Lễ hội
@@ -616,6 +621,11 @@ const UI_LABEL_SIDE: Partial<
     "settings.packs.chaoshan": "潮汕",
     "settings.packs.minnanTaiwan": "閩南·臺灣",
     "settings.packs.ethnic": "中國少數民族",
+    "category.chaoshan": "潮汕",
+    "category.minnanTaiwan": "閩南·臺灣",
+    "category.buddhist": "大乘佛教",
+    "category.daoist": "道教",
+    "category.ethnic": "中國少數民族",
     "category.sanfuShujiu": "數伏與數九",
     "settings.data": "資料",
     "settings.background": "背景",
@@ -649,6 +659,11 @@ const UI_LABEL_SIDE: Partial<
     "category.kr": "韓國 傳統",
     "category.vi": "越南 傳統",
     "category.jp": "日本 舊曆",
+    "category.chaoshan": "潮汕",
+    "category.minnanTaiwan": "閩南·臺灣",
+    "category.buddhist": "大乘佛教",
+    "category.daoist": "道教",
+    "category.ethnic": "中國 少數民族",
     settings: "設定",
     "settings.tab.general": "一般",
     "settings.tab.festivals": "名節",
