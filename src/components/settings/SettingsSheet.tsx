@@ -376,16 +376,16 @@ export function SettingsSheet() {
             title={label("settings.packs.religions")}
             titleClassName={nomClass}
           >
-            {(
-              ["settings.packs.buddhist", "settings.packs.daoist"] as const
-            ).map((key) => (
-              <div
-                key={key}
-                className={`border-t border-[color:var(--separator)] py-3 text-[15px] leading-snug break-words${nomClass}`}
-              >
-                {label(key)}
-              </div>
-            ))}
+            <Toggle
+              label={label("settings.packs.buddhist")}
+              checked={settings.packBuddhist}
+              onChange={(v) => toggle("packBuddhist", v)}
+            />
+            <Toggle
+              label={label("settings.packs.daoist")}
+              checked={settings.packDaoist}
+              onChange={(v) => toggle("packDaoist", v)}
+            />
           </Section>
 
           <Section
