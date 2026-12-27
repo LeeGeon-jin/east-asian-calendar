@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useApp } from "@/app/providers";
 import {
+  formatEventFormLabel,
   formatGregorianDayNumber,
   formatSolarDateWithDayStem,
   formatTraditionalDateTitle,
@@ -264,8 +265,12 @@ function DayPane({
       </div>
 
       <div className="flex items-start gap-2 border-b border-[color:var(--separator)] px-3 py-2">
-        <div className="w-10 shrink-0 pt-1 text-[11px] text-[color:var(--foreground-secondary)]">
-          {t("allDay")}
+        <div
+          className={`w-14 shrink-0 pt-1 text-[11px] leading-tight text-[color:var(--foreground-secondary)]${
+            locale === "vi" && sideBySide ? " font-nom" : ""
+          }`}
+        >
+          {formatEventFormLabel("allDay", t("allDay"), locale, sideBySide)}
         </div>
         <div className="flex min-w-0 flex-1 flex-col gap-1">
           {allDay.length === 0 && (

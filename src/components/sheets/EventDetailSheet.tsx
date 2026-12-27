@@ -119,7 +119,9 @@ export function EventDetailSheet() {
               </div>
             )}
           </div>
-          <div className="mt-1 text-[15px]">
+          <div
+            className={`mt-1 text-[15px]${locale === "vi" && sideBySide ? " font-nom" : ""}`}
+          >
             {formatDetailDateLine({
               year: trad.year,
               month: trad.month,
@@ -130,6 +132,7 @@ export function EventDetailSheet() {
               // Built-in traditional festivals omit the leading traditional year;
               // solar terms and custom user events keep it.
               includeTraditionalYear: item?.kind !== "festival",
+              sideBySide,
             })}
           </div>
           <div

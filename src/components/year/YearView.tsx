@@ -225,12 +225,17 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
                         <div
                           key={w.dow}
                           className={cn(
-                            "leading-tight",
+                            "flex flex-col items-center leading-tight",
                             isWeekendMondayIndex(w.dow) &&
                               "text-[color:var(--accent)]",
                           )}
                         >
-                          {w.primary}
+                          <span>{w.primary}</span>
+                          {w.hanzi ? (
+                            <span className="text-[7px] opacity-80">
+                              {w.hanzi}
+                            </span>
+                          ) : null}
                         </div>
                       ))}
                     </div>
