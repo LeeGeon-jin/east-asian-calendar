@@ -11,6 +11,7 @@ import type { FestivalEntry, FestivalPackId } from "./schema";
 export const PACK_COLORS: Record<FestivalPackId, string> = {
   chaoshan: "#C45C26",
   "minnan-taiwan": "#2F6FED",
+  jiangnan: "#5B7B3A",
   buddhist: "#C99716",
   daoist: "#0F8A6B",
   ethnic: "#AC8E68",
@@ -23,6 +24,7 @@ export function packCategoryMessageKey(
   MessageKey,
   | "category.chaoshan"
   | "category.minnanTaiwan"
+  | "category.jiangnan"
   | "category.buddhist"
   | "category.daoist"
   | "category.ethnic"
@@ -32,6 +34,8 @@ export function packCategoryMessageKey(
       return "category.chaoshan";
     case "minnan-taiwan":
       return "category.minnanTaiwan";
+    case "jiangnan":
+      return "category.jiangnan";
     case "buddhist":
       return "category.buddhist";
     case "daoist":

@@ -156,6 +156,7 @@ describe("Mahayana Buddhist festival pack", () => {
       getActiveFestivals("cn", {
         packChaoshan: false,
         packMinnanTaiwan: false,
+        packJiangnan: false,
         packBuddhist: false,
         packDaoist: false,
       }),
@@ -264,6 +265,7 @@ describe("Mahayana Buddhist festival pack", () => {
       packBuddhist: true,
       packChaoshan: true,
       packMinnanTaiwan: true,
+      packJiangnan: false,
     };
     expect(getActiveFestivals("cn", settings)).toHaveLength(
       CHINESE_FESTIVALS.length +
@@ -414,6 +416,7 @@ describe("Mahayana Buddhist festival pack", () => {
       packBuddhist: true,
       packChaoshan: true,
       packMinnanTaiwan: true,
+      packJiangnan: false,
     };
 
     for (const year of [2025, 2026, 2027]) {

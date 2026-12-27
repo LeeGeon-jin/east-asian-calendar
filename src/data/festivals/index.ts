@@ -12,6 +12,7 @@ import vietnamese from "./vietnamese.json";
 import japanese from "./japanese.json";
 import chaoshan from "./chaoshan.json";
 import minnanTaiwan from "./minnan-taiwan.json";
+import jiangnan from "./jiangnan.json";
 import buddhist from "./buddhist.json";
 import daoist from "./daoist.json";
 import solarTerms from "./solar-terms.json";
@@ -35,6 +36,11 @@ export const CHAOSHAN_FESTIVALS = stampFestivalPack(
 export const MINNAN_TAIWAN_FESTIVALS = stampFestivalPack(
   parseAll(minnanTaiwan as unknown[]),
   "minnan-taiwan",
+);
+/** Jiangnan Water Towns folk pack — independent pack identity + moss green accent. */
+export const JIANGNAN_FESTIVALS = stampFestivalPack(
+  parseAll(jiangnan as unknown[]),
+  "jiangnan",
 );
 /** Mahayana Buddhist pack — independent pack identity + saffron accent. */
 export const BUDDHIST_FESTIVALS = stampFestivalPack(
@@ -67,12 +73,17 @@ export function getActiveFestivals(
   system: CalendarSystem,
   settings: Pick<
     AppSettings,
-    "packChaoshan" | "packMinnanTaiwan" | "packBuddhist" | "packDaoist"
+    | "packChaoshan"
+    | "packMinnanTaiwan"
+    | "packJiangnan"
+    | "packBuddhist"
+    | "packDaoist"
   >,
 ): FestivalEntry[] {
   const out = [...getBaseFestivals(system)];
   if (settings.packChaoshan) out.push(...CHAOSHAN_FESTIVALS);
   if (settings.packMinnanTaiwan) out.push(...MINNAN_TAIWAN_FESTIVALS);
+  if (settings.packJiangnan) out.push(...JIANGNAN_FESTIVALS);
   if (settings.packBuddhist) out.push(...BUDDHIST_FESTIVALS);
   if (settings.packDaoist) out.push(...DAOIST_FESTIVALS);
   return out;

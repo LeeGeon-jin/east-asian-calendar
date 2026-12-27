@@ -147,6 +147,7 @@ describe("i18n key completeness", () => {
       "settings.packs.regional",
       "settings.packs.chaoshan",
       "settings.packs.minnanTaiwan",
+      "settings.packs.jiangnan",
       "settings.packs.ethnic",
       "settings.packs.ethnic.hint",
     ] as const;
@@ -163,17 +164,20 @@ describe("i18n key completeness", () => {
     expect(zhCN["settings.packs.regional"]).toBe("华夏地方民俗");
     expect(zhCN["settings.packs.chaoshan"]).toBe("潮汕");
     expect(zhCN["settings.packs.minnanTaiwan"]).toBe("闽南·台湾");
+    expect(zhCN["settings.packs.jiangnan"]).toBe("江南水乡");
     expect(zhCN["settings.packs.ethnic"]).toBe("中国少数民族");
     expect(zhTW["settings.packs.religions"]).toBe("傳統宗教");
     expect(zhTW["settings.packs.regional"]).toBe("華夏地方民俗");
     expect(zhTW["settings.packs.chaoshan"]).toBe("潮汕");
     expect(zhTW["settings.packs.minnanTaiwan"]).toBe("閩南·臺灣");
+    expect(zhTW["settings.packs.jiangnan"]).toBe("江南水鄉");
     expect(zhTW["settings.packs.ethnic"]).toBe("中國少數民族");
     expect(ja["settings.packs.religions"]).toBe("伝統宗教");
     expect(ja["settings.packs.buddhist"]).toBe("大乗仏教");
     expect(ja["settings.packs.regional"]).toBe("華夏地方民俗");
     expect(ja["settings.packs.chaoshan"]).toBe("潮汕");
     expect(ja["settings.packs.minnanTaiwan"]).toBe("閩南・台湾");
+    expect(ja["settings.packs.jiangnan"]).toBe("江南水郷");
     expect(ja["settings.packs.ethnic"]).toBe("中国少数民族");
     expect(ko["settings.packs.religions"]).toBe("전통 종교");
     expect(ko["settings.packs.buddhist"]).toBe("대승불교");
@@ -181,6 +185,7 @@ describe("i18n key completeness", () => {
     expect(ko["settings.packs.regional"]).toBe("화하 지역 민속");
     expect(ko["settings.packs.chaoshan"]).toBe("조산");
     expect(ko["settings.packs.minnanTaiwan"]).toBe("민남·대만");
+    expect(ko["settings.packs.jiangnan"]).toBe("강남 수향");
     expect(ko["settings.packs.ethnic"]).toBe("중국 소수민족");
     expect(vi["settings.packs.religions"]).toBe("Tôn giáo truyền thống");
     expect(vi["settings.packs.buddhist"]).toBe("Phật giáo Đại thừa");
@@ -188,6 +193,7 @@ describe("i18n key completeness", () => {
     expect(vi["settings.packs.regional"]).toBe("Dân gian địa phương Hoa Hạ");
     expect(vi["settings.packs.chaoshan"]).toBe("Triều Sán");
     expect(vi["settings.packs.minnanTaiwan"]).toBe("Mân Nam · Đài Loan");
+    expect(vi["settings.packs.jiangnan"]).toBe("Giang Nam Thủy Hương");
     expect(vi["settings.packs.ethnic"]).toBe("Dân tộc thiểu số Trung Quốc");
     expect(en["settings.packs.religions"]).toBe("Traditional Religions");
     expect(en["settings.packs.buddhist"]).toBe("Mahayana Buddhism");
@@ -195,6 +201,7 @@ describe("i18n key completeness", () => {
     expect(en["settings.packs.regional"]).toBe("Chinese Regional Folk");
     expect(en["settings.packs.chaoshan"]).toBe("Chaoshan");
     expect(en["settings.packs.minnanTaiwan"]).toBe("Minnan · Taiwan");
+    expect(en["settings.packs.jiangnan"]).toBe("Jiangnan Water Towns");
     expect(en["settings.packs.ethnic"]).toBe("Chinese Ethnic Minorities");
   });
 
@@ -202,6 +209,7 @@ describe("i18n key completeness", () => {
     const pairs = [
       ["category.chaoshan", "settings.packs.chaoshan"],
       ["category.minnanTaiwan", "settings.packs.minnanTaiwan"],
+      ["category.jiangnan", "settings.packs.jiangnan"],
       ["category.buddhist", "settings.packs.buddhist"],
       ["category.daoist", "settings.packs.daoist"],
       ["category.ethnic", "settings.packs.ethnic"],

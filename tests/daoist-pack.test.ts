@@ -154,6 +154,7 @@ describe("Daoist festival & fasting-period pack", () => {
       getActiveFestivals("cn", {
         packChaoshan: false,
         packMinnanTaiwan: false,
+        packJiangnan: false,
         packBuddhist: false,
         packDaoist: false,
       }),
@@ -417,6 +418,7 @@ describe("Daoist festival & fasting-period pack", () => {
       packDaoist: true,
       packChaoshan: true,
       packMinnanTaiwan: true,
+      packJiangnan: false,
     };
     expect(getActiveFestivals("cn", settings).length).toBe(
       CHINESE_FESTIVALS.length +
@@ -471,6 +473,7 @@ describe("Daoist festival & fasting-period pack", () => {
       const active = getActiveFestivals(system, {
         packChaoshan: false,
         packMinnanTaiwan: false,
+        packJiangnan: false,
         packBuddhist: false,
         packDaoist: true,
       });

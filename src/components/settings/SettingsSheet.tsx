@@ -402,6 +402,11 @@ export function SettingsSheet() {
               checked={settings.packMinnanTaiwan}
               onChange={(v) => toggle("packMinnanTaiwan", v)}
             />
+            <Toggle
+              label={label("settings.packs.jiangnan")}
+              checked={settings.packJiangnan}
+              onChange={(v) => toggle("packJiangnan", v)}
+            />
           </Section>
 
           <Section

@@ -52,6 +52,7 @@ const en = {
   "settings.packs.regional": "Chinese Regional Folk",
   "settings.packs.chaoshan": "Chaoshan",
   "settings.packs.minnanTaiwan": "Minnan · Taiwan",
+  "settings.packs.jiangnan": "Jiangnan Water Towns",
   "settings.packs.ethnic": "Chinese Ethnic Minorities",
   "settings.packs.ethnic.hint":
     "Related festivals will be configured here in a later update.",
@@ -178,6 +179,7 @@ const en = {
   // Expansion packs — mirror settings.packs.* exactly
   "category.chaoshan": "Chaoshan",
   "category.minnanTaiwan": "Minnan · Taiwan",
+  "category.jiangnan": "Jiangnan Water Towns",
   "category.buddhist": "Mahayana Buddhism",
   "category.daoist": "Taoist",
   "category.ethnic": "Chinese Ethnic Minorities",

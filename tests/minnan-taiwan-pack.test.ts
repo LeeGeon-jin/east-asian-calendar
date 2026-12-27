@@ -123,6 +123,7 @@ describe("Minnan·Taiwan regional folk pack", () => {
       getActiveFestivals("cn", {
         packChaoshan: false,
         packMinnanTaiwan: false,
+        packJiangnan: false,
         packBuddhist: false,
         packDaoist: false,
       }),
@@ -136,6 +137,7 @@ describe("Minnan·Taiwan regional folk pack", () => {
       ...DEFAULT_SETTINGS,
       calendarSystem: "cn" as const,
       packMinnanTaiwan: true,
+      packJiangnan: false,
     };
     expect(
       getActiveFestivals("cn", settings),
@@ -164,6 +166,7 @@ describe("Minnan·Taiwan regional folk pack", () => {
       calendarSystem: "cn" as const,
       packChaoshan: true,
       packMinnanTaiwan: true,
+      packJiangnan: false,
     };
 
     // 正月初四: Chaoshan 神落天 + Minnan 接神日
@@ -216,6 +219,7 @@ describe("Minnan·Taiwan regional folk pack", () => {
       ...DEFAULT_SETTINGS,
       calendarSystem: "cn" as const,
       packMinnanTaiwan: true,
+      packJiangnan: false,
     };
     for (const year of [2024, 2025, 2026, 2027, 2028]) {
       const len = getMonthLength(year, 7, false, "cn");
