@@ -13,6 +13,8 @@ import { toGregorian } from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
 import { DEFAULT_SETTINGS } from "@/lib/db/schema";
 import { LOCALES, t } from "@/i18n";
+import { exportToIcs } from "@/lib/ics/export";
+import { appendHakkaFestivalsToIcs } from "@/lib/ics/hakka";
 
 const PUBLIC = path.resolve(__dirname, "../public");
 const LOCALE_KEYS = ["zh-CN", "zh-TW", "en", "ja", "ko", "vi"] as const;
@@ -281,5 +283,41 @@ describe("Hakka regional folk pack", () => {
     );
     expect(yimin.title.length).toBeGreaterThan(0);
     expect(yimin.hanzi).toContain("義民");
+  });
+  it("defaults to disabled and stores valid Vietnamese Hán-Nôm titles", () => {
+    expect(DEFAULT_SETTINGS.packHakka).toBe(false);
+    for (const f of HAKKA_FESTIVALS) {
+      expect(f.hanzi.vi, f.id).not.toMatch(/[A-Za-z]/);
+    }
+  });
+
+  it("exports Hakka festivals to .ics with their own category and color only when enabled", () => {
+    const base = exportToIcs([], "cn", { years: 1, fromYear: 2026 });
+    expect(
+      appendHakkaFestivalsToIcs(base, "cn", "zh-CN", { packHakka: false }, {
+        years: 1,
+        fromYear: 2026,
+      }),
+    ).toBe(base);
+
+    for (const locale of LOCALES) {
+      const ics = appendHakkaFestivalsToIcs(
+        base,
+        "cn",
+        locale,
+        { packHakka: true, hanziSideBySide: true },
+        { years: 1, fromYear: 2026 },
+      ).replace(/\r\n /g, "");
+      const events = ics.split("BEGIN:VEVENT").slice(1);
+      expect(events).toHaveLength(22);
+      for (const f of HAKKA_FESTIVALS) {
+        const matches = events.filter((e) => e.includes(`UID:${f.id}-`));
+        expect(matches, f.id).toHaveLength(1);
+        expect(matches[0]).toContain(`CATEGORIES:${t(locale, "category.hakka")}`);
+        expect(matches[0]).toContain("X-FESTIVAL-PACK:hakka");
+        expect(matches[0]).toContain(`X-APPLE-CALENDAR-COLOR:${HAKKA_VIOLET}`);
+      }
+      expect(ics.match(/END:VCALENDAR/g)).toHaveLength(1);
+    }
   });
 });
