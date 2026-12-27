@@ -12,7 +12,7 @@ import {
   formatFestivalTitle,
   formatGregorianDate,
   formatSettingsLabel,
-  formatTraditionalMonthDay,
+  formatTraditionalDateTitle,
   formatYmd,
   listDayOptions,
   listGregorianDayOptions,
@@ -25,9 +25,63 @@ import {
   toTraditional,
   todayInSystem,
   traditionalToGregorianYmd,
+  weekDayHeadingParts,
   type AppLocale,
 } from "@/lib/calendar-engine";
 import type { MessageKey } from "@/i18n/messages/en";
+
+/** Archive / print / Markdown day heading matching Week/Day / ListMode. */
+function formatArchiveDayTitle(options: {
+  year: number;
+  month: number;
+  day: number;
+  isLeapMonth: boolean;
+  weekdayIndex: number;
+  weekdayLabel: string;
+  locale: AppLocale;
+  sideBySide: boolean;
+  showYearStem: boolean;
+}): string {
+  const {
+    year,
+    month,
+    day,
+    isLeapMonth,
+    weekdayIndex,
+    weekdayLabel,
+    locale,
+    sideBySide,
+    showYearStem,
+  } = options;
+
+  if (locale === "ko" || locale === "vi" || locale === "en") {
+    const heading = weekDayHeadingParts({
+      year,
+      month,
+      day,
+      isLeapMonth,
+      weekdayIndex,
+      weekdayLabel,
+      locale,
+      sideBySide,
+      showYearStem,
+    });
+    const primary = heading.primarySegments.join(" · ");
+    if (!heading.hanziSegments?.length) return primary;
+    return `${primary} · ${heading.hanziSegments.join(" · ")}`;
+  }
+
+  const title = formatTraditionalDateTitle({
+    year,
+    month,
+    day,
+    isLeapMonth,
+    locale,
+    sideBySide,
+    includeYearStem: showYearStem,
+  });
+  return `${title} · ${weekdayLabel}`;
+}
 
 function addDays(ymd: string, delta: number): string {
   const g = parseYmd(ymd);
@@ -86,18 +140,26 @@ export function ArchiveSheet() {
     const end = from <= to ? to : from;
     return eachDay(start, end).map((ymd) => {
       const trad = toTraditional(ymd, system, locale);
+      const g = parseYmd(ymd);
+      const weekdayIndex =
+        (new Date(Date.UTC(g.year, g.month - 1, g.day)).getUTCDay() + 6) % 7;
       return {
         date: ymd,
-        title: formatTraditionalMonthDay(
-          trad.month,
-          trad.day,
-          trad.isLeapMonth,
+        title: formatArchiveDayTitle({
+          year: trad.year,
+          month: trad.month,
+          day: trad.day,
+          isLeapMonth: trad.isLeapMonth,
+          weekdayIndex,
+          weekdayLabel: t(`weekday.${weekdayIndex}` as MessageKey),
           locale,
-        ),
+          sideBySide,
+          showYearStem: settings.showGanZhi,
+        }),
         items: itemsForGregorianDate(ymd, system, locale, settings, events),
       };
     });
-  }, [open, from, to, settings, locale, events, system]);
+  }, [open, from, to, settings, locale, events, system, sideBySide, t]);
 
   function downloadMd() {
     const start = from <= to ? from : to;
@@ -164,8 +226,12 @@ export function ArchiveSheet() {
         >
           {label("archive.title")}
         </h2>
-        <p className="mb-4 text-[13px] text-[color:var(--foreground-secondary)]">
-          {t("archive.hint")}
+        <p
+          className={`mb-4 text-[13px] text-[color:var(--foreground-secondary)]${
+            locale === "vi" && sideBySide ? " font-nom" : ""
+          }`}
+        >
+          {label("archive.hint")}
         </p>
 
         <div
@@ -245,10 +311,8 @@ export function ArchiveSheet() {
 
       <div className="print-only print-archive p-6 text-black">
         <h1>
-          {locale === "ja" || locale === "ko" || locale === "vi"
-            ? t("appName")
-            : "East Asian Calendar"}{" "}
-          · {formatGregorianDate(from, locale)} → {formatGregorianDate(to, locale)}
+          {t("appName")} · {formatGregorianDate(from, locale)} →{" "}
+          {formatGregorianDate(to, locale)}
         </h1>
         {days.map((d) => (
           <div key={d.date} className="event-row">

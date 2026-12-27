@@ -676,6 +676,29 @@ describe("Vietnamese date spacing", () => {
         gregorianYmd: "2027-01-30",
       }),
     ).toBe("23 tháng Chạp năm 2026 · 30-01-2027");
+    expect(
+      formatDetailDateLine({
+        year: 2026,
+        month: 10,
+        day: 14,
+        isLeapMonth: false,
+        locale: "vi",
+        gregorianYmd: "2026-11-22",
+        sideBySide: true,
+      }),
+    ).toBe("14 tháng Mười năm 2026 · 𨒒𦊚 𣎃𨒒 · 22-11-2026");
+    expect(
+      formatDetailDateLine({
+        year: 2026,
+        month: 10,
+        day: 14,
+        isLeapMonth: false,
+        locale: "vi",
+        gregorianYmd: "2026-11-22",
+        includeTraditionalYear: false,
+        sideBySide: true,
+      }),
+    ).toBe("14 tháng Mười · 𨒒𦊚 𣎃𨒒 · 22-11-2026");
   });
 
   it("user events never receive hanzi from itemsForGregorianDate", () => {
@@ -936,6 +959,19 @@ describe("Settings sheet side-by-side labels", () => {
         true,
       ),
     ).toBe("중국 소수민족 · 中國 少數民族");
+    expect(formatSettingsLabel("search", "검색", "ko", true)).toBe(
+      "검색 · 檢索",
+    );
+    expect(
+      formatSettingsLabel(
+        "archive.hint",
+        "범위 안 모든 일정의 목록을 내보냅니다",
+        "ko",
+        true,
+      ),
+    ).toBe(
+      "범위 안 모든 일정의 목록을 내보냅니다 · 範圍 안 모든 日程의 目錄을 내보냅니다",
+    );
     expect(formatSettingsLabel("settings", "설정", "ko", true)).not.toMatch(
       /[（）()]/,
     );
@@ -1004,6 +1040,12 @@ describe("Settings sheet side-by-side labels", () => {
       formatSettingsLabel("settings.weekStart", "Ngày đầu tuần", "vi", true),
     ).toBe("Ngày đầu tuần · 𣈜頭旬");
     expect(
+      formatSettingsLabel("settings.weekStart.monday", "Thứ Hai", "vi", true),
+    ).toBe("Thứ Hai · 次𠄩");
+    expect(
+      formatSettingsLabel("settings.weekStart.sunday", "Chủ Nhật", "vi", true),
+    ).toBe("Chủ Nhật · 主日");
+    expect(
       formatSettingsLabel("settings.tab.appearance", "Sắc thái", "vi", true),
     ).toBe("Sắc thái · 色態");
     expect(
@@ -1012,6 +1054,44 @@ describe("Settings sheet side-by-side labels", () => {
     expect(
       formatSettingsLabel("settings.background", "Hình nền", "vi", true),
     ).toBe("Hình nền · 形𡋂");
+    expect(formatSettingsLabel("search", "Tìm kiếm", "vi", true)).toBe(
+      "Tìm kiếm · 尋劍",
+    );
+    expect(
+      formatEventFormLabel(
+        "event.repeat.yearly",
+        "Hàng năm theo âm lịch",
+        "vi",
+        true,
+      ),
+    ).toBe("Hàng năm theo âm lịch · 行𢆥蹺陰曆");
+    expect(
+      formatEventFormLabel(
+        "event.repeat.monthly",
+        "Hàng tháng theo âm lịch",
+        "vi",
+        true,
+      ),
+    ).toBe("Hàng tháng theo âm lịch · 行𣎃蹺陰曆");
+    expect(
+      formatEventFormLabel(
+        "event.specialRules",
+        "Quy tắc ngày âm đặc biệt",
+        "vi",
+        true,
+      ),
+    ).toBe("Quy tắc ngày âm đặc biệt · 規則𣈜陰特別");
+    expect(
+      formatEventFormLabel(
+        "event.leapRegular",
+        "Ngày thường gặp năm nhuận",
+        "vi",
+        true,
+      ),
+    ).toBe("Ngày thường gặp năm nhuận · 𣈜常及𢆥潤");
+    expect(
+      formatEventFormLabel("event.leapEvent", "Sự kiện tháng nhuận", "vi", true),
+    ).toBe("Sự kiện tháng nhuận · 事件𣎃潤");
   });
 
   it("English settings title side-by-side", () => {

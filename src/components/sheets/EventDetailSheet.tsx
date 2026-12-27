@@ -120,7 +120,9 @@ export function EventDetailSheet() {
               </div>
             )}
           </div>
-          <div className="mt-1 text-[15px]">
+          <div
+            className={`mt-1 text-[15px]${locale === "vi" && sideBySide ? " font-nom" : ""}`}
+          >
             {(() => {
               const line = formatDetailDateLine({
                 year: trad.year,
@@ -132,6 +134,7 @@ export function EventDetailSheet() {
                 // Built-in traditional festivals omit the leading traditional year;
                 // solar terms and custom user events keep it.
                 includeTraditionalYear: item?.kind !== "festival",
+                sideBySide,
               });
               if (!settings.showRokuyo) return line;
               return `${line} · ${formatRokuyoForDate(selectedYmd, system, locale, sideBySide)}`;

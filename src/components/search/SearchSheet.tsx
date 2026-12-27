@@ -11,6 +11,7 @@ import {
 } from "@/data/festivals";
 import {
   formatGregorianDate,
+  formatSettingsLabel,
   formatVietnameseDayMonth,
   parseYmd,
   toGregorian,
@@ -18,6 +19,7 @@ import {
   traditionalDateExists,
 } from "@/lib/calendar-engine";
 import { SideBySideTitle } from "@/components/ui/SideBySideTitle";
+import type { MessageKey } from "@/i18n";
 
 export function SearchSheet() {
   const {
@@ -34,7 +36,11 @@ export function SearchSheet() {
     setFocusTraditional,
   } = useApp();
   const open = sheet === "search";
+  const sideBySide = settings.hanziSideBySide;
   const [q, setQ] = useState("");
+
+  const label = (key: MessageKey) =>
+    formatSettingsLabel(key, t(key), locale, sideBySide);
 
   const results = useMemo(() => {
     const query = q.trim().toLowerCase();
@@ -131,16 +137,22 @@ export function SearchSheet() {
       const loc = localizeFestival(f, locale);
       const blob = `${loc.title} ${loc.hanzi} ${loc.introduction}`.toLowerCase();
       if (blob.includes(query)) {
+        const categoryKey =
+          f.type === "solarTerm"
+            ? "category.solarTerm"
+            : f.type === "seasonalMarker"
+              ? "category.sanfuShujiu"
+              : "category.festival";
         out.push({
           id: f.id,
           title: loc.title,
-          hanzi: settings.hanziSideBySide ? loc.hanzi : undefined,
-          subtitle:
-            f.type === "solarTerm"
-              ? t("category.solarTerm")
-              : f.type === "seasonalMarker"
-                ? t("category.sanfuShujiu")
-                : t("category.festival"),
+          hanzi: sideBySide ? loc.hanzi : undefined,
+          subtitle: formatSettingsLabel(
+            categoryKey,
+            t(categoryKey),
+            locale,
+            sideBySide,
+          ),
         });
       }
     }
@@ -155,11 +167,15 @@ export function SearchSheet() {
       }
     }
     return out.slice(0, 40);
-  }, [q, settings, locale, events, t]);
+  }, [q, settings, locale, events, t, sideBySide]);
 
   return (
     <BottomSheet open={open} onClose={closeSheet}>
-      <h2 className="mb-3 text-[22px] font-bold">{t("search")}</h2>
+      <h2
+        className={`mb-3 text-[22px] font-bold${locale === "vi" && sideBySide ? " font-nom" : ""}`}
+      >
+        {label("search")}
+      </h2>
       <input
         autoFocus
         className="mb-4 w-full rounded-xl bg-[color:var(--surface-elevated)] px-3 py-3 text-[16px] outline-none"
@@ -199,10 +215,14 @@ export function SearchSheet() {
               className="font-medium"
               title={r.title}
               hanzi={r.hanzi}
-              enabled={settings.hanziSideBySide}
+              enabled={sideBySide}
               locale={locale}
             />
-            <span className="text-[13px] text-[color:var(--foreground-secondary)]">
+            <span
+              className={`text-[13px] text-[color:var(--foreground-secondary)]${
+                locale === "vi" && sideBySide ? " font-nom" : ""
+              }`}
+            >
               {r.subtitle}
             </span>
           </button>

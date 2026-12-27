@@ -463,6 +463,8 @@ export function formatTraditionalDateTitle(options: {
 /**
  * Detail sheet date: `14 tháng Mười năm 2026 · 22-11-2026` (vi)
  * / `2026 十月 14 · 2026-11-22` (other locales keep ISO).
+ * With `sideBySide`, appends traditional month-day Hanzi / Hán-Nôm
+ * (`… · 𨒒𦊚 𣎃𨒒 · …`) — never parentheses.
  * Built-in traditional festivals omit the leading traditional year;
  * solar terms and user events keep it.
  */
@@ -474,6 +476,7 @@ export function formatDetailDateLine(options: {
   locale: AppLocale;
   gregorianYmd: string;
   includeTraditionalYear?: boolean;
+  sideBySide?: boolean;
 }): string {
   const {
     year,
@@ -483,12 +486,33 @@ export function formatDetailDateLine(options: {
     locale,
     gregorianYmd,
     includeTraditionalYear = true,
+    sideBySide = false,
   } = options;
   const monthDay = formatTraditionalMonthDay(month, day, isLeapMonth, locale);
   const gregorian = formatGregorianDate(gregorianYmd, locale);
-  if (!includeTraditionalYear) return `${monthDay} · ${gregorian}`;
-  if (locale === "vi") return `${monthDay} năm ${year} · ${gregorian}`;
-  return `${year} ${monthDay} · ${gregorian}`;
+  const traditional = !includeTraditionalYear
+    ? monthDay
+    : locale === "vi"
+      ? `${monthDay} năm ${year}`
+      : `${year} ${monthDay}`;
+
+  if (!sideBySide || !localeShowsHanziSideBySide(locale)) {
+    return `${traditional} · ${gregorian}`;
+  }
+
+  if (locale === "vi") {
+    const monthNom = formatTraditionalMonthHanzi(month, isLeapMonth, locale);
+    const monthDayNom = `${formatTraditionalDayNomVi(day)} ${monthNom}`;
+    return `${traditional} · ${monthDayNom} · ${gregorian}`;
+  }
+  if (locale === "ko") {
+    const monthHanzi = formatTraditionalMonthHanzi(month, isLeapMonth, locale);
+    const dayHanzi = formatTraditionalDayHanziKo(day);
+    return `${traditional} · ${monthHanzi} ${dayHanzi} · ${gregorian}`;
+  }
+  // en: concise traditional Chinese month+day (`冬月十五`)
+  const monthDayHanzi = `${formatTraditionalMonthHanzi(month, isLeapMonth, "en")}${formatTraditionalDay(day, "zh-TW")}`;
+  return `${traditional} · ${monthDayHanzi} · ${gregorian}`;
 }
 
 /**
@@ -527,6 +551,14 @@ const UI_LABEL_SIDE: Partial<
     "settings.theme": "色態交面", // Sắc thái giao diện
     "settings.calendarSystem": "系曆", // Hệ lịch
     "settings.weekStart": "𣈜頭旬", // Ngày đầu tuần
+    "settings.weekStart.monday": "次𠄩", // Thứ Hai
+    "settings.weekStart.sunday": "主日", // Chủ Nhật
+    "event.repeat.yearly": "行𢆥蹺陰曆", // Hàng năm theo âm lịch
+    "event.repeat.monthly": "行𣎃蹺陰曆", // Hàng tháng theo âm lịch
+    "event.specialRules": "規則𣈜陰特別", // Quy tắc ngày âm đặc biệt
+    "event.leapRegular": "𣈜常及𢆥潤", // Ngày thường gặp năm nhuận
+    "event.leapEvent": "事件𣎃潤", // Sự kiện tháng nhuận
+    search: "尋劍", // Tìm kiếm — tìm=尋, kiếm=劍 (Nôm phonetic “seek”)
     "settings.festivals": "曆注傳統", // Lịch chú truyền thống
     "settings.festivals.solarTerms": "𠄩𨒒四節氣",
     "settings.festivals.ganZhi": "日干支",
@@ -570,6 +602,7 @@ const UI_LABEL_SIDE: Partial<
     "settings.weekStart": "一週起始日",
     "settings.weekStart.monday": "周一",
     "settings.weekStart.sunday": "周日",
+    search: "搜索",
     "settings.festivals": "傳統曆注",
     "settings.festivals.solarTerms": "二十四節氣",
     "settings.festivals.ganZhi": "日干支",
@@ -622,6 +655,8 @@ const UI_LABEL_SIDE: Partial<
     "settings.weekStart": "週 始作 曜日",
     "settings.weekStart.monday": "月曜日",
     "settings.weekStart.sunday": "日曜日",
+    search: "檢索",
+    "archive.hint": "範圍 안 모든 日程의 目錄을 내보냅니다",
     "settings.festivals": "傳統曆註",
     "settings.festivals.solarTerms": "二十四節氣",
     "settings.festivals.ganZhi": "日干支",

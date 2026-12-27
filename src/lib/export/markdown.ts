@@ -13,11 +13,7 @@ export function exportColoredMarkdown(
       : options;
   const locale = opts.locale;
   const sideBySide = opts.hanziSideBySide ?? true;
-  const localized =
-    locale === "ja" || locale === "ko" || locale === "vi" ? locale : undefined;
-  const heading = localized
-    ? t(localized, "archive.title")
-    : "East Asian Calendar Archive";
+  const heading = locale ? t(locale, "appName") : t("en", "appName");
   const lines: string[] = [
     `# ${heading}`,
     ``,
@@ -36,11 +32,16 @@ export function exportColoredMarkdown(
       ``,
     );
     if (day.items.length === 0) {
-      lines.push(`_${localized ? t(localized, "noEvents") : "No events"}_`, ``);
+      lines.push(
+        `_${locale ? t(locale, "noEvents") : t("en", "noEvents")}_`,
+        ``,
+      );
       continue;
     }
     for (const item of day.items) {
-      const kind = localized ? t(localized, kindKeys[item.kind]) : item.kind;
+      const kind = locale
+        ? t(locale, kindKeys[item.kind])
+        : t("en", kindKeys[item.kind]);
       const badge = `<span style="display:inline-block;padding:2px 8px;border-radius:999px;background:${item.color}33;color:${item.color};font-size:12px">${kind}</span>`;
       const title =
         locale != null

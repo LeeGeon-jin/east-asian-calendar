@@ -3,17 +3,20 @@
 import { useMemo } from "react";
 import { useApp } from "@/app/providers";
 import {
+  formatEventFormLabel,
   formatGregorianDate,
   formatRokuyoForDate,
-  formatTraditionalMonthDay,
+  formatTraditionalDateTitle,
   formatYmd,
   parseYmd,
   todayInSystem,
   toTraditional,
+  weekDayHeadingParts,
 } from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
 import { cn } from "@/lib/cn";
 import { SideBySideTitle } from "@/components/ui/SideBySideTitle";
+import type { MessageKey } from "@/i18n";
 
 interface ListModeProps {
   onOpenDetail: (id: string) => void;
@@ -27,6 +30,25 @@ function addDays(ymd: string, delta: number): string {
     month: dt.getUTCMonth() + 1,
     day: dt.getUTCDate(),
   });
+}
+
+function HeadingSegments({
+  segments,
+  className,
+}: {
+  segments: string[];
+  className?: string;
+}) {
+  return (
+    <div className={cn("flex flex-wrap items-baseline gap-x-1.5", className)}>
+      {segments.map((seg, i) => (
+        <span key={`${i}-${seg}`} className="whitespace-nowrap">
+          {i > 0 ? "· " : ""}
+          {seg}
+        </span>
+      ))}
+    </div>
+  );
 }
 
 export function ListMode({ onOpenDetail }: ListModeProps) {
@@ -55,38 +77,59 @@ export function ListMode({ onOpenDetail }: ListModeProps) {
           settings,
           events,
         );
+        const weekdayLabel = t(`weekday.${dow}` as MessageKey);
         return (
           <section key={ymd} className="border-b border-[color:var(--separator)]">
-            <div className="flex items-baseline justify-between px-4 py-2">
+            <div className="flex items-baseline justify-between gap-3 px-4 py-2">
               <div
                 className={cn(
-                  "text-[15px] font-semibold",
+                  "min-w-0 text-[15px] font-semibold",
                   isToday && "text-[color:var(--accent)]",
                 )}
               >
-                {locale === "vi" ? (
-                  <>
-                    {t(`weekday.${dow}` as "weekday.0")} ·{" "}
-                    {formatTraditionalMonthDay(
-                      trad.month,
-                      trad.day,
-                      trad.isLeapMonth,
+                {locale === "ko" || locale === "vi" || locale === "en" ? (
+                  (() => {
+                    const heading = weekDayHeadingParts({
+                      year: trad.year,
+                      month: trad.month,
+                      day: trad.day,
+                      isLeapMonth: trad.isLeapMonth,
+                      weekdayIndex: dow,
+                      weekdayLabel,
                       locale,
-                    )}
-                  </>
+                      sideBySide,
+                      showYearStem: settings.showGanZhi,
+                    });
+                    return (
+                      <>
+                        <HeadingSegments segments={heading.primarySegments} />
+                        {heading.hanziSegments ? (
+                          <HeadingSegments
+                            segments={heading.hanziSegments}
+                            className={`mt-0.5 text-[13px] leading-snug font-medium text-[color:var(--foreground-secondary)]${
+                              locale === "vi" ? " font-nom" : ""
+                            }`}
+                          />
+                        ) : null}
+                      </>
+                    );
+                  })()
                 ) : (
-                  <>
-                    {formatTraditionalMonthDay(
-                      trad.month,
-                      trad.day,
-                      trad.isLeapMonth,
+                  <div>
+                    {formatTraditionalDateTitle({
+                      year: trad.year,
+                      month: trad.month,
+                      day: trad.day,
+                      isLeapMonth: trad.isLeapMonth,
                       locale,
-                    )}{" "}
-                    · {t(`weekday.${dow}` as "weekday.0")}
-                  </>
+                      sideBySide,
+                      includeYearStem: settings.showGanZhi,
+                    })}{" "}
+                    · {weekdayLabel}
+                  </div>
                 )}
               </div>
-              <div className="text-[13px] text-[color:var(--foreground-secondary)]">
+              <div className="shrink-0 text-[13px] text-[color:var(--foreground-secondary)]">
                 {settings.showRokuyo
                   ? `${formatGregorianDate(ymd, locale)} · ${formatRokuyoForDate(ymd, system, locale, sideBySide)}`
                   : formatGregorianDate(ymd, locale)}
@@ -123,8 +166,21 @@ export function ListMode({ onOpenDetail }: ListModeProps) {
                     enabled={sideBySide}
                     locale={locale}
                   />
-                  <span className="text-[13px] text-[color:var(--foreground-secondary)]">
-                    {item.allDay ? t("allDay") : item.startTime}
+                  <span
+                    className={`text-[13px] text-[color:var(--foreground-secondary)]${
+                      locale === "vi" && sideBySide && item.allDay
+                        ? " font-nom"
+                        : ""
+                    }`}
+                  >
+                    {item.allDay
+                      ? formatEventFormLabel(
+                          "allDay",
+                          t("allDay"),
+                          locale,
+                          sideBySide,
+                        )
+                      : item.startTime}
                   </span>
                 </button>
               ))
