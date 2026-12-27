@@ -154,6 +154,10 @@ describe("Chinese ethnic-minority expansion packs", () => {
       expect(f.image).toBe(`/festivals/${f.id}.webp`);
       expect(f.imageCredit?.length ?? 0).toBeGreaterThan(0);
       expect(f.imageCredit).toMatch(/Wikimedia Commons/);
+      expect(f.imageCredit, f.id).toMatch(
+        /^.+ · (CC BY(-SA)? [1-4]\.0|CC0|Public domain) · Wikimedia Commons$/,
+      );
+      expect(f.imageCredit, f.id).not.toMatch(/Unknown author|Panoramio upload bot/);
       const file = path.join(PUBLIC, "festivals", `${f.id}.webp`);
       expect(existsSync(file), f.id).toBe(true);
       expect(statSync(file).size, f.id).toBeGreaterThan(1000);
