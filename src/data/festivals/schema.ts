@@ -22,7 +22,9 @@ export const FestivalPackSchema = z.enum([
   "wuyue",
   "buddhist",
   "daoist",
-  "ethnic",
+  "huazhongnan",
+  "xinan",
+  "beifang",
 ]);
 
 export type FestivalPackId = z.infer<typeof FestivalPackSchema>;
@@ -46,6 +48,11 @@ export const FestivalEntrySchema = z.object({
   flags: z
     .object({
       lastDayOfMonth12: z.boolean().optional(),
+      /**
+       * Day before 除夕 (腊月 last day − 1): 廿九 when month 12 has 30 days,
+       * 廿八 when it has 29. Used for Tujia 过赶年.
+       */
+      dayBeforeLastDayOfMonth12: z.boolean().optional(),
       /**
        * Match the last day of a traditional month (29 or 30 depending on
        * year/system). Used for Chaoshan 关孤门 (month 7) and similar rites.

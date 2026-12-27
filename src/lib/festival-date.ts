@@ -89,6 +89,19 @@ export function gregorianYmdForFestivalEntry(
         system,
       ).date;
     }
+    // dayBeforeLastDayOfMonth12 (土家族过赶年): 除夕前一天
+    if (entry.flags?.dayBeforeLastDayOfMonth12) {
+      const day = getMonthLength(tradYear, 12, false, system) - 1;
+      return toGregorian(
+        {
+          year: tradYear,
+          month: 12,
+          day,
+          isLeapMonth: false,
+        },
+        system,
+      ).date;
+    }
     if (entry.traditionalMonth < 1 || entry.traditionalDay < 1) return null;
     return toGregorian(
       {

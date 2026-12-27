@@ -186,8 +186,14 @@ describe("expansion pack identity", () => {
       expect(t(locale, "category.daoist")).toBe(
         t(locale, "settings.packs.daoist"),
       );
-      expect(t(locale, "category.ethnic")).toBe(
-        t(locale, "settings.packs.ethnic"),
+      expect(t(locale, "category.huazhongnan")).toBe(
+        t(locale, "settings.packs.huazhongnan"),
+      );
+      expect(t(locale, "category.xinan")).toBe(
+        t(locale, "settings.packs.xinan"),
+      );
+      expect(t(locale, "category.beifang")).toBe(
+        t(locale, "settings.packs.beifang"),
       );
     }
   });
@@ -286,20 +292,24 @@ describe("expansion pack identity", () => {
     expect(jieshenItem!.color).toBe(PACK_COLORS["minnan-taiwan"]);
   });
 
-  it("packCategoryMessageKey stays extensible for wuyue / hakka / mindong / buddhist / daoist / ethnic", () => {
+  it("packCategoryMessageKey stays extensible for wuyue / hakka / mindong / buddhist / daoist / ethnic packs", () => {
     expect(packCategoryMessageKey("wuyue")).toBe("category.wuyue");
     expect(packCategoryMessageKey("hakka")).toBe("category.hakka");
     expect(packCategoryMessageKey("mindong")).toBe("category.mindong");
     expect(packCategoryMessageKey("buddhist")).toBe("category.buddhist");
     expect(packCategoryMessageKey("daoist")).toBe("category.daoist");
-    expect(packCategoryMessageKey("ethnic")).toBe("category.ethnic");
+    expect(packCategoryMessageKey("huazhongnan")).toBe("category.huazhongnan");
+    expect(packCategoryMessageKey("xinan")).toBe("category.xinan");
+    expect(packCategoryMessageKey("beifang")).toBe("category.beifang");
     expect(PACK_COLORS.wuyue).toBe("#5B7B3A");
     expect(PACK_COLORS.hakka).toBe("#6D4C9E");
     expect(PACK_COLORS.guangfu).toBe("#B8336A");
     expect(PACK_COLORS.mindong).toBe("#1B7A8C");
     expect(PACK_COLORS.buddhist).toBe("#C99716");
     expect(PACK_COLORS.daoist).toBe("#0F8A6B");
-    expect(PACK_COLORS.ethnic).toBeTruthy();
+    expect(PACK_COLORS.huazhongnan).toBe("#A0522D");
+    expect(PACK_COLORS.xinan).toBe("#4B6A88");
+    expect(PACK_COLORS.beifang).toBe("#8B3A3A");
     const reserved = new Set([
       PACK_COLORS.chaoshan,
       PACK_COLORS["minnan-taiwan"],
@@ -313,6 +323,8 @@ describe("expansion pack identity", () => {
     ]);
     expect(reserved.has(PACK_COLORS.buddhist)).toBe(false);
     expect(reserved.has(PACK_COLORS.daoist)).toBe(false);
-    expect(reserved.has(PACK_COLORS.ethnic)).toBe(false);
+    expect(reserved.has(PACK_COLORS.huazhongnan)).toBe(false);
+    expect(reserved.has(PACK_COLORS.xinan)).toBe(false);
+    expect(reserved.has(PACK_COLORS.beifang)).toBe(false);
   });
 });

@@ -551,7 +551,9 @@ const UI_LABEL_SIDE: Partial<
     "category.wuyue": "吳越", // Ngô Việt
     "category.buddhist": "佛教大乘", // Phật giáo Đại thừa
     "category.daoist": "道教", // Đạo giáo
-    "category.ethnic": "民族少數中國", // Dân tộc thiểu số Trung Quốc
+    "category.huazhongnan": "華中南", // Hoa Trung Nam
+    "category.xinan": "西南", // Tây Nam
+    "category.beifang": "北方", // Bắc Phương
     settings: "掑達", // Cài đặt — cài=掑, đặt=達 (Wiktionary)
     "settings.tab.general": "終", // Chung
     "settings.tab.festivals": "禮會", // Lễ hội
@@ -585,6 +587,9 @@ const UI_LABEL_SIDE: Partial<
     "settings.packs.mindong": "閩東", // Mân Đông
     "settings.packs.wuyue": "吳越", // Ngô Việt
     "settings.packs.ethnic": "民族少數中國", // Dân tộc thiểu số Trung Quốc
+    "settings.packs.huazhongnan": "華中南", // Hoa Trung Nam
+    "settings.packs.xinan": "西南", // Tây Nam
+    "settings.packs.beifang": "北方", // Bắc Phương
     "category.sanfuShujiu": "數伏與數九",
     "settings.data": "抄留與料",
     "settings.background": "形𡋂", // Hình nền — nền=𡋂
@@ -633,6 +638,9 @@ const UI_LABEL_SIDE: Partial<
     "settings.packs.mindong": "閩東",
     "settings.packs.wuyue": "吳越",
     "settings.packs.ethnic": "中國少數民族",
+    "settings.packs.huazhongnan": "華中南",
+    "settings.packs.xinan": "西南",
+    "settings.packs.beifang": "北方",
     "category.chaoshan": "潮汕",
     "category.minnanTaiwan": "閩南·臺灣",
     "category.hakka": "客家",
@@ -641,7 +649,9 @@ const UI_LABEL_SIDE: Partial<
     "category.wuyue": "吳越",
     "category.buddhist": "大乘佛教",
     "category.daoist": "道教",
-    "category.ethnic": "中國少數民族",
+    "category.huazhongnan": "華中南",
+    "category.xinan": "西南",
+    "category.beifang": "北方",
     "category.sanfuShujiu": "數伏與數九",
     "settings.data": "資料",
     "settings.background": "背景",
@@ -683,7 +693,9 @@ const UI_LABEL_SIDE: Partial<
     "category.wuyue": "吳越 地方",
     "category.buddhist": "大乘佛教",
     "category.daoist": "道教",
-    "category.ethnic": "中國 少數民族",
+    "category.huazhongnan": "華中南",
+    "category.xinan": "西南",
+    "category.beifang": "北方",
     settings: "設定",
     "settings.tab.general": "一般",
     "settings.tab.festivals": "名節",
@@ -713,6 +725,9 @@ const UI_LABEL_SIDE: Partial<
     "settings.packs.mindong": "閩東",
     "settings.packs.wuyue": "吳越 地方",
     "settings.packs.ethnic": "中國 少數民族",
+    "settings.packs.huazhongnan": "華中南",
+    "settings.packs.xinan": "西南",
+    "settings.packs.beifang": "北方",
     "category.sanfuShujiu": "三伏·數九",
     "settings.data": "資料 保管",
     "settings.background": "背景",

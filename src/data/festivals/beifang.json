@@ -1,0 +1,182 @@
+[
+  {
+    "id": "bf-dawoer-mohei",
+    "traditionalMonth": 1,
+    "traditionalDay": 16,
+    "color": "#8B3A3A",
+    "image": "/festivals/bf-dawoer-mohei.webp",
+    "titles": {
+      "zh-CN": "达斡尔族抹黑节",
+      "zh-TW": "達斡爾族抹黑節",
+      "en": "Daur Face-Blackening Festival",
+      "ja": "達斡爾族抹黑節",
+      "ko": "다우르족 말흑절",
+      "vi": "Đạt Oát Nhĩ Mạt Hắc tiết"
+    },
+    "hanzi": {
+      "zh-CN": "达斡尔族抹黑节",
+      "zh-TW": "達斡爾族抹黑節",
+      "en": "達斡爾族抹黑節",
+      "ja": "達斡爾族抹黑節",
+      "ko": "達斡爾族抹黑節",
+      "vi": "節抹黑族達斡爾"
+    },
+    "introductions": {
+      "zh-CN": "达斡尔族传统节日，又称黑灰日。正月十六清晨互相往脸上抹锅底黑灰，意为避邪免灾、祈求丰收。笑闹的黑灰印记，把达斡尔开年的祈愿写在面颊上。",
+      "zh-TW": "達斡爾族傳統節日，又稱黑灰日。正月十六清晨互相往臉上抹鍋底黑灰，意為避邪免災、祈求豐收。笑鬧的黑灰印記，把達斡爾開年的祈願寫在面頰上。",
+      "en": "A traditional Daur festival, also called Black Ash Day. At dawn on the sixteenth of the first traditional month people smear pot-bottom soot on one another's faces to ward off harm and pray for a good harvest. Playful black marks write Daur New Year wishes onto the cheek.",
+      "ja": "達斡爾族の伝統祭で、黑灰日とも呼ばれます。正月十六日の朝、鍋底の煤を互いに顔に塗り、邪を避け豊作を祈ります。笑いながらの黒い印が、達斡爾の開年の願いを頬に記します。",
+      "ko": "다우르족 전통 명절로, 흑회일이라고도 합니다. 정월 열엿새 새벽 서로 솥바닥 그을음을 얼굴에 발라 액을 피하고 풍년을 빕니다. 웃으며 찍힌 검은 자국이 다우르 개년의 소원을 볼에 적습니다.",
+      "vi": "Lễ hội truyền thống người Đạt Oát Nhĩ, còn gọi ngày tro đen. Sáng mùng mười sáu tháng Giêng bôi tro đáy nồi lên mặt nhau để tránh tà, cầu mùa. Dấu tro cười đùa viết lời nguyện đầu năm Đạt Oát Nhĩ lên má."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "-sche · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "bf-xibo-xiqian",
+    "traditionalMonth": 4,
+    "traditionalDay": 18,
+    "color": "#8B3A3A",
+    "image": "/festivals/bf-xibo-xiqian.webp",
+    "titles": {
+      "zh-CN": "锡伯族西迁节",
+      "zh-TW": "錫伯族西遷節",
+      "en": "Xibe Westward Migration Festival",
+      "ja": "錫伯族西遷節",
+      "ko": "시버족 서천절",
+      "vi": "Tích Bá Tây Thiên tiết"
+    },
+    "hanzi": {
+      "zh-CN": "锡伯族西迁节",
+      "zh-TW": "錫伯族西遷節",
+      "en": "錫伯族西遷節",
+      "ja": "錫伯族西遷節",
+      "ko": "錫伯族西遷節",
+      "vi": "節西遷族錫伯"
+    },
+    "introductions": {
+      "zh-CN": "纪念一七六四年锡伯族自东北西迁新疆，又称四一八节。射箭、歌舞、祭祖，追忆万里迁徙。四月的赛场与宴席，把西迁的记忆写成锡伯共同的纪念日。",
+      "zh-TW": "紀念一七六四年錫伯族自東北西遷新疆，又稱四一八節。射箭、歌舞、祭祖，追憶萬里遷徙。四月的賽場與宴席，把西遷的記憶寫成錫伯共同的紀念日。",
+      "en": "Commemorates the 1764 Xibe migration from the Northeast to Xinjiang, also called the 4·18 Festival. Archery, song and dance, and ancestor rites recall the long journey. April contests and feasts write westward-migration memory into a shared Xibe memorial day.",
+      "ja": "一七六四年に錫伯族が東北から新疆へ西遷したことを記念し、四一八節とも呼ばれます。弓射、歌舞、祭祖で万里の移住を偲びます。四月の競技と宴が、西遷の記憶を錫伯共通の記念日にします。",
+      "ko": "1764년 시버족이 동북에서 신강으로 서천한 일을 기리며 사일팔절이라고도 합니다. 활쏘기·가무·제조로 만 리 이주를 회고합니다. 사월의 경기장과 잔치가 서천의 기억을 시버 공동의 기념일로 씁니다.",
+      "vi": "Tưởng niệm năm 1764 người Tích Bá từ Đông Bắc thiên cư Tây Tân Cương, còn gọi tiết 4·18. Bắn cung, ca múa, cúng tổ, nhớ cuộc thiên lý. Hội thao và tiệc tháng Tư viết ký ức Tây Thiên thành ngày kỷ niệm chung của người Tích Bá."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Sgsg · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "bf-ewenke-mikolu",
+    "traditionalMonth": 5,
+    "traditionalDay": 22,
+    "color": "#8B3A3A",
+    "image": "/festivals/bf-ewenke-mikolu.webp",
+    "titles": {
+      "zh-CN": "鄂温克族米阔鲁节",
+      "zh-TW": "鄂溫克族米闊魯節",
+      "en": "Evenki Mikolu Festival",
+      "ja": "鄂温克族米闊魯節",
+      "ko": "어원커족 미콰루절",
+      "vi": "Ngạc Ôn Khắc Mễ Khoát Lỗ tiết"
+    },
+    "hanzi": {
+      "zh-CN": "鄂温克族米阔鲁节",
+      "zh-TW": "鄂溫克族米闊魯節",
+      "en": "鄂溫克族米闊魯節",
+      "ja": "鄂温克族米闊魯節",
+      "ko": "鄂溫克族米闊魯節",
+      "vi": "節米闊魯族鄂溫克"
+    },
+    "introductions": {
+      "zh-CN": "陈巴尔虎旗一带鄂温克牧民的丰收节。给马烙印、剪鬃，庆贺幼畜增多。草原初夏，烙印的烟气与欢宴把牧年的收成写在五月。",
+      "zh-TW": "陳巴爾虎旗一帶鄂溫克牧民的豐收節。給馬烙印、剪鬃，慶賀幼畜增多。草原初夏，烙印的煙氣與歡宴把牧年的收成寫在五月。",
+      "en": "A harvest festival of Evenki herders around Chen Barag Banner. Horses are branded and manes trimmed to celebrate the increase of young stock. In early summer on the steppe, branding smoke and feasts write the pastoral year's yield into the fifth month.",
+      "ja": "陳巴爾虎旗一帯の鄂温克牧民の豊作祭です。馬に烙印を押し鬣を剪り、仔畜の増加を祝います。草原の初夏、烙印の煙と宴が牧年の実りを五月に記します。",
+      "ko": "진바얼후기 일대 어원커 목민의 풍년 명절입니다. 말에 낙인을 찍고 갈기를 깎아 새끼 가축이 늘어남을 축하합니다. 초원 초여름, 낙인 연기와 잔치가 목년의 수확을 오월에 적습니다.",
+      "vi": "Lễ hội mùa của dân chăn nuôi Ngạc Ôn Khắc quanh kỳ Trần Ba Nhĩ Hổ. Đóng dấu ngựa, cắt bờm, mừng đàn non tăng. Đầu hạ thảo nguyên, khói đóng dấu và tiệc vui viết mùa chăn nuôi vào tháng Năm."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Figure19 · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "bf-tu-nadun",
+    "traditionalMonth": 7,
+    "traditionalDay": 12,
+    "color": "#8B3A3A",
+    "image": "/festivals/bf-tu-nadun.webp",
+    "titles": {
+      "zh-CN": "土族纳顿节",
+      "zh-TW": "土族納頓節",
+      "en": "Tu Nadun Festival",
+      "ja": "土族納頓節",
+      "ko": "토족 납돈절",
+      "vi": "Thổ Nạp Đốn tiết"
+    },
+    "hanzi": {
+      "zh-CN": "土族纳顿节",
+      "zh-TW": "土族納頓節",
+      "en": "土族納頓節",
+      "ja": "土族納頓節",
+      "ko": "土族納頓節",
+      "vi": "節納頓族土"
+    },
+    "introductions": {
+      "zh-CN": "民和三川地区土族庆丰收的节日。从七月十二的宋家纳顿开始，一村接一村，到九月十五结束。面具与社火巡游，把土族的秋收感恩写成绵延两月的村际欢会。",
+      "zh-TW": "民和三川地區土族慶豐收的節日。從七月十二的宋家納頓開始，一村接一村，到九月十五結束。面具與社火巡遊，把土族的秋收感恩寫成綿延兩月的村際歡會。",
+      "en": "A Tu harvest festival of the Sanchuan area in Minhe. It begins with Songjia Nadun on the twelfth of the seventh traditional month and passes village to village until the fifteenth of the ninth. Masks and festive processions write Tu autumn gratitude into a two-month inter-village celebration.",
+      "ja": "民和三川地区の土族が豊作を祝う祭りです。七月十二日の宋家納頓から始まり、村から村へ巡り、九月十五日に終わります。仮面と社火の巡行が、土族の秋收への感謝を二か月にわたる村々の歡会にします。",
+      "ko": "민화 삼천 지역 토족의 풍년 명절입니다. 칠월 열이틀 송가 납돈에서 시작해 마을에서 마을로 이어지다 구월 보름에 끝납니다. 가면과 사회 순유가 토족의 가을걷이 감사를 두 달 이어지는 마을 간 잔치로 씁니다.",
+      "vi": "Lễ hội mừng mùa của người Thổ vùng Tam Xuyên Dân Hòa. Từ Nạp Đốn Tống Gia mùng mười hai tháng Bảy, lần lượt từng thôn đến rằm tháng Chín mới hết. Mặt nạ và hội xã viết lòng biết ơn mùa thu người Thổ thành hội vui liên thôn kéo dài hai tháng."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Panoramio upload bot · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "bf-man-banjin",
+    "traditionalMonth": 10,
+    "traditionalDay": 13,
+    "color": "#8B3A3A",
+    "image": "/festivals/bf-man-banjin.webp",
+    "titles": {
+      "zh-CN": "满族颁金节",
+      "zh-TW": "滿族頒金節",
+      "en": "Manchu Banjin Festival",
+      "ja": "満族頒金節",
+      "ko": "만족 반금절",
+      "vi": "Mãn Ban Kim tiết"
+    },
+    "hanzi": {
+      "zh-CN": "满族颁金节",
+      "zh-TW": "滿族頒金節",
+      "en": "滿族頒金節",
+      "ja": "満族頒金節",
+      "ko": "滿族頒金節",
+      "vi": "節頒金族滿"
+    },
+    "introductions": {
+      "zh-CN": "纪念一六三五年皇太极定族名「满洲」，被视为满族的诞生日；一九八九年全国满族代表议定以农历十月十三为颁金节。歌舞与祭仪里，满族把自己的名号接到深秋。",
+      "zh-TW": "紀念一六三五年皇太極定族名「滿洲」，被視為滿族的誕生日；一九八九年全國滿族代表議定以農曆十月十三為頒金節。歌舞與祭儀裡，滿族把自己的名號接到深秋。",
+      "en": "Commemorates Hong Taiji's 1635 naming of the people as Manju, regarded as the Manchu birthday; in 1989 Manchu representatives nationwide set the thirteenth of the tenth traditional month as Banjin Festival. In song, dance, and rite, Manchu join their own ethnonym to late autumn.",
+      "ja": "一六三五年に皇太極が族名を「満洲」と定めたことを記念し、満族の誕生日とされます。一九八九年、全国の満族代表が十月十三日を頒金節と議定しました。歌舞と祭祀のなかで、満族は自らの名を晩秋へつなぎます。",
+      "ko": "1635년 황태극이 족명을 「만주」로 정한 일을 기리며 만족의 생일로 여깁니다. 1989년 전국 만족 대표가 시월 열사흘을 반금절로 의정했습니다. 가무와 제의 속에서 만족은 자신의 이름을 늦가을에 잇습니다.",
+      "vi": "Tưởng niệm năm 1635 Hoàng Thái Cực định tộc danh 「Mãn Châu」, coi là ngày sinh dân tộc Mãn; năm 1989 đại biểu Mãn toàn quốc nghị định lấy mười ba tháng Mười làm tiết Ban Kim. Trong ca múa và tế lễ, người Mãn nối danh hiệu của mình với cuối thu."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Andres rojas22~commonswiki · Public domain · Wikimedia Commons"
+  }
+]

@@ -1,0 +1,615 @@
+[
+  {
+    "id": "xn-jingpo-munao",
+    "traditionalMonth": 1,
+    "traditionalDay": 15,
+    "color": "#4B6A88",
+    "image": "/festivals/xn-jingpo-munao.webp",
+    "titles": {
+      "zh-CN": "景颇族目瑙纵歌节",
+      "zh-TW": "景頗族目瑙縱歌節",
+      "en": "Jingpo Munao Zongge Festival",
+      "ja": "景頗族目瑙縱歌節",
+      "ko": "경파족 목뇌종가절",
+      "vi": "Cảnh Pha Mục Não Túng Ca tiết"
+    },
+    "hanzi": {
+      "zh-CN": "景颇族目瑙纵歌节",
+      "zh-TW": "景頗族目瑙縱歌節",
+      "en": "景頗族目瑙縱歌節",
+      "ja": "景頗族目瑙縱歌節",
+      "ko": "景頗族目瑙縱歌節",
+      "vi": "節目瑙縱歌族景頗"
+    },
+    "introductions": {
+      "zh-CN": "景颇族最盛大的传统节日，「目瑙纵歌」意为大伙跳舞。多在正月十五前后举行，也有在正月十五后数日内择双日的习俗。人们在目瑙广场跳目瑙舞。冬尽春来，万人齐舞把景颇的年节写进广场。",
+      "zh-TW": "景頗族最盛大的傳統節日，「目瑙縱歌」意為大伙跳舞。多在正月十五前後舉行，也有在正月十五後數日內擇雙日的習俗。人們在目瑙廣場跳目瑙舞。冬盡春來，萬人齊舞把景頗的年節寫進廣場。",
+      "en": "The Jingpo people's grandest traditional festival; Munao Zongge means dancing together. It is usually held around the fifteenth of the first traditional month; some communities choose an even day in the days after. Crowds dance Munao on the plaza. As winter yields to spring, ten thousand dancers write Jingpo New Year onto the square.",
+      "ja": "景頗族のもっとも盛大な伝統祭で、「目瑙縱歌」は皆で踊る意です。多くは正月十五前後に行い、十五のあとの数日で偶数の日を選ぶ土地もあります。目瑙広場で目瑙踊を踊ります。冬が尽き春が来るころ、万人の踊りが景頗の歳を広場に記します。",
+      "ko": "경파족의 가장 성대한 전통 명절로, 「목뇌종가」는 함께 춤춘다는 뜻입니다. 대개 정월 보름 전후에 열리며, 보름 뒤 며칠 안 짝날을 고르는 곳도 있습니다. 목뇌 광장에서 목뇌무를 춥니다. 겨울이 지고 봄이 올 때 만인이 함께 추는 춤이 경파의 세시를 광장에 적습니다.",
+      "vi": "Lễ hội truyền thống lớn nhất của người Cảnh Pha; Mục Não Túng Ca nghĩa là cùng nhảy múa. Thường quanh rằm tháng Giêng; có nơi chọn ngày chẵn trong vài ngày sau rằm. Mọi người nhảy điệu Mục Não trên quảng trường. Đông tàn xuân tới, vạn người cùng múa viết năm Cảnh Pha lên quảng trường."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Sluj78 · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "xn-naxi-sanduo",
+    "traditionalMonth": 2,
+    "traditionalDay": 8,
+    "color": "#4B6A88",
+    "image": "/festivals/xn-naxi-sanduo.webp",
+    "titles": {
+      "zh-CN": "纳西族三朵节",
+      "zh-TW": "納西族三朵節",
+      "en": "Naxi Sanduo Festival",
+      "ja": "納西族三朵節",
+      "ko": "나시족 삼다절",
+      "vi": "Nạp Tây Tam Đóa tiết"
+    },
+    "hanzi": {
+      "zh-CN": "纳西族三朵节",
+      "zh-TW": "納西族三朵節",
+      "en": "納西族三朵節",
+      "ja": "納西族三朵節",
+      "ko": "納西族三朵節",
+      "vi": "節三朵族納西"
+    },
+    "introductions": {
+      "zh-CN": "祭祀纳西族保护神三朵的节日，多在北岳庙举行。春日上山敬香，祈求护佑平安。玉龙雪山下，三朵的名号把纳西的守护接到二月。",
+      "zh-TW": "祭祀納西族保護神三朵的節日，多在北嶽廟舉行。春日上山敬香，祈求護佑平安。玉龍雪山下，三朵的名號把納西的守護接到二月。",
+      "en": "A festival honoring Sanduo, the Naxi protective deity, often held at Beiyue Temple. In spring people climb to offer incense and pray for protection. Beneath Jade Dragon Snow Mountain, Sanduo's name joins Naxi guardianship to the second month.",
+      "ja": "納西族の守護神三朵を祀る祭りで、多くは北岳廟で行われます。春に山へ登って香を供え、加護と平安を祈ります。玉龍雪山のふもとで、三朵の名が納西の守護を二月へつなぎます。",
+      "ko": "나시족의 수호신 삼다를 제사하는 명절로, 대개 북악묘에서 지냅니다. 봄에 산에 올라 향을 올리고 가호와 평안을 빕니다. 옥룡설산 아래 삼다의 이름이 나시의 수호를 이월에 잇습니다.",
+      "vi": "Lễ cúng thần hộ trì Tam Đóa của người Nạp Tây, thường ở Bắc Nhạc miếu. Xuân lên núi dâng hương cầu phù hộ bình an. Dưới núi tuyết Ngọc Long, danh Tam Đóa nối sự hộ trì Nạp Tây với tháng Hai."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "唐吉訶德的侍從 · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "xn-gelao-jishan",
+    "traditionalMonth": 3,
+    "traditionalDay": 3,
+    "color": "#4B6A88",
+    "image": "/festivals/xn-gelao-jishan.webp",
+    "titles": {
+      "zh-CN": "仡佬族祭山",
+      "zh-TW": "仡佬族祭山",
+      "en": "Gelao Mountain Offering",
+      "ja": "仡佬族祭山",
+      "ko": "거라오족 제산",
+      "vi": "Cát Lão tế sơn"
+    },
+    "hanzi": {
+      "zh-CN": "仡佬族祭山",
+      "zh-TW": "仡佬族祭山",
+      "en": "仡佬族祭山",
+      "ja": "仡佬族祭山",
+      "ko": "仡佬族祭山",
+      "vi": "祭山族仡佬"
+    },
+    "introductions": {
+      "zh-CN": "仡佬族普遍过的三大节日之一，以村寨为单位祭山神、神树，祈求平安丰收。一般在三月初三，也有地方择三月第一个寅日或巳日。山神与古树前，仡佬把春耕的祈愿托付给山林。",
+      "zh-TW": "仡佬族普遍過的三大節日之一，以村寨為單位祭山神、神樹，祈求平安豐收。一般在三月初三，也有地方擇三月第一個寅日或巳日。山神與古樹前，仡佬把春耕的祈願託付給山林。",
+      "en": "One of three festivals widely kept by the Gelao: village by village they honor the mountain god and sacred trees, praying for peace and a good harvest. Usually the third of the third month; some places choose the first yin or si day of the third month. Before mountain god and old trees, Gelao entrust spring farming wishes to the forest.",
+      "ja": "仡佬族が広く行う三大祭の一つで、村ごとに山神と神樹を祀り、平安と豊作を祈ります。多くは三月三日ですが、三月最初の寅日や巳日を選ぶ土地もあります。山神と古木の前で、仡佬は春耕の願いを山林に託します。",
+      "ko": "거라오족이 두루 지내는 세 명절 중 하나로, 마을 단위로 산신과 신수를 제사하며 평안과 풍년을 빕니다. 대개 삼월 초사흘이며, 삼월 첫 인일이나 사일을 고르는 곳도 있습니다. 산신과 고목 앞에서 거라오는 봄갈이 소원을 산림에 맡깁니다.",
+      "vi": "Một trong ba lễ hội phổ biến của người Cát Lão: từng bản cúng thần núi, cây thần, cầu bình an mùa màng. Thường mùng ba tháng Ba; có nơi chọn ngày Dần hoặc Tỵ đầu tháng Ba. Trước thần núi và cây cổ, người Cát Lão gửi lời nguyện mùa xuân cho non rừng."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "沙坪火柴厂 · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "xn-buyi-sanyuesan",
+    "traditionalMonth": 3,
+    "traditionalDay": 3,
+    "color": "#4B6A88",
+    "image": "/festivals/xn-buyi-sanyuesan.webp",
+    "titles": {
+      "zh-CN": "布依族三月三",
+      "zh-TW": "布依族三月三",
+      "en": "Buyei March Third",
+      "ja": "布依族三月三",
+      "ko": "부이족 삼월삼",
+      "vi": "Bố Y tháng Ba mùng ba"
+    },
+    "hanzi": {
+      "zh-CN": "布依族三月三",
+      "zh-TW": "布依族三月三",
+      "en": "布依族三月三",
+      "ja": "布依族三月三",
+      "ko": "布依族三月三",
+      "vi": "三月三族布依"
+    },
+    "introductions": {
+      "zh-CN": "望谟等地布依族一年中最隆重的节日之一。上山祭山神与祖先，做五色花米饭。山歌与花米饭香，把布依的春祀写在三月初三。",
+      "zh-TW": "望謨等地布依族一年中最隆重的節日之一。上山祭山神與祖先，做五色花米飯。山歌與花米飯香，把布依的春祀寫在三月初三。",
+      "en": "One of the grandest days of the year for Buyei communities such as Wangmo. People climb to honor mountain gods and ancestors and steam five-colored flower rice. Mountain songs and the scent of flower rice write Buyei spring offerings on the third of the third month.",
+      "ja": "望謨など布依族にとって一年でもっとも盛大な祭りの一つです。山に登って山神と祖先を祀り、五色の花米飯を作ります。山歌と花米飯の香りが、布依の春の祭祀を三月三日に記します。",
+      "ko": "망막 등지 부이족에게 한 해에서 가장 성대한 명절 중 하나입니다. 산에 올라 산신과 조상을 제사하고 오색 꽃밥을 짓습니다. 산가와 꽃밥 향이 부이의 봄 제사를 삼월 초사흘에 적습니다.",
+      "vi": "Một trong những lễ hội lớn nhất trong năm của người Bố Y ở Vọng Mô và các nơi. Lên núi cúng thần núi và tổ tiên, nấu cơm hoa năm màu. Dân ca và hương cơm hoa viết lễ xuân Bố Y lên mùng ba tháng Ba."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Walter Grassroot · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "xn-bai-sanyuejie",
+    "traditionalMonth": 3,
+    "traditionalDay": 15,
+    "color": "#4B6A88",
+    "image": "/festivals/xn-bai-sanyuejie.webp",
+    "titles": {
+      "zh-CN": "白族三月街",
+      "zh-TW": "白族三月街",
+      "en": "Bai March Fair",
+      "ja": "白族三月街",
+      "ko": "백족 삼월가",
+      "vi": "Bạch tháng Ba chợ"
+    },
+    "hanzi": {
+      "zh-CN": "白族三月街",
+      "zh-TW": "白族三月街",
+      "en": "白族三月街",
+      "ja": "白族三月街",
+      "ko": "白族三月街",
+      "vi": "街三月族白"
+    },
+    "introductions": {
+      "zh-CN": "大理三月街，白族盛大的节日与集市，会期常延七至十天。三月十五起，苍山洱海边货殖交流、歌舞竞技。春风里的街市，把白族一年的热闹开在大理城外。",
+      "zh-TW": "大理三月街，白族盛大的節日與集市，會期常延七至十天。三月十五起，蒼山洱海邊貨殖交流、歌舞競技。春風裡的街市，把白族一年的熱鬧開在大理城外。",
+      "en": "The Dali March Fair is a grand Bai festival and market, often lasting seven to ten days from the fifteenth of the third traditional month. By Cangshan and Erhai people trade, sing, dance, and compete. In spring wind the fair opens Bai cheer outside Dali's walls.",
+      "ja": "大理の三月街は白族の盛大な祭りと市で、会期は七日ないし十日ほど続きます。三月十五日から、蒼山と洱海のほとりで交易し、歌舞や競技を行います。春風のなかの市が、白族一年の賑わいを大理の城外に開きます。",
+      "ko": "대리 삼월가는 백족의 성대한 명절이자 장시로, 회기가 이레에서 열흘쯤 이어집니다. 삼월 보름부터 창산·이해 가에서 교역하고 가무·경기를 합니다. 봄바람 속 장시가 백족 한 해의 흥을 대리 성 밖에 엽니다.",
+      "vi": "Chợ tháng Ba Đại Lý là lễ hội và chợ lớn của người Bạch, thường kéo dài bảy đến mười ngày từ rằm tháng Ba. Bên Thương Sơn, Nhĩ Hải buôn bán, ca múa, thi tài. Chợ trong gió xuân mở niềm vui cả năm của người Bạch ngoài thành Đại Lý."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Walter Grassroot · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "xn-nu-xiannu",
+    "traditionalMonth": 3,
+    "traditionalDay": 15,
+    "color": "#4B6A88",
+    "image": "/festivals/xn-nu-xiannu.webp",
+    "titles": {
+      "zh-CN": "怒族仙女节",
+      "zh-TW": "怒族仙女節",
+      "en": "Nu Fairy Festival",
+      "ja": "怒族仙女節",
+      "ko": "노족 선녀절",
+      "vi": "Nộ Tiên Nữ tiết"
+    },
+    "hanzi": {
+      "zh-CN": "怒族仙女节",
+      "zh-TW": "怒族仙女節",
+      "en": "怒族仙女節",
+      "ja": "怒族仙女節",
+      "ko": "怒族仙女節",
+      "vi": "節仙女族怒"
+    },
+    "introductions": {
+      "zh-CN": "贡山一带怒族最隆重的传统节日，又称鲜花节。祭祀仙女洞，延续约三天。山花与洞前的香火，把怒江峡谷的春日祈愿托付给仙女。",
+      "zh-TW": "貢山一帶怒族最隆重的傳統節日，又稱鮮花節。祭祀仙女洞，延續約三天。山花與洞前的香火，把怒江峽谷的春日祈願託付給仙女。",
+      "en": "The grandest traditional festival of the Nu around Gongshan, also called the Fresh Flower Festival. Communities honor the Fairy Cave for about three days. Mountain blossoms and incense before the cave entrust Nujiang gorge spring prayers to the fairy.",
+      "ja": "貢山一帯の怒族のもっとも盛大な伝統祭で、鮮花節とも呼ばれます。仙女洞を祀り、およそ三日続きます。山の花と洞前の香火が、怒江峡谷の春の願いを仙女に託します。",
+      "ko": "공산 일대 노족의 가장 성대한 전통 명절로, 선화절이라고도 합니다. 선녀동을 제사하며 사흘쯤 이어집니다. 산꽃과 동굴 앞 향화가 노강 협곡의 봄 소원을 선녀에게 맡깁니다.",
+      "vi": "Lễ hội truyền thống lớn nhất của người Nộ vùng Cống Sơn, còn gọi Tết hoa tươi. Cúng động Tiên Nữ khoảng ba ngày. Hoa núi và hương trước động gửi lời nguyện xuân hẻm núi Nộ Giang cho tiên nữ."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Daderot · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "xn-miao-zimei",
+    "traditionalMonth": 3,
+    "traditionalDay": 15,
+    "color": "#4B6A88",
+    "image": "/festivals/xn-miao-zimei.webp",
+    "titles": {
+      "zh-CN": "苗族姊妹节",
+      "zh-TW": "苗族姊妹節",
+      "en": "Miao Sisters Festival",
+      "ja": "苗族姊妹節",
+      "ko": "묘족 자매절",
+      "vi": "Miêu Tỷ Muội tiết"
+    },
+    "hanzi": {
+      "zh-CN": "苗族姊妹节",
+      "zh-TW": "苗族姊妹節",
+      "en": "苗族姊妹節",
+      "ja": "苗族姊妹節",
+      "ko": "苗族姊妹節",
+      "vi": "節姊妹族苗"
+    },
+    "introductions": {
+      "zh-CN": "台江一带以青年妇女为中心的节日，吃姊妹饭、游方，会期多至十七。银饰与姊妹饭香，把苗乡少女的春日欢会写在三月中旬。",
+      "zh-TW": "臺江一帶以青年婦女為中心的節日，吃姊妹飯、遊方，會期多至十七。銀飾與姊妹飯香，把苗鄉少女的春日歡會寫在三月中旬。",
+      "en": "A Taijiang-area festival centered on young women: they share sisters' rice and court in song gatherings, often through the seventeenth. Silver ornaments and the scent of sisters' rice write Miao girls' spring reunion into mid–third month.",
+      "ja": "台江一帯で若い女性を中心とする祭りで、姊妹飯を食べ遊方し、会期は十七日まで続くことも多いです。銀飾と姊妹飯の香りが、苗郷の娘たちの春の集いを三月中旬に記します。",
+      "ko": "태강 일대에서 젊은 여성을 중심으로 하는 명절로, 자매밥을 먹고 유방하며 회기가 열이레까지 이어지기도 합니다. 은장식과 자매밥 향이 묘향 처녀들의 봄 모임을 삼월 중순에 적습니다.",
+      "vi": "Lễ hội vùng Đài Giang lấy thanh nữ làm trung tâm: ăn cơm tỷ muội, du phương, thường đến mười bảy. Đồ bạc và hương cơm tỷ muội viết hội xuân thiếu nữ quê Miêu vào giữa tháng Ba."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Bookish Worm · CC BY · Wikimedia Commons"
+  },
+  {
+    "id": "xn-miao-siyueba",
+    "traditionalMonth": 4,
+    "traditionalDay": 8,
+    "color": "#4B6A88",
+    "image": "/festivals/xn-miao-siyueba.webp",
+    "titles": {
+      "zh-CN": "苗族四月八",
+      "zh-TW": "苗族四月八",
+      "en": "Miao Eighth of the Fourth",
+      "ja": "苗族四月八",
+      "ko": "묘족 사월팔",
+      "vi": "Miêu tháng Tư mùng tám"
+    },
+    "hanzi": {
+      "zh-CN": "苗族四月八",
+      "zh-TW": "苗族四月八",
+      "en": "苗族四月八",
+      "ja": "苗族四月八",
+      "ko": "苗族四月八",
+      "vi": "四月八族苗"
+    },
+    "introductions": {
+      "zh-CN": "又称亚努节，纪念苗族英雄亚努，是贵阳一带苗族的传统节日。吹芦笙、对歌、祭奠，把英雄的记忆接到春末夏初。",
+      "zh-TW": "又稱亞努節，紀念苗族英雄亞努，是貴陽一帶苗族的傳統節日。吹蘆笙、對歌、祭奠，把英雄的記憶接到春末夏初。",
+      "en": "Also called the Yanu Festival, honoring the Miao hero Yanu; a traditional day for Miao communities around Guiyang. Lusheng pipes, antiphonal song, and memorial rites join heroic memory to late spring and early summer.",
+      "ja": "亞努節とも呼ばれ、苗族の英雄亞努を偲ぶ貴陽一帯の伝統祭です。芦笙を吹き対歌し祭奠し、英雄の記憶を春の終わりと初夏へつなぎます。",
+      "ko": "아누절이라고도 하며 묘족 영웅 아누를 기리는 귀양 일대 전통 명절입니다. 노생을 불고 対歌하며 제전하여 영웅의 기억을 늦봄·초여름에 잇습니다.",
+      "vi": "Còn gọi tiết Á Nỗ, tưởng niệm anh hùng Miêu Á Nỗ; lễ truyền thống người Miêu vùng Quý Dương. Thổi khèn, đối ca, tế lễ, nối ký ức anh hùng với cuối xuân đầu hạ."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Quejaytee · CC BY 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "xn-bai-raosanling",
+    "traditionalMonth": 4,
+    "traditionalDay": 23,
+    "color": "#4B6A88",
+    "image": "/festivals/xn-bai-raosanling.webp",
+    "titles": {
+      "zh-CN": "白族绕三灵",
+      "zh-TW": "白族繞三靈",
+      "en": "Bai Raosanling",
+      "ja": "白族繞三靈",
+      "ko": "백족 요삼령",
+      "vi": "Bạch Nhiễu Tam Linh"
+    },
+    "hanzi": {
+      "zh-CN": "白族绕三灵",
+      "zh-TW": "白族繞三靈",
+      "en": "白族繞三靈",
+      "ja": "白族繞三靈",
+      "ko": "白族繞三靈",
+      "vi": "繞三靈族白"
+    },
+    "introductions": {
+      "zh-CN": "苍山洱海一带数百个村庄的白族结队绕苍山、洱海，祭拜本主，载歌载舞；会期多至二十五。春深时节，绕境的鼓乐把本主信仰写成路上的巡礼。",
+      "zh-TW": "蒼山洱海一帶數百個村莊的白族結隊繞蒼山、洱海，祭拜本主，載歌載舞；會期多至二十五。春深時節，繞境的鼓樂把本主信仰寫成路上的巡禮。",
+      "en": "Bai from hundreds of villages around Cangshan and Erhai form processions that circuit the mountain and lake, honoring local tutelary deities with song and dance, often through the twenty-fifth. In deep spring, circuit drums write Benzhu faith into a pilgrimage on the road.",
+      "ja": "蒼山・洱海一帯の数百の村の白族が隊を組み、蒼山と洱海を巡り本主を祀り、歌い踊ります。会期は二十五日まで続くことも多いです。春が深まるころ、遶境の鼓楽が本主信仰を路上の巡礼にします。",
+      "ko": "창산·이해 일대 수백 마을 백족이 대열을 지어 창산과 이해를 돌며 본주를 제사하고 노래하며 춤춥니다. 회기가 스무닷새까지 이어지기도 합니다. 봄이 깊을 때 요경의 고악이 본주 신앙을 길 위의 순례로 씁니다.",
+      "vi": "Người Bạch hàng trăm thôn quanh Thương Sơn, Nhĩ Hải thành đoàn nhiễu núi hồ, cúng bản chủ, ca múa; thường đến hai mươi lăm. Xuân đã sâu, trống nhiễu cảnh viết tín ngưỡng bản chủ thành cuộc tuần du trên đường."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Baiphox · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "xn-buyi-liuyueliu",
+    "traditionalMonth": 6,
+    "traditionalDay": 6,
+    "color": "#4B6A88",
+    "image": "/festivals/xn-buyi-liuyueliu.webp",
+    "titles": {
+      "zh-CN": "布依族六月六",
+      "zh-TW": "布依族六月六",
+      "en": "Buyei Sixth of the Sixth",
+      "ja": "布依族六月六",
+      "ko": "부이족 육월육",
+      "vi": "Bố Y tháng Sáu mùng sáu"
+    },
+    "hanzi": {
+      "zh-CN": "布依族六月六",
+      "zh-TW": "布依族六月六",
+      "en": "布依族六月六",
+      "ja": "布依族六月六",
+      "ko": "布依族六月六",
+      "vi": "六月六族布依"
+    },
+    "introductions": {
+      "zh-CN": "布依族最有代表性的节日之一，祭盘古、祭田神谷神，唱山歌、丢花包。核心在六月初六，有的地方因农事推迟到十六或二十六。仲夏的歌场，把布依对田谷的敬畏写成欢会。",
+      "zh-TW": "布依族最有代表性的節日之一，祭盤古、祭田神穀神，唱山歌、丟花包。核心在六月初六，有的地方因農事推遲到十六或二十六。仲夏的歌場，把布依對田穀的敬畏寫成歡會。",
+      "en": "One of the Buyei people's most representative festivals: offerings to Pangu and the field and grain gods, mountain songs, and flower-bag tossing. The core day is the sixth of the sixth month; some places defer to the sixteenth or twenty-sixth for farm work. Midsummer song grounds turn Buyei reverence for grain into a joyful gathering.",
+      "ja": "布依族を代表する祭りの一つで、盤古と田神・穀神を祀り、山歌をうたい花包を投げます。中心は六月六日ですが、農事のため十六日や二十六日にずらす土地もあります。真夏の歌場が、布依の田穀への畏れを歡会にします。",
+      "ko": "부이족을 대표하는 명절 중 하나로, 반고와 전신·곡신을 제사하고 산가를 부르며 꽃주머니를 던집니다. 핵심은 유월 초엿새이나, 농사 때문에 열엿새나 스무사흘로 미루는 곳도 있습니다. 한여름 노래터가 부이의 전곡에 대한 경외를 잔치로 씁니다.",
+      "vi": "Một trong những lễ hội tiêu biểu nhất của người Bố Y: cúng Bàn Cổ, thần ruộng thần lúa, hát dân ca, ném túi hoa. Trọng tâm mùng sáu tháng Sáu; có nơi vì việc nông dời sang mười sáu hoặc hai mươi sáu. Bãi hát giữa hạ viết lòng kính lúa ruộng Bố Y thành hội vui."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Huangdan2060 · CC BY 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "xn-yi-huoba",
+    "traditionalMonth": 6,
+    "traditionalDay": 24,
+    "color": "#4B6A88",
+    "image": "/festivals/xn-yi-huoba.webp",
+    "titles": {
+      "zh-CN": "彝族火把节",
+      "zh-TW": "彝族火把節",
+      "en": "Yi Torch Festival",
+      "ja": "彝族火把節",
+      "ko": "이족 화파절",
+      "vi": "Di Hỏa Bả tiết"
+    },
+    "hanzi": {
+      "zh-CN": "彝族火把节",
+      "zh-TW": "彝族火把節",
+      "en": "彝族火把節",
+      "ja": "彝族火把節",
+      "ko": "彝族火把節",
+      "vi": "節火把族彝"
+    },
+    "introductions": {
+      "zh-CN": "彝族最隆重的传统节日之一，古称星回节。点火把、祭祖、驱虫祈丰收；多数彝区在六月二十四。火光与鼓乐，把彝乡对丰收与安宁的祈愿托付给仲夏之夜。",
+      "zh-TW": "彝族最隆重的傳統節日之一，古稱星回節。點火把、祭祖、驅蟲祈豐收；多數彝區在六月二十四。火光與鼓樂，把彝鄉對豐收與安寧的祈願託付給仲夏之夜。",
+      "en": "One of the Yi people's grandest traditional festivals, formerly called the Star-Return Festival. People light torches, honor ancestors, and drive pests for a good harvest; most Yi areas keep the twenty-fourth of the sixth month. Flame and drums entrust Yi wishes for harvest and peace to a midsummer night.",
+      "ja": "彝族のもっとも盛大な伝統祭の一つで、古くは星回節と呼ばれました。火把を点し祖先を祀り、虫を追い豊作を祈ります。多くの彝区では六月二十四日です。炎と鼓楽が、彝郷の豊作と安寧の願いを真夏の夜に託します。",
+      "ko": "이족의 가장 성대한 전통 명절 중 하나로, 옛적에는 성회절이라 했습니다. 횃불을 켜고 조상을 제사하며 해충을 쫓고 풍년을 빕니다. 대부분 이구는 유월 스무나흘입니다. 불빛과 고악이 이향의 풍년·안녕 소원을 한여름 밤에 맡깁니다.",
+      "vi": "Một trong những lễ hội truyền thống lớn nhất của người Di, xưa gọi tiết Tinh Hồi. Thắp đuốc, cúng tổ, đuổi sâu cầu mùa; đa số vùng Di vào hai mươi tư tháng Sáu. Lửa và trống gửi lời nguyện mùa màng bình an quê Di cho đêm giữa hạ."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Zhangmoon618 · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "xn-bai-huoba",
+    "traditionalMonth": 6,
+    "traditionalDay": 25,
+    "color": "#4B6A88",
+    "image": "/festivals/xn-bai-huoba.webp",
+    "titles": {
+      "zh-CN": "白族火把节",
+      "zh-TW": "白族火把節",
+      "en": "Bai Torch Festival",
+      "ja": "白族火把節",
+      "ko": "백족 화파절",
+      "vi": "Bạch Hỏa Bả tiết"
+    },
+    "hanzi": {
+      "zh-CN": "白族火把节",
+      "zh-TW": "白族火把節",
+      "en": "白族火把節",
+      "ja": "白族火把節",
+      "ko": "白族火把節",
+      "vi": "節火把族白"
+    },
+    "introductions": {
+      "zh-CN": "白族火崇拜的节日，各村竖大火把，祭祀祖先。日期在六月二十五，与彝族火把节相差一天。村口的火把映亮苍洱之夜，把白族对火与祖灵的敬意送到仲夏。",
+      "zh-TW": "白族火崇拜的節日，各村豎大火把，祭祀祖先。日期在六月二十五，與彝族火把節相差一天。村口的火把映亮蒼洱之夜，把白族對火與祖靈的敬意送到仲夏。",
+      "en": "A Bai festival of fire reverence: each village raises a great torch and honors ancestors on the twenty-fifth of the sixth month, one day after the Yi Torch Festival. Village-gate flames light Cangshan–Erhai nights and carry Bai respect for fire and ancestral spirits into midsummer.",
+      "ja": "白族の火の祭りで、各村が大火把を立て祖先を祀ります。六月二十五日で、彝族の火把節と一日ずれます。村口の火把が蒼洱の夜を照らし、火と祖霊への敬意を真夏へ運びます。",
+      "ko": "백족의 불 숭배 명절로, 마을마다 큰 횃불을 세우고 조상을 제사합니다. 유월 스무닷새로 이족 화파절과 하루 차이입니다. 마을 어귀 횃불이 창이해 밤을 밝혀 불과 조령에 대한 경의를 한여름으로 전합니다.",
+      "vi": "Lễ thờ lửa của người Bạch: mỗi thôn dựng đuốc lớn, cúng tổ tiên vào hai mươi lăm tháng Sáu, lệch một ngày với Hỏa Bả người Di. Đuốc đầu thôn soi đêm Thương–Nhĩ, đưa lòng kính lửa và tổ linh Bạch vào giữa hạ."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Croquant · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "xn-miao-ganqiu",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "color": "#4B6A88",
+    "image": "/festivals/xn-miao-ganqiu.webp",
+    "titles": {
+      "zh-CN": "苗族赶秋",
+      "zh-TW": "苗族趕秋",
+      "en": "Miao Ganqiu Festival",
+      "ja": "苗族趕秋",
+      "ko": "묘족 간추",
+      "vi": "Miêu Cản Thu"
+    },
+    "hanzi": {
+      "zh-CN": "苗族赶秋",
+      "zh-TW": "苗族趕秋",
+      "en": "苗族趕秋",
+      "ja": "苗族趕秋",
+      "ko": "苗族趕秋",
+      "vi": "趕秋族苗"
+    },
+    "introductions": {
+      "zh-CN": "湘西苗族在立秋这天赶秋，打秋千、对歌，庆贺秋收将至。秋风初起，秋千与歌声把苗乡对丰年的期待写在节气交接点上。",
+      "zh-TW": "湘西苗族在立秋這天趕秋，打鞦韆、對歌，慶賀秋收將至。秋風初起，鞦韆與歌聲把苗鄉對豐年的期待寫在節氣交接點上。",
+      "en": "Xiangxi Miao keep Ganqiu on the solar term Beginning of Autumn: swinging, antiphonal song, and cheer for the coming harvest. As the first autumn wind rises, swings and song write Miao hopes for a good year onto the turn of the season.",
+      "ja": "湘西の苗族は立秋の日に趕秋を行い、鞦韆を打ち対歌し、収穫の近づきを祝います。秋風が立ち始めるころ、鞦韆と歌声が苗郷の豊年への期待を節気の境に記します。",
+      "ko": "상서 묘족은 입추 날 간추를 지내며 그네를 타고 対歌하고 가을걷이가 가까움을 축하합니다. 가을바람이 일 때 그네와 노랫소리가 묘향의 풍년 기대를 절기 갈림에 적습니다.",
+      "vi": "Người Miêu Tây Hồ Nam làm Cản Thu đúng ngày Lập Thu: đánh đu, đối ca, mừng mùa gặt sắp tới. Gió thu mới nổi, đu và tiếng hát viết kỳ vọng năm được mùa quê Miêu lên điểm giao tiết khí."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Vassil · Public domain · Wikimedia Commons",
+    "solarTermIndex": 9
+  },
+  {
+    "id": "xn-gelao-niuwang",
+    "traditionalMonth": 10,
+    "traditionalDay": 1,
+    "color": "#4B6A88",
+    "image": "/festivals/xn-gelao-niuwang.webp",
+    "titles": {
+      "zh-CN": "仡佬族牛王节",
+      "zh-TW": "仡佬族牛王節",
+      "en": "Gelao Ox King Festival",
+      "ja": "仡佬族牛王節",
+      "ko": "거라오족 우왕절",
+      "vi": "Cát Lão Ngưu Vương tiết"
+    },
+    "hanzi": {
+      "zh-CN": "仡佬族牛王节",
+      "zh-TW": "仡佬族牛王節",
+      "en": "仡佬族牛王節",
+      "ja": "仡佬族牛王節",
+      "ko": "仡佬族牛王節",
+      "vi": "節牛王族仡佬"
+    },
+    "introductions": {
+      "zh-CN": "仡佬族特有的节日之一，给牛喂糍粑、祭牛王，感谢耕牛一年的劳作。深秋的牛栏边，糍粑与香火把对耕畜的感恩写成十月的仪礼。",
+      "zh-TW": "仡佬族特有的節日之一，給牛餵糬粑、祭牛王，感謝耕牛一年的勞作。深秋的牛欄邊，糬粑與香火把對耕畜的感恩寫成十月的儀禮。",
+      "en": "A distinctive Gelao festival: cattle are fed sticky-rice cakes and the Ox King is honored in thanks for a year of plow work. Beside late-autumn stalls, cakes and incense write gratitude for draft animals into a tenth-month rite.",
+      "ja": "仡佬族に特有の祭りの一つで、牛に糬を与え牛王を祀り、一年の耕作をねぎらいます。晩秋の牛小屋のほとりで、糬と香火が耕畜への感謝を十月の儀礼にします。",
+      "ko": "거라오족 특유의 명절 중 하나로, 소에게 찰떡을 먹이고 우왕을 제사하며 한 해 밭갈이 수고에 감사합니다. 늦가을 외양간 곁에서 찰떡과 향화가 경축에 대한 감사를 시월의 의례로 씁니다.",
+      "vi": "Một lễ hội đặc trưng của người Cát Lão: cho trâu ăn bánh dày, cúng Ngưu Vương cảm ơn một năm cày. Bên chuồng cuối thu, bánh và hương viết lòng biết ơn vật kéo thành nghi lễ tháng Mười."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Urga · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "xn-qiang-qiangnian",
+    "traditionalMonth": 10,
+    "traditionalDay": 1,
+    "color": "#4B6A88",
+    "image": "/festivals/xn-qiang-qiangnian.webp",
+    "titles": {
+      "zh-CN": "羌族羌年",
+      "zh-TW": "羌族羌年",
+      "en": "Qiang New Year",
+      "ja": "羌族羌年",
+      "ko": "강족 강년",
+      "vi": "Khương Khương niên"
+    },
+    "hanzi": {
+      "zh-CN": "羌族羌年",
+      "zh-TW": "羌族羌年",
+      "en": "羌族羌年",
+      "ja": "羌族羌年",
+      "ko": "羌族羌年",
+      "vi": "羌年族羌"
+    },
+    "introductions": {
+      "zh-CN": "羌族最隆重的节日，又称日麦节。庆丰收、祭天还愿，载歌载舞。十月的羌寨里，还愿的鼓乐把一年的收成与感恩交还给上天。",
+      "zh-TW": "羌族最隆重的節日，又稱日麥節。慶豐收、祭天還願，載歌載舞。十月的羌寨裡，還願的鼓樂把一年的收成與感恩交還給上天。",
+      "en": "The Qiang people's grandest festival, also called Rimei. Communities celebrate the harvest, offer thanks to Heaven, and sing and dance. In tenth-month Qiang villages, vow-fulfillment drums return the year's yield and gratitude to Heaven.",
+      "ja": "羌族のもっとも盛大な祭りで、日麦節とも呼ばれます。豊作を祝い天を祀って還願し、歌い踊ります。十月の羌寨で、還願の鼓楽が一年の実りと感謝を天に返します。",
+      "ko": "강족의 가장 성대한 명절로, 일맥절이라고도 합니다. 풍년을 축하하고 하늘에 제사·환원하며 노래하고 춤춥니다. 시월 강채에서 환원의 고악이 한 해 수확과 감사를 하늘에 되돌립니다.",
+      "vi": "Lễ hội lớn nhất của người Khương, còn gọi tiết Nhật Mạch. Mừng mùa, tế trời hoàn nguyện, ca múa. Trong bản Khương tháng Mười, trống hoàn nguyện trả mùa màng và lòng biết ơn về trời."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "VerifiedCactus · CC BY 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "xn-dong-dongnian",
+    "traditionalMonth": 11,
+    "traditionalDay": 1,
+    "color": "#4B6A88",
+    "image": "/festivals/xn-dong-dongnian.webp",
+    "titles": {
+      "zh-CN": "侗族侗年",
+      "zh-TW": "侗族侗年",
+      "en": "Dong New Year",
+      "ja": "侗族侗年",
+      "ko": "동족 동년",
+      "vi": "Đồng Đồng niên"
+    },
+    "hanzi": {
+      "zh-CN": "侗族侗年",
+      "zh-TW": "侗族侗年",
+      "en": "侗族侗年",
+      "ja": "侗族侗年",
+      "ko": "侗族侗年",
+      "vi": "侗年族侗"
+    },
+    "introductions": {
+      "zh-CN": "侗族重要的传统节日，又称冬节、吃冬。庆丰收、祭祖；各地原有不同日期，通行多取十一月初一。鼓楼与大歌响起时，侗乡把一年的收成接到冬日。",
+      "zh-TW": "侗族重要的傳統節日，又稱冬節、吃冬。慶豐收、祭祖；各地原有不同日期，通行多取十一月初一。鼓樓與大歌響起時，侗鄉把一年的收成接到冬日。",
+      "en": "An important Dong traditional festival, also called Winter Festival or Eating Winter: harvest celebration and ancestor rites. Local dates once varied; the first of the eleventh month is now widely kept. When drum towers and grand songs sound, Dong country joins the year's yield to winter.",
+      "ja": "侗族の大切な伝統祭で、冬節・吃冬とも呼ばれます。豊作を祝い祖先を祀ります。各地で日付が異なっていましたが、いまは十一月一日が広く行われます。鼓楼と大歌が響くとき、侗郷は一年の実りを冬へつなぎます。",
+      "ko": "동족의 중요한 전통 명절로, 동절·치동이라고도 합니다. 풍년을 축하하고 조상을 제사합니다. 고을마다 날짜가 달랐으나 지금은 십일월 초하루가 널리 통합니다. 고루와 대가가 울릴 때 동향은 한 해 수확을 겨울에 잇습니다.",
+      "vi": "Lễ hội truyền thống quan trọng của người Đồng, còn gọi tiết Đông, ăn đông. Mừng mùa, cúng tổ; ngày địa phương từng khác, nay phổ biến mùng một tháng Mười Một. Khi lầu trống và đại ca vang, quê Đồng nối mùa cả năm với ngày đông."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Yves Picq · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "xn-pumi-wuxi",
+    "traditionalMonth": 12,
+    "traditionalDay": 8,
+    "color": "#4B6A88",
+    "image": "/festivals/xn-pumi-wuxi.webp",
+    "titles": {
+      "zh-CN": "普米族吾昔",
+      "zh-TW": "普米族吾昔",
+      "en": "Pumi Wuxi New Year",
+      "ja": "普米族吾昔",
+      "ko": "푸미족 오석",
+      "vi": "Phổ Mễ Ngô Tích"
+    },
+    "hanzi": {
+      "zh-CN": "普米族吾昔",
+      "zh-TW": "普米族吾昔",
+      "en": "普米族吾昔",
+      "ja": "普米族吾昔",
+      "ko": "普米族吾昔",
+      "vi": "吾昔族普米"
+    },
+    "introductions": {
+      "zh-CN": "普米族最隆重的新年，腊月初六或初七为除夕，宁蒗等地以腊月初八为岁首。它是本民族的新年，但不在正月初一。岁末的宴席与祭仪，把普米的岁首写在腊月。",
+      "zh-TW": "普米族最隆重的新年，臘月初六或初七為除夕，寧蒗等地以臘月初八為歲首。它是本民族的新年，但不在正月初一。歲末的宴席與祭儀，把普米的歲首寫在臘月。",
+      "en": "The Pumi people's grandest New Year: the sixth or seventh of the twelfth month is often New Year's Eve, and places such as Ninglang take the eighth as New Year's Day. It is their own year-turn, not the first of the first month. Year-end feasts and rites write Pumi New Year into the twelfth month.",
+      "ja": "普米族のもっとも盛大な新年で、十二月六日または七日を除夜とし、寧蒗などでは八日を歳首とします。民族固有の新年ですが正月元日ではありません。歳末の宴と祭祀が、普米の歳首を十二月に記します。",
+      "ko": "푸미족의 가장 성대한 새해로, 섣달 초엿새나 초이레를 제야로 삼고 녕랑 등지는 초여드레를 세수로 합니다. 본민족의 설이지만 정월 초하루는 아닙니다. 세말 잔치와 제의가 푸미의 세수를 섣달에 적습니다.",
+      "vi": "Năm mới lớn nhất của người Phổ Mễ: mùng sáu hoặc bảy tháng Chạp làm Giao thừa; Ninh Lãng lấy mùng tám làm đầu năm. Đây là Tết dân tộc, không phải mùng một tháng Giêng. Tiệc và tế cuối năm viết tuổi đầu Phổ Mễ vào tháng Chạp."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Yongxinge · CC BY-SA 3.0 · Wikimedia Commons"
+  }
+]

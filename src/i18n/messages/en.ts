@@ -57,8 +57,9 @@ const en = {
   "settings.packs.mindong": "Min Dong",
   "settings.packs.wuyue": "Wu-Yue",
   "settings.packs.ethnic": "Chinese Ethnic Minorities",
-  "settings.packs.ethnic.hint":
-    "Related festivals will be configured here in a later update.",
+  "settings.packs.huazhongnan": "Central-South China",
+  "settings.packs.xinan": "Southwest China",
+  "settings.packs.beifang": "North China",
   "settings.data": "Data & sync",
   "settings.backup": "Backup JSON",
   "settings.restore": "Restore JSON",
@@ -188,7 +189,9 @@ const en = {
   "category.wuyue": "Wu-Yue",
   "category.buddhist": "Mahayana Buddhism",
   "category.daoist": "Taoist",
-  "category.ethnic": "Chinese Ethnic Minorities",
+  "category.huazhongnan": "Central-South China",
+  "category.xinan": "Southwest China",
+  "category.beifang": "North China",
 
   "common.loading": "Loading…",
   "common.error": "Something went wrong",

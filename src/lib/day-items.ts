@@ -46,6 +46,12 @@ function matchesTraditionalDay(
     const len = getMonthLength(t.year, lastDayMonth, false, system);
     return t.day === len;
   }
+  // Tujia 过赶年: day before 除夕 (腊月 length − 1).
+  if (entry.flags?.dayBeforeLastDayOfMonth12) {
+    if (t.month !== 12 || t.isLeapMonth) return false;
+    const len = getMonthLength(t.year, 12, false, system);
+    return t.day === len - 1;
+  }
   return (
     entry.traditionalMonth === t.month &&
     entry.traditionalDay === t.day &&

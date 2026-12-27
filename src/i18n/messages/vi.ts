@@ -57,8 +57,9 @@ const vi: Record<MessageKey, string> = {
   "settings.packs.mindong": "Mân Đông",
   "settings.packs.wuyue": "Ngô Việt",
   "settings.packs.ethnic": "Dân tộc thiểu số Trung Quốc",
-  "settings.packs.ethnic.hint":
-    "Các lễ hội liên quan sẽ được cấu hình tại đây trong bản cập nhật sau.",
+  "settings.packs.huazhongnan": "Hoa Trung Nam",
+  "settings.packs.xinan": "Tây Nam",
+  "settings.packs.beifang": "Bắc Phương",
   "settings.data": "Sao lưu dữ liệu",
   "settings.backup": "Sao lưu dữ liệu (.json)",
   "settings.restore": "Khôi phục dữ liệu (.json)",
@@ -177,7 +178,9 @@ const vi: Record<MessageKey, string> = {
   "category.wuyue": "Ngô Việt",
   "category.buddhist": "Phật giáo Đại thừa",
   "category.daoist": "Đạo giáo",
-  "category.ethnic": "Dân tộc thiểu số Trung Quốc",
+  "category.huazhongnan": "Hoa Trung Nam",
+  "category.xinan": "Tây Nam",
+  "category.beifang": "Bắc Phương",
   "common.loading": "Đang tải…",
   "common.error": "Đã xảy ra lỗi",
 };
