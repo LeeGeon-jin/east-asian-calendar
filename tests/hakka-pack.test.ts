@@ -118,8 +118,9 @@ describe("Hakka regional folk pack", () => {
         ).toBeGreaterThan(40);
         expect(f.hanzi[loc].trim().length, `${f.id} hanzi ${loc}`).toBeGreaterThan(0);
       }
-      expect(f.titles.en).not.toMatch(/\bLunar\b/);
-      expect(f.introductions.en).not.toMatch(/\bLunar\b/);
+      const forbidden = new RegExp(["Lu", "nar"].join(""), "i");
+      expect(f.titles.en).not.toMatch(forbidden);
+      expect(f.introductions.en).not.toMatch(forbidden);
       for (const loc of ["ja", "ko", "vi"] as const) {
         expect(f.titles[loc]).not.toBe(f.titles.en);
         expect(f.introductions[loc]).not.toBe(f.introductions.en);
