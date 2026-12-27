@@ -278,6 +278,14 @@ def main() -> None:
         f"codepoints from {HANZI_DISPLAY.name}"
     )
 
+    # Rare Hakka characters (e.g. 𪹚 in 苗栗𪹚龙) need a bundled fallback glyph.
+    for festival in hakka:
+        texts = [festival.get("imageCredit", "")]
+        for field in ("hanzi", "titles", "introductions"):
+            texts.extend(festival[field].values())
+        for text in texts:
+            required.update(ord(ch) for ch in text if 0x20000 <= ord(ch) <= 0x323AF)
+
     source_cps = cmap_codepoints(args.source)
     missing_required = sorted(cp for cp in required if cp not in source_cps)
     if missing_required:
