@@ -484,11 +484,11 @@ const UI_LABEL_SIDE: Partial<
     "settings.festivals.hanziSideBySide": "顯示𡨸漢 / 喃雙雙",
     "settings.festivals.sanfuShujiu": "數伏與數九",
     "settings.festivals.rokuyo": "六曜日本",
-    "settings.packs": "包禮會開張", // Gói lễ hội mở rộng
-    "settings.packs.ethnic": "民族少數", // Dân tộc thiểu số
-    "settings.packs.regional": "民間地方", // Dân gian địa phương
-    "settings.packs.daoist": "道教", // Đạo giáo
+    "settings.packs.religions": "宗教傳統", // Tôn giáo truyền thống
     "settings.packs.buddhist": "佛教大乘", // Phật giáo Đại thừa
+    "settings.packs.daoist": "道教", // Đạo giáo
+    "settings.packs.regional": "民間地方華夏", // Dân gian địa phương Hoa Hạ
+    "settings.packs.ethnic": "民族少數中國", // Dân tộc thiểu số Trung Quốc
     "category.sanfuShujiu": "數伏與數九",
     "settings.data": "抄留與料",
     "settings.background": "形𡋂", // Hình nền — nền=𡋂
@@ -525,11 +525,11 @@ const UI_LABEL_SIDE: Partial<
     "settings.festivals.solarTerms": "二十四節氣",
     "settings.festivals.ganZhi": "日干支",
     "settings.festivals.sanfuShujiu": "數伏與數九",
-    "settings.packs": "擴充節慶",
-    "settings.packs.ethnic": "少數民族",
-    "settings.packs.regional": "地方民俗",
-    "settings.packs.daoist": "道教",
+    "settings.packs.religions": "傳統宗教",
     "settings.packs.buddhist": "大乘佛教",
+    "settings.packs.daoist": "道教",
+    "settings.packs.regional": "華夏地方民俗",
+    "settings.packs.ethnic": "中國少數民族",
     "category.sanfuShujiu": "數伏與數九",
     "settings.data": "資料",
     "settings.background": "背景",
@@ -579,11 +579,11 @@ const UI_LABEL_SIDE: Partial<
     "settings.festivals.hanziSideBySide": "傳統 漢字 倂記",
     "settings.festivals.sanfuShujiu": "三伏·數九",
     "settings.festivals.rokuyo": "日本 六曜",
-    "settings.packs": "擴張 名節 묶음",
-    "settings.packs.ethnic": "少數民族",
-    "settings.packs.regional": "地域 民俗",
-    "settings.packs.daoist": "道教",
+    "settings.packs.religions": "傳統 宗教",
     "settings.packs.buddhist": "大乘佛教",
+    "settings.packs.daoist": "道教",
+    "settings.packs.regional": "華夏 地域 民俗",
+    "settings.packs.ethnic": "中國 少數民族",
     "category.sanfuShujiu": "三伏·數九",
     "settings.data": "資料 保管",
     "settings.background": "背景",

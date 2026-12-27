@@ -46,13 +46,15 @@ const vi: Record<MessageKey, string> = {
   "settings.festivals.hanziSideBySide": "Hiển thị chữ Hán / Nôm song song",
   "settings.festivals.sanfuShujiu": "Tam phục · Sổ cửu",
   "settings.festivals.rokuyo": "Lục Diệu Nhật Bản",
-  "settings.packs": "Gói lễ hội mở rộng",
-  "settings.packs.hint":
-    "Các gói lễ hội tùy chọn sẽ được cấu hình tại đây trong bản cập nhật sau.",
-  "settings.packs.ethnic": "Dân tộc thiểu số",
-  "settings.packs.regional": "Dân gian địa phương",
-  "settings.packs.daoist": "Đạo giáo",
+  "settings.packs.religions": "Tôn giáo truyền thống",
   "settings.packs.buddhist": "Phật giáo Đại thừa",
+  "settings.packs.daoist": "Đạo giáo",
+  "settings.packs.regional": "Dân gian địa phương Hoa Hạ",
+  "settings.packs.regional.hint":
+    "Các lễ hội liên quan sẽ được cấu hình tại đây trong bản cập nhật sau.",
+  "settings.packs.ethnic": "Dân tộc thiểu số Trung Quốc",
+  "settings.packs.ethnic.hint":
+    "Các lễ hội liên quan sẽ được cấu hình tại đây trong bản cập nhật sau.",
   "settings.data": "Sao lưu dữ liệu",
   "settings.backup": "Sao lưu dữ liệu (.json)",
   "settings.restore": "Khôi phục dữ liệu (.json)",

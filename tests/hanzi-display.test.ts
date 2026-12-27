@@ -912,20 +912,30 @@ describe("Settings sheet side-by-side labels", () => {
       formatSettingsLabel("settings.festivals", "전통 역주", "ko", true),
     ).toBe("전통 역주 · 傳統曆註");
     expect(
-      formatSettingsLabel("settings.packs", "확장 명절 묶음", "ko", true),
-    ).toBe("확장 명절 묶음 · 擴張 名節 묶음");
+      formatSettingsLabel("settings.packs.religions", "전통 종교", "ko", true),
+    ).toBe("전통 종교 · 傳統 宗教");
     expect(
-      formatSettingsLabel("settings.packs.ethnic", "소수민족", "ko", true),
-    ).toBe("소수민족 · 少數民族");
-    expect(
-      formatSettingsLabel("settings.packs.regional", "지역 민속", "ko", true),
-    ).toBe("지역 민속 · 地域 民俗");
+      formatSettingsLabel("settings.packs.buddhist", "대승불교", "ko", true),
+    ).toBe("대승불교 · 大乘佛教");
     expect(
       formatSettingsLabel("settings.packs.daoist", "도교", "ko", true),
     ).toBe("도교 · 道教");
     expect(
-      formatSettingsLabel("settings.packs.buddhist", "대승불교", "ko", true),
-    ).toBe("대승불교 · 大乘佛教");
+      formatSettingsLabel(
+        "settings.packs.regional",
+        "화하 지역 민속",
+        "ko",
+        true,
+      ),
+    ).toBe("화하 지역 민속 · 華夏 地域 民俗");
+    expect(
+      formatSettingsLabel(
+        "settings.packs.ethnic",
+        "중국 소수민족",
+        "ko",
+        true,
+      ),
+    ).toBe("중국 소수민족 · 中國 少數民族");
     expect(formatSettingsLabel("settings", "설정", "ko", true)).not.toMatch(
       /[（）()]/,
     );
@@ -950,27 +960,13 @@ describe("Settings sheet side-by-side labels", () => {
       ),
     ).toBe("Lịch chú truyền thống · 曆注傳統");
     expect(
-      formatSettingsLabel("settings.packs", "Gói lễ hội mở rộng", "vi", true),
-    ).toBe("Gói lễ hội mở rộng · 包禮會開張");
-    expect(
       formatSettingsLabel(
-        "settings.packs.ethnic",
-        "Dân tộc thiểu số",
+        "settings.packs.religions",
+        "Tôn giáo truyền thống",
         "vi",
         true,
       ),
-    ).toBe("Dân tộc thiểu số · 民族少數");
-    expect(
-      formatSettingsLabel(
-        "settings.packs.regional",
-        "Dân gian địa phương",
-        "vi",
-        true,
-      ),
-    ).toBe("Dân gian địa phương · 民間地方");
-    expect(
-      formatSettingsLabel("settings.packs.daoist", "Đạo giáo", "vi", true),
-    ).toBe("Đạo giáo · 道教");
+    ).toBe("Tôn giáo truyền thống · 宗教傳統");
     expect(
       formatSettingsLabel(
         "settings.packs.buddhist",
@@ -979,6 +975,25 @@ describe("Settings sheet side-by-side labels", () => {
         true,
       ),
     ).toBe("Phật giáo Đại thừa · 佛教大乘");
+    expect(
+      formatSettingsLabel("settings.packs.daoist", "Đạo giáo", "vi", true),
+    ).toBe("Đạo giáo · 道教");
+    expect(
+      formatSettingsLabel(
+        "settings.packs.regional",
+        "Dân gian địa phương Hoa Hạ",
+        "vi",
+        true,
+      ),
+    ).toBe("Dân gian địa phương Hoa Hạ · 民間地方華夏");
+    expect(
+      formatSettingsLabel(
+        "settings.packs.ethnic",
+        "Dân tộc thiểu số Trung Quốc",
+        "vi",
+        true,
+      ),
+    ).toBe("Dân tộc thiểu số Trung Quốc · 民族少數中國");
     expect(
       formatSettingsLabel("settings.language", "Ngôn ngữ hiển thị", "vi", true),
     ).toBe("Ngôn ngữ hiển thị · 言語顯示");
@@ -1005,18 +1020,12 @@ describe("Settings sheet side-by-side labels", () => {
     );
     expect(
       formatSettingsLabel(
-        "settings.packs.ethnic",
-        "Ethnic minorities",
+        "settings.packs.religions",
+        "Traditional Religions",
         "en",
         true,
       ),
-    ).toBe("Ethnic minorities · 少數民族");
-    expect(
-      formatSettingsLabel("settings.packs.regional", "Regional folk", "en", true),
-    ).toBe("Regional folk · 地方民俗");
-    expect(
-      formatSettingsLabel("settings.packs.daoist", "Taoist", "en", true),
-    ).toBe("Taoist · 道教");
+    ).toBe("Traditional Religions · 傳統宗教");
     expect(
       formatSettingsLabel(
         "settings.packs.buddhist",
@@ -1025,6 +1034,25 @@ describe("Settings sheet side-by-side labels", () => {
         true,
       ),
     ).toBe("Mahayana Buddhist · 大乘佛教");
+    expect(
+      formatSettingsLabel("settings.packs.daoist", "Taoist", "en", true),
+    ).toBe("Taoist · 道教");
+    expect(
+      formatSettingsLabel(
+        "settings.packs.regional",
+        "Chinese Regional Folk",
+        "en",
+        true,
+      ),
+    ).toBe("Chinese Regional Folk · 華夏地方民俗");
+    expect(
+      formatSettingsLabel(
+        "settings.packs.ethnic",
+        "Chinese Ethnic Minorities",
+        "en",
+        true,
+      ),
+    ).toBe("Chinese Ethnic Minorities · 中國少數民族");
   });
 
   it("settings festival labels stay primary-only when side-by-side is off", () => {
@@ -1046,11 +1074,16 @@ describe("Settings sheet side-by-side labels", () => {
       ),
     ).toBe("Lịch chú truyền thống");
     expect(
-      formatSettingsLabel("settings.packs", "확장 명절 묶음", "ko", false),
-    ).toBe("확장 명절 묶음");
+      formatSettingsLabel("settings.packs.religions", "전통 종교", "ko", false),
+    ).toBe("전통 종교");
     expect(
-      formatSettingsLabel("settings.packs", "Gói lễ hội mở rộng", "vi", false),
-    ).toBe("Gói lễ hội mở rộng");
+      formatSettingsLabel(
+        "settings.packs.religions",
+        "Tôn giáo truyền thống",
+        "vi",
+        false,
+      ),
+    ).toBe("Tôn giáo truyền thống");
     expect(
       formatSettingsLabel("settings.packs.buddhist", "대승불교", "ko", false),
     ).toBe("대승불교");

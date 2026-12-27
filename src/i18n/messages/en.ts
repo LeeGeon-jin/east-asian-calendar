@@ -46,13 +46,15 @@ const en = {
   "settings.festivals.hanziSideBySide": "Show traditional Hanzi / Han-Nom side-by-side",
   "settings.festivals.sanfuShujiu": "Sanfu & Shujiu",
   "settings.festivals.rokuyo": "Japanese Rokuyo",
-  "settings.packs": "Expansion packs",
-  "settings.packs.hint":
-    "Optional festival packs will be configured here in a later update.",
-  "settings.packs.ethnic": "Ethnic minorities",
-  "settings.packs.regional": "Regional folk",
-  "settings.packs.daoist": "Taoist",
+  "settings.packs.religions": "Traditional Religions",
   "settings.packs.buddhist": "Mahayana Buddhist",
+  "settings.packs.daoist": "Taoist",
+  "settings.packs.regional": "Chinese Regional Folk",
+  "settings.packs.regional.hint":
+    "Related festivals will be configured here in a later update.",
+  "settings.packs.ethnic": "Chinese Ethnic Minorities",
+  "settings.packs.ethnic.hint":
+    "Related festivals will be configured here in a later update.",
   "settings.data": "Data & sync",
   "settings.backup": "Backup JSON",
   "settings.restore": "Restore JSON",

@@ -372,17 +372,12 @@ export function SettingsSheet() {
           id="settings-panel-festivals"
           aria-labelledby="settings-tab-festivals"
         >
-          <Section title={label("settings.packs")} titleClassName={nomClass}>
-            <p className="border-t border-[color:var(--separator)] py-3 text-[15px] leading-relaxed break-words text-[color:var(--foreground-secondary)]">
-              {t("settings.packs.hint")}
-            </p>
+          <Section
+            title={label("settings.packs.religions")}
+            titleClassName={nomClass}
+          >
             {(
-              [
-                "settings.packs.ethnic",
-                "settings.packs.regional",
-                "settings.packs.daoist",
-                "settings.packs.buddhist",
-              ] as const
+              ["settings.packs.buddhist", "settings.packs.daoist"] as const
             ).map((key) => (
               <div
                 key={key}
@@ -391,6 +386,24 @@ export function SettingsSheet() {
                 {label(key)}
               </div>
             ))}
+          </Section>
+
+          <Section
+            title={label("settings.packs.regional")}
+            titleClassName={nomClass}
+          >
+            <p className="border-t border-[color:var(--separator)] py-3 text-[15px] leading-relaxed break-words text-[color:var(--foreground-secondary)]">
+              {t("settings.packs.regional.hint")}
+            </p>
+          </Section>
+
+          <Section
+            title={label("settings.packs.ethnic")}
+            titleClassName={nomClass}
+          >
+            <p className="border-t border-[color:var(--separator)] py-3 text-[15px] leading-relaxed break-words text-[color:var(--foreground-secondary)]">
+              {t("settings.packs.ethnic.hint")}
+            </p>
           </Section>
         </div>
       ) : (
