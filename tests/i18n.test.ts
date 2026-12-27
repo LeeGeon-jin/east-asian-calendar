@@ -145,7 +145,8 @@ describe("i18n key completeness", () => {
       "settings.packs.buddhist",
       "settings.packs.daoist",
       "settings.packs.regional",
-      "settings.packs.regional.hint",
+      "settings.packs.chaoshan",
+      "settings.packs.minnanTaiwan",
       "settings.packs.ethnic",
       "settings.packs.ethnic.hint",
     ] as const;
@@ -160,28 +161,40 @@ describe("i18n key completeness", () => {
     expect(zhCN["settings.packs.buddhist"]).toBe("大乘佛教");
     expect(zhCN["settings.packs.daoist"]).toBe("道教");
     expect(zhCN["settings.packs.regional"]).toBe("华夏地方民俗");
+    expect(zhCN["settings.packs.chaoshan"]).toBe("潮汕");
+    expect(zhCN["settings.packs.minnanTaiwan"]).toBe("闽南·台湾");
     expect(zhCN["settings.packs.ethnic"]).toBe("中国少数民族");
     expect(zhTW["settings.packs.religions"]).toBe("傳統宗教");
     expect(zhTW["settings.packs.regional"]).toBe("華夏地方民俗");
+    expect(zhTW["settings.packs.chaoshan"]).toBe("潮汕");
+    expect(zhTW["settings.packs.minnanTaiwan"]).toBe("閩南·臺灣");
     expect(zhTW["settings.packs.ethnic"]).toBe("中國少數民族");
     expect(ja["settings.packs.religions"]).toBe("伝統宗教");
     expect(ja["settings.packs.buddhist"]).toBe("大乗仏教");
     expect(ja["settings.packs.regional"]).toBe("華夏地方民俗");
+    expect(ja["settings.packs.chaoshan"]).toBe("潮汕");
+    expect(ja["settings.packs.minnanTaiwan"]).toBe("閩南・台湾");
     expect(ja["settings.packs.ethnic"]).toBe("中国少数民族");
     expect(ko["settings.packs.religions"]).toBe("전통 종교");
     expect(ko["settings.packs.buddhist"]).toBe("대승불교");
     expect(ko["settings.packs.daoist"]).toBe("도교");
     expect(ko["settings.packs.regional"]).toBe("화하 지역 민속");
+    expect(ko["settings.packs.chaoshan"]).toBe("조산");
+    expect(ko["settings.packs.minnanTaiwan"]).toBe("민남·대만");
     expect(ko["settings.packs.ethnic"]).toBe("중국 소수민족");
     expect(vi["settings.packs.religions"]).toBe("Tôn giáo truyền thống");
     expect(vi["settings.packs.buddhist"]).toBe("Phật giáo Đại thừa");
     expect(vi["settings.packs.daoist"]).toBe("Đạo giáo");
     expect(vi["settings.packs.regional"]).toBe("Dân gian địa phương Hoa Hạ");
+    expect(vi["settings.packs.chaoshan"]).toBe("Triều Sán");
+    expect(vi["settings.packs.minnanTaiwan"]).toBe("Mân Nam · Đài Loan");
     expect(vi["settings.packs.ethnic"]).toBe("Dân tộc thiểu số Trung Quốc");
     expect(en["settings.packs.religions"]).toBe("Traditional Religions");
     expect(en["settings.packs.buddhist"]).toBe("Mahayana Buddhist");
     expect(en["settings.packs.daoist"]).toBe("Taoist");
     expect(en["settings.packs.regional"]).toBe("Chinese Regional Folk");
+    expect(en["settings.packs.chaoshan"]).toBe("Chaoshan");
+    expect(en["settings.packs.minnanTaiwan"]).toBe("Minnan · Taiwan");
     expect(en["settings.packs.ethnic"]).toBe("Chinese Ethnic Minorities");
   });
 });

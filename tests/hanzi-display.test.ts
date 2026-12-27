@@ -952,6 +952,17 @@ describe("Settings sheet side-by-side labels", () => {
       ),
     ).toBe("화하 지역 민속 · 華夏 地域 民俗");
     expect(
+      formatSettingsLabel("settings.packs.chaoshan", "조산", "ko", true),
+    ).toBe("조산 · 潮汕");
+    expect(
+      formatSettingsLabel(
+        "settings.packs.minnanTaiwan",
+        "민남·대만",
+        "ko",
+        true,
+      ),
+    ).toBe("민남·대만 · 閩南·臺灣");
+    expect(
       formatSettingsLabel(
         "settings.packs.ethnic",
         "중국 소수민족",
@@ -1022,6 +1033,17 @@ describe("Settings sheet side-by-side labels", () => {
         true,
       ),
     ).toBe("Dân gian địa phương Hoa Hạ · 民間地方華夏");
+    expect(
+      formatSettingsLabel("settings.packs.chaoshan", "Triều Sán", "vi", true),
+    ).toBe("Triều Sán · 潮汕");
+    expect(
+      formatSettingsLabel(
+        "settings.packs.minnanTaiwan",
+        "Mân Nam · Đài Loan",
+        "vi",
+        true,
+      ),
+    ).toBe("Mân Nam · Đài Loan · 閩南·臺灣");
     expect(
       formatSettingsLabel(
         "settings.packs.ethnic",
@@ -1126,6 +1148,17 @@ describe("Settings sheet side-by-side labels", () => {
       ),
     ).toBe("Chinese Regional Folk · 華夏地方民俗");
     expect(
+      formatSettingsLabel("settings.packs.chaoshan", "Chaoshan", "en", true),
+    ).toBe("Chaoshan · 潮汕");
+    expect(
+      formatSettingsLabel(
+        "settings.packs.minnanTaiwan",
+        "Minnan · Taiwan",
+        "en",
+        true,
+      ),
+    ).toBe("Minnan · Taiwan · 閩南·臺灣");
+    expect(
       formatSettingsLabel(
         "settings.packs.ethnic",
         "Chinese Ethnic Minorities",
@@ -1175,5 +1208,27 @@ describe("Settings sheet side-by-side labels", () => {
         false,
       ),
     ).toBe("Phật giáo Đại thừa");
+    expect(
+      formatSettingsLabel("settings.packs.chaoshan", "조산", "ko", false),
+    ).toBe("조산");
+    expect(
+      formatSettingsLabel("settings.packs.chaoshan", "Triều Sán", "vi", false),
+    ).toBe("Triều Sán");
+    expect(
+      formatSettingsLabel(
+        "settings.packs.minnanTaiwan",
+        "민남·대만",
+        "ko",
+        false,
+      ),
+    ).toBe("민남·대만");
+    expect(
+      formatSettingsLabel(
+        "settings.packs.minnanTaiwan",
+        "Mân Nam · Đài Loan",
+        "vi",
+        false,
+      ),
+    ).toBe("Mân Nam · Đài Loan");
   });
 });
