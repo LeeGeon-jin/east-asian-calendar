@@ -1,0 +1,834 @@
+[
+  {
+    "id": "gf-kainian",
+    "traditionalMonth": 1,
+    "traditionalDay": 2,
+    "color": "#B8336A",
+    "image": "/festivals/gf-kainian.webp",
+    "titles": {
+      "zh-CN": "开年·车公诞",
+      "zh-TW": "開年·車公誕",
+      "en": "Opening the Year · Che Kung’s Birthday",
+      "ja": "開年・車公誕",
+      "ko": "개년·차공탄",
+      "vi": "Khai niên · Đản Xa Công"
+    },
+    "hanzi": {
+      "zh-CN": "开年·车公诞",
+      "zh-TW": "開年·車公誕",
+      "en": "開年·車公誕",
+      "ja": "開年・車公誕",
+      "ko": "開年·車公誕",
+      "vi": "開年·誕車公"
+    },
+    "introductions": {
+      "zh-CN": "正月初二是广府人的「开年」日，一早拜神后全家吃开年饭，鸡、鱼、生菜、发菜样样讲求好意头，出嫁女儿也多在这天回娘家。同日又逢车公诞，香港沙田车公庙香客如云，人们转动风车、敲鼓上香，祈求转来好运。",
+      "zh-TW": "正月初二是廣府人的「開年」日，一早拜神後全家吃開年飯，雞、魚、生菜、髮菜樣樣講求好意頭，出嫁女兒也多在這天回娘家。同日又逢車公誕，香港沙田車公廟香客如雲，人們轉動風車、敲鼓上香，祈求轉來好運。",
+      "en": "The second day of the first traditional month is the Cantonese “opening of the year”: families worship, then share a festive meal of chicken, fish and lettuce chosen for lucky-sounding names, and married daughters often visit home. It is also honoured as Che Kung’s birthday, when crowds at his Sha Tin temple spin pinwheels to turn their luck.",
+      "ja": "正月二日は広府の人々の「開年」の日です。朝に神を拝み、家族で鶏や魚、生菜など縁起のよい名の料理を囲み、嫁いだ娘も里帰りします。この日は車公の誕辰でもあり、香港沙田の車公廟では参拝者が風車を回し、太鼓を打って好運を願います。",
+      "ko": "정월 초이틀은 광부 사람들이 「개년」이라 부르는 날입니다. 아침에 신께 절하고 온 가족이 닭·생선·상추처럼 이름이 길한 음식을 나누며, 시집간 딸도 친정을 찾습니다. 이날은 차공의 탄신일이기도 하여, 홍콩 사틴의 차공묘에서는 바람개비를 돌려 좋은 운을 빕니다.",
+      "vi": "Mùng hai tháng Giêng là ngày «khai niên» của người Quảng Phủ: sáng lễ thần, cả nhà ăn mâm đầu năm với gà, cá, rau diếp mang tên may mắn, con gái đã gả cũng thường về thăm cha mẹ. Đây cũng là ngày đản Xa Công, khách hành hương đến miếu ở Sa Điền quay chong chóng cầu chuyển vận tốt."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Jonashtand · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "gf-chikou",
+    "traditionalMonth": 1,
+    "traditionalDay": 3,
+    "color": "#B8336A",
+    "image": "/festivals/gf-chikou.webp",
+    "titles": {
+      "zh-CN": "赤口",
+      "zh-TW": "赤口",
+      "en": "Red Mouth Day",
+      "ja": "赤口",
+      "ko": "적구",
+      "vi": "Ngày Xích Khẩu"
+    },
+    "hanzi": {
+      "zh-CN": "赤口",
+      "zh-TW": "赤口",
+      "en": "赤口",
+      "ja": "赤口",
+      "ko": "赤口",
+      "vi": "赤口"
+    },
+    "introductions": {
+      "zh-CN": "正月初三俗称「赤口」，广府人认为这天容易口角是非，多不上门拜年，有的人家在门口贴赤口符、送穷扫尘。许多人改为留家休息，或到庙里拜神转运，香港人就常在这天到车公庙上香，避开口舌之争。",
+      "zh-TW": "正月初三俗稱「赤口」，廣府人認為這天容易口角是非，多不上門拜年，有的人家在門口貼赤口符、送窮掃塵。許多人改為留家休息，或到廟裡拜神轉運，香港人就常在這天到車公廟上香，避開口舌之爭。",
+      "en": "The third day of the first traditional month is called “Red Mouth”, a day thought to invite quarrels, so Cantonese families usually skip New Year visits. Some paste a protective paper charm by the door and finally sweep out the old dust. Many rest at home or visit temples instead; in Hong Kong, Che Kung’s temple is a favourite stop.",
+      "ja": "正月三日は「赤口」と呼ばれ、口げんかが起こりやすい日とされるため、広府では年始回りを控えます。戸口に赤口の護符を貼り、たまった塵を掃き出す家もあります。家で休むか廟へ参って運を改める人が多く、香港では車公廟への参拝も盛んです。",
+      "ko": "정월 초사흘은 「적구」라 하여 말다툼이 생기기 쉬운 날로 여겨, 광부에서는 세배 나들이를 삼갑니다. 문가에 적구 부적을 붙이고 묵은 먼지를 쓸어 내는 집도 있습니다. 집에서 쉬거나 사당을 찾아 운을 바꾸려는 이가 많으며, 홍콩에서는 차공묘 참배가 이어집니다.",
+      "vi": "Mùng ba tháng Giêng gọi là «Xích Khẩu», ngày dễ sinh cãi vã nên người Quảng Phủ thường không đi chúc Tết. Có nhà dán bùa giấy trước cửa và quét bụi cũ ra ngoài. Nhiều người nghỉ ở nhà hoặc đi miếu cầu đổi vận; tại Hương Cảng, miếu Xa Công là nơi được nhiều người tìm đến."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Deepak-nsk · CC0 · Wikimedia Commons"
+  },
+  {
+    "id": "gf-xingtongji",
+    "traditionalMonth": 1,
+    "traditionalDay": 16,
+    "color": "#B8336A",
+    "image": "/festivals/gf-xingtongji.webp",
+    "titles": {
+      "zh-CN": "行通济",
+      "zh-TW": "行通濟",
+      "en": "Walking Tongji Bridge",
+      "ja": "行通済",
+      "ko": "행통제",
+      "vi": "Đi cầu Thông Tế"
+    },
+    "hanzi": {
+      "zh-CN": "行通济",
+      "zh-TW": "行通濟",
+      "en": "行通濟",
+      "ja": "行通済",
+      "ko": "行通濟",
+      "vi": "行通濟"
+    },
+    "introductions": {
+      "zh-CN": "正月十六，佛山人扶老携幼去「行通济」。俗语说「行通济，无闭翳」，人们手持风车、摇着风铃、提着生菜，从通济桥北走到南，寓意转运生财、烦恼尽消。整夜人潮不绝，是佛山最热闹的新春民俗之一。",
+      "zh-TW": "正月十六，佛山人扶老攜幼去「行通濟」。俗語說「行通濟，無閉翳」，人們手持風車、搖著風鈴、提著生菜，從通濟橋北走到南，寓意轉運生財、煩惱盡消。整夜人潮不絕，是佛山最熱鬧的新春民俗之一。",
+      "en": "On the sixteenth of the first traditional month, Foshan residents walk across Tongji Bridge. “Walk Tongji and your worries vanish,” says the proverb. Carrying pinwheels, wind bells and fresh lettuce, people cross from north to south to turn their luck and invite wealth. The crowds flow late into the night in one of the city’s liveliest New Year customs.",
+      "ja": "正月十六日、仏山の人々は老いも若きも通済橋を渡ります。「通済を行けば憂いなし」という言い習わしがあり、風車や風鈴、生菜を手に橋を北から南へ歩き、開運と招福を願います。人波は夜更けまで絶えず、仏山を代表する新春の習わしです。",
+      "ko": "정월 열엿새, 불산 사람들은 남녀노소가 통제교를 건넙니다. 「통제교를 걸으면 근심이 없다」는 속담처럼, 바람개비와 풍경, 싱싱한 상추를 들고 다리를 북에서 남으로 걸으며 운이 트이고 재물이 들기를 빕니다. 인파는 밤늦도록 이어지는 불산의 대표적인 새해 풍속입니다.",
+      "vi": "Ngày mười sáu tháng Giêng, người Phật Sơn già trẻ dắt nhau đi qua cầu Thông Tế. Tục ngữ có câu «đi Thông Tế, hết ưu phiền». Người ta cầm chong chóng, chuông gió và rau diếp, đi từ đầu bắc sang đầu nam cầu để đổi vận, đón tài lộc. Dòng người nối nhau đến tận đêm khuya."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "钉钉 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "gf-kangong",
+    "traditionalMonth": 1,
+    "traditionalDay": 18,
+    "color": "#B8336A",
+    "image": "/festivals/gf-kangong.webp",
+    "titles": {
+      "zh-CN": "康公诞",
+      "zh-TW": "康公誕",
+      "en": "Lord Hong’s Birthday",
+      "ja": "康公誕",
+      "ko": "강공탄",
+      "vi": "Đản Khang Công"
+    },
+    "hanzi": {
+      "zh-CN": "康公诞",
+      "zh-TW": "康公誕",
+      "en": "康公誕",
+      "ja": "康公誕",
+      "ko": "康公誕",
+      "vi": "誕康公"
+    },
+    "introductions": {
+      "zh-CN": "康公相传是北宋忠勇将领康保裔，在珠江三角洲许多乡村被奉为护境安民之神。正月十八前后贺康公诞，村民抬神像出巡、舞狮敲锣、设宴聚餐，祈求合境平安、人丁兴旺。各地诞期与仪式略有不同。",
+      "zh-TW": "康公相傳是北宋忠勇將領康保裔，在珠江三角洲許多鄉村被奉為護境安民之神。正月十八前後賀康公誕，村民抬神像出巡、舞獅敲鑼、設宴聚餐，祈求合境平安、人丁興旺。各地誕期與儀式略有不同。",
+      "en": "Lord Hong is traditionally identified with Kang Baoyi, a loyal Northern Song general revered as a village guardian across the Pearl River Delta. Around the eighteenth of the first traditional month, villagers parade his image with lion dances and gongs and share a banquet, praying for peace and thriving families. Dates and rites vary by locality.",
+      "ja": "康公は北宋の忠勇な将軍、康保裔と伝えられ、珠江三角洲の多くの村で土地と民を守る神として祀られます。正月十八日ごろの誕辰には神像を担いで巡り、獅子舞や銅鑼でにぎわい、宴を開いて村の平安と子孫繁栄を祈ります。日取りや儀礼は土地ごとに異なります。",
+      "ko": "강공은 북송의 충직하고 용맹한 장수 강보예로 전해지며, 주강 삼각주의 여러 마을에서 고을을 지키는 신으로 받듭니다. 정월 열여드레 무렵 탄신을 맞아 신상을 모시고 행렬을 하며 사자춤과 징 소리 속에 잔치를 열어 평안과 자손 번성을 빕니다. 날짜와 의례는 곳마다 조금씩 다릅니다.",
+      "vi": "Khang Công tương truyền là Khang Bảo Duệ, vị tướng trung dũng thời Bắc Tống, được nhiều làng vùng châu thổ Châu Giang thờ làm thần giữ đất yên dân. Quanh ngày mười tám tháng Giêng, dân làng rước tượng thần, múa lân đánh chiêng và mở tiệc chung, cầu làng xóm bình yên, con cháu đông đúc."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "钉钉 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "gf-guanyinkaiku",
+    "traditionalMonth": 1,
+    "traditionalDay": 26,
+    "color": "#B8336A",
+    "image": "/festivals/gf-guanyinkaiku.webp",
+    "titles": {
+      "zh-CN": "观音开库",
+      "zh-TW": "觀音開庫",
+      "en": "Guanyin Opens Her Treasury",
+      "ja": "観音開庫",
+      "ko": "관음개고",
+      "vi": "Quan Âm khai khố"
+    },
+    "hanzi": {
+      "zh-CN": "观音开库",
+      "zh-TW": "觀音開庫",
+      "en": "觀音開庫",
+      "ja": "観音開庫",
+      "ko": "觀音開庫",
+      "vi": "觀音開庫"
+    },
+    "introductions": {
+      "zh-CN": "正月廿六相传是观音开库之日。广府信众到观音庙「借库」，求得利是或库钱记号，象征向菩萨借来一年财运，年尾还库答谢。广州芳村坑口村同日举办生菜会：抬观音巡游、舞狮买生菜，谐音「生财」，把开库祈福与乡社热闹写在一处。",
+      "zh-TW": "正月廿六相傳是觀音開庫之日。廣府信眾到觀音廟「借庫」，求得利是或庫錢記號，象徵向菩薩借來一年財運，年尾還庫答謝。廣州芳村坑口村同日舉辦生菜會：抬觀音巡遊、舞獅買生菜，諧音「生財」，把開庫祈福與鄉社熱鬧寫在一處。",
+      "en": "On the twenty-sixth of the first traditional month, Guanyin is said to open her treasury. Cantonese worshippers offer incense and “borrow” tokens for the year’s fortune, returning later to repay with thanks. The same day, Hang Kou village in Guangzhou’s Fangcun holds a lettuce fair: a Guanyin parade, lion dance, and buying lettuce for the pun on “growing wealth,” joining treasury rites with a neighborhood festival.",
+      "ja": "正月二十六日は観音が宝庫を開く日と伝わります。広府の信者は観音廟で香を上げて「借庫」をし、一年の財運のしるしを受け、年の暮れにお礼参りをして返します。同日、広州芳村の坑口村では生菜会が開かれ、観音の巡行や獅子舞い、生菜を買って「生財」を願うなど、開庫の祈りと村の賑わいが一つになります。",
+      "ko": "정월 스무엿새는 관음보살이 곳간을 여는 날로 전해집니다. 광부의 신자들은 관음 사당에서 향을 올리고 「곳간 빌리기」로 한 해의 재운을 빌며, 연말에 다시 찾아 감사하며 갚습니다. 같은 날 광저우 방촌의 갱커우 마을에서는 상추 잔치가 열려 관음 행렬과 사자춤, 「재물이 난다」는 뜻으로 상추를 사고 팔며, 곳간 기도와 마을 잔치를 한데 잇습니다.",
+      "vi": "Ngày hai mươi sáu tháng Giêng tương truyền là ngày Quan Âm mở kho. Tín chúng Quảng Phủ đến miếu dâng hương «vay kho», nhận vật làm tin cho tài vận cả năm rồi cuối năm lễ tạ hoàn trả. Cùng ngày, làng Kháng Khẩu thuộc Phương Thôn Quảng Châu mở hội rau sống: rước Quan Âm, múa sư tử, mua rau sống lấy tiếng gần «sinh tài», nối lời nguyện mở kho với ngày hội làng."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Hkgalbert · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "gf-daxiaoren",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "solarTermIndex": 23,
+    "color": "#B8336A",
+    "image": "/festivals/gf-daxiaoren.webp",
+    "titles": {
+      "zh-CN": "打小人",
+      "zh-TW": "打小人",
+      "en": "Villain Hitting",
+      "ja": "打小人",
+      "ko": "타소인",
+      "vi": "Đả tiểu nhân"
+    },
+    "hanzi": {
+      "zh-CN": "打小人",
+      "zh-TW": "打小人",
+      "en": "打小人",
+      "ja": "打小人",
+      "ko": "打小人",
+      "vi": "打小人"
+    },
+    "introductions": {
+      "zh-CN": "惊蛰春雷初动，蛇虫鼠蚁出洞，广府人趁此「打小人」驱除晦气。人们祭白虎后，用旧鞋拍打纸制小人，口念咒语，寄望远离是非、招来贵人。香港铜锣湾鹅颈桥下每逢此日最为热闹，已列为非物质文化遗产。",
+      "zh-TW": "驚蟄春雷初動，蛇蟲鼠蟻出洞，廣府人趁此「打小人」驅除晦氣。人們祭白虎後，用舊鞋拍打紙製小人，口唸咒語，寄望遠離是非、招來貴人。香港銅鑼灣鵝頸橋下每逢此日最為熱鬧，已列為非物質文化遺產。",
+      "en": "At Awakening of Insects, when spring thunder stirs creeping things, Cantonese people perform “villain hitting” to drive off bad luck. After an offering to the White Tiger, a paper figure is beaten with an old shoe amid chanted verses, wishing away slander and welcoming helpers. The spot under Hong Kong’s Canal Road flyover is especially busy.",
+      "ja": "啓蟄は春雷が鳴り虫が動き出す頃で、広府ではこの日に「打小人」をして厄を払います。白虎を祀ったのち、古い靴で紙の人形を打ちながら唱え言をし、中傷を遠ざけて良き助け手を招くことを願います。香港の銅鑼湾にある鵝頸橋の下はとくににぎわいます。",
+      "ko": "경칩은 봄 천둥에 벌레가 깨어나는 때로, 광부에서는 이날 「타소인」을 하며 액운을 쫓습니다. 백호에게 제를 올린 뒤 낡은 신발로 종이 인형을 두드리며 주문을 외워, 구설을 멀리하고 귀인을 맞기를 빕니다. 홍콩 퉁러완의 어경교 다리 밑이 특히 붐빕니다.",
+      "vi": "Tiết Kinh trập, sấm xuân vang, sâu bọ thức giấc, người Quảng Phủ làm lễ «đả tiểu nhân» để xua vận xấu. Sau khi cúng Bạch Hổ, người ta lấy giày cũ đập hình nhân bằng giấy và đọc lời khấn, mong tránh điều thị phi, gặp được quý nhân. Gầm cầu Nga Cảnh ở Hương Cảng đặc biệt đông đúc."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Wpcpey · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "gf-maishen",
+    "traditionalMonth": 2,
+    "traditionalDay": 2,
+    "color": "#B8336A",
+    "image": "/festivals/gf-maishen.webp",
+    "titles": {
+      "zh-CN": "卖身节",
+      "zh-TW": "賣身節",
+      "en": "Dongkeng Hiring Festival",
+      "ja": "売身節",
+      "ko": "매신절",
+      "vi": "Tiết Mại Thân"
+    },
+    "hanzi": {
+      "zh-CN": "卖身节",
+      "zh-TW": "賣身節",
+      "en": "賣身節",
+      "ja": "売身節",
+      "ko": "賣身節",
+      "vi": "節賣身"
+    },
+    "introductions": {
+      "zh-CN": "二月初二是东莞东坑的「卖身节」。昔日春耕前，雇工头戴草帽聚到墟上等雇主挑选，「卖身」指出卖劳力而非卖人身。如今雇工习俗已成往事，演变为泼水祝福、逛墟看艺、品尝乡食的热闹乡节。",
+      "zh-TW": "二月初二是東莞東坑的「賣身節」。昔日春耕前，僱工頭戴草帽聚到墟上等僱主挑選，「賣身」指出賣勞力而非賣人身。如今僱工習俗已成往事，演變為潑水祝福、逛墟看藝、品嘗鄉食的熱鬧鄉節。",
+      "en": "The second day of the second traditional month brings the Hiring Festival of Dongkeng, Dongguan. Before spring ploughing, labourers once gathered at the market to be hired; the old name, literally “selling oneself”, meant selling one’s labour, not one’s person. Today it is a lively town fair with water splashing, folk arts and local food.",
+      "ja": "二月二日は東莞の東坑で行われる「売身節」です。昔は春の耕作を前に、働き手が市に集まって雇い主を待ちました。「売身」とは身を売るのではなく労力を売る意味です。今は水を掛け合って祝い合い、民間の芸や郷土の味を楽しむ祭りになっています。",
+      "ko": "이월 초이틀은 동관 동갱의 「매신절」입니다. 예전에는 봄갈이를 앞두고 품팔이꾼들이 장터에 모여 주인의 선택을 기다렸는데, 「매신」은 몸이 아니라 노동력을 판다는 뜻이었습니다. 지금은 서로 물을 뿌려 복을 빌고 민속 놀이와 향토 음식을 즐기는 흥겨운 고을 잔치입니다.",
+      "vi": "Mùng hai tháng Hai là Tiết Mại Thân ở Đông Khanh, Đông Hoản. Xưa trước vụ cày xuân, người làm thuê tụ ở chợ chờ chủ đến mướn; «mại thân» nghĩa là bán sức lao động chứ không phải bán người. Nay đây là hội làng rộn rã với tục té nước chúc phúc, diễn trò dân gian và thưởng thức món quê."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Cheng Sheng · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "gf-boluodan",
+    "traditionalMonth": 2,
+    "traditionalDay": 13,
+    "color": "#B8336A",
+    "image": "/festivals/gf-boluodan.webp",
+    "titles": {
+      "zh-CN": "波罗诞",
+      "zh-TW": "波羅誕",
+      "en": "Boluo Temple Fair · South Sea God’s Birthday",
+      "ja": "波羅誕",
+      "ko": "파라탄",
+      "vi": "Đản Ba La"
+    },
+    "hanzi": {
+      "zh-CN": "波罗诞",
+      "zh-TW": "波羅誕",
+      "en": "波羅誕",
+      "ja": "波羅誕",
+      "ko": "波羅誕",
+      "vi": "誕波羅"
+    },
+    "introductions": {
+      "zh-CN": "波罗诞是广州黄埔南海神庙的庙会，二月十一至十三举行，十三为正诞。南海神掌管风浪航运，四乡信众前来祭拜祈求出入平安，逛庙会、听大戏，还要买一只彩色的「波罗鸡」带回家，寓意好运相随。",
+      "zh-TW": "波羅誕是廣州黃埔南海神廟的廟會，二月十一至十三舉行，十三為正誕。南海神掌管風浪航運，四鄉信眾前來祭拜祈求出入平安，逛廟會、聽大戲，還要買一隻彩色的「波羅雞」帶回家，寓意好運相隨。",
+      "en": "The Boluo Fair at Guangzhou’s South Sea God Temple in Huangpu runs from the eleventh to the thirteenth of the second traditional month, the thirteenth being the birthday itself. Worshippers ask the god of waves and voyages for safe journeys, enjoy opera and stalls, and take home a colourful “Boluo chicken” as a token of good luck.",
+      "ja": "波羅誕は広州黄埔の南海神廟の縁日で、二月十一日から十三日まで行われ、十三日が誕辰の当日です。波と航海を司る南海神に旅の無事を祈り、芝居や露店を楽しみ、色鮮やかな「波羅鶏」の飾り物を幸運のしるしとして持ち帰ります。",
+      "ko": "파라탄은 광주 황포의 남해신묘에서 열리는 묘회로, 이월 열하루부터 열사흘까지이며 열사흘이 탄신 당일입니다. 사람들은 파도와 뱃길을 다스리는 남해신께 오가는 길의 평안을 빌고, 연극과 장마당을 즐긴 뒤 오색의 「파라계」를 복의 징표로 사 갑니다.",
+      "vi": "Đản Ba La là hội miếu Thần Nam Hải ở Hoàng Phố, Quảng Châu, kéo dài từ ngày mười một đến mười ba tháng Hai, trong đó mười ba là chính đản. Người dân cầu vị thần cai quản sóng gió cho đi về bình an, xem hát, dạo hội và mua một chú «gà Ba La» sặc sỡ đem về lấy may."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Zhangzhugang · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "gf-beididan",
+    "traditionalMonth": 3,
+    "traditionalDay": 3,
+    "color": "#B8336A",
+    "image": "/festivals/gf-beididan.webp",
+    "titles": {
+      "zh-CN": "北帝诞",
+      "zh-TW": "北帝誕",
+      "en": "Northern Emperor’s Birthday",
+      "ja": "北帝誕",
+      "ko": "북제탄",
+      "vi": "Đản Bắc Đế"
+    },
+    "hanzi": {
+      "zh-CN": "北帝诞",
+      "zh-TW": "北帝誕",
+      "en": "北帝誕",
+      "ja": "北帝誕",
+      "ko": "北帝誕",
+      "vi": "誕北帝"
+    },
+    "introductions": {
+      "zh-CN": "三月初三是北帝诞。北帝又称真武大帝，主水，水乡广府尤为崇奉。佛山祖庙每年设醮酬神、请北帝出巡，锣鼓、醒狮、飘色沿街相随，旧时还有烧大爆的盛事，乡人祈求风调雨顺、消灾纳福。",
+      "zh-TW": "三月初三是北帝誕。北帝又稱真武大帝，主水，水鄉廣府尤為崇奉。佛山祖廟每年設醮酬神、請北帝出巡，鑼鼓、醒獅、飄色沿街相隨，舊時還有燒大爆的盛事，鄉人祈求風調雨順、消災納福。",
+      "en": "The third day of the third traditional month honours the Northern Emperor, also called Zhenwu, lord of water and deeply revered in the Cantonese river country. At Foshan’s Ancestral Temple he is thanked with rites and carried in procession with drums, lion dances and floats, as people pray for timely rain, safety and blessings.",
+      "ja": "三月三日は北帝の誕辰です。北帝は真武大帝とも呼ばれる水の神で、水郷の広府では厚く信仰されます。仏山の祖廟では神に感謝する祭儀を行い、北帝の巡行には太鼓や獅子舞、飾り山車が続きます。人々は風雨の順調と除災招福を祈ります。",
+      "ko": "삼월 초사흘은 북제의 탄신일입니다. 진무대제라고도 하는 물의 신으로, 물길이 많은 광부에서 특히 높이 받듭니다. 불산 조묘에서는 신께 감사하는 제를 올리고 북제를 모신 행렬에 북과 사자춤, 꾸밈 수레가 뒤따르며, 사람들은 순조로운 비바람과 재앙 없는 복을 빕니다.",
+      "vi": "Mùng ba tháng Ba là ngày đản Bắc Đế, còn gọi là Chân Vũ Đại Đế, vị thần coi nước được miền sông nước Quảng Phủ hết mực tôn kính. Tổ Miếu ở Phật Sơn làm lễ tạ thần, rước Bắc Đế tuần du cùng trống chiêng, múa lân và kiệu hoa, cầu mưa thuận gió hòa, tiêu tai đón phúc."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Zhou Guanhuai · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "gf-hexiangu",
+    "traditionalMonth": 3,
+    "traditionalDay": 7,
+    "color": "#B8336A",
+    "image": "/festivals/gf-hexiangu.webp",
+    "titles": {
+      "zh-CN": "何仙姑诞",
+      "zh-TW": "何仙姑誕",
+      "en": "Immortal Lady He’s Birthday",
+      "ja": "何仙姑誕",
+      "ko": "하선고탄",
+      "vi": "Đản Hà Tiên Cô"
+    },
+    "hanzi": {
+      "zh-CN": "何仙姑诞",
+      "zh-TW": "何仙姑誕",
+      "en": "何仙姑誕",
+      "ja": "何仙姑誕",
+      "ko": "何仙姑誕",
+      "vi": "誕何仙姑"
+    },
+    "introductions": {
+      "zh-CN": "三月初七贺何仙姑诞。何仙姑是八仙中唯一的女仙，广州增城小楼相传是她的故乡，当地何仙姑家庙每年此时香火鼎盛，乡人演大戏、设斋宴。庙旁古藤「仙藤」缠绕的传说，也吸引四方游人前来。",
+      "zh-TW": "三月初七賀何仙姑誕。何仙姑是八仙中唯一的女仙，廣州增城小樓相傳是她的故鄉，當地何仙姑家廟每年此時香火鼎盛，鄉人演大戲、設齋宴。廟旁古藤「仙藤」纏繞的傳說，也吸引四方遊人前來。",
+      "en": "The seventh of the third traditional month celebrates He Xiangu, the only woman among the Eight Immortals. Xiaolou in Zengcheng, Guangzhou, is traditionally held to be her home, and her family shrine there fills with incense, opera and vegetarian feasts. Legends of the old “immortal vine” beside the temple draw visitors from afar.",
+      "ja": "三月七日は何仙姑の誕辰です。何仙姑は八仙の中でただ一人の女仙で、広州増城の小楼はその故郷と伝わります。当地の何仙姑家廟は香煙に包まれ、芝居が演じられ、精進の宴が開かれます。廟のかたわらの「仙藤」の伝説も人々を引き寄せます。",
+      "ko": "삼월 초이레는 하선고의 탄신일입니다. 하선고는 팔선 가운데 유일한 여선으로, 광주 증성의 소루가 그의 고향이라 전해집니다. 이 무렵 하선고 가묘에는 향불이 가득하고 연극과 소박한 채식 잔치가 열리며, 사당 곁 「신선 등나무」 전설을 찾아 사람들이 모여듭니다.",
+      "vi": "Mùng bảy tháng Ba mừng đản Hà Tiên Cô, vị nữ tiên duy nhất trong Bát Tiên. Vùng Tiểu Lâu ở Tăng Thành, Quảng Châu tương truyền là quê của bà; miếu nhà họ Hà tại đây nghi ngút hương khói, có hát tuồng và cỗ chay. Truyền thuyết về dây «tiên đằng» cạnh miếu cũng hút khách phương xa."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Cold Season · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "gf-qilong",
+    "traditionalMonth": 4,
+    "traditionalDay": 8,
+    "color": "#B8336A",
+    "image": "/festivals/gf-qilong.webp",
+    "titles": {
+      "zh-CN": "起龙日",
+      "zh-TW": "起龍日",
+      "en": "Raising the Dragon Boats",
+      "ja": "起竜日",
+      "ko": "용선 끌어올리는 날",
+      "vi": "Ngày khởi long"
+    },
+    "hanzi": {
+      "zh-CN": "起龙日",
+      "zh-TW": "起龍日",
+      "en": "起龍日",
+      "ja": "起竜日",
+      "ko": "起龍日",
+      "vi": "𣈜起龍"
+    },
+    "introductions": {
+      "zh-CN": "四月初八前后，广州水乡「起龙船」：龙舟平日深埋河涌淤泥中养护，此时乡中壮丁择吉时合力起出，清洗上油、安装龙头龙尾，拜神开光后下水试划，为端午前后的招景与斗标做好准备，热气腾腾。",
+      "zh-TW": "四月初八前後，廣州水鄉「起龍船」：龍舟平日深埋河涌淤泥中養護，此時鄉中壯丁擇吉時合力起出，清洗上油、安裝龍頭龍尾，拜神開光後下水試划，為端午前後的招景與鬥標做好準備，熱氣騰騰。",
+      "en": "Around the eighth of the fourth traditional month, Guangzhou’s water villages raise their dragon boats. The hulls spend the year preserved in creek mud; at a chosen hour the villagers haul them out, wash and oil them, fit the dragon heads and tails, and consecrate them before practice runs ahead of the Dragon Boat season.",
+      "ja": "四月八日ごろ、広州の水郷では「起竜船」が行われます。竜船は普段、川底の泥に沈めて保存しており、吉時を選んで村人が力を合わせて引き上げます。洗って油を塗り、竜の頭と尾を付け、神を拝んでから水に下ろし、端午の季節に備えます。",
+      "ko": "사월 초여드레 무렵, 광주의 물마을에서는 용선을 끌어올립니다. 평소 용선은 개울 진흙 속에 묻어 보존하는데, 길한 시각에 장정들이 힘을 모아 꺼내 씻고 기름을 바른 뒤 용머리와 꼬리를 답니다. 신께 고하고 물에 띄워 연습하며 단오 철을 준비합니다.",
+      "vi": "Quanh mùng tám tháng Tư, các làng sông nước Quảng Châu làm lễ «khởi long». Thuyền rồng quanh năm được vùi trong bùn lạch để giữ gỗ; đến giờ lành, trai làng hợp sức kéo lên, rửa sạch, quét dầu, lắp đầu và đuôi rồng, cúng thần rồi hạ thủy tập bơi, chuẩn bị cho mùa Đoan Ngọ."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Pesarekadkhoda · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "gf-tangong-zuilong",
+    "traditionalMonth": 4,
+    "traditionalDay": 8,
+    "color": "#B8336A",
+    "image": "/festivals/gf-tangong-zuilong.webp",
+    "titles": {
+      "zh-CN": "谭公诞与醉龙",
+      "zh-TW": "譚公誕與醉龍",
+      "en": "Tam Kung’s Birthday · Drunken Dragon",
+      "ja": "譚公誕と酔竜",
+      "ko": "담공탄과 취룡",
+      "vi": "Đản Đàm Công · Túy Long"
+    },
+    "hanzi": {
+      "zh-CN": "谭公诞与醉龙",
+      "zh-TW": "譚公誕與醉龍",
+      "en": "譚公誕與醉龍",
+      "ja": "譚公誕と酔竜",
+      "ko": "譚公誕與醉龍",
+      "vi": "誕譚公·醉龍"
+    },
+    "introductions": {
+      "zh-CN": "四月初八既是谭公诞，香港筲箕湾与澳门路环的信众舞龙舞狮、酬神演戏，祈求水上平安；澳门鱼行与中山乡里又在此时舞「醉龙」，舞者饮酒后手持木龙头尾，步履似醉非醉，并向街坊派发龙船头饭。",
+      "zh-TW": "四月初八既是譚公誕，香港筲箕灣與澳門路環的信眾舞龍舞獅、酬神演戲，祈求水上平安；澳門魚行與中山鄉里又在此時舞「醉龍」，舞者飲酒後手持木龍頭尾，步履似醉非醉，並向街坊派發龍船頭飯。",
+      "en": "The eighth of the fourth traditional month is Tam Kung’s birthday, marked in Shau Kei Wan and Coloane with parades and opera for safety at sea. In Macao’s fish trade and in Zhongshan it is also the time of the Drunken Dragon: dancers drink, brandish wooden dragon heads and tails with swaying steps, and share “dragon boat rice”.",
+      "ja": "四月八日は譚公の誕辰で、香港の筲箕湾や澳門の路環では舞竜や奉納芝居で海上の安全を祈ります。また澳門の魚商や中山の郷里では「酔竜」が舞われます。舞い手は酒を飲み、木彫りの竜の頭と尾を手に千鳥足で舞い、町の人に飯を振る舞います。",
+      "ko": "사월 초여드레는 담공의 탄신일로, 홍콩 사우케이완과 마카오 콜로아느에서는 용춤과 봉헌 연극으로 뱃길의 평안을 빕니다. 마카오의 생선 상인들과 중산에서는 「취룡」춤도 춥니다. 춤꾼은 술을 마시고 나무 용머리와 꼬리를 들고 비틀거리듯 춤추며 이웃에게 밥을 나눕니다.",
+      "vi": "Mùng tám tháng Tư là ngày đản Đàm Công, dân Tiêu Cơ Loan ở Hương Cảng và Lộ Hoàn ở Áo Môn múa rồng, hát tạ thần, cầu đi biển bình yên. Giới buôn cá Áo Môn và làng quê Trung Sơn còn múa «rồng say»: người múa uống rượu, cầm đầu và đuôi rồng gỗ bước lảo đảo, rồi phát cơm cho bà con."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "User:Cdip150 · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "gf-taipingqingjiao",
+    "traditionalMonth": 4,
+    "traditionalDay": 8,
+    "color": "#B8336A",
+    "image": "/festivals/gf-taipingqingjiao.webp",
+    "titles": {
+      "zh-CN": "太平清醮",
+      "zh-TW": "太平清醮",
+      "en": "Cheung Chau Bun Festival",
+      "ja": "太平清醮",
+      "ko": "태평청초",
+      "vi": "Lễ Thái Bình Thanh Tiếu"
+    },
+    "hanzi": {
+      "zh-CN": "太平清醮",
+      "zh-TW": "太平清醮",
+      "en": "太平清醮",
+      "ja": "太平清醮",
+      "ko": "太平清醮",
+      "vi": "太平清醮"
+    },
+    "introductions": {
+      "zh-CN": "太平清醮在四月初五至初九之间举行，以香港长洲最负盛名。相传昔年岛上瘟疫流行，居民设醮祈福遂得平息。醮期茹素，有飘色巡游、高耸包山和抢包山竞技，平安包分赠众人，寓意合境清吉。",
+      "zh-TW": "太平清醮在四月初五至初九之間舉行，以香港長洲最負盛名。相傳昔年島上瘟疫流行，居民設醮祈福遂得平息。醮期茹素，有飄色巡遊、高聳包山和搶包山競技，平安包分贈眾人，寓意合境清吉。",
+      "en": "Held between the fifth and ninth of the fourth traditional month, this rite of peace is most famous on Hong Kong’s Cheung Chau, where it is said to have ended a plague. Islanders eat vegetarian food, parade costumed children on raised floats, build towering bun mountains and race up them, then share blessed buns for everyone’s well-being.",
+      "ja": "太平清醮は四月五日から九日の間に行われ、香港の長洲がとくに有名です。かつて島に疫病が流行り、祈りの祭りで収まったと伝わります。期間中は精進し、子どもを高く掲げる飾り行列や高い饅頭の塔の競い合いがあり、平安の饅頭が分けられます。",
+      "ko": "태평청초는 사월 초닷새에서 초아흐레 사이에 열리며 홍콩 장주섬의 것이 가장 이름납니다. 옛날 섬에 돌림병이 돌 때 제를 올려 가라앉혔다고 합니다. 이 기간에는 채식을 하고, 아이들을 높이 태운 행렬과 높다란 만두 탑 오르기가 펼쳐지며 평안의 빵을 나눕니다.",
+      "vi": "Lễ Thái Bình Thanh Tiếu diễn ra trong khoảng mùng năm đến mùng chín tháng Tư, nổi tiếng nhất ở đảo Trường Châu, Hương Cảng. Tương truyền xưa đảo bị dịch bệnh, dân lập đàn cầu an mới dứt. Trong lễ mọi người ăn chay, rước kiệu trẻ hóa trang trên cao, dựng núi bánh bao, thi leo và chia bánh bình an."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "User:Wrightbus · CC BY 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "gf-jinhuadan",
+    "traditionalMonth": 4,
+    "traditionalDay": 17,
+    "color": "#B8336A",
+    "image": "/festivals/gf-jinhuadan.webp",
+    "titles": {
+      "zh-CN": "金花诞",
+      "zh-TW": "金花誕",
+      "en": "Lady Golden Flower’s Birthday",
+      "ja": "金花誕",
+      "ko": "금화탄",
+      "vi": "Đản Kim Hoa"
+    },
+    "hanzi": {
+      "zh-CN": "金花诞",
+      "zh-TW": "金花誕",
+      "en": "金花誕",
+      "ja": "金花誕",
+      "ko": "金花誕",
+      "vi": "誕金花"
+    },
+    "introductions": {
+      "zh-CN": "四月十七是金花夫人诞。金花娘娘是广府民间的送子护婴之神，求子的妇女上香后请回象征子嗣的花枝彩带，得愿者备红蛋、姜醋到庙里还神。广州旧有金花古庙，诞期妇女云集，寄托对母子平安的期盼。",
+      "zh-TW": "四月十七是金花夫人誕。金花娘娘是廣府民間的送子護嬰之神，求子的婦女上香後請回象徵子嗣的花枝彩帶，得願者備紅蛋、薑醋到廟裡還神。廣州舊有金花古廟，誕期婦女雲集，寄託對母子平安的期盼。",
+      "en": "The seventeenth of the fourth traditional month honours Lady Golden Flower, the Cantonese guardian who grants children and protects infants. Women hoping for a child offer incense and take home a flower or ribbon; those whose wish came true return with red eggs and ginger vinegar. Guangzhou’s old temple to her once drew great crowds.",
+      "ja": "四月十七日は金花夫人の誕辰です。金花娘娘は広府で子授けと幼子の守り神とされます。子を望む女性は香を上げて花や飾り紐を授かり、願いがかなうと紅い卵や生姜の甘酢煮を供えてお礼参りをします。母と子の無事を願う日です。",
+      "ko": "사월 열이레는 금화부인의 탄신일입니다. 금화낭낭은 광부 민간에서 아이를 점지하고 어린아이를 지켜 주는 신입니다. 자식을 바라는 여인은 향을 올리고 꽃이나 오색 끈을 받아 가며, 소원을 이루면 붉은 달걀과 생강 초를 마련해 감사드립니다. 모자의 평안을 비는 날입니다.",
+      "vi": "Ngày mười bảy tháng Tư là đản Kim Hoa Phu Nhân, vị thần ban con và che chở trẻ thơ trong dân gian Quảng Phủ. Phụ nữ cầu con dâng hương rồi xin cành hoa hay dải lụa đem về; người được như nguyện thì sắm trứng đỏ, gừng ngâm giấm đến tạ lễ, gửi gắm mong ước mẹ tròn con vuông."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "乌拉跨氪 · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "gf-longmudan",
+    "traditionalMonth": 5,
+    "traditionalDay": 8,
+    "color": "#B8336A",
+    "image": "/festivals/gf-longmudan.webp",
+    "titles": {
+      "zh-CN": "龙母诞",
+      "zh-TW": "龍母誕",
+      "en": "Dragon Mother’s Birthday",
+      "ja": "竜母誕",
+      "ko": "용모탄",
+      "vi": "Đản Long Mẫu"
+    },
+    "hanzi": {
+      "zh-CN": "龙母诞",
+      "zh-TW": "龍母誕",
+      "en": "龍母誕",
+      "ja": "竜母誕",
+      "ko": "龍母誕",
+      "vi": "誕龍母"
+    },
+    "introductions": {
+      "zh-CN": "龙母诞自五月初一贺到初八，初八为正诞，以德庆悦城龙母祖庙最盛。龙母是西江流域的护航慈母神，信众沿江而来沐手上香、摸龙床、饮圣水，祈求风浪平息、家人安康。八月十五前后另贺闰诞。",
+      "zh-TW": "龍母誕自五月初一賀到初八，初八為正誕，以德慶悅城龍母祖廟最盛。龍母是西江流域的護航慈母神，信眾沿江而來沐手上香、摸龍床、飲聖水，祈求風浪平息、家人安康。八月十五前後另賀閏誕。",
+      "en": "The Dragon Mother is celebrated from the first to the eighth of the fifth traditional month, the eighth being the main day, above all at her ancestral temple in Yuecheng, Deqing. Guardian of West River voyagers, she receives pilgrims who wash their hands, offer incense and pray for calm waters and health. A second feast falls near Mid-Autumn.",
+      "ja": "竜母の誕辰は五月一日から八日まで祝われ、八日が正日です。なかでも徳慶の悦城にある竜母祖廟が盛大です。西江の舟旅を守る慈母の神で、信者は手を清めて香を上げ、波風の静まりと家族の健康を祈ります。八月十五日ごろにも祝いがあります。",
+      "ko": "용모탄은 오월 초하루부터 초여드레까지 이어지며 초여드레가 본 탄신일로, 덕경 열성의 용모조묘가 가장 성대합니다. 용모는 서강 뱃길을 지키는 자애로운 어머니 신으로, 신자들은 손을 씻고 향을 올리며 잔잔한 물결과 가족의 건강을 빕니다. 팔월 보름 무렵에도 따로 경축합니다.",
+      "vi": "Đản Long Mẫu được mừng từ mùng một đến mùng tám tháng Năm, mùng tám là chính đản, long trọng nhất tại tổ miếu ở Duyệt Thành, Đức Khánh. Bà là vị mẫu thần hộ trì thuyền bè trên Tây Giang; khách hành hương rửa tay, dâng hương, cầu sóng yên gió lặng, cả nhà mạnh khỏe. Gần rằm tháng Tám lại có thêm một kỳ lễ."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Zhangzhugang · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "gf-houwangdan",
+    "traditionalMonth": 6,
+    "traditionalDay": 6,
+    "color": "#B8336A",
+    "image": "/festivals/gf-houwangdan.webp",
+    "titles": {
+      "zh-CN": "侯王诞",
+      "zh-TW": "侯王誕",
+      "en": "Hau Wong’s Birthday",
+      "ja": "侯王誕",
+      "ko": "후왕탄",
+      "vi": "Đản Hầu Vương"
+    },
+    "hanzi": {
+      "zh-CN": "侯王诞",
+      "zh-TW": "侯王誕",
+      "en": "侯王誕",
+      "ja": "侯王誕",
+      "ko": "侯王誕",
+      "vi": "誕侯王"
+    },
+    "introductions": {
+      "zh-CN": "侯王一般指南宋末年护主忠臣杨亮节，香港多处立庙奉祀。大屿山大澳杨侯王庙以六月初六贺诞，搭棚演神功戏；九龙城侯王庙则在六月十六庆祝。乡人上香酬神，感念忠义，祈求合境平安。",
+      "zh-TW": "侯王一般指南宋末年護主忠臣楊亮節，香港多處立廟奉祀。大嶼山大澳楊侯王廟以六月初六賀誕，搭棚演神功戲；九龍城侯王廟則在六月十六慶祝。鄉人上香酬神，感念忠義，祈求合境平安。",
+      "en": "Hau Wong is usually identified with Yang Liangjie, a loyal protector of the last Southern Song princes, honoured in several Hong Kong temples. Tai O on Lantau celebrates on the sixth of the sixth traditional month with opera in a bamboo theatre, while Kowloon City marks the sixteenth. Worshippers praise loyalty and pray for local peace.",
+      "ja": "侯王は一般に南宋末の幼い君主を守った忠臣、楊亮節とされ、香港の各地で祀られます。大嶼山の大澳では六月六日に竹の仮設舞台で奉納芝居を行い、九竜城の侯王廟では六月十六日に祝います。忠義をしのび、土地の平安を祈ります。",
+      "ko": "후왕은 흔히 남송 말 어린 임금을 지킨 충신 양량절로 여겨지며, 홍콩 여러 곳의 사당에서 모십니다. 란타우섬 대오에서는 유월 초엿새에 대나무 가설무대에서 봉헌 연극을 올리고, 구룡성 후왕묘는 유월 열엿새에 경축합니다. 충의를 기리며 고을의 평안을 빕니다.",
+      "vi": "Hầu Vương thường được cho là Dương Lượng Tiết, bậc trung thần phò ấu chúa cuối đời Nam Tống, được thờ ở nhiều miếu tại Hương Cảng. Làng Đại Áo mừng đản vào mùng sáu tháng Sáu với rạp tre hát tạ thần, còn miếu ở Cửu Long Thành mừng ngày mười sáu, tưởng nhớ lòng trung nghĩa và cầu bình an."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Mk2010 · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "gf-baiqiniang",
+    "traditionalMonth": 7,
+    "traditionalDay": 7,
+    "color": "#B8336A",
+    "image": "/festivals/gf-baiqiniang.webp",
+    "titles": {
+      "zh-CN": "摆七娘",
+      "zh-TW": "擺七娘",
+      "en": "Seventh Sister Offerings",
+      "ja": "擺七娘",
+      "ko": "파칠낭",
+      "vi": "Bày cỗ Thất Nương"
+    },
+    "hanzi": {
+      "zh-CN": "摆七娘",
+      "zh-TW": "擺七娘",
+      "en": "擺七娘",
+      "ja": "擺七娘",
+      "ko": "擺七娘",
+      "vi": "擺七娘"
+    },
+    "introductions": {
+      "zh-CN": "七夕在广府称「七姐诞」，姑娘们「摆七娘」：陈设自制的绣花小鞋、米粒芝麻粘成的微缩亭台、时果鲜花，比试手艺巧思，夜里拜七姐乞巧、穿针引线。广州天河珠村至今仍办乞巧盛会。",
+      "zh-TW": "七夕在廣府稱「七姐誕」，姑娘們「擺七娘」：陳設自製的繡花小鞋、米粒芝麻黏成的微縮亭台、時果鮮花，比試手藝巧思，夜裡拜七姐乞巧、穿針引線。廣州天河珠村至今仍辦乞巧盛會。",
+      "en": "On the Double Seventh, the Cantonese “Seventh Sister’s Birthday”, young women set out offering tables with tiny embroidered shoes, miniature pavilions of rice grains and sesame, fruit and flowers, showing off their craft. At night they pray for skilful hands and thread needles. Zhucun village in Guangzhou still holds a grand display.",
+      "ja": "七夕は広府で「七姐誕」と呼ばれ、娘たちは「擺七娘」をします。手作りの小さな刺繍の靴、米粒や胡麻で組んだ細工の楼閣、季節の果物と花を並べて腕前を競い、夜は織女に手技の上達を祈ります。広州の珠村では今も盛大に行われます。",
+      "ko": "칠석을 광부에서는 「칠저탄」이라 하며, 처녀들은 「칠낭상」을 차립니다. 손수 지은 작은 수놓은 신, 쌀알과 깨로 붙여 만든 작은 누각, 제철 과일과 꽃을 늘어놓아 솜씨를 겨루고, 밤에는 직녀에게 손재주를 빌며 바늘에 실을 뀁니다. 광주 주촌에서는 지금도 성대히 열립니다.",
+      "vi": "Thất Tịch ở Quảng Phủ còn gọi là đản Thất Thư. Các cô gái «bày cỗ Thất Nương» với giày thêu tí hon, lầu gác thu nhỏ kết từ hạt gạo và vừng, hoa quả đúng mùa để khoe tài khéo, đêm đến lạy Chức Nữ cầu khéo tay và xâu kim. Làng Châu Thôn ở Quảng Châu nay vẫn mở hội lớn."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Ding Guanpeng · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "gf-yulanjie",
+    "traditionalMonth": 7,
+    "traditionalDay": 14,
+    "color": "#B8336A",
+    "image": "/festivals/gf-yulanjie.webp",
+    "titles": {
+      "zh-CN": "广府盂兰节",
+      "zh-TW": "廣府盂蘭節",
+      "en": "Cantonese Yulan Ghost Festival",
+      "ja": "広府盂蘭節",
+      "ko": "광부 우란절",
+      "vi": "Quảng Phủ Vu Lan"
+    },
+    "hanzi": {
+      "zh-CN": "盂兰节",
+      "zh-TW": "盂蘭節",
+      "en": "盂蘭節",
+      "ja": "盂蘭節",
+      "ko": "盂蘭節",
+      "vi": "廣府盂蘭"
+    },
+    "introductions": {
+      "zh-CN": "广府人多在七月十四过盂兰节，比别处早一天。家家祭祖，傍晚在路边「烧衣」，焚化纸衣冥镪、撒豆芽米饭，施济无主孤魂；许多社区搭棚办盂兰胜会，诵经超度、派平安米，也吃濑粉应节。",
+      "zh-TW": "廣府人多在七月十四過盂蘭節，比別處早一天。家家祭祖，傍晚在路邊「燒衣」，焚化紙衣冥鏹、撒豆芽米飯，施濟無主孤魂；許多社區搭棚辦盂蘭勝會，誦經超度、派平安米，也吃瀨粉應節。",
+      "en": "Cantonese families usually keep the Ghost Festival on the fourteenth of the seventh traditional month, a day ahead of many regions. They honour ancestors and at dusk burn paper clothes by the roadside, scattering rice and bean sprouts for forgotten spirits. Neighbourhoods raise bamboo sheds for chanting rites and hand out blessed rice.",
+      "ja": "広府では多くの地より一日早い七月十四日に盂蘭節を行います。先祖を祀り、夕方には道端で紙の衣を焚き、米やもやしをまいて無縁の霊に施します。町では仮の祭場を組んで読経の供養を営み、平安の米を配ります。米の麺を食べる習わしもあります。",
+      "ko": "광부에서는 다른 지방보다 하루 이른 칠월 열나흘에 우란절을 지냅니다. 집집마다 조상께 제를 올리고 저녁에는 길가에서 종이옷을 태우며 쌀과 콩나물을 뿌려 의지할 곳 없는 넋을 위로합니다. 마을마다 가설 제단을 세워 독경하고 평안의 쌀을 나누어 줍니다.",
+      "vi": "Người Quảng Phủ thường cúng Vu Lan vào ngày mười bốn tháng Bảy, sớm hơn nhiều nơi một ngày. Nhà nhà giỗ tổ tiên, chiều tối đốt áo giấy bên đường, rắc gạo và giá đỗ bố thí cô hồn không nơi nương tựa. Nhiều khu phố dựng rạp tre tụng kinh siêu độ và phát gạo bình an."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "SZeKim YimmutAPM · CC0 · Wikimedia Commons"
+  },
+  {
+    "id": "gf-shuzhongqiu",
+    "traditionalMonth": 8,
+    "traditionalDay": 15,
+    "color": "#B8336A",
+    "image": "/festivals/gf-shuzhongqiu.webp",
+    "titles": {
+      "zh-CN": "竖中秋",
+      "zh-TW": "豎中秋",
+      "en": "Raising the Mid-Autumn Lanterns",
+      "ja": "竪中秋",
+      "ko": "수중추",
+      "vi": "Dựng đèn Trung thu"
+    },
+    "hanzi": {
+      "zh-CN": "竖中秋",
+      "zh-TW": "豎中秋",
+      "en": "豎中秋",
+      "ja": "竪中秋",
+      "ko": "豎中秋",
+      "vi": "豎中秋"
+    },
+    "introductions": {
+      "zh-CN": "广府旧俗中秋夜「竖中秋」：孩子们用竹篾彩纸扎成鸟兽花果灯笼，点上蜡烛，用绳系于竹竿，高高竖在屋顶或阳台，比谁挂得高、扎得巧。满城灯火与明月相映，一家人赏月、食月饼和芋头。",
+      "zh-TW": "廣府舊俗中秋夜「豎中秋」：孩子們用竹篾彩紙紮成鳥獸花果燈籠，點上蠟燭，用繩繫於竹竿，高高豎在屋頂或陽台，比誰掛得高、紮得巧。滿城燈火與明月相映，一家人賞月、食月餅和芋頭。",
+      "en": "In an old Cantonese Mid-Autumn custom, children made lanterns shaped like birds, beasts, flowers and fruit from bamboo and coloured paper, lit them and hoisted them on tall poles from rooftops, competing for height and skill. The lights answered the full moon while families enjoyed mooncakes and taro together.",
+      "ja": "広府の古い中秋の習わし「竪中秋」では、子どもたちが竹ひごと色紙で鳥や獣、花や果物の灯籠を作り、ろうそくを灯して竹竿で屋根の上高く掲げ、高さと出来栄えを競いました。灯りと名月が照り合う中、家族で月餅や里芋を味わいます。",
+      "ko": "광부의 옛 중추절 풍속 「수중추」에서는 아이들이 대나무 살과 색종이로 새·짐승·꽃·과일 모양의 등을 만들어 불을 밝히고, 긴 장대에 매달아 지붕 위 높이 세우며 높이와 솜씨를 겨루었습니다. 등불과 보름달이 어우러진 밤, 가족은 월병과 토란을 나눕니다.",
+      "vi": "Theo tục xưa của Quảng Phủ, đêm Trung thu trẻ con làm đèn hình chim thú, hoa quả bằng nan tre và giấy màu, thắp nến rồi treo lên sào tre dựng cao trên mái nhà, thi xem đèn của bạn nào cao và khéo hơn. Ánh đèn soi cùng trăng rằm, cả nhà quây quần ăn bánh trăng và khoai sọ."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "TheGarrulousMky · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "gf-huaguangdan",
+    "traditionalMonth": 9,
+    "traditionalDay": 28,
+    "color": "#B8336A",
+    "image": "/festivals/gf-huaguangdan.webp",
+    "titles": {
+      "zh-CN": "华光诞",
+      "zh-TW": "華光誕",
+      "en": "Wah Kwong’s Birthday",
+      "ja": "華光誕",
+      "ko": "화광탄",
+      "vi": "Đản Hoa Quang"
+    },
+    "hanzi": {
+      "zh-CN": "华光诞",
+      "zh-TW": "華光誕",
+      "en": "華光誕",
+      "ja": "華光誕",
+      "ko": "華光誕",
+      "vi": "誕華光"
+    },
+    "introductions": {
+      "zh-CN": "九月廿八是华光先师诞。华光大帝掌火，粤剧戏班昔日在竹棚中演出最怕火灾，故奉为行业守护神。诞日前后，八和会馆与各戏班上香拜祭、聚餐演戏，祈求演出顺利、台上台下平安。",
+      "zh-TW": "九月廿八是華光先師誕。華光大帝掌火，粵劇戲班昔日在竹棚中演出最怕火災，故奉為行業守護神。誕日前後，八和會館與各戲班上香拜祭、聚餐演戲，祈求演出順利、台上台下平安。",
+      "en": "The twenty-eighth of the ninth traditional month honours Wah Kwong, a deity of fire. Cantonese opera troupes, once performing in bamboo theatres where fire was a constant danger, took him as their patron. Around his birthday the actors’ guild and troupes offer incense, dine together and stage plays, praying for safe performances.",
+      "ja": "九月二十八日は華光大帝の誕辰です。華光は火を司る神で、かつて竹組みの舞台で演じた粵劇の一座は火事を何より恐れ、守り神として敬いました。この頃、役者の同業会や各一座は香を上げて祀り、会食や芝居をして公演の無事を祈ります。",
+      "ko": "구월 스무여드레는 화광대제의 탄신일입니다. 화광은 불을 다스리는 신으로, 예전에 대나무 가설무대에서 공연하던 월극 극단은 화재를 가장 두려워하여 수호신으로 받들었습니다. 이 무렵 배우 조합과 극단은 향을 올리고 함께 식사하며 연극을 올려 무사한 공연을 빕니다.",
+      "vi": "Ngày hai mươi tám tháng Chín là đản Hoa Quang Đại Đế, vị thần coi lửa. Các gánh hát Việt kịch xưa diễn trong rạp tre, sợ nhất hỏa hoạn, nên tôn ngài làm tổ nghề che chở. Quanh ngày này, hội quán nghệ nhân và các gánh hát dâng hương, ăn cỗ, diễn tuồng, cầu đêm diễn suôn sẻ bình an."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Zhou Guanhuai · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "gf-foshanqiuse",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "solarTermIndex": 14,
+    "color": "#B8336A",
+    "image": "/festivals/gf-foshanqiuse.webp",
+    "titles": {
+      "zh-CN": "佛山秋色",
+      "zh-TW": "佛山秋色",
+      "en": "Foshan Autumn Pageant",
+      "ja": "仏山秋色",
+      "ko": "불산 추색",
+      "vi": "Thu sắc Phật Sơn"
+    },
+    "hanzi": {
+      "zh-CN": "佛山秋色",
+      "zh-TW": "佛山秋色",
+      "en": "佛山秋色",
+      "ja": "仏山秋色",
+      "ko": "佛山秋色",
+      "vi": "秋色佛山"
+    },
+    "introductions": {
+      "zh-CN": "佛山秋色又称秋宵、秋景，是秋收之后庆丰年的巡游盛会。工匠用纸扎、剪纸、通草等巧手仿制瓜果鱼虫，几可乱真；入夜灯色、车色、马色、飘色鱼贯过街，锣鼓喧天。此处以霜降时节为记。",
+      "zh-TW": "佛山秋色又稱秋宵、秋景，是秋收之後慶豐年的巡遊盛會。工匠用紙紮、剪紙、通草等巧手仿製瓜果魚蟲，幾可亂真；入夜燈色、車色、馬色、飄色魚貫過街，鑼鼓喧天。此處以霜降時節為記。",
+      "en": "Foshan’s Autumn Pageant celebrates the harvest with a night parade. Artisans craft fruit, fish and insects from paper and pith so lifelike they fool the eye, and lantern displays, decorated carts, riders and raised floats pass through the streets to drums and gongs. The date varies, so it is marked here at Frost’s Descent.",
+      "ja": "仏山秋色は秋の実りを祝う夜の練り歩きです。職人は紙細工や切り紙、通草で瓜や果物、魚や虫を本物と見まがうほどに作り、灯りの飾りや山車、騎馬、飾り舞台が太鼓と銅鑼の中を進みます。日取りは一定せず、ここでは霜降の頃に記します。",
+      "ko": "불산 추색은 가을걷이 뒤 풍년을 기리는 밤 행렬입니다. 장인들은 종이 공예와 오림, 통초로 과일·물고기·벌레를 진짜처럼 빚고, 등불 장식과 꾸민 수레, 말 탄 행렬이 북과 징 소리 속에 거리를 지납니다. 날짜가 일정하지 않아 여기서는 상강 무렵에 표시합니다.",
+      "vi": "Thu sắc Phật Sơn là đám rước đêm mừng được mùa sau vụ gặt. Thợ khéo dùng giấy, giấy cắt và ruột cây thông thảo làm trái quả, cá, côn trùng giống như thật; đèn kết, xe hoa, ngựa và kiệu cao nối nhau qua phố trong tiếng trống chiêng. Vì ngày hội không cố định, ở đây ghi vào tiết Sương giáng."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Uuongkinghe · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "gf-xianfuren",
+    "traditionalMonth": 11,
+    "traditionalDay": 10,
+    "color": "#B8336A",
+    "image": "/festivals/gf-xianfuren.webp",
+    "titles": {
+      "zh-CN": "冼夫人诞",
+      "zh-TW": "冼夫人誕",
+      "en": "Lady Xian’s Birthday",
+      "ja": "冼夫人誕",
+      "ko": "선부인탄",
+      "vi": "Đản Tiển Phu Nhân"
+    },
+    "hanzi": {
+      "zh-CN": "冼夫人诞",
+      "zh-TW": "冼夫人誕",
+      "en": "冼夫人誕",
+      "ja": "冼夫人誕",
+      "ko": "冼夫人誕",
+      "vi": "誕冼夫人"
+    },
+    "introductions": {
+      "zh-CN": "冼夫人是南朝至隋初的岭南俚人女首领，一生维护地方安定与南北一统，被后世尊为「岭南圣母」。粤西高州、茂名一带多建冼太庙，诞期乡人抬像巡游、舞狮演戏，缅怀其功德，祈求国泰民安。",
+      "zh-TW": "冼夫人是南朝至隋初的嶺南俚人女首領，一生維護地方安定與南北一統，被後世尊為「嶺南聖母」。粵西高州、茂名一帶多建冼太廟，誕期鄉人抬像巡遊、舞獅演戲，緬懷其功德，祈求國泰民安。",
+      "en": "Lady Xian was a sixth-century leader of the Li people of Lingnan who spent her life keeping the south at peace and united with the wider realm. Temples to her are common around Gaozhou and Maoming, where birthday processions, lion dances and opera recall her deeds and ask for peace and security.",
+      "ja": "冼夫人は南朝から隋の初めにかけての嶺南の俚人の女性首長で、生涯にわたり地方の安定と天下の統一に尽くし、「嶺南の聖母」と仰がれます。高州や茂名の一帯には冼太廟が多く、誕辰には神像の巡行や獅子舞、芝居で功徳をしのびます。",
+      "ko": "선부인은 남조에서 수나라 초에 걸쳐 영남 이인을 이끈 여성 지도자로, 평생 고장의 안정과 나라의 통합에 힘써 「영남의 성모」로 추앙받습니다. 고주와 무명 일대에는 선태묘가 많으며, 탄신에는 신상 행렬과 사자춤, 연극으로 공덕을 기리고 평안을 빕니다.",
+      "vi": "Tiển Phu Nhân là nữ thủ lĩnh người Lý ở Lĩnh Nam từ thời Nam triều đến đầu nhà Tùy, cả đời giữ yên bờ cõi và sự thống nhất, được đời sau tôn là «Thánh mẫu Lĩnh Nam». Vùng Cao Châu, Mậu Danh có nhiều miếu thờ bà; ngày đản dân rước tượng, múa lân, hát tuồng tưởng nhớ công đức."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Pv163 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "gf-xinghuajie",
+    "traditionalMonth": 12,
+    "traditionalDay": 30,
+    "color": "#B8336A",
+    "image": "/festivals/gf-xinghuajie.webp",
+    "titles": {
+      "zh-CN": "行花街",
+      "zh-TW": "行花街",
+      "en": "New Year’s Eve Flower Market",
+      "ja": "行花街",
+      "ko": "행화가",
+      "vi": "Đi chợ hoa đêm Trừ tịch"
+    },
+    "hanzi": {
+      "zh-CN": "行花街",
+      "zh-TW": "行花街",
+      "en": "行花街",
+      "ja": "行花街",
+      "ko": "行花街",
+      "vi": "行花街"
+    },
+    "introductions": {
+      "zh-CN": "除夕夜广府人一定要「行花街」。广州、佛山等地腊月廿八起搭花架成街，桃花、年桔、水仙、剑兰争艳。一家人吃过团年饭便去逛花市，挑一盆好意头的花回家，寓意花开富贵，行大运迎新年。",
+      "zh-TW": "除夕夜廣府人一定要「行花街」。廣州、佛山等地臘月廿八起搭花架成街，桃花、年桔、水仙、劍蘭爭艷。一家人吃過團年飯便去逛花市，挑一盆好意頭的花回家，寓意花開富貴，行大運迎新年。",
+      "en": "On the eve of Chinese New Year, Cantonese families go “walking the flower streets”. In Guangzhou and Foshan, stalls rise in the last days of the twelfth traditional month, bright with peach blossom, kumquat, narcissus and gladiolus. After the reunion dinner people stroll, choose an auspicious plant and walk into good luck.",
+      "ja": "大晦日の夜、広府の人々は欠かさず「行花街」をします。広州や仏山では年の瀬に花の屋台が通りを成し、桃の花、金柑、水仙が咲き競います。団らんの食事の後に家族で花市を歩き、縁起のよい鉢を選んで持ち帰り、良い運とともに新年を迎えます。",
+      "ko": "섣달 그믐밤, 광부 사람들은 빠짐없이 「행화가」에 나섭니다. 광주와 불산에는 연말에 꽃 가게가 거리를 이루어 복숭아꽃, 금귤, 수선화, 글라디올러스가 다툽니다. 가족이 섣달 저녁을 함께 먹은 뒤 꽃 시장을 거닐며 길한 화분을 골라 좋은 운과 함께 새해를 맞습니다.",
+      "vi": "Đêm Trừ tịch, người Quảng Phủ thế nào cũng «đi phố hoa». Ở Quảng Châu, Phật Sơn, những ngày cuối tháng Chạp giàn hoa dựng thành phố, đào, quất, thủy tiên, lay ơn đua sắc. Ăn bữa tất niên xong, cả nhà dạo chợ hoa, chọn một chậu mang ý lành đem về, cầu phú quý và đón vận may đầu năm."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {
+      "lastDayOfMonth12": true
+    },
+    "imageCredit": "Yuyu · CC BY-SA 3.0 · Wikimedia Commons"
+  }
+]

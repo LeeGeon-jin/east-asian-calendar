@@ -49,6 +49,8 @@ const FIXED_DATE_ROWS = [
 const ENABLED = {
   ...DEFAULT_SETTINGS,
   calendarSystem: "cn" as const,
+  packHakka: false,
+  packGuangfu: false,
   packMindong: true,
   showSolarTerms: true,
 };
@@ -183,6 +185,8 @@ describe("Mindong (闽东) regional folk pack", () => {
       getActiveFestivals("cn", {
         packChaoshan: false,
         packMinnanTaiwan: false,
+        packHakka: false,
+        packGuangfu: false,
         packMindong: false,
         packBuddhist: false,
         packDaoist: false,
@@ -216,6 +220,8 @@ describe("Mindong (闽东) regional folk pack", () => {
       ...ENABLED,
       packChaoshan: true,
       packMinnanTaiwan: true,
+      packHakka: false,
+      packGuangfu: false,
     };
     const yuanxiao = toGregorian(
       { year: 2026, month: 1, day: 15, isLeapMonth: false },

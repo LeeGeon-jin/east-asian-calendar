@@ -253,10 +253,14 @@ def main() -> None:
         print(f"Added {len(extra)} from {args.unicodes_file}")
 
     required, optional_ui = scrape_required_from_ts(HANZI_DISPLAY)
-    hakka = json.loads(
-        (ROOT / "src" / "data" / "festivals" / "hakka.json").read_text(encoding="utf-8")
-    )
-    for festival in hakka:
+    festival_dir = ROOT / "src" / "data" / "festivals"
+    pack_files = sorted(festival_dir.glob("*.json"))
+    pack_festivals: list[dict] = []
+    for path in pack_files:
+        pack_festivals.extend(
+            json.loads(path.read_text(encoding="utf-8")),
+        )
+    for festival in pack_festivals:
         texts = [
             festival["hanzi"]["vi"],
             festival["titles"]["vi"],
@@ -275,11 +279,11 @@ def main() -> None:
                     required.add(o)
     print(
         f"Scraped {len(required)} required + {len(optional_ui)} UI "
-        f"codepoints from {HANZI_DISPLAY.name}"
+        f"codepoints from {HANZI_DISPLAY.name} + {len(pack_files)} festival packs"
     )
 
-    # Rare Hakka characters (e.g. 𪹚 in 苗栗𪹚龙) need a bundled fallback glyph.
-    for festival in hakka:
+    # Rare Ext-B/C+ characters (e.g. Hakka 𪹚, Mindong  occult) need cmap coverage.
+    for festival in pack_festivals:
         texts = [festival.get("imageCredit", "")]
         for field in ("hanzi", "titles", "introductions"):
             texts.extend(festival[field].values())

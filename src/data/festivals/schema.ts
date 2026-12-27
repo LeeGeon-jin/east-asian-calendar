@@ -17,6 +17,7 @@ export const FestivalPackSchema = z.enum([
   "chaoshan",
   "minnan-taiwan",
   "hakka",
+  "guangfu",
   "mindong",
   "buddhist",
   "daoist",

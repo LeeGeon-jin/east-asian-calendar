@@ -975,6 +975,18 @@ describe("Settings sheet side-by-side labels", () => {
       formatEventFormLabel("category.hakka", "객가", "ko", true),
     ).toBe("객가 · 客家");
     expect(
+      formatSettingsLabel("settings.packs.guangfu", "광부", "ko", true),
+    ).toBe("광부 · 廣府");
+    expect(
+      formatEventFormLabel("category.guangfu", "광부", "ko", true),
+    ).toBe("광부 · 廣府");
+    expect(
+      formatSettingsLabel("settings.packs.mindong", "민동", "ko", true),
+    ).toBe("민동 · 閩東");
+    expect(
+      formatEventFormLabel("category.mindong", "민동", "ko", true),
+    ).toBe("민동 · 閩東");
+    expect(
       formatSettingsLabel(
         "settings.packs.ethnic",
         "중국 소수민족",
@@ -1073,6 +1085,18 @@ describe("Settings sheet side-by-side labels", () => {
     expect(
       formatEventFormLabel("category.hakka", "Khách Gia", "vi", true),
     ).toBe("Khách Gia · 客家");
+    expect(
+      formatSettingsLabel("settings.packs.guangfu", "Quảng Phủ", "vi", true),
+    ).toBe("Quảng Phủ · 廣府");
+    expect(
+      formatEventFormLabel("category.guangfu", "Quảng Phủ", "vi", true),
+    ).toBe("Quảng Phủ · 廣府");
+    expect(
+      formatSettingsLabel("settings.packs.mindong", "Mân Đông", "vi", true),
+    ).toBe("Mân Đông · 閩東");
+    expect(
+      formatEventFormLabel("category.mindong", "Mân Đông", "vi", true),
+    ).toBe("Mân Đông · 閩東");
     expect(
       formatSettingsLabel(
         "settings.packs.ethnic",
@@ -1204,6 +1228,18 @@ describe("Settings sheet side-by-side labels", () => {
     expect(
       formatEventFormLabel("category.hakka", "Hakka", "en", true),
     ).toBe("Hakka · 客家");
+    expect(
+      formatSettingsLabel("settings.packs.guangfu", "Guangfu", "en", true),
+    ).toBe("Guangfu · 廣府");
+    expect(
+      formatEventFormLabel("category.guangfu", "Guangfu", "en", true),
+    ).toBe("Guangfu · 廣府");
+    expect(
+      formatSettingsLabel("settings.packs.mindong", "Min Dong", "en", true),
+    ).toBe("Min Dong · 閩東");
+    expect(
+      formatEventFormLabel("category.mindong", "Min Dong", "en", true),
+    ).toBe("Min Dong · 閩東");
     expect(
       formatSettingsLabel(
         "settings.packs.ethnic",

@@ -1,7 +1,3 @@
-import { describe, expect, it } from "vitest";
-import ja from "@/i18n/messages/ja";
-import ko from "@/i18n/messages/ko";
-import vi from "@/i18n/messages/vi";
 import {
   CHINESE_FESTIVALS,
   KOREAN_FESTIVALS,
@@ -10,6 +6,7 @@ import {
   CHAOSHAN_FESTIVALS,
   MINNAN_TAIWAN_FESTIVALS,
   HAKKA_FESTIVALS,
+  GUANGFU_FESTIVALS,
   MINDONG_FESTIVALS,
   BUDDHIST_FESTIVALS,
   DAOIST_FESTIVALS,
@@ -96,6 +93,7 @@ function festivalLocaleBlob(
     ...CHAOSHAN_FESTIVALS,
     ...MINNAN_TAIWAN_FESTIVALS,
     ...HAKKA_FESTIVALS,
+    ...GUANGFU_FESTIVALS,
     ...MINDONG_FESTIVALS,
     ...BUDDHIST_FESTIVALS,
     ...DAOIST_FESTIVALS,
@@ -182,6 +180,7 @@ describe("ja / ko / vi strict traditional vocabulary", () => {
         ...CHAOSHAN_FESTIVALS,
         ...MINNAN_TAIWAN_FESTIVALS,
         ...HAKKA_FESTIVALS,
+        ...GUANGFU_FESTIVALS,
         ...MINDONG_FESTIVALS,
         ...BUDDHIST_FESTIVALS,
         ...DAOIST_FESTIVALS,
