@@ -11,6 +11,8 @@ export const LocaleStringSchema = z.object({
 
 export const FestivalEntrySchema = z.object({
   id: z.string(),
+  /** Independent expansion pack; `system` only determines calendar date rules. */
+  pack: z.enum(["buddhist", "chaoshan", "minnanTaiwan"]).optional(),
   system: z.enum(["cn", "kr", "vi", "jp", "all"]),
   type: z.enum(["festival", "solarTerm", "seasonalMarker"]),
   traditionalMonth: z.number().int().min(0).max(12),

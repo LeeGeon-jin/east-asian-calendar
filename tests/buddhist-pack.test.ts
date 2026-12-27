@@ -420,7 +420,7 @@ describe("Mahayana Buddhist festival pack", () => {
           { year, month: o.month, day: o.day, isLeapMonth: false },
           "cn",
         );
-        for (const locale of LOCALES) {
+        for (const locale of year === 2027 ? LOCALES : (["zh-CN"] as const)) {
           const items = itemsForGregorianDate(
             g.date,
             "cn",

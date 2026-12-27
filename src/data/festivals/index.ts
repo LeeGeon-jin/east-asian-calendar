@@ -1,6 +1,7 @@
 import type { CalendarSystem } from "@/lib/calendar-engine";
 import type { Locale } from "@/i18n";
 import { FestivalEntrySchema, type FestivalEntry } from "./schema";
+import { FESTIVAL_PACKS } from "./packs";
 import chinese from "./chinese.json";
 import korean from "./korean.json";
 import vietnamese from "./vietnamese.json";
@@ -13,7 +14,12 @@ import sanfuShujiu from "./sanfu-shujiu.json";
 import type { AppSettings } from "@/lib/db/schema";
 
 function parseAll(raw: unknown[]): FestivalEntry[] {
-  return raw.map((r) => FestivalEntrySchema.parse(r));
+  return raw.map((r) => {
+    const entry = FestivalEntrySchema.parse(r);
+    return entry.pack
+      ? { ...entry, color: FESTIVAL_PACKS[entry.pack].color }
+      : entry;
+  });
 }
 
 export const CHINESE_FESTIVALS = parseAll(chinese as unknown[]);
@@ -59,7 +65,7 @@ export function localizeFestival(entry: FestivalEntry, locale: Locale) {
     title: entry.titles[locale],
     hanzi: entry.hanzi[locale],
     introduction: entry.introductions[locale],
-    color: entry.color,
+    color: entry.pack ? FESTIVAL_PACKS[entry.pack].color : entry.color,
     image: entry.image,
     imageCredit: entry.imageCredit,
     id: entry.id,

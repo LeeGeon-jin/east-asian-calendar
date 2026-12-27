@@ -19,6 +19,7 @@ import {
   traditionalDateExists,
 } from "@/lib/calendar-engine";
 import { SideBySideTitle } from "@/components/ui/SideBySideTitle";
+import { FESTIVAL_PACKS } from "@/data/festivals/packs";
 import type { MessageKey } from "@/i18n";
 
 export function SearchSheet() {
@@ -137,8 +138,9 @@ export function SearchSheet() {
       const loc = localizeFestival(f, locale);
       const blob = `${loc.title} ${loc.hanzi} ${loc.introduction}`.toLowerCase();
       if (blob.includes(query)) {
-        const categoryKey =
-          f.type === "solarTerm"
+        const categoryKey = f.pack
+          ? FESTIVAL_PACKS[f.pack].labelKey
+          : f.type === "solarTerm"
             ? "category.solarTerm"
             : f.type === "seasonalMarker"
               ? "category.sanfuShujiu"

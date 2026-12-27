@@ -1,9 +1,10 @@
 [
   {
     "id": "bd-mile",
+    "pack": "buddhist",
     "traditionalMonth": 1,
     "traditionalDay": 1,
-    "color": "#FFD60A",
+    "color": "#C99716",
     "image": "/festivals/bd-mile.webp",
     "titles": {
       "zh-CN": "弥勒菩萨圣诞",
@@ -37,9 +38,10 @@
   },
   {
     "id": "bd-zhaiyue-1",
+    "pack": "buddhist",
     "traditionalMonth": 1,
     "traditionalDay": 1,
-    "color": "#FFB340",
+    "color": "#C99716",
     "image": "/festivals/bd-zhaiyue-1.webp",
     "titles": {
       "zh-CN": "正月斋月启",
@@ -73,9 +75,10 @@
   },
   {
     "id": "bd-chujia",
+    "pack": "buddhist",
     "traditionalMonth": 2,
     "traditionalDay": 8,
-    "color": "#64D2FF",
+    "color": "#C99716",
     "image": "/festivals/bd-chujia.webp",
     "titles": {
       "zh-CN": "释迦牟尼佛出家日",
@@ -109,9 +112,10 @@
   },
   {
     "id": "bd-huineng",
+    "pack": "buddhist",
     "traditionalMonth": 2,
     "traditionalDay": 9,
-    "color": "#30D158",
+    "color": "#C99716",
     "image": "/festivals/bd-huineng.webp",
     "titles": {
       "zh-CN": "六祖慧能大师圣诞",
@@ -145,9 +149,10 @@
   },
   {
     "id": "bd-niepan",
+    "pack": "buddhist",
     "traditionalMonth": 2,
     "traditionalDay": 15,
-    "color": "#8E8E93",
+    "color": "#C99716",
     "image": "/festivals/bd-niepan.webp",
     "titles": {
       "zh-CN": "释迦牟尼佛涅槃日",
@@ -181,9 +186,10 @@
   },
   {
     "id": "bd-guanyin-sheng",
+    "pack": "buddhist",
     "traditionalMonth": 2,
     "traditionalDay": 19,
-    "color": "#BF5AF2",
+    "color": "#C99716",
     "image": "/festivals/bd-guanyin-sheng.webp",
     "titles": {
       "zh-CN": "观世音菩萨圣诞",
@@ -217,9 +223,10 @@
   },
   {
     "id": "bd-puxian",
+    "pack": "buddhist",
     "traditionalMonth": 2,
     "traditionalDay": 21,
-    "color": "#FF9F0A",
+    "color": "#C99716",
     "image": "/festivals/bd-puxian.webp",
     "titles": {
       "zh-CN": "普贤菩萨圣诞",
@@ -253,9 +260,10 @@
   },
   {
     "id": "bd-zhunti",
+    "pack": "buddhist",
     "traditionalMonth": 3,
     "traditionalDay": 16,
-    "color": "#5E5CE6",
+    "color": "#C99716",
     "image": "/festivals/bd-zhunti.webp",
     "titles": {
       "zh-CN": "准提菩萨圣诞",
@@ -289,9 +297,10 @@
   },
   {
     "id": "bd-wenshu",
+    "pack": "buddhist",
     "traditionalMonth": 4,
     "traditionalDay": 4,
-    "color": "#64D2FF",
+    "color": "#C99716",
     "image": "/festivals/bd-wenshu.webp",
     "titles": {
       "zh-CN": "文殊菩萨圣诞",
@@ -325,9 +334,10 @@
   },
   {
     "id": "bd-fodian",
+    "pack": "buddhist",
     "traditionalMonth": 4,
     "traditionalDay": 8,
-    "color": "#FF375F",
+    "color": "#C99716",
     "image": "/festivals/bd-fodian.webp",
     "titles": {
       "zh-CN": "佛诞节",
@@ -361,9 +371,10 @@
   },
   {
     "id": "bd-jiexia",
+    "pack": "buddhist",
     "traditionalMonth": 4,
     "traditionalDay": 15,
-    "color": "#30D158",
+    "color": "#C99716",
     "image": "/festivals/bd-jiexia.webp",
     "titles": {
       "zh-CN": "结夏安居",
@@ -397,9 +408,10 @@
   },
   {
     "id": "bd-yaowang",
+    "pack": "buddhist",
     "traditionalMonth": 4,
     "traditionalDay": 28,
-    "color": "#30D158",
+    "color": "#C99716",
     "image": "/festivals/bd-yaowang.webp",
     "titles": {
       "zh-CN": "药王菩萨圣诞",
@@ -433,9 +445,10 @@
   },
   {
     "id": "bd-zhaiyue-5",
+    "pack": "buddhist",
     "traditionalMonth": 5,
     "traditionalDay": 1,
-    "color": "#64D2FF",
+    "color": "#C99716",
     "image": "/festivals/bd-zhaiyue-5.webp",
     "titles": {
       "zh-CN": "五月斋月启",
@@ -469,9 +482,10 @@
   },
   {
     "id": "bd-qielan",
+    "pack": "buddhist",
     "traditionalMonth": 5,
     "traditionalDay": 13,
-    "color": "#FF453A",
+    "color": "#C99716",
     "image": "/festivals/bd-qielan.webp",
     "titles": {
       "zh-CN": "伽蓝菩萨圣诞",
@@ -505,9 +519,10 @@
   },
   {
     "id": "bd-weituo",
+    "pack": "buddhist",
     "traditionalMonth": 6,
     "traditionalDay": 3,
-    "color": "#FF9F0A",
+    "color": "#C99716",
     "image": "/festivals/bd-weituo.webp",
     "titles": {
       "zh-CN": "韦驮菩萨圣诞",
@@ -541,9 +556,10 @@
   },
   {
     "id": "bd-fanjing",
+    "pack": "buddhist",
     "traditionalMonth": 6,
     "traditionalDay": 6,
-    "color": "#FF9F0A",
+    "color": "#C99716",
     "image": "/festivals/bd-fanjing.webp",
     "titles": {
       "zh-CN": "翻经节",
@@ -577,9 +593,10 @@
   },
   {
     "id": "bd-guanyin-chengdao",
+    "pack": "buddhist",
     "traditionalMonth": 6,
     "traditionalDay": 19,
-    "color": "#BF5AF2",
+    "color": "#C99716",
     "image": "/festivals/bd-guanyin-chengdao.webp",
     "titles": {
       "zh-CN": "观世音菩萨成道日",
@@ -613,9 +630,10 @@
   },
   {
     "id": "bd-dashizhi",
+    "pack": "buddhist",
     "traditionalMonth": 7,
     "traditionalDay": 13,
-    "color": "#FFD60A",
+    "color": "#C99716",
     "image": "/festivals/bd-dashizhi.webp",
     "titles": {
       "zh-CN": "大势至菩萨圣诞",
@@ -649,9 +667,10 @@
   },
   {
     "id": "bd-yulanpen",
+    "pack": "buddhist",
     "traditionalMonth": 7,
     "traditionalDay": 15,
-    "color": "#FF453A",
+    "color": "#C99716",
     "image": "/festivals/bd-yulanpen.webp",
     "titles": {
       "zh-CN": "盂兰盆节",
@@ -685,9 +704,10 @@
   },
   {
     "id": "bd-longshu",
+    "pack": "buddhist",
     "traditionalMonth": 7,
     "traditionalDay": 24,
-    "color": "#5E5CE6",
+    "color": "#C99716",
     "image": "/festivals/bd-longshu.webp",
     "titles": {
       "zh-CN": "龙树菩萨圣诞",
@@ -721,9 +741,10 @@
   },
   {
     "id": "bd-dizang",
+    "pack": "buddhist",
     "traditionalMonth": 7,
     "traditionalDay": 30,
-    "color": "#8E8E93",
+    "color": "#C99716",
     "image": "/festivals/bd-dizang.webp",
     "titles": {
       "zh-CN": "地藏王菩萨圣诞",
@@ -759,9 +780,10 @@
   },
   {
     "id": "bd-yueguang",
+    "pack": "buddhist",
     "traditionalMonth": 8,
     "traditionalDay": 15,
-    "color": "#64D2FF",
+    "color": "#C99716",
     "image": "/festivals/bd-yueguang.webp",
     "titles": {
       "zh-CN": "月光菩萨圣诞",
@@ -795,9 +817,10 @@
   },
   {
     "id": "bd-randeng",
+    "pack": "buddhist",
     "traditionalMonth": 8,
     "traditionalDay": 22,
-    "color": "#FFD60A",
+    "color": "#C99716",
     "image": "/festivals/bd-randeng.webp",
     "titles": {
       "zh-CN": "燃灯古佛圣诞",
@@ -831,9 +854,10 @@
   },
   {
     "id": "bd-zhaiyue-9",
+    "pack": "buddhist",
     "traditionalMonth": 9,
     "traditionalDay": 1,
-    "color": "#BF5AF2",
+    "color": "#C99716",
     "image": "/festivals/bd-zhaiyue-9.webp",
     "titles": {
       "zh-CN": "九月斋月启",
@@ -867,9 +891,10 @@
   },
   {
     "id": "bd-guanyin-chujia",
+    "pack": "buddhist",
     "traditionalMonth": 9,
     "traditionalDay": 19,
-    "color": "#BF5AF2",
+    "color": "#C99716",
     "image": "/festivals/bd-guanyin-chujia.webp",
     "titles": {
       "zh-CN": "观世音菩萨出家日",
@@ -903,9 +928,10 @@
   },
   {
     "id": "bd-yaoshi",
+    "pack": "buddhist",
     "traditionalMonth": 9,
     "traditionalDay": 30,
-    "color": "#30D158",
+    "color": "#C99716",
     "image": "/festivals/bd-yaoshi.webp",
     "titles": {
       "zh-CN": "药师佛圣诞",
@@ -941,9 +967,10 @@
   },
   {
     "id": "bd-damo",
+    "pack": "buddhist",
     "traditionalMonth": 10,
     "traditionalDay": 5,
-    "color": "#FF9F0A",
+    "color": "#C99716",
     "image": "/festivals/bd-damo.webp",
     "titles": {
       "zh-CN": "达摩祖师圣诞",
@@ -977,9 +1004,10 @@
   },
   {
     "id": "bd-jiedong",
+    "pack": "buddhist",
     "traditionalMonth": 10,
     "traditionalDay": 15,
-    "color": "#5E5CE6",
+    "color": "#C99716",
     "image": "/festivals/bd-jiedong.webp",
     "titles": {
       "zh-CN": "结冬安居",
@@ -1013,9 +1041,10 @@
   },
   {
     "id": "bd-amituo",
+    "pack": "buddhist",
     "traditionalMonth": 11,
     "traditionalDay": 17,
-    "color": "#FFD60A",
+    "color": "#C99716",
     "image": "/festivals/bd-amituo.webp",
     "titles": {
       "zh-CN": "阿弥陀佛圣诞",
@@ -1049,9 +1078,10 @@
   },
   {
     "id": "bd-riguang",
+    "pack": "buddhist",
     "traditionalMonth": 11,
     "traditionalDay": 19,
-    "color": "#FF9F0A",
+    "color": "#C99716",
     "image": "/festivals/bd-riguang.webp",
     "titles": {
       "zh-CN": "日光菩萨圣诞",
@@ -1085,9 +1115,10 @@
   },
   {
     "id": "bd-chengdao",
+    "pack": "buddhist",
     "traditionalMonth": 12,
     "traditionalDay": 8,
-    "color": "#AF52DE",
+    "color": "#C99716",
     "image": "/festivals/bd-chengdao.webp",
     "titles": {
       "zh-CN": "释迦牟尼佛成道日",

@@ -1,9 +1,10 @@
 [
   {
     "id": "mt-jieshen",
+    "pack": "minnanTaiwan",
     "traditionalMonth": 1,
     "traditionalDay": 4,
-    "color": "#FF453A",
+    "color": "#8E6BBE",
     "image": "/festivals/mt-jieshen.webp",
     "titles": {
       "zh-CN": "接神日",
@@ -37,9 +38,10 @@
   },
   {
     "id": "mt-qingshui",
+    "pack": "minnanTaiwan",
     "traditionalMonth": 1,
     "traditionalDay": 6,
-    "color": "#0A84FF",
+    "color": "#8E6BBE",
     "image": "/festivals/mt-qingshui.webp",
     "titles": {
       "zh-CN": "清水祖师诞",
@@ -73,9 +75,10 @@
   },
   {
     "id": "mt-tiangong",
+    "pack": "minnanTaiwan",
     "traditionalMonth": 1,
     "traditionalDay": 9,
-    "color": "#FFD60A",
+    "color": "#8E6BBE",
     "image": "/festivals/mt-tiangong.webp",
     "titles": {
       "zh-CN": "天公生",
@@ -109,9 +112,10 @@
   },
   {
     "id": "mt-yuanxiao",
+    "pack": "minnanTaiwan",
     "traditionalMonth": 1,
     "traditionalDay": 15,
-    "color": "#FF9F0A",
+    "color": "#8E6BBE",
     "image": "/festivals/mt-yuanxiao.webp",
     "titles": {
       "zh-CN": "闽台元宵",
@@ -145,9 +149,10 @@
   },
   {
     "id": "mt-touya",
+    "pack": "minnanTaiwan",
     "traditionalMonth": 2,
     "traditionalDay": 2,
-    "color": "#AC8E68",
+    "color": "#8E6BBE",
     "image": "/festivals/mt-touya.webp",
     "titles": {
       "zh-CN": "头牙·土地公生",
@@ -181,9 +186,10 @@
   },
   {
     "id": "mt-kaizhang",
+    "pack": "minnanTaiwan",
     "traditionalMonth": 2,
     "traditionalDay": 15,
-    "color": "#BF5AF2",
+    "color": "#8E6BBE",
     "image": "/festivals/mt-kaizhang.webp",
     "titles": {
       "zh-CN": "开漳圣王诞",
@@ -217,9 +223,10 @@
   },
   {
     "id": "mt-guangze-spring",
+    "pack": "minnanTaiwan",
     "traditionalMonth": 2,
     "traditionalDay": 22,
-    "color": "#AF52DE",
+    "color": "#8E6BBE",
     "image": "/festivals/mt-guangze-spring.webp",
     "titles": {
       "zh-CN": "广泽尊王诞",
@@ -253,9 +260,10 @@
   },
   {
     "id": "mt-baosheng",
+    "pack": "minnanTaiwan",
     "traditionalMonth": 3,
     "traditionalDay": 15,
-    "color": "#30D158",
+    "color": "#8E6BBE",
     "image": "/festivals/mt-baosheng.webp",
     "titles": {
       "zh-CN": "保生大帝诞",
@@ -289,9 +297,10 @@
   },
   {
     "id": "mt-zhusheng",
+    "pack": "minnanTaiwan",
     "traditionalMonth": 3,
     "traditionalDay": 20,
-    "color": "#FF375F",
+    "color": "#8E6BBE",
     "image": "/festivals/mt-zhusheng.webp",
     "titles": {
       "zh-CN": "注生娘娘诞",
@@ -325,9 +334,10 @@
   },
   {
     "id": "mt-mazu",
+    "pack": "minnanTaiwan",
     "traditionalMonth": 3,
     "traditionalDay": 23,
-    "color": "#64D2FF",
+    "color": "#8E6BBE",
     "image": "/festivals/mt-mazu.webp",
     "titles": {
       "zh-CN": "妈祖诞",
@@ -361,9 +371,10 @@
   },
   {
     "id": "mt-chenghuang",
+    "pack": "minnanTaiwan",
     "traditionalMonth": 5,
     "traditionalDay": 13,
-    "color": "#FF9F0A",
+    "color": "#8E6BBE",
     "image": "/festivals/mt-chenghuang.webp",
     "titles": {
       "zh-CN": "霞海城隍祭",
@@ -397,9 +408,10 @@
   },
   {
     "id": "mt-bannian",
+    "pack": "minnanTaiwan",
     "traditionalMonth": 6,
     "traditionalDay": 15,
-    "color": "#5AC8FA",
+    "color": "#8E6BBE",
     "image": "/festivals/mt-bannian.webp",
     "titles": {
       "zh-CN": "半年节",
@@ -433,9 +445,10 @@
   },
   {
     "id": "mt-kaiguimen",
+    "pack": "minnanTaiwan",
     "traditionalMonth": 7,
     "traditionalDay": 1,
-    "color": "#8E8E93",
+    "color": "#8E6BBE",
     "image": "/festivals/mt-kaiguimen.webp",
     "titles": {
       "zh-CN": "开鬼门",
@@ -469,9 +482,10 @@
   },
   {
     "id": "mt-qiniang",
+    "pack": "minnanTaiwan",
     "traditionalMonth": 7,
     "traditionalDay": 7,
-    "color": "#FF2D55",
+    "color": "#8E6BBE",
     "image": "/festivals/mt-qiniang.webp",
     "titles": {
       "zh-CN": "七娘妈生·做十六岁",
@@ -505,9 +519,10 @@
   },
   {
     "id": "mt-shuifeng",
+    "pack": "minnanTaiwan",
     "traditionalMonth": 7,
     "traditionalDay": 14,
-    "color": "#64D2FF",
+    "color": "#8E6BBE",
     "image": "/festivals/mt-shuifeng.webp",
     "titles": {
       "zh-CN": "放水灯",
@@ -541,9 +556,10 @@
   },
   {
     "id": "mt-pudu",
+    "pack": "minnanTaiwan",
     "traditionalMonth": 7,
     "traditionalDay": 15,
-    "color": "#636366",
+    "color": "#8E6BBE",
     "image": "/festivals/mt-pudu.webp",
     "titles": {
       "zh-CN": "中元普度",
@@ -577,9 +593,10 @@
   },
   {
     "id": "mt-yimin",
+    "pack": "minnanTaiwan",
     "traditionalMonth": 7,
     "traditionalDay": 20,
-    "color": "#FF453A",
+    "color": "#8E6BBE",
     "image": "/festivals/mt-yimin.webp",
     "titles": {
       "zh-CN": "义民节",
@@ -613,9 +630,10 @@
   },
   {
     "id": "mt-guanguimen",
+    "pack": "minnanTaiwan",
     "traditionalMonth": 7,
     "traditionalDay": 30,
-    "color": "#8E8E93",
+    "color": "#8E6BBE",
     "image": "/festivals/mt-guanguimen.webp",
     "titles": {
       "zh-CN": "关鬼门",
@@ -651,9 +669,10 @@
   },
   {
     "id": "mt-bobing",
+    "pack": "minnanTaiwan",
     "traditionalMonth": 8,
     "traditionalDay": 15,
-    "color": "#FFD60A",
+    "color": "#8E6BBE",
     "image": "/festivals/mt-bobing.webp",
     "titles": {
       "zh-CN": "中秋博饼",
@@ -687,9 +706,10 @@
   },
   {
     "id": "mt-guangze-autumn",
+    "pack": "minnanTaiwan",
     "traditionalMonth": 8,
     "traditionalDay": 22,
-    "color": "#AF52DE",
+    "color": "#8E6BBE",
     "image": "/festivals/mt-guangze-autumn.webp",
     "titles": {
       "zh-CN": "广泽尊王秋祭",
@@ -723,9 +743,10 @@
   },
   {
     "id": "mt-mazu-feisheng",
+    "pack": "minnanTaiwan",
     "traditionalMonth": 9,
     "traditionalDay": 9,
-    "color": "#FF9F0A",
+    "color": "#8E6BBE",
     "image": "/festivals/mt-mazu-feisheng.webp",
     "titles": {
       "zh-CN": "妈祖飞升日",
@@ -759,9 +780,10 @@
   },
   {
     "id": "mt-weiya",
+    "pack": "minnanTaiwan",
     "traditionalMonth": 12,
     "traditionalDay": 16,
-    "color": "#FF453A",
+    "color": "#8E6BBE",
     "image": "/festivals/mt-weiya.webp",
     "titles": {
       "zh-CN": "尾牙",
@@ -795,9 +817,10 @@
   },
   {
     "id": "mt-songshen",
+    "pack": "minnanTaiwan",
     "traditionalMonth": 12,
     "traditionalDay": 24,
-    "color": "#FF453A",
+    "color": "#8E6BBE",
     "image": "/festivals/mt-songshen.webp",
     "titles": {
       "zh-CN": "送神日",

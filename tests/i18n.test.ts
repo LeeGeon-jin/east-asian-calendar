@@ -190,7 +190,7 @@ describe("i18n key completeness", () => {
     expect(vi["settings.packs.minnanTaiwan"]).toBe("Mân Nam · Đài Loan");
     expect(vi["settings.packs.ethnic"]).toBe("Dân tộc thiểu số Trung Quốc");
     expect(en["settings.packs.religions"]).toBe("Traditional Religions");
-    expect(en["settings.packs.buddhist"]).toBe("Mahayana Buddhist");
+    expect(en["settings.packs.buddhist"]).toBe("Mahayana Buddhism");
     expect(en["settings.packs.daoist"]).toBe("Taoist");
     expect(en["settings.packs.regional"]).toBe("Chinese Regional Folk");
     expect(en["settings.packs.chaoshan"]).toBe("Chaoshan");

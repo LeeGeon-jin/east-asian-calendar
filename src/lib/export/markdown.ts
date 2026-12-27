@@ -1,6 +1,7 @@
 import type { DayItem } from "@/data/festivals";
 import { t, type Locale } from "@/i18n";
 import { formatFestivalTitle } from "@/lib/calendar-engine";
+import { formatPackLabel, getItemPack } from "@/lib/festival-source";
 
 export function exportColoredMarkdown(
   rangeLabel: string,
@@ -39,9 +40,12 @@ export function exportColoredMarkdown(
       continue;
     }
     for (const item of day.items) {
-      const kind = locale
-        ? t(locale, kindKeys[item.kind])
-        : t("en", kindKeys[item.kind]);
+      const pack = getItemPack(item);
+      const kind = pack
+        ? formatPackLabel(pack, locale ?? "en", sideBySide)
+        : locale
+          ? t(locale, kindKeys[item.kind])
+          : t("en", kindKeys[item.kind]);
       const badge = `<span style="display:inline-block;padding:2px 8px;border-radius:999px;background:${item.color}33;color:${item.color};font-size:12px">${kind}</span>`;
       const title =
         locale != null

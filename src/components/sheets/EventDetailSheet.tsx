@@ -16,6 +16,7 @@ import {
   toTraditional,
 } from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
+import { resolveFestivalSource } from "@/lib/festival-source";
 import { SideBySideTitle } from "@/components/ui/SideBySideTitle";
 
 export function EventDetailSheet() {
@@ -58,7 +59,17 @@ export function EventDetailSheet() {
     item?.kind === "user"
       ? undefined
       : (item?.hanzi ?? (sideBySide ? localized?.hanzi : undefined));
-  const color = item?.color || user?.color || festival?.color || "#007AFF";
+  const calendarSource = resolveFestivalSource({
+    item,
+    festival,
+    isUser: Boolean(user),
+    system,
+    locale,
+    sideBySide,
+  });
+  const color = calendarSource.pack
+    ? calendarSource.color
+    : item?.color || user?.color || festival?.color || "#007AFF";
   const intro =
     item?.introduction ||
     user?.notes ||
@@ -171,34 +182,7 @@ export function EventDetailSheet() {
               locale === "vi" && sideBySide ? "font-nom" : undefined
             }
           >
-            {item?.kind === "solarTerm" || festival?.type === "solarTerm"
-              ? formatEventFormLabel(
-                  "category.solarTerm",
-                  t("category.solarTerm"),
-                  locale,
-                  sideBySide,
-                )
-              : item?.kind === "seasonalMarker" ||
-                  festival?.type === "seasonalMarker"
-                ? formatEventFormLabel(
-                    "category.sanfuShujiu",
-                    t("category.sanfuShujiu"),
-                    locale,
-                    sideBySide,
-                  )
-                : item?.kind === "user"
-                  ? formatEventFormLabel(
-                      "category.user",
-                      t("category.user"),
-                      locale,
-                      sideBySide,
-                    )
-                  : formatEventFormLabel(
-                      `category.${system}`,
-                      t(`category.${system}` as "category.cn"),
-                      locale,
-                      sideBySide,
-                    )}
+            {calendarSource.label}
           </span>
         </div>
       </div>

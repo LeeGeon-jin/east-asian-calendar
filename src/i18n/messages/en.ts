@@ -47,7 +47,7 @@ const en = {
   "settings.festivals.sanfuShujiu": "Sanfu & Shujiu",
   "settings.festivals.rokuyo": "Japanese Rokuyo",
   "settings.packs.religions": "Traditional Religions",
-  "settings.packs.buddhist": "Mahayana Buddhist",
+  "settings.packs.buddhist": "Mahayana Buddhism",
   "settings.packs.daoist": "Taoist",
   "settings.packs.regional": "Chinese Regional Folk",
   "settings.packs.chaoshan": "Chaoshan",
