@@ -50,8 +50,8 @@ const en = {
   "settings.packs.buddhist": "Mahayana Buddhist",
   "settings.packs.daoist": "Taoist",
   "settings.packs.regional": "Chinese Regional Folk",
-  "settings.packs.regional.hint":
-    "Related festivals will be configured here in a later update.",
+  "settings.packs.chaoshan": "Chaoshan",
+  "settings.packs.minnanTaiwan": "Minnan · Taiwan",
   "settings.packs.ethnic": "Chinese Ethnic Minorities",
   "settings.packs.ethnic.hint":
     "Related festivals will be configured here in a later update.",

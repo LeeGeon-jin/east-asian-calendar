@@ -50,8 +50,8 @@ const vi: Record<MessageKey, string> = {
   "settings.packs.buddhist": "Phật giáo Đại thừa",
   "settings.packs.daoist": "Đạo giáo",
   "settings.packs.regional": "Dân gian địa phương Hoa Hạ",
-  "settings.packs.regional.hint":
-    "Các lễ hội liên quan sẽ được cấu hình tại đây trong bản cập nhật sau.",
+  "settings.packs.chaoshan": "Triều Sán",
+  "settings.packs.minnanTaiwan": "Mân Nam · Đài Loan",
   "settings.packs.ethnic": "Dân tộc thiểu số Trung Quốc",
   "settings.packs.ethnic.hint":
     "Các lễ hội liên quan sẽ được cấu hình tại đây trong bản cập nhật sau.",

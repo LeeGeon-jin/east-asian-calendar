@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import { useApp } from "@/app/providers";
 import { BottomSheet } from "@/components/sheets/BottomSheet";
 import {
-  getBaseFestivals,
+  getActiveFestivals,
   SANFU_SHUJIU_MARKERS,
   SOLAR_TERM_FESTIVALS,
   localizeFestival,
@@ -130,7 +130,7 @@ export function SearchSheet() {
     }
 
     for (const f of [
-      ...getBaseFestivals(settings.calendarSystem),
+      ...getActiveFestivals(settings.calendarSystem, settings),
       ...(settings.showSolarTerms ? SOLAR_TERM_FESTIVALS : []),
       ...(settings.showSanfuShujiu ? SANFU_SHUJIU_MARKERS : []),
     ]) {

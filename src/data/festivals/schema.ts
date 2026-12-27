@@ -27,6 +27,11 @@ export const FestivalEntrySchema = z.object({
     .object({
       lastDayOfMonth12: z.boolean().optional(),
       /**
+       * Match the last day of a traditional month (29 or 30 depending on
+       * year/system). Used for Chaoshan 关孤门 (month 7) and similar rites.
+       */
+      lastDayOfMonth: z.number().int().min(1).max(12).optional(),
+      /**
        * Korean Hansik rule: Gregorian date = previous Winter Solstice
        * (solar-term index 18) in this calendar's timezone + N days.
        */

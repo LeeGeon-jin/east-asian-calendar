@@ -392,9 +392,16 @@ export function SettingsSheet() {
             title={label("settings.packs.regional")}
             titleClassName={nomClass}
           >
-            <p className="border-t border-[color:var(--separator)] py-3 text-[15px] leading-relaxed break-words text-[color:var(--foreground-secondary)]">
-              {t("settings.packs.regional.hint")}
-            </p>
+            <Toggle
+              label={label("settings.packs.chaoshan")}
+              checked={settings.packChaoshan}
+              onChange={(v) => toggle("packChaoshan", v)}
+            />
+            <Toggle
+              label={label("settings.packs.minnanTaiwan")}
+              checked={settings.packMinnanTaiwan}
+              onChange={(v) => toggle("packMinnanTaiwan", v)}
+            />
           </Section>
 
           <Section

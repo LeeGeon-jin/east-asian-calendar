@@ -1,0 +1,689 @@
+[
+  {
+    "id": "cs-shenluotian",
+    "traditionalMonth": 1,
+    "traditionalDay": 4,
+    "color": "#FF453A",
+    "image": "/festivals/cs-shenluotian.webp",
+    "titles": {
+      "zh-CN": "神落天",
+      "zh-TW": "神落天",
+      "en": "Gods Descend",
+      "ja": "神落天",
+      "ko": "신낙천",
+      "vi": "Thần Lạc Thiên"
+    },
+    "hanzi": {
+      "zh-CN": "神落天",
+      "zh-TW": "神落天",
+      "en": "神落天",
+      "ja": "神落天",
+      "ko": "神落天",
+      "vi": "神落天"
+    },
+    "introductions": {
+      "zh-CN": "神落天在正月初四。潮汕俗语「送神早，接神迟」：腊月廿四送神上天后，初四才迎众神回凡间。乡里择吉时开庙门、上香点烛，也有人求签请符头，祈一年平安。神驾重新安座，把年节的敬意接到家宅与乡社。",
+      "zh-TW": "神落天在正月初四。潮汕俗語「送神早，接神遲」：臘月廿四送神上天後，初四才迎眾神回凡間。鄉里擇吉時開廟門、上香點燭，也有人求籤請符頭，祈一年平安。神駕重新安座，把年節的敬意接到家宅與鄉社。",
+      "en": "Gods Descend falls on the fourth day of the first traditional month. Chaoshan custom says “send the gods early, welcome them late”: after the twelfth-month send-off, deities return on this day. Villages open temples at an auspicious hour, offer incense, and some request lots or protective charms for a safe year. The gods are reseated so New Year reverence returns to homes and neighborhoods.",
+      "ja": "神落天は正月四日です。潮汕では「送神は早く、迎神は遅く」といい、十二月二十四日に神を送ったあと、この日に諸神を再び地上へ迎えます。村では吉時を選んで廟を開き香を上げ、籤や護符を請う人もいます。神座が整い、歳首の敬意が家と社に戻ります。",
+      "ko": "신낙천은 정월 초나흘입니다. 조산에서는 「송신은 일찍, 접신은 늦게」라 하여, 섣달 스무나흘 송신 뒤 이 날 여러 신을 다시 맞이합니다. 마을은 길한 시각에 사당을 열고 향을 올리며, 점괘나 부적을 구하는 이도 있습니다. 신위가 다시 자리 잡아 세수(歲首)의 공경이 집과 마을로 돌아옵니다.",
+      "vi": "Thần Lạc Thiên nhằm mùng bốn tháng Giêng. Tục Triều Sán nói «tiễn thần sớm, đón thần muộn»: sau ngày tiễn thần tháng Chạp, đến hôm này mới đón chư thần trở lại trần. Làng mở cửa miếu đúng giờ lành, dâng hương, có người xin thẻ xin phù cầu bình an cả năm. Thần vị an tọa lại, lòng kính năm mới về với nhà và xã."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "storyvillegirl · CC BY-SA 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "cs-renri",
+    "traditionalMonth": 1,
+    "traditionalDay": 7,
+    "color": "#30D158",
+    "image": "/festivals/cs-renri.webp",
+    "titles": {
+      "zh-CN": "人日·吃七样羹",
+      "zh-TW": "人日·吃七樣羹",
+      "en": "Human Day · Seven-Vegetable Soup",
+      "ja": "人日・七様羹",
+      "ko": "인일·일곱 가지 나물국",
+      "vi": "Ngày Người · Canh bảy rau"
+    },
+    "hanzi": {
+      "zh-CN": "人日·七样羹",
+      "zh-TW": "人日·七樣羹",
+      "en": "人日·七樣羹",
+      "ja": "人日・七様羹",
+      "ko": "人日·七樣羹",
+      "vi": "𣈜人·羹七樣"
+    },
+    "introductions": {
+      "zh-CN": "人日在正月初七，潮汕家家煮「七样羹」：大蒜、芹菜、春菜、厚合等七种时蔬合煮一锅，寓意勤劳、长久、和合。孩子吃了祈求聪明平安，长辈以家常菜把对新岁的祝愿端上桌。",
+      "zh-TW": "人日在正月初七，潮汕家家煮「七樣羹」：大蒜、芹菜、春菜、厚合等七種時蔬合煮一鍋，寓意勤勞、長久、和合。孩子吃了祈求聰明平安，長輩以家常菜把對新歲的祝願端上桌。",
+      "en": "Human Day falls on the seventh of the first traditional month. Chaoshan families cook “seven-vegetable soup” — garlic, celery, spring greens, thick-leaf mustard and other seasonal vegetables simmered together — wishing diligence, longevity and harmony. Children eat it for wit and safety; elders set New Year hopes on an everyday dish.",
+      "ja": "人日は正月七日。潮汕では家ごとに「七様羹」を煮ます。にんにく、芹菜、春菜、厚合など七種の季節の野菜を一つの鍋にし、勤勉・長久・和合を願います。子どもは知恵と無事を、大人は日常の菜に新年の祈りを載せます。",
+      "ko": "인일은 정월 초이렛날입니다. 조산에서는 집집마다 「일곱 가지 나물국」을 끓입니다. 마늘·미나리·봄나물·후합 등 일곱 가지 제철 채소를 한 솥에 넣어 부지런함·오래감·화목을 빕니다. 아이는 총명과 평안을, 어른은 일상 음식으로 새해 바람을 상에 올립니다.",
+      "vi": "Ngày Người nhằm mùng bảy tháng Giêng. Nhà Triều Sán nấu «canh bảy rau»: tỏi, cần tây, rau xuân, cải dày cùng các rau theo mùa ninh chung một nồi, cầu cần cù, lâu dài và hòa hợp. Trẻ ăn để cầu thông minh bình an; người lớn gửi lời chúc năm mới vào món nhà quen thuộc."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Leugen9001 · CC0 · Wikimedia Commons"
+  },
+  {
+    "id": "cs-tiangong",
+    "traditionalMonth": 1,
+    "traditionalDay": 9,
+    "color": "#FFD60A",
+    "image": "/festivals/cs-tiangong.webp",
+    "titles": {
+      "zh-CN": "天公生",
+      "zh-TW": "天公生",
+      "en": "Birthday of the Jade Emperor",
+      "ja": "天公生",
+      "ko": "천공생",
+      "vi": "Sinh nhật Ngọc Hoàng"
+    },
+    "hanzi": {
+      "zh-CN": "天公生",
+      "zh-TW": "天公生",
+      "en": "天公生",
+      "ja": "天公生",
+      "ko": "天公生",
+      "vi": "生天公"
+    },
+    "introductions": {
+      "zh-CN": "天公生在正月初九，恭祝玉皇大帝诞辰。潮汕人家彻夜备斋果、香烛，子时前后拜天公，摆三牲或清斋，放鞭炮。一年之计在于春，这一夜把对苍天的敬意写进开门的日子。",
+      "zh-TW": "天公生在正月初九，恭祝玉皇大帝誕辰。潮汕人家徹夜備齋果、香燭，子時前後拜天公，擺三牲或清齋，放鞭炮。一年之計在於春，這一夜把對蒼天的敬意寫進開門的日子。",
+      "en": "The Jade Emperor’s birthday falls on the ninth of the first traditional month. Chaoshan households prepare fruit, incense and candles overnight, then worship Heaven around midnight with meat offerings or a pure vegetarian spread, and set off firecrackers. Plans for the year begin in spring; this night writes reverence for Heaven into the season’s opening.",
+      "ja": "天公生は正月九日で、玉皇大帝の誕辰を祝います。潮汕の家では夜を通して斎果と香燭を整え、子の刻前後に天公を拝み、三牲または精進を供え、爆竹を鳴らします。一年の計は春にあり、この夜に天への敬意を歳始めに記します。",
+      "ko": "천공생은 정월 초아흐레로, 옥황대제의 탄신을 경하합니다. 조산 집안은 밤새 재과와 향촉을 준비하고 자시 전후로 천공을 배알하며 삼생이나 청재를 올리고 폭죽을 터뜨립니다. 한 해의 계획은 봄에 있으니, 이 밤 하늘에 대한 공경을 세수에 적습니다.",
+      "vi": "Sinh nhật Ngọc Hoàng nhằm mùng chín tháng Giêng. Nhà Triều Sán thâu đêm sửa trái chay, hương đèn, khoảng giờ Tý bái Thiên Công, bày tam sinh hoặc trai thanh, đốt pháo. Kế cả năm khởi từ mùa xuân; đêm ấy ghi lòng kính trời vào ngày mở cửa năm mới."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Anonymous · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "cs-yinglaoye",
+    "traditionalMonth": 1,
+    "traditionalDay": 11,
+    "color": "#FF9F0A",
+    "image": "/festivals/cs-yinglaoye.webp",
+    "titles": {
+      "zh-CN": "营老爷",
+      "zh-TW": "營老爺",
+      "en": "Ying Laoye Procession",
+      "ja": "営老爷",
+      "ko": "영노야",
+      "vi": "Rước Lão Gia"
+    },
+    "hanzi": {
+      "zh-CN": "营老爷",
+      "zh-TW": "營老爺",
+      "en": "營老爺",
+      "ja": "営老爷",
+      "ko": "營老爺",
+      "vi": "營老爺"
+    },
+    "introductions": {
+      "zh-CN": "营老爷是潮汕「游神正二月」的高潮代表。正月十一前后，乡社抬神巡游，英歌舞开路，潮州大锣鼓震天，沿途摆粿架、行彩桥。神明出巡护境，把冬尽春来的热闹写进街巷。",
+      "zh-TW": "營老爺是潮汕「遊神正二月」的高潮代表。正月十一前後，鄉社抬神巡遊，英歌舞開路，潮州大鑼鼓震天，沿途擺粿架、行彩橋。神明出巡護境，把冬盡春來的熱鬧寫進街巷。",
+      "en": "Ying Laoye is a high point of Chaoshan’s first- and second-month deity processions. Around the eleventh of the first month, villages carry gods through the streets; Yingge dance clears the way, Chaozhou gongs and drums roar, and neighbors set kueh stands and walk decorated bridges. The gods tour to guard the land, writing spring’s return into every lane.",
+      "ja": "営老爷は潮汕の「正二月の遊神」を代表する高潮です。正月十一日前後、郷社が神を舁いて巡り、英歌舞が道を開き、潮州の大鑼鼓が響き、道々に粿棚を出し彩橋を渡ります。神が出巡して境を護り、冬の終わりと春の賑わいを街に記します。",
+      "ko": "영노야는 조산 「정월·이월 유신」의 절정을 대표합니다. 정월 열하루 전후 마을이 신을 메고 순행하고, 영가무가 길을 열며 조주 큰 징과 북이 울리고, 길가에 떡 시렁을 놓고 채색 다리를 건넙니다. 신이 경계를 지키러 나와, 겨울이 가고 봄이 오는 흥성함을 골목에 적습니다.",
+      "vi": "Rước Lão Gia là cao trào «du thần tháng Giêng–tháng Hai» ở Triều Sán. Khoảng mùng mười một tháng Giêng, làng khiêng thần tuần du, điệu Anh Ca mở đường, trống chiêng Triều Châu vang dậy, dọc đường bày kệ bánh, đi cầu màu. Thần xuất tuần hộ cảnh, ghi không khí đông tàn xuân về vào phố làng."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Zoemonday · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "cs-sanshan-1",
+    "traditionalMonth": 2,
+    "traditionalDay": 25,
+    "color": "#BF5AF2",
+    "image": "/festivals/cs-sanshan-1.webp",
+    "titles": {
+      "zh-CN": "三山国王大王诞",
+      "zh-TW": "三山國王大王誕",
+      "en": "First Lord of the Three Mountain Kings",
+      "ja": "三山国王大王誕",
+      "ko": "삼산국왕 대왕탄",
+      "vi": "Đản Đại Vương Tam Sơn"
+    },
+    "hanzi": {
+      "zh-CN": "三山国王大王诞",
+      "zh-TW": "三山國王大王誕",
+      "en": "三山國王大王誕",
+      "ja": "三山国王大王誕",
+      "ko": "三山國王大王誕",
+      "vi": "誕大王三山"
+    },
+    "introductions": {
+      "zh-CN": "二月廿五恭祝潮汕本土山神三山国王之巾山大王诞辰。乡庙演戏酬神，备三牲果品，信众祈雨顺年丰、合境平安。三山并祀，大王居中，护一方水土。",
+      "zh-TW": "二月廿五恭祝潮汕本土山神三山國王之巾山大王誕辰。鄉廟演戲酬神，備三牲果品，信眾祈雨順年豐、合境平安。三山並祀，大王居中，護一方水土。",
+      "en": "The twenty-fifth of the second traditional month honors Jinshan, First Lord among Chaoshan’s Three Mountain Kings. Village temples stage opera, set meat and fruit offerings, and pray for timely rain, good harvests and peace. The three mountains are worshipped together; the First Lord stands at the center, guarding local land and water.",
+      "ja": "二月二十五日は潮汕の山神・三山国王のうち巾山大王の誕辰です。郷廟で芝居を演じ神に報い、三牲と果物を備え、雨順と豊年、境の平安を祈ります。三山を並び祀り、大王が中央にあって水土を護ります。",
+      "ko": "이월 스무닷샛날은 조산 산신 삼산국왕 가운데 건산 대왕의 탄신입니다. 마을 사당에서 연희로 신에 보답하고 삼생과 과일을 올리며 우순풍년과 온 경내의 평안을 빕니다. 세 산을 함께 모시고 대왕이 가운데서 토지를 지킵니다.",
+      "vi": "Mùng hai mươi lăm tháng Hai kính đản Đại Vương Cân Sơn trong Tam Sơn Quốc Vương — thần núi bản địa Triều Sán. Miếu làng diễn tuồng đáp thần, bày tam sinh trái cây, cầu mưa thuận năm được mùa và bình an cả cảnh. Ba núi thờ chung, Đại Vương ở giữa hộ đất nước một phương."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "三猎 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "cs-taiyanggong",
+    "traditionalMonth": 3,
+    "traditionalDay": 19,
+    "color": "#FF9F0A",
+    "image": "/festivals/cs-taiyanggong.webp",
+    "titles": {
+      "zh-CN": "太阳公生",
+      "zh-TW": "太陽公生",
+      "en": "Birthday of the Sun Lord",
+      "ja": "太陽公生",
+      "ko": "태양공생",
+      "vi": "Sinh nhật Thái Dương Công"
+    },
+    "hanzi": {
+      "zh-CN": "太阳公生",
+      "zh-TW": "太陽公生",
+      "en": "太陽公生",
+      "ja": "太陽公生",
+      "ko": "太陽公生",
+      "vi": "生太陽公"
+    },
+    "introductions": {
+      "zh-CN": "太阳公生在三月十九，是潮汕特有的自然神诞。人家向东方或太阳公神位礼拜，祈风调雨顺、五谷丰登。春尽夏将至，把对日光的感恩写成乡里的节日。",
+      "zh-TW": "太陽公生在三月十九，是潮汕特有的自然神誕。人家向東方或太陽公神位禮拜，祈風調雨順、五穀豐登。春盡夏將至，把對日光的感恩寫成鄉里的節日。",
+      "en": "The Sun Lord’s birthday on the nineteenth of the third traditional month is a Chaoshan nature-deity feast. Families bow toward the east or the Sun Lord’s tablet, asking for fair weather and full harvests. As spring ends and summer nears, gratitude for daylight becomes a village festival.",
+      "ja": "太陽公生は三月十九日で、潮汕に特有の自然神の誕辰です。家々は東方または太陽公の神位に拝し、風雨順調と五穀豊穣を祈ります。春が尽き夏が近づくころ、日光への感謝が郷里の祭りになります。",
+      "ko": "태양공생은 삼월 열아흐레로, 조산에 특유한 자연신 탄신입니다. 집집마다 동쪽이나 태양공 신위를 배알하며 풍조우순과 오곡풍등을 빕니다. 봄이 다하고 여름이 가까울 때, 햇살에 대한 감사가 마을 명절이 됩니다.",
+      "vi": "Sinh nhật Thái Dương Công nhằm mười chín tháng Ba — thần tự nhiên đặc hữu Triều Sán. Nhà hướng đông hoặc bài vị Thái Dương Công mà lạy, cầu gió hòa mưa thuận, ngũ cốc được mùa. Xuân tàn hè gần, lòng cảm ơn ánh mặt trời thành lễ hội làng."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Polar1 · CC BY 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "cs-mazu",
+    "traditionalMonth": 3,
+    "traditionalDay": 23,
+    "color": "#64D2FF",
+    "image": "/festivals/cs-mazu.webp",
+    "titles": {
+      "zh-CN": "妈祖生",
+      "zh-TW": "媽祖生",
+      "en": "Mazu’s Birthday",
+      "ja": "媽祖生",
+      "ko": "마조생",
+      "vi": "Sinh nhật Thiên Hậu"
+    },
+    "hanzi": {
+      "zh-CN": "妈祖生",
+      "zh-TW": "媽祖生",
+      "en": "媽祖生",
+      "ja": "媽祖生",
+      "ko": "媽祖生",
+      "vi": "生媽祖"
+    },
+    "introductions": {
+      "zh-CN": "妈祖生在三月廿三，沿海渔民最盛大的神诞之一。天后宫演戏酬神，备香花、三牲，祈航海平安、渔获丰饶。潮汕「做妈生」把对海神的信赖写进春末的潮声里。",
+      "zh-TW": "媽祖生在三月廿三，沿海漁民最盛大的神誕之一。天后宮演戲酬神，備香花、三牲，祈航海平安、漁獲豐饒。潮汕「做媽生」把對海神的信賴寫進春末的潮聲裡。",
+      "en": "Mazu’s birthday on the twenty-third of the third traditional month is among coastal fishers’ greatest deity feasts. Tianhou temples stage opera, offer flowers and meat, and pray for safe voyages and rich catches. Chaoshan “doing Mazu’s birthday” writes trust in the sea goddess into the late-spring tide.",
+      "ja": "媽祖生は三月二十三日で、沿海の漁民にとって最も盛大な神誕の一つです。天后宮で芝居を演じ、香花と三牲を備え、航海の無事と豊漁を祈ります。潮汕の「媽生をする」は、海神への信頼を春の終わりの潮騒に記します。",
+      "ko": "마조생은 삼월 스무사흗날로, 연해 어민에게 가장 성대한 신탄 가운데 하나입니다. 천후궁에서 연희로 신에 보답하고 향화·삼생을 올리며 항해 무사와 풍어를 빕니다. 조산의 「마생 지내기」는 해신에 대한 신뢰를 늦봄 파도 소리에 적습니다.",
+      "vi": "Sinh nhật Thiên Hậu nhằm hai mươi ba tháng Ba — một trong những thần đản lớn nhất của ngư dân ven biển. Thiên Hậu cung diễn tuồng đáp thần, bày hương hoa tam sinh, cầu hải trình bình an và cá tôm no đủ. «Làm ngày Mẹ» ở Triều Sán ghi lòng tin thần biển vào tiếng sóng cuối xuân."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "三猎 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "cs-bogong",
+    "traditionalMonth": 3,
+    "traditionalDay": 29,
+    "color": "#AC8E68",
+    "image": "/festivals/cs-bogong.webp",
+    "titles": {
+      "zh-CN": "伯公生",
+      "zh-TW": "伯公生",
+      "en": "Birthday of the Earth Guardian",
+      "ja": "伯公生",
+      "ko": "백공생",
+      "vi": "Sinh nhật Bá Công"
+    },
+    "hanzi": {
+      "zh-CN": "伯公生",
+      "zh-TW": "伯公生",
+      "en": "伯公生",
+      "ja": "伯公生",
+      "ko": "伯公生",
+      "vi": "生伯公"
+    },
+    "introductions": {
+      "zh-CN": "伯公生又称伯爷公生，在三月廿九。村社土地守护神诞辰，乡人备茶酒粿品，扫伯公庙，祈合境安宁、田园顺遂。小庙香烟，护一方烟火。",
+      "zh-TW": "伯公生又稱伯爺公生，在三月廿九。村社土地守護神誕辰，鄉人備茶酒粿品，掃伯公廟，祈合境安寧、田園順遂。小廟香煙，護一方煙火。",
+      "en": "The Earth Guardian’s birthday — also called Master Bo’s day — falls on the twenty-ninth of the third traditional month. Villagers bring tea, wine and kueh, sweep the local shrine, and pray for neighborhood calm and good fields. Incense in a small temple guards everyday hearth fires.",
+      "ja": "伯公生は伯爺公生ともいい、三月二十九日です。村社の土地守護神の誕辰で、郷人は茶酒と粿を備え、伯公廟を掃除し、境の安寧と田園の順調を祈ります。小さな廟の香が、一方の暮らしを護ります。",
+      "ko": "백공생은 백야공생이라고도 하며 삼월 스무아흐레입니다. 마을 토지 수호신의 탄신으로, 향인이 차·술·떡을 올리고 백공묘를 쓸며 경내 안녕과 전원의 순조로움을 빕니다. 작은 사당 향불이 한 동네의 밥불을 지킵니다.",
+      "vi": "Sinh nhật Bá Công còn gọi Bá Gia Công, nhằm hai mươi chín tháng Ba. Đản thần hộ thổ xã thôn; hương dân bày trà rượu bánh, quét miếu Bá Công, cầu cả cảnh yên ổn và ruộng vườn thuận. Hương khói miếu nhỏ hộ bếp lửa một phương."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Outlookxp · CC BY 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "cs-zhusheng",
+    "traditionalMonth": 4,
+    "traditionalDay": 18,
+    "color": "#FF375F",
+    "image": "/festivals/cs-zhusheng.webp",
+    "titles": {
+      "zh-CN": "注生娘娘生",
+      "zh-TW": "注生娘娘生",
+      "en": "Birthday of the Birth Goddess",
+      "ja": "注生娘娘生",
+      "ko": "주생낭낭생",
+      "vi": "Sinh nhật Chúa Sinh"
+    },
+    "hanzi": {
+      "zh-CN": "注生娘娘生",
+      "zh-TW": "注生娘娘生",
+      "en": "注生娘娘生",
+      "ja": "注生娘娘生",
+      "ko": "注生娘娘生",
+      "vi": "生注生娘娘"
+    },
+    "introductions": {
+      "zh-CN": "注生娘娘生在四月十八，祈子护童的神诞。信众备花果、红蛋，求嗣安胎、护佑孩童健康。春末夏初，把对生命的珍重放在娘娘案前。",
+      "zh-TW": "注生娘娘生在四月十八，祈子護童的神誕。信眾備花果、紅蛋，求嗣安胎、護佑孩童健康。春末夏初，把對生命的珍重放在娘娘案前。",
+      "en": "The Birth Goddess’s birthday on the eighteenth of the fourth traditional month is for seeking children and guarding the young. Devotees offer flowers, fruit and red eggs, praying for heirs, safe pregnancy and children’s health. At the turn of spring to summer, care for life is set before her altar.",
+      "ja": "注生娘娘生は四月十八日で、子授けと童児守護の神誕です。信者は花果と赤玉子を備え、継嗣・安胎・子どもの健やかさを祈ります。春の終わりから夏の初め、命を大切にする心を娘娘の案前に置きます。",
+      "ko": "주생낭낭생은 사월 열여드레로, 자손을 빌고 아이를 지키는 신탄입니다. 신도는 꽃·과일·붉은 달을 올리고 후사·안태·어린이 건강을 빕니다. 늦봄 초여름, 생명에 대한 소중함을 낭낭 상 앞에 둡니다.",
+      "vi": "Sinh nhật Chúa Sinh nhằm mười tám tháng Tư — thần đản cầu tự hộ nhi. Tín chúng bày hoa quả, trứng đỏ, cầu nối dõi an thai và trẻ khỏe. Cuối xuân đầu hạ, lòng trân trọng sự sống đặt trước án nương nương."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Auongkinghe · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "cs-wugu",
+    "traditionalMonth": 6,
+    "traditionalDay": 15,
+    "color": "#34C759",
+    "image": "/festivals/cs-wugu.webp",
+    "titles": {
+      "zh-CN": "五谷母生",
+      "zh-TW": "五穀母生",
+      "en": "Birthday of the Grain Mother",
+      "ja": "五穀母生",
+      "ko": "오곡모생",
+      "vi": "Sinh nhật Mẫu Ngũ Cốc"
+    },
+    "hanzi": {
+      "zh-CN": "五谷母生",
+      "zh-TW": "五穀母生",
+      "en": "五穀母生",
+      "ja": "五穀母生",
+      "ko": "五穀母生",
+      "vi": "生五穀母"
+    },
+    "introductions": {
+      "zh-CN": "五谷母生在六月十五，农耕五谷神诞辰。田家备新谷、粿品拜五谷母，祈年丰仓满。盛夏田间，把对土地与粮稼的谢意写成节日。",
+      "zh-TW": "五穀母生在六月十五，農耕五穀神誕辰。田家備新穀、粿品拜五穀母，祈年豐倉滿。盛夏田間，把對土地與糧稼的謝意寫成節日。",
+      "en": "The Grain Mother’s birthday on the fifteenth of the sixth traditional month honors the farming grain deity. Field families offer new grain and kueh, praying for full barns. In high summer fields, thanks for soil and crops becomes a festival.",
+      "ja": "五穀母生は六月十五日で、農耕の五穀神の誕辰です。農家は新穀と粿を備え五穀母を拝み、豊年と倉の満ちを祈ります。盛夏の田で、土と糧への謝意が祭りになります。",
+      "ko": "오곡모생은 유월 보름으로, 농경 오곡신의 탄신입니다. 농가는 햇곡식과 떡을 올려 오곡모를 배알하며 풍년과 곳간 가득을 빕니다. 한여름 들에서 땅과 곡식에 대한 사례가 명절이 됩니다.",
+      "vi": "Sinh nhật Mẫu Ngũ Cốc nhằm rằm tháng Sáu — đản thần ngũ cốc nhà nông. Nhà ruộng bày thóc mới, bánh, bái Mẫu Ngũ Cốc, cầu năm được mùa kho đầy. Giữa hè ngoài đồng, lòng cảm tạ đất và lúa thành lễ hội."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Mo son · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "cs-sanshan-2",
+    "traditionalMonth": 6,
+    "traditionalDay": 25,
+    "color": "#AF52DE",
+    "image": "/festivals/cs-sanshan-2.webp",
+    "titles": {
+      "zh-CN": "三山国王二王诞",
+      "zh-TW": "三山國王二王誕",
+      "en": "Second Lord of the Three Mountain Kings",
+      "ja": "三山国王二王誕",
+      "ko": "삼산국왕 이왕탄",
+      "vi": "Đản Nhị Vương Tam Sơn"
+    },
+    "hanzi": {
+      "zh-CN": "三山国王二王诞",
+      "zh-TW": "三山國王二王誕",
+      "en": "三山國王二王誕",
+      "ja": "三山国王二王誕",
+      "ko": "三山國王二王誕",
+      "vi": "誕二王三山"
+    },
+    "introductions": {
+      "zh-CN": "六月廿五恭祝明山二王诞辰。乡庙续香火、演戏酬神，信众祈风雨调和、山乡安泰。三山次第祝寿，二王护岭谷与田畴。",
+      "zh-TW": "六月廿五恭祝明山二王誕辰。鄉廟續香火、演戲酬神，信眾祈風雨調和、山鄉安泰。三山次第祝壽，二王護嶺谷與田疇。",
+      "en": "The twenty-fifth of the sixth traditional month honors Mingshan, Second Lord of the Three Mountain Kings. Temples keep incense burning and stage opera; devotees ask for balanced weather and quiet hill villages. The three lords’ birthdays follow in turn; the Second Lord guards ridges, valleys and fields.",
+      "ja": "六月二十五日は明山二王の誕辰です。郷廟は香火を続け芝居で報い、信者は風雨の調和と山郷の安泰を祈ります。三山が順に寿を祝われ、二王は嶺谷と田畑を護ります。",
+      "ko": "유월 스무닷샛날은 명산 이왕의 탄신입니다. 마을 사당은 향화를 이어 연희로 보답하고, 신도는 비바람 조화를 빌며 산골 마을의 안태를 빕니다. 세 산이 차례로 수연을 받고, 이왕은 산골짜기와 밭을 지킵니다.",
+      "vi": "Mùng hai mươi lăm tháng Sáu kính đản Nhị Vương Minh Sơn. Miếu làng nối hương hỏa, diễn tuồng đáp thần; tín chúng cầu gió mưa điều hòa, miền núi yên. Ba núi lần lượt chúc thọ; Nhị Vương hộ đồi núi và đồng ruộng."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "三猎 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "cs-kaigumen",
+    "traditionalMonth": 7,
+    "traditionalDay": 1,
+    "color": "#8E8E93",
+    "image": "/festivals/cs-kaigumen.webp",
+    "titles": {
+      "zh-CN": "开孤门",
+      "zh-TW": "開孤門",
+      "en": "Opening the Ghost Gate",
+      "ja": "開孤門",
+      "ko": "개고문",
+      "vi": "Mở cửa cô hồn"
+    },
+    "hanzi": {
+      "zh-CN": "开孤门",
+      "zh-TW": "開孤門",
+      "en": "開孤門",
+      "ja": "開孤門",
+      "ko": "開孤門",
+      "vi": "開孤門"
+    },
+    "introductions": {
+      "zh-CN": "开孤门在七月初一，潮汕「孤月」祭孤的起始日。乡里开庙门、设香案，谨慎祭无主孤魂，劝善施食。七月开始，以肃穆与慈悲开启整月的追荐。",
+      "zh-TW": "開孤門在七月初一，潮汕「孤月」祭孤的起始日。鄉里開廟門、設香案，謹慎祭無主孤魂，勸善施食。七月開始，以肅穆與慈悲開啟整月的追薦。",
+      "en": "Opening the Ghost Gate on the first of the seventh traditional month begins Chaoshan’s “orphan month” rites for wandering spirits. Villages open temples, set incense tables, carefully honor unclaimed souls, and urge kindness with food offerings. The seventh month opens in solemn compassion for a month of remembrance.",
+      "ja": "開孤門は七月一日で、潮汕の「孤月」に無縁の霊を祀る始まりです。郷里は廟を開き香案を設け、主なき孤魂を慎んで祭り、施食を勧めます。七月は肃穆と慈悲をもって一月の追薦を始めます。",
+      "ko": "개고문은 칠월 초하루로, 조산 「고월」에 주인 없는 혼을 제사하는 시작일입니다. 마을은 사당을 열고 향안을 차려 무주 고혼을 삼가 제사하며 시식을 권합니다. 칠월은 숙연과 자비로 한 달의 추선을 엽니다.",
+      "vi": "Mở cửa cô hồn nhằm mùng một tháng Bảy — ngày mở đầu «tháng cô» tế cô hồn ở Triều Sán. Làng mở cửa miếu, bày án hương, tế cẩn thận cô hồn vô chủ, khuyến thiện bố thí thực. Tháng Bảy bắt đầu bằng lòng trang nghiêm và từ bi cho cả tháng truy tiến."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Paul Louis · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "cs-chuhuayuan",
+    "traditionalMonth": 7,
+    "traditionalDay": 7,
+    "color": "#FF2D55",
+    "image": "/festivals/cs-chuhuayuan.webp",
+    "titles": {
+      "zh-CN": "出花园·公婆母生",
+      "zh-TW": "出花園·公婆母生",
+      "en": "Leaving the Flower Garden",
+      "ja": "出花園・公婆母生",
+      "ko": "출화원·공파모생",
+      "vi": "Ra vườn hoa · Sinh nhật Công Bà Mẫu"
+    },
+    "hanzi": {
+      "zh-CN": "出花园·公婆母生",
+      "zh-TW": "出花園·公婆母生",
+      "en": "出花園·公婆母生",
+      "ja": "出花園・公婆母生",
+      "ko": "出花園·公婆母生",
+      "vi": "出花園·生公婆母"
+    },
+    "introductions": {
+      "zh-CN": "出花园是潮汕独有的十五虚岁成人礼，多在七月初七「公婆母生」举行。孩子用十二种鲜花浸水沐浴，穿红衣红木屐，拜床神公婆母，咬鸡头，象征告别童年、步入成人。",
+      "zh-TW": "出花園是潮汕獨有的十五虛歲成人禮，多在七月初七「公婆母生」舉行。孩子用十二種鮮花浸水沐浴，穿紅衣紅木屐，拜床神公婆母，咬雞頭，象徵告別童年、步入成人。",
+      "en": "Leaving the Flower Garden is Chaoshan’s unique coming-of-age at about fifteen sui, often on the seventh of the seventh month with the Bed Guardians’ birthday. Children bathe in water with twelve kinds of flowers, wear red clothes and red wooden clogs, bow to the bed gods, and bite a chicken head — marking childhood’s end and adulthood’s start.",
+      "ja": "出花園は潮汕独自の十五歳の成人礼で、多くは七月七日の「公婆母生」に行われます。子は十二種の花の水で身を清め、赤い衣と赤い木履を着け、床神の公婆母を拝み、鶏頭を噛んで童年から成人への区切りとします。",
+      "ko": "출화원은 조산 특유의 열다섯 살 성인례로, 흔히 칠월 칠석 「공파모생」에 올립니다. 아이는 열두 가지 꽃물을 끼얹어 목욕하고 붉은 옷과 붉은 나막신을 신고 침상신 공파모를 배알하며 닭머리를 물어, 동년을 마치고 성인으로 들어감을 표합니다.",
+      "vi": "Ra vườn hoa là lễ thành niên mười lăm tuổi riêng của Triều Sán, thường vào mùng bảy tháng Bảy «sinh nhật Công Bà Mẫu». Trẻ tắm nước mười hai loài hoa, mặc áo đỏ guốc gỗ đỏ, lạy thần giường Công Bà Mẫu, cắn đầu gà — biểu tượng rời tuổi thơ bước vào tuổi trưởng thành."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "phy2525254 · CC BY-SA 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "cs-shigu",
+    "traditionalMonth": 7,
+    "traditionalDay": 15,
+    "color": "#636366",
+    "image": "/festivals/cs-shigu.webp",
+    "titles": {
+      "zh-CN": "中元施孤",
+      "zh-TW": "中元施孤",
+      "en": "Zhongyuan Offering to Lonely Souls",
+      "ja": "中元施孤",
+      "ko": "중원시고",
+      "vi": "Trung nguyên thí cô"
+    },
+    "hanzi": {
+      "zh-CN": "中元施孤",
+      "zh-TW": "中元施孤",
+      "en": "中元施孤",
+      "ja": "中元施孤",
+      "ko": "中元施孤",
+      "vi": "中元施孤"
+    },
+    "introductions": {
+      "zh-CN": "中元施孤在七月十五前后，潮汕大规模摆孤棚、祭孤魂、放焰口。俗多在七月十四或十五举行，以灯火与供品超荐无主亡灵。慎终追远，在夏夜写成乡里的慈悲。",
+      "zh-TW": "中元施孤在七月十五前後，潮汕大規模擺孤棚、祭孤魂、放焰口。俗多在七月十四或十五舉行，以燈火與供品超薦無主亡靈。慎終追遠，在夏夜寫成鄉里的慈悲。",
+      "en": "Zhongyuan Offering to Lonely Souls falls around the fifteenth of the seventh traditional month. Chaoshan villages raise large offering sheds, honor wandering spirits, and hold flame-mouth rites — often on the fourteenth or fifteenth — with lamps and food for unclaimed souls. Remembrance becomes village compassion on a summer night.",
+      "ja": "中元施孤は七月十五日前後。潮汕では大規模に孤棚を設け、孤魂を祭り、焰口を行います。多くは十四日か十五日に、灯火と供物で無縁の霊を超薦します。追遠の心が夏の夜の慈悲になります。",
+      "ko": "중원시고는 칠월 보름 전후입니다. 조산에서는 크게 고붕을 차리고 고혼을 제사하며 염구를 행합니다. 흔히 십사일이나 십오일에 등불과 제물로 무주 망령을 천도합니다. 추원의 마음이 여름밤의 자비가 됩니다.",
+      "vi": "Trung nguyên thí cô quanh rằm tháng Bảy. Triều Sán dựng lều cô lớn, tế cô hồn, phóng Diệm khẩu — thường ngày mười bốn hoặc mười lăm — dùng đèn và lễ vật siêu độ vong vô chủ. Lòng thận chung truy viễn thành từ bi làng trong đêm hè."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "GT#3 · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "cs-guangumen",
+    "traditionalMonth": 7,
+    "traditionalDay": 30,
+    "color": "#8E8E93",
+    "image": "/festivals/cs-guangumen.webp",
+    "titles": {
+      "zh-CN": "关孤门",
+      "zh-TW": "關孤門",
+      "en": "Closing the Ghost Gate",
+      "ja": "関孤門",
+      "ko": "관고문",
+      "vi": "Đóng cửa cô hồn"
+    },
+    "hanzi": {
+      "zh-CN": "关孤门",
+      "zh-TW": "關孤門",
+      "en": "關孤門",
+      "ja": "関孤門",
+      "ko": "關孤門",
+      "vi": "關孤門"
+    },
+    "introductions": {
+      "zh-CN": "关孤门在七月最后一天：小月廿九、大月三十。潮汕「孤月」祭孤至此收束，乡庙关孤门、撤孤棚，送孤魂归位。一整月的追荐，在夏末静静合上。",
+      "zh-TW": "關孤門在七月最後一天：小月廿九、大月三十。潮汕「孤月」祭孤至此收束，鄉廟關孤門、撤孤棚，送孤魂歸位。一整月的追薦，在夏末靜靜合上。",
+      "en": "Closing the Ghost Gate falls on the last day of the seventh traditional month — the twenty-ninth in a short month, the thirtieth in a long one. Chaoshan’s orphan-month rites end as temples shut the gate, take down offering sheds, and send lonely spirits home. A month of remembrance closes quietly at summer’s end.",
+      "ja": "関孤門は七月の末日で、小の月は二十九日、大の月は三十日です。潮汕の「孤月」の祀りはここで収まり、廟は孤門を閉じ孤棚を撤して孤魂を帰します。一月の追薦が夏の終わりに静かに閉じます。",
+      "ko": "관고문은 칠월 마지막 날로, 작은달이면 스무아흐레·큰달이면 서른입니다. 조산 「고월」 제사가 여기서 거두고, 사당은 고문을 닫고 고붕을 철거하며 고혼을 돌려보냅니다. 한 달의 추선이 늦여름에 고요히 닫힙니다.",
+      "vi": "Đóng cửa cô hồn nhằm ngày cuối tháng Bảy: tháng thiếu hai mươi chín, tháng đủ ba mươi. «Tháng cô» Triều Sán kết thúc; miếu đóng cửa cô, dỡ lều cô, tiễn cô hồn về chỗ. Cả tháng truy tiến khép lại lặng lẽ cuối hạ."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {
+      "lastDayOfMonth": 7
+    },
+    "imageCredit": "Radiier · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "cs-baiyueniang",
+    "traditionalMonth": 8,
+    "traditionalDay": 15,
+    "color": "#FFD60A",
+    "image": "/festivals/cs-baiyueniang.webp",
+    "titles": {
+      "zh-CN": "拜月娘",
+      "zh-TW": "拜月娘",
+      "en": "Worshiping the Moon Lady",
+      "ja": "拝月娘",
+      "ko": "배월낭",
+      "vi": "Bái Nương Trăng"
+    },
+    "hanzi": {
+      "zh-CN": "拜月娘",
+      "zh-TW": "拜月娘",
+      "en": "拜月娘",
+      "ja": "拝月娘",
+      "ko": "拜月娘",
+      "vi": "拜月娘"
+    },
+    "introductions": {
+      "zh-CN": "拜月娘在八月十五。潮汕讲究「男不拜月，女不祭灶」，女性主祭月娘，供柚子、芋头、月饼、书册糕，夜间烧瓦塔。秋月之下，把团圆与女德的祝愿叠在一起。",
+      "zh-TW": "拜月娘在八月十五。潮汕講究「男不拜月，女不祭灶」，女性主祭月娘，供柚子、芋頭、月餅、書冊糕，夜間燒瓦塔。秋月之下，把團圓與女德的祝願疊在一起。",
+      "en": "Worshiping the Moon Lady falls on the fifteenth of the eighth traditional month. Chaoshan custom holds “men do not bow to the moon, women do not sacrifice to the stove”: women lead the Moon Lady rite with pomelo, taro, mooncakes and book-shaped cakes, and burn tile pagodas at night. Under the autumn moon, reunion and feminine virtue are wished together.",
+      "ja": "拝月娘は八月十五日。潮汕では「男は月を拝まず、女は竈を祭らず」とし、女性が月娘を主祭し、柚子・里芋・月餅・書冊糕を供え、夜に瓦塔を焼きます。秋の月の下、団らんと女徳の願いが重なります。",
+      "ko": "배월낭은 팔월 보름입니다. 조산에서는 「남자는 달을 배알하지 않고, 여자는 조왕을 제사하지 않는다」 하여, 여성이 월낭을 주관하며 유자·토란·월병·서책고를 올리고 밤에 와탑을 태웁니다. 가을 달 아래 단란과 여덕의 바람이 겹칩니다.",
+      "vi": "Bái Nương Trăng nhằm rằm tháng Tám. Triều Sán giữ «nam không bái nguyệt, nữ không tế táo»: phụ nữ chủ tế Nương Trăng, cúng bưởi, khoai sọ, bánh trung thu, bánh sách, đêm đốt tháp ngói. Dưới trăng thu, đoàn viên và đức nữ chồng lên nhau."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Lybil BER · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "cs-sanshan-3",
+    "traditionalMonth": 9,
+    "traditionalDay": 25,
+    "color": "#5856D6",
+    "image": "/festivals/cs-sanshan-3.webp",
+    "titles": {
+      "zh-CN": "三山国王三王诞",
+      "zh-TW": "三山國王三王誕",
+      "en": "Third Lord of the Three Mountain Kings",
+      "ja": "三山国王三王誕",
+      "ko": "삼산국왕 삼왕탄",
+      "vi": "Đản Tam Vương Tam Sơn"
+    },
+    "hanzi": {
+      "zh-CN": "三山国王三王诞",
+      "zh-TW": "三山國王三王誕",
+      "en": "三山國王三王誕",
+      "ja": "三山国王三王誕",
+      "ko": "三山國王三王誕",
+      "vi": "誕三王三山"
+    },
+    "introductions": {
+      "zh-CN": "九月廿五恭祝独山三王诞辰。秋深山庙香烟续，乡人演戏酬神，祈岁晚平安、山海无恙。三山祝寿至此圆满，护境之意贯全年。",
+      "zh-TW": "九月廿五恭祝獨山三王誕辰。秋深山廟香煙續，鄉人演戲酬神，祈歲晚平安、山海無恙。三山祝壽至此圓滿，護境之意貫全年。",
+      "en": "The twenty-fifth of the ninth traditional month honors Dushan, Third Lord of the Three Mountain Kings. Deep-autumn mountain temples keep incense going; villagers stage opera and pray for a peaceful year-end and safe hills and shores. The three lords’ birthdays are complete; their guardianship runs through the year.",
+      "ja": "九月二十五日は独山三王の誕辰です。秋深い山廟に香が続き、郷人は芝居で報い、歳晩の平安と山海の無事を祈ります。三山の寿がここで円満し、護境の意が一年を貫きます。",
+      "ko": "구월 스무닷샛날은 독산 삼왕의 탄신입니다. 깊은 가을 산사에 향이 이어지고, 향인은 연희로 보답하며 세말 평안과 산해 무사를 빕니다. 세 산의 수연이 여기서 원만해지고, 호경의 뜻이 한 해를 관통합니다.",
+      "vi": "Mùng hai mươi lăm tháng Chín kính đản Tam Vương Độc Sơn. Miếu núi cuối thu nối hương khói; hương dân diễn tuồng đáp thần, cầu cuối năm bình an, núi biển vô sự. Tam sơn chúc thọ đến đây viên mãn; ý hộ cảnh xuyên suốt cả năm."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "三猎 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "cs-dongjie",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "color": "#5AC8FA",
+    "image": "/festivals/cs-dongjie.webp",
+    "titles": {
+      "zh-CN": "冬节",
+      "zh-TW": "冬節",
+      "en": "Winter Festival",
+      "ja": "冬節",
+      "ko": "동절",
+      "vi": "Tết Đông"
+    },
+    "hanzi": {
+      "zh-CN": "冬节",
+      "zh-TW": "冬節",
+      "en": "冬節",
+      "ja": "冬節",
+      "ko": "冬節",
+      "vi": "節冬"
+    },
+    "introductions": {
+      "zh-CN": "冬节正当节气冬至当日。潮汕俗称「冬节大如年」：祭祖、挂冬纸，全家搓吃冬节圆。一阳初生，把团圆与报本写在一年最短的白昼。",
+      "zh-TW": "冬節正當節氣冬至當日。潮汕俗稱「冬節大如年」：祭祖、掛冬紙，全家搓吃冬節圓。一陽初生，把團圓與報本寫在一年最短的白晝。",
+      "en": "Winter Festival falls on the Winter Solstice solar term. Chaoshan says it is “as great as New Year”: families honor ancestors, hang winter paper charms, and roll and eat winter glutinous-rice balls together. As yang returns, reunion and gratitude are written on the year’s shortest day.",
+      "ja": "冬節は節気の冬至当日です。潮汕では「冬節は年の如く大きい」といい、祖先を祀り冬紙を掛け、一家で冬節圓を搓って食べます。一陽が初めて生じ、団らんと報本を一年でいちばん短い日に記します。",
+      "ko": "동절은 절기 동지 당일입니다. 조산에서는 「동절이 설만큼 크다」 하여 조상을 제사하고 동지를 걸고, 온 가족이 동절원을 비벼 먹습니다. 일양이 처음 돋아, 단란과 보본을 한 해에서 가장 짧은 낮에 적습니다.",
+      "vi": "Tết Đông đúng ngày tiết khí Đông chí. Triều Sán nói «Tết Đông lớn như năm»: tế tổ, treo giấy đông, cả nhà vo viên Tết Đông mà ăn. Một dương sơ sinh; đoàn viên và báo bản ghi trên ngày ngắn nhất trong năm."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "GT#4 · CC0 · Wikimedia Commons",
+    "solarTermIndex": 18
+  },
+  {
+    "id": "cs-shenshangtian",
+    "traditionalMonth": 12,
+    "traditionalDay": 24,
+    "color": "#FF453A",
+    "image": "/festivals/cs-shenshangtian.webp",
+    "titles": {
+      "zh-CN": "神上天",
+      "zh-TW": "神上天",
+      "en": "Gods Ascend to Heaven",
+      "ja": "神上天",
+      "ko": "신상천",
+      "vi": "Thần Thăng Thiên"
+    },
+    "hanzi": {
+      "zh-CN": "神上天",
+      "zh-TW": "神上天",
+      "en": "神上天",
+      "ja": "神上天",
+      "ko": "神上天",
+      "vi": "神上天"
+    },
+    "introductions": {
+      "zh-CN": "神上天在腊月廿四，送灶君与众神上天述职。潮汕烧印有车马轿的「云马云轿」，随后「筅囤」大扫除。送神之后，家家洗净门庭，迎新年。",
+      "zh-TW": "神上天在臘月廿四，送灶君與眾神上天述職。潮汕燒印有車馬轎的「雲馬雲轎」，隨後「筅囤」大掃除。送神之後，家家洗淨門庭，迎新年。",
+      "en": "Gods Ascend to Heaven on the twenty-fourth of the twelfth traditional month sends the Kitchen God and other deities to report in Heaven. Chaoshan burns “cloud horse and sedan” papers printed with carriages, then does a thorough “whisk-the-storehouse” cleaning. After the send-off, every household washes the gate and courtyard for the New Year.",
+      "ja": "神上天は十二月二十四日で、竈君と諸神を天上へ送り述職させます。潮汕では車馬轎の印がある「雲馬雲轎」を焼き、のちに「筅囤」の大掃除をします。送神のあと、家々は門庭を清めて新年を迎えます。",
+      "ko": "신상천은 섣달 스무나흘로, 조왕과 여러 신을 하늘에 보내 직무를 아뢰게 합니다. 조산에서는 수레·말·가마가 찍힌 「운마운교」를 사르고, 이어 「선둔」 대청소를 합니다. 송신 뒤 집집마다 문뜰을 씻어 새해를 맞습니다.",
+      "vi": "Thần Thăng Thiên nhằm hai mươi bốn tháng Chạp — tiễn Táo Quân và chư thần lên trời báo chức. Triều Sán đốt «vân mã vân kiệu» in xe ngựa kiệu, rồi «sẻn đốn» đại tảo trừ. Sau tiễn thần, nhà nhà rửa sạch cửa sân đón năm mới."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Slabain258 · CC BY-SA 4.0 · Wikimedia Commons"
+  }
+]

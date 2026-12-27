@@ -569,6 +569,8 @@ const UI_LABEL_SIDE: Partial<
     "settings.packs.buddhist": "佛教大乘", // Phật giáo Đại thừa
     "settings.packs.daoist": "道教", // Đạo giáo
     "settings.packs.regional": "民間地方華夏", // Dân gian địa phương Hoa Hạ
+    "settings.packs.chaoshan": "潮汕", // Triều Sán
+    "settings.packs.minnanTaiwan": "閩南·臺灣", // Mân Nam · Đài Loan
     "settings.packs.ethnic": "民族少數中國", // Dân tộc thiểu số Trung Quốc
     "category.sanfuShujiu": "數伏與數九",
     "settings.data": "抄留與料",
@@ -611,6 +613,8 @@ const UI_LABEL_SIDE: Partial<
     "settings.packs.buddhist": "大乘佛教",
     "settings.packs.daoist": "道教",
     "settings.packs.regional": "華夏地方民俗",
+    "settings.packs.chaoshan": "潮汕",
+    "settings.packs.minnanTaiwan": "閩南·臺灣",
     "settings.packs.ethnic": "中國少數民族",
     "category.sanfuShujiu": "數伏與數九",
     "settings.data": "資料",
@@ -667,6 +671,8 @@ const UI_LABEL_SIDE: Partial<
     "settings.packs.buddhist": "大乘佛教",
     "settings.packs.daoist": "道教",
     "settings.packs.regional": "華夏 地域 民俗",
+    "settings.packs.chaoshan": "潮汕",
+    "settings.packs.minnanTaiwan": "閩南·臺灣",
     "settings.packs.ethnic": "中國 少數民族",
     "category.sanfuShujiu": "三伏·數九",
     "settings.data": "資料 保管",
