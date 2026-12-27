@@ -10,13 +10,15 @@ import {
 } from "@/lib/db/schema";
 
 describe("Chinese regional folk pack settings", () => {
-  it("defaults packChaoshan and packMinnanTaiwan to false", () => {
+  it("defaults packChaoshan, packMinnanTaiwan, and packHakka to false", () => {
     expect(DEFAULT_SETTINGS.packChaoshan).toBe(false);
     expect(DEFAULT_SETTINGS.packMinnanTaiwan).toBe(false);
+    expect(DEFAULT_SETTINGS.packHakka).toBe(false);
 
     const parsed = SettingsSchema.parse({ id: "app" });
     expect(parsed.packChaoshan).toBe(false);
     expect(parsed.packMinnanTaiwan).toBe(false);
+    expect(parsed.packHakka).toBe(false);
   });
 
   it("loads omitted pack fields as false for backward compatibility", () => {
@@ -29,36 +31,53 @@ describe("Chinese regional folk pack settings", () => {
       showSolarTerms: true,
       showGanZhi: false,
       hanziSideBySide: true,
-      // packChaoshan / packMinnanTaiwan intentionally omitted
+      // packChaoshan / packMinnanTaiwan / packHakka intentionally omitted
     });
     expect(parsed.packChaoshan).toBe(false);
     expect(parsed.packMinnanTaiwan).toBe(false);
+    expect(parsed.packHakka).toBe(false);
   });
 
-  it("persists toggled packChaoshan and packMinnanTaiwan through schema parse", () => {
+  it("persists toggled packChaoshan, packMinnanTaiwan, and packHakka through schema parse", () => {
     const toggled = SettingsSchema.parse({
       ...DEFAULT_SETTINGS,
       packChaoshan: true,
       packMinnanTaiwan: true,
+      packHakka: true,
     });
     expect(toggled.packChaoshan).toBe(true);
     expect(toggled.packMinnanTaiwan).toBe(true);
+    expect(toggled.packHakka).toBe(true);
 
     const chaoshanOnly = SettingsSchema.parse({
       ...DEFAULT_SETTINGS,
       packChaoshan: true,
       packMinnanTaiwan: false,
+      packHakka: false,
     });
     expect(chaoshanOnly.packChaoshan).toBe(true);
     expect(chaoshanOnly.packMinnanTaiwan).toBe(false);
+    expect(chaoshanOnly.packHakka).toBe(false);
 
     const minnanOnly = SettingsSchema.parse({
       ...DEFAULT_SETTINGS,
       packChaoshan: false,
       packMinnanTaiwan: true,
+      packHakka: false,
     });
     expect(minnanOnly.packChaoshan).toBe(false);
     expect(minnanOnly.packMinnanTaiwan).toBe(true);
+    expect(minnanOnly.packHakka).toBe(false);
+
+    const hakkaOnly = SettingsSchema.parse({
+      ...DEFAULT_SETTINGS,
+      packChaoshan: false,
+      packMinnanTaiwan: false,
+      packHakka: true,
+    });
+    expect(hakkaOnly.packChaoshan).toBe(false);
+    expect(hakkaOnly.packMinnanTaiwan).toBe(false);
+    expect(hakkaOnly.packHakka).toBe(true);
   });
 
   it("round-trips regional pack toggles through backup JSON", () => {
@@ -66,11 +85,13 @@ describe("Chinese regional folk pack settings", () => {
       ...DEFAULT_SETTINGS,
       packChaoshan: true,
       packMinnanTaiwan: true,
+      packHakka: true,
     });
     const json = JSON.stringify(buildBackupPayload(settings, []), null, 2);
     const restored = parseBackupJson(json);
     expect(restored.settings.packChaoshan).toBe(true);
     expect(restored.settings.packMinnanTaiwan).toBe(true);
+    expect(restored.settings.packHakka).toBe(true);
   });
 
   it("finalizeSettings leaves regional pack toggles unchanged", () => {
@@ -79,25 +100,29 @@ describe("Chinese regional folk pack settings", () => {
         ...DEFAULT_SETTINGS,
         packChaoshan: true,
         packMinnanTaiwan: true,
+        packHakka: true,
       }),
     );
     expect(on.packChaoshan).toBe(true);
     expect(on.packMinnanTaiwan).toBe(true);
+    expect(on.packHakka).toBe(true);
 
     const off = finalizeSettings(
       SettingsSchema.parse({
         ...DEFAULT_SETTINGS,
         packChaoshan: false,
         packMinnanTaiwan: false,
+        packHakka: false,
       }),
     );
     expect(off.packChaoshan).toBe(false);
     expect(off.packMinnanTaiwan).toBe(false);
+    expect(off.packHakka).toBe(false);
   });
 });
 
 describe("Festivals tab regional folk Toggle rendering", () => {
-  it("uses Toggle checkboxes for Chaoshan and Minnan Taiwan under regional", () => {
+  it("uses Toggle checkboxes for Chaoshan, Minnan Taiwan, and Hakka under regional", () => {
     const source = readFileSync(
       resolve(__dirname, "../src/components/settings/SettingsSheet.tsx"),
       "utf8",
@@ -113,12 +138,19 @@ describe("Festivals tab regional folk Toggle rendering", () => {
 
     expect(regionalSection).toContain('label("settings.packs.chaoshan")');
     expect(regionalSection).toContain('label("settings.packs.minnanTaiwan")');
+    expect(regionalSection).toContain('label("settings.packs.hakka")');
     expect(regionalSection).toContain('toggle("packChaoshan", v)');
     expect(regionalSection).toContain('toggle("packMinnanTaiwan", v)');
+    expect(regionalSection).toContain('toggle("packHakka", v)');
     expect(regionalSection).toMatch(/<Toggle[\s\S]*settings\.packs\.chaoshan/);
     expect(regionalSection).toMatch(
       /<Toggle[\s\S]*settings\.packs\.minnanTaiwan/,
     );
+    expect(regionalSection).toMatch(/<Toggle[\s\S]*settings\.packs\.hakka/);
+    // Hakka toggle must sit after Minnan·Taiwan inside 华夏地方民俗.
+    expect(
+      regionalSection.indexOf('settings.packs.minnanTaiwan'),
+    ).toBeLessThan(regionalSection.indexOf('settings.packs.hakka'));
     expect(regionalSection).not.toContain("settings.packs.regional.hint");
     expect(regionalSection).not.toContain("settings.packs.buddhist");
     expect(regionalSection).not.toContain("settings.packs.daoist");

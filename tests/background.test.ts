@@ -134,6 +134,7 @@ describe("backup JSON background roundtrip", () => {
         xiaonianDay: 23,
         packEthnic: false,
         packRegional: false,
+        packHakka: false,
         packDaoist: false,
         packBuddhist: false,
       },

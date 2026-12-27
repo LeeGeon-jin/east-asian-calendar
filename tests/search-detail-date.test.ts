@@ -182,12 +182,16 @@ describe("Search → EventDetailSheet date resolution", () => {
     const dongji = getActiveFestivals("kr", {
       packChaoshan: false,
       packMinnanTaiwan: false,
+      packHakka: false,
       packBuddhist: false,
+      packDaoist: false,
     }).find((f) => f.id === "kr-dongji")!;
     const hansik = getActiveFestivals("kr", {
       packChaoshan: false,
       packMinnanTaiwan: false,
+      packHakka: false,
       packBuddhist: false,
+      packDaoist: false,
     }).find((f) => f.id === "kr-hansik")!;
 
     expect(gregorianYmdForFestivalEntry(dongji, TODAY, "kr")).toBe(
