@@ -910,7 +910,13 @@ describe("Settings sheet side-by-side labels", () => {
     ).toBe("일요일 · 日曜日");
     expect(
       formatSettingsLabel("settings.festivals", "전통 역주", "ko", true),
-    ).toBe("전통 역주 · 傳統 曆注");
+    ).toBe("전통 역주 · 傳統曆註");
+    expect(
+      formatSettingsLabel("settings.packs", "확장 명절 묶음", "ko", true),
+    ).toBe("확장 명절 묶음 · 擴張 名節 묶음");
+    expect(
+      formatSettingsLabel("settings.packs.ethnic", "소수민족 명절", "ko", true),
+    ).toBe("소수민족 명절 · 少數民族 名節");
     expect(formatSettingsLabel("settings", "설정", "ko", true)).not.toMatch(
       /[（）()]/,
     );
@@ -926,6 +932,49 @@ describe("Settings sheet side-by-side labels", () => {
     expect(
       formatSettingsLabel("settings.tab.festivals", "Lễ hội", "vi", true),
     ).toBe("Lễ hội · 禮會");
+    expect(
+      formatSettingsLabel(
+        "settings.festivals",
+        "Lịch chú truyền thống",
+        "vi",
+        true,
+      ),
+    ).toBe("Lịch chú truyền thống · 曆注傳統");
+    expect(
+      formatSettingsLabel("settings.packs", "Gói lễ hội mở rộng", "vi", true),
+    ).toBe("Gói lễ hội mở rộng · 包禮會開張");
+    expect(
+      formatSettingsLabel(
+        "settings.packs.ethnic",
+        "Lễ hội dân tộc thiểu số",
+        "vi",
+        true,
+      ),
+    ).toBe("Lễ hội dân tộc thiểu số · 禮會民族少數");
+    expect(
+      formatSettingsLabel(
+        "settings.packs.regional",
+        "Lễ hội địa phương",
+        "vi",
+        true,
+      ),
+    ).toBe("Lễ hội địa phương · 禮會地方");
+    expect(
+      formatSettingsLabel(
+        "settings.packs.daoist",
+        "Lễ hội Đạo giáo",
+        "vi",
+        true,
+      ),
+    ).toBe("Lễ hội Đạo giáo · 禮會道教");
+    expect(
+      formatSettingsLabel(
+        "settings.packs.buddhist",
+        "Lễ hội Phật giáo",
+        "vi",
+        true,
+      ),
+    ).toBe("Lễ hội Phật giáo · 禮會佛教");
     expect(
       formatSettingsLabel("settings.language", "Ngôn ngữ hiển thị", "vi", true),
     ).toBe("Ngôn ngữ hiển thị · 言語顯示");
@@ -950,5 +999,31 @@ describe("Settings sheet side-by-side labels", () => {
     expect(formatSettingsLabel("settings", "Settings", "en", true)).toBe(
       "Settings · 設定",
     );
+  });
+
+  it("settings festival labels stay primary-only when side-by-side is off", () => {
+    expect(
+      formatSettingsLabel("settings.tab.festivals", "명절", "ko", false),
+    ).toBe("명절");
+    expect(
+      formatSettingsLabel("settings.tab.festivals", "Lễ hội", "vi", false),
+    ).toBe("Lễ hội");
+    expect(
+      formatSettingsLabel("settings.festivals", "전통 역주", "ko", false),
+    ).toBe("전통 역주");
+    expect(
+      formatSettingsLabel(
+        "settings.festivals",
+        "Lịch chú truyền thống",
+        "vi",
+        false,
+      ),
+    ).toBe("Lịch chú truyền thống");
+    expect(
+      formatSettingsLabel("settings.packs", "확장 명절 묶음", "ko", false),
+    ).toBe("확장 명절 묶음");
+    expect(
+      formatSettingsLabel("settings.packs", "Gói lễ hội mở rộng", "vi", false),
+    ).toBe("Gói lễ hội mở rộng");
   });
 });

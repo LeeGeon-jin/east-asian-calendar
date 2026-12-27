@@ -478,12 +478,17 @@ const UI_LABEL_SIDE: Partial<
     "settings.theme": "色態交面", // Sắc thái giao diện
     "settings.calendarSystem": "系曆", // Hệ lịch
     "settings.weekStart": "𣈜頭旬", // Ngày đầu tuần
-    "settings.festivals": "曆註傳統", // Lịch chú truyền thống
+    "settings.festivals": "曆注傳統", // Lịch chú truyền thống
     "settings.festivals.solarTerms": "𠄩𨒒四節氣",
     "settings.festivals.ganZhi": "日干支",
     "settings.festivals.hanziSideBySide": "顯示𡨸漢 / 喃雙雙",
     "settings.festivals.sanfuShujiu": "數伏與數九",
     "settings.festivals.rokuyo": "六曜日本",
+    "settings.packs": "包禮會開張", // Gói lễ hội mở rộng
+    "settings.packs.ethnic": "禮會民族少數", // Lễ hội dân tộc thiểu số
+    "settings.packs.regional": "禮會地方", // Lễ hội địa phương
+    "settings.packs.daoist": "禮會道教", // Lễ hội Đạo giáo
+    "settings.packs.buddhist": "禮會佛教", // Lễ hội Phật giáo
     "category.sanfuShujiu": "數伏與數九",
     "settings.data": "抄留與料",
     "settings.background": "形𡋂", // Hình nền — nền=𡋂
@@ -568,7 +573,7 @@ const UI_LABEL_SIDE: Partial<
     "settings.weekStart": "週 始作 曜日",
     "settings.weekStart.monday": "月曜日",
     "settings.weekStart.sunday": "日曜日",
-    "settings.festivals": "傳統 曆注",
+    "settings.festivals": "傳統曆註",
     "settings.festivals.solarTerms": "二十四節氣",
     "settings.festivals.ganZhi": "日干支",
     "settings.festivals.hanziSideBySide": "傳統 漢字 倂記",
