@@ -69,8 +69,7 @@ export const SettingsSchema = z.object({
   packHakka: z.boolean().default(false),
   packGuangfu: z.boolean().default(false),
   packMindong: z.boolean().default(false),
-  packZhenan: z.boolean().default(false),
-  packJiangnan: z.boolean().default(false),
+  packWuyue: z.boolean().default(false),
   packDaoist: z.boolean().default(false),
   packBuddhist: z.boolean().default(false),
   backgroundMode: z.enum(["none", "preset", "upload"]).default("none"),
@@ -103,8 +102,7 @@ export const DEFAULT_SETTINGS: AppSettings = {
   packHakka: false,
   packGuangfu: false,
   packMindong: false,
-  packZhenan: false,
-  packJiangnan: false,
+  packWuyue: false,
   packDaoist: false,
   packBuddhist: false,
   backgroundMode: "none",
@@ -161,6 +159,24 @@ export class CalendarDB extends Dexie {
 
 export const db = typeof indexedDB !== "undefined" ? new CalendarDB() : null;
 
+/**
+ * Map retired Zhenan / Jiangnan toggles onto Wu-Yue before schema parse.
+ * Old IndexedDB rows and backup JSON may still carry packZhenan / packJiangnan;
+ * if either was on, turn packWuyue on. Unknown keys are then stripped by Zod.
+ */
+export function migrateLegacyRegionalPacks(
+  raw: Record<string, unknown>,
+): Record<string, unknown> {
+  const next = { ...raw };
+  const oldOn = next.packZhenan === true || next.packJiangnan === true;
+  if (oldOn && next.packWuyue !== true) {
+    next.packWuyue = true;
+  }
+  delete next.packZhenan;
+  delete next.packJiangnan;
+  return next;
+}
+
 /** Align linked festival toggles after parse / merge (also used by tests). */
 export function finalizeSettings(parsed: AppSettings): AppSettings {
   let next = parsed;
@@ -193,7 +209,7 @@ export async function getSettings(): Promise<AppSettings> {
   if (!db) return DEFAULT_SETTINGS;
   const row = await db.settings.get("app");
   if (!row) return DEFAULT_SETTINGS;
-  const raw = row as Record<string, unknown>;
+  const raw = migrateLegacyRegionalPacks(row as Record<string, unknown>);
   // Old rows omit weekStart — seed from the stored UI locale, not a flat Monday default.
   if (!("weekStart" in raw)) {
     const locale =
@@ -205,7 +221,7 @@ export async function getSettings(): Promise<AppSettings> {
       }),
     );
   }
-  return finalizeSettings(SettingsSchema.parse(row));
+  return finalizeSettings(SettingsSchema.parse(raw));
 }
 
 export async function saveSettings(patch: Partial<AppSettings>): Promise<AppSettings> {
@@ -278,7 +294,12 @@ export function parseBackupJson(raw: string): BackupPayload {
     events?: UserEvent[];
   };
   const settings = data.settings
-    ? SettingsSchema.parse({ ...(data.settings as object), id: "app" })
+    ? SettingsSchema.parse(
+        migrateLegacyRegionalPacks({
+          ...(data.settings as Record<string, unknown>),
+          id: "app",
+        }),
+      )
     : undefined;
   return {
     version: typeof data.version === "number" ? data.version : 1,

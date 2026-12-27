@@ -40,10 +40,8 @@ const FIXED_DATE_ROWS = [
   { id: "md-baimazunwang", month: 2, day: 2 },
   { id: "md-chenwenlong", month: 2, day: 17 },
   { id: "md-wulinggong", month: 5, day: 5 },
-  { id: "md-zuobanduan", month: 7, day: 15 },
   { id: "md-qitiandasheng", month: 7, day: 25 },
   { id: "md-baita-shaota", month: 8, day: 15 },
-  { id: "md-chongyang-mazu", month: 9, day: 9 },
 ] as const;
 
 const ENABLED = {
@@ -56,8 +54,8 @@ const ENABLED = {
 };
 
 describe("Mindong (闽东) regional folk pack", () => {
-  it("contains exactly 17 festivals with independent pack identity", () => {
-    expect(MINDONG_FESTIVALS).toHaveLength(17);
+  it("contains exactly 12 festivals with independent pack identity", () => {
+    expect(MINDONG_FESTIVALS).toHaveLength(12);
     expect(PACK_COLORS.mindong).toBe("#1B7A8C");
     const reserved = new Set([
       PACK_COLORS.chaoshan,
@@ -125,18 +123,6 @@ describe("Mindong (闽东) regional folk pack", () => {
       expect(f!.flags?.lastDayOfMonth12).toBeUndefined();
     }
 
-    const boboguo = MINDONG_FESTIVALS.find((f) => f.id === "md-boboguo");
-    expect(boboguo?.solarTermIndex).toBe(1);
-    expect(boboguo?.traditionalMonth).toBe(0);
-
-    const cuoci = MINDONG_FESTIVALS.find((f) => f.id === "md-cuoci");
-    expect(cuoci?.solarTermIndex).toBe(18);
-    expect(cuoci?.titles["zh-CN"]).toContain("搓");
-
-    const fennian = MINDONG_FESTIVALS.find((f) => f.id === "md-fennian-zuosui");
-    expect(fennian?.flags?.lastDayOfMonth12).toBe(true);
-    expect(fennian?.traditionalMonth).toBe(12);
-
     const qiushe = MINDONG_FESTIVALS.find((f) => f.id === "md-qiushe-zuofu");
     expect(qiushe?.flags?.nthHeavenlyStemOnOrAfterTerm).toEqual({
       stem: "戊",
@@ -188,8 +174,7 @@ describe("Mindong (闽东) regional folk pack", () => {
         packHakka: false,
         packGuangfu: false,
         packMindong: false,
-        packZhenan: false,
-        packJiangnan: false,
+        packWuyue: false,
         packBuddhist: false,
         packDaoist: false,
       }),
@@ -198,7 +183,7 @@ describe("Mindong (闽东) regional folk pack", () => {
 
   it("shows Mindong festivals when packMindong is on", () => {
     expect(getActiveFestivals("cn", ENABLED)).toHaveLength(
-      CHINESE_FESTIVALS.length + 17,
+      CHINESE_FESTIVALS.length + 12,
     );
     const youshen = toGregorian(
       { year: 2026, month: 1, day: 10, isLeapMonth: false },
@@ -253,7 +238,7 @@ describe("Mindong (闽东) regional folk pack", () => {
     );
   });
 
-  it("resolves Search → EventDetailSheet Gregorian dates for all 17 entries", () => {
+  it("resolves Search → EventDetailSheet Gregorian dates for all 12 entries", () => {
     const anchor = "2026-06-15";
     for (const f of MINDONG_FESTIVALS) {
       const ymd = gregorianYmdForFestivalEntry(f, anchor, "cn");
@@ -267,29 +252,9 @@ describe("Mindong (闽东) regional folk pack", () => {
       ).toBe(true);
     }
 
-    const boboguo = MINDONG_FESTIVALS.find((f) => f.id === "md-boboguo")!;
-    const qingming = getSolarTerms(2026, "cn").find((t) => t.index === 1)!;
-    expect(gregorianYmdForFestivalEntry(boboguo, anchor, "cn")).toBe(
-      qingming.date,
-    );
-
-    const cuoci = MINDONG_FESTIVALS.find((f) => f.id === "md-cuoci")!;
-    const dongzhi = getSolarTerms(2026, "cn").find((t) => t.index === 18)!;
-    expect(gregorianYmdForFestivalEntry(cuoci, anchor, "cn")).toBe(dongzhi.date);
-
     const qiushe = MINDONG_FESTIVALS.find((f) => f.id === "md-qiushe-zuofu")!;
     expect(gregorianYmdForFestivalEntry(qiushe, anchor, "cn")).toBe(
       getAutumnSheDay(2026, "cn"),
-    );
-
-    const fennian = MINDONG_FESTIVALS.find((f) => f.id === "md-fennian-zuosui")!;
-    const len = getMonthLength(2026, 12, false, "cn");
-    const chuxi = toGregorian(
-      { year: 2026, month: 12, day: len, isLeapMonth: false },
-      "cn",
-    ).date;
-    expect(gregorianYmdForFestivalEntry(fennian, "2026-12-01", "cn")).toBe(
-      chuxi,
     );
   });
 

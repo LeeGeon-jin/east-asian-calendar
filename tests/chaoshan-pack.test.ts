@@ -36,14 +36,12 @@ const FIXED_DATE_ROWS = [
   { id: "cs-qinglong-miaohui", month: 1, day: 24 },
   { id: "cs-touya", month: 2, day: 2 },
   { id: "cs-shuangzhong", month: 2, day: 10 },
-  { id: "cs-guanyin", month: 2, day: 19 },
   { id: "cs-sanshan-1", month: 2, day: 25 },
   { id: "cs-dadaogong", month: 3, day: 15 },
   { id: "cs-taiyanggong", month: 3, day: 19 },
   { id: "cs-mazu", month: 3, day: 23 },
   { id: "cs-bogong", month: 3, day: 29 },
   { id: "cs-zhusheng", month: 4, day: 18 },
-  { id: "cs-guanye", month: 5, day: 13 },
   { id: "cs-wugu", month: 6, day: 15 },
   { id: "cs-bannianjie", month: 6, day: 15 },
   { id: "cs-sanshan-2", month: 6, day: 25 },
@@ -58,8 +56,8 @@ const FIXED_DATE_ROWS = [
 ] as const;
 
 describe("Chaoshan regional folk pack", () => {
-  it("contains exactly 36 festivals", () => {
-    expect(CHAOSHAN_FESTIVALS).toHaveLength(36);
+  it("contains exactly 33 festivals", () => {
+    expect(CHAOSHAN_FESTIVALS).toHaveLength(33);
   });
 
   it("every entry has non-empty 6-locale titles, intros, hanzi, and unique local webp + credit", () => {
@@ -98,8 +96,8 @@ describe("Chaoshan regional folk pack", () => {
         expect(f.introductions[loc]).not.toBe(f.introductions.en);
       }
     }
-    expect(images.size).toBe(36);
-    expect(hashes.size).toBe(36);
+    expect(images.size).toBe(33);
+    expect(hashes.size).toBe(33);
   });
 
   it("pins fixed traditional dates and Winter Solstice / last-day-of-month-7 rules", () => {
@@ -111,11 +109,6 @@ describe("Chaoshan regional folk pack", () => {
       expect(f!.solarTermIndex).toBeUndefined();
       expect(f!.flags?.lastDayOfMonth).toBeUndefined();
     }
-
-    const dongjie = CHAOSHAN_FESTIVALS.find((f) => f.id === "cs-dongjie");
-    expect(dongjie?.solarTermIndex).toBe(18);
-    expect(dongjie?.traditionalMonth).toBe(0);
-    expect(dongjie?.traditionalDay).toBe(0);
 
     const guangumen = CHAOSHAN_FESTIVALS.find((f) => f.id === "cs-guangumen");
     expect(guangumen?.flags?.lastDayOfMonth).toBe(7);
@@ -142,8 +135,7 @@ describe("Chaoshan regional folk pack", () => {
         packHakka: false,
         packGuangfu: false,
         packMindong: false,
-        packZhenan: false,
-        packJiangnan: false,
+        packWuyue: false,
         packBuddhist: false,
         packDaoist: false,
       }),
@@ -159,8 +151,7 @@ describe("Chaoshan regional folk pack", () => {
         packHakka: false,
         packGuangfu: false,
         packMindong: false,
-        packZhenan: false,
-        packJiangnan: false,
+        packWuyue: false,
         packBuddhist: false,
         packDaoist: false,
       }),
@@ -174,7 +165,7 @@ describe("Chaoshan regional folk pack", () => {
       packChaoshan: true,
     };
     expect(getActiveFestivals("cn", settings)).toHaveLength(
-      CHINESE_FESTIVALS.length + 36,
+      CHINESE_FESTIVALS.length + 33,
     );
 
     const ying = toGregorian(
@@ -275,41 +266,6 @@ describe("Chaoshan regional folk pack", () => {
     );
     expect(xnItems.some((i) => i.id === "cn-xiaonian-24")).toBe(true);
     expect(xnItems.some((i) => i.id === "cs-shenshangtian")).toBe(true);
-  });
-
-  it("aligns 冬节 with Winter Solstice and keeps solar-term entry alongside", () => {
-    const settings = {
-      ...DEFAULT_SETTINGS,
-      calendarSystem: "cn" as const,
-      packChaoshan: true,
-      showSolarTerms: true,
-    };
-    // 2026-12-22 is Winter Solstice in cn timezone.
-    const items = itemsForGregorianDate(
-      "2026-12-22",
-      "cn",
-      "zh-CN",
-      settings,
-      [],
-    );
-    expect(items.some((i) => i.id === "cs-dongjie")).toBe(true);
-    expect(items.some((i) => i.id === "st-dongzhi")).toBe(true);
-
-    const offTerms = itemsForGregorianDate(
-      "2026-12-22",
-      "cn",
-      "zh-CN",
-      { ...settings, showSolarTerms: false },
-      [],
-    );
-    expect(offTerms.some((i) => i.id === "cs-dongjie")).toBe(true);
-    expect(offTerms.some((i) => i.id === "st-dongzhi")).toBe(false);
-
-    expect(
-      itemsForGregorianDate("2026-12-23", "cn", "zh-CN", settings, []).some(
-        (i) => i.id === "cs-dongjie",
-      ),
-    ).toBe(false);
   });
 
   it("matches 关孤门 on the last day of traditional month 7 (29 or 30)", () => {

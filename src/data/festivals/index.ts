@@ -15,8 +15,7 @@ import minnanTaiwan from "./minnan-taiwan.json";
 import hakka from "./hakka.json";
 import guangfu from "./guangfu.json";
 import mindong from "./mindong.json";
-import zhenan from "./zhenan.json";
-import jiangnan from "./jiangnan.json";
+import wuyue from "./wuyue.json";
 import buddhist from "./buddhist.json";
 import daoist from "./daoist.json";
 import solarTerms from "./solar-terms.json";
@@ -56,15 +55,10 @@ export const MINDONG_FESTIVALS = stampFestivalPack(
   parseAll(mindong as unknown[]),
   "mindong",
 );
-/** Zhenan (浙南山海) folk pack — independent pack identity + East China Sea indigo. */
-export const ZHENAN_FESTIVALS = stampFestivalPack(
-  parseAll(zhenan as unknown[]),
-  "zhenan",
-);
-/** Jiangnan Water Towns folk pack — independent pack identity + moss green accent. */
-export const JIANGNAN_FESTIVALS = stampFestivalPack(
-  parseAll(jiangnan as unknown[]),
-  "jiangnan",
+/** Wu-Yue (吴越) folk pack — independent pack identity + moss green accent. */
+export const WUYUE_FESTIVALS = stampFestivalPack(
+  parseAll(wuyue as unknown[]),
+  "wuyue",
 );
 /** Mahayana Buddhist pack — independent pack identity + saffron accent. */
 export const BUDDHIST_FESTIVALS = stampFestivalPack(
@@ -102,8 +96,7 @@ export function getActiveFestivals(
     | "packHakka"
     | "packGuangfu"
     | "packMindong"
-    | "packZhenan"
-    | "packJiangnan"
+    | "packWuyue"
     | "packBuddhist"
     | "packDaoist"
   >,
@@ -114,8 +107,7 @@ export function getActiveFestivals(
   if (settings.packHakka) out.push(...HAKKA_FESTIVALS);
   if (settings.packGuangfu) out.push(...GUANGFU_FESTIVALS);
   if (settings.packMindong) out.push(...MINDONG_FESTIVALS);
-  if (settings.packZhenan) out.push(...ZHENAN_FESTIVALS);
-  if (settings.packJiangnan) out.push(...JIANGNAN_FESTIVALS);
+  if (settings.packWuyue) out.push(...WUYUE_FESTIVALS);
   if (settings.packBuddhist) out.push(...BUDDHIST_FESTIVALS);
   if (settings.packDaoist) out.push(...DAOIST_FESTIVALS);
   return out;

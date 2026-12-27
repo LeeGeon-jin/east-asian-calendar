@@ -31,7 +31,7 @@ const settings = {
   showRokuyo: true,
   packChaoshan: true,
   packMinnanTaiwan: true,
-  packJiangnan: false,
+  packWuyue: false,
   packHakka: false,
   packGuangfu: false,
   packMindong: false,
@@ -195,22 +195,20 @@ describe("Search → EventDetailSheet date resolution", () => {
     const dongji = getActiveFestivals("kr", {
       packChaoshan: false,
       packMinnanTaiwan: false,
-      packJiangnan: false,
       packHakka: false,
       packGuangfu: false,
       packMindong: false,
-      packZhenan: false,
+      packWuyue: false,
       packBuddhist: false,
       packDaoist: false,
     }).find((f) => f.id === "kr-dongji")!;
     const hansik = getActiveFestivals("kr", {
       packChaoshan: false,
       packMinnanTaiwan: false,
-      packJiangnan: false,
       packHakka: false,
       packGuangfu: false,
       packMindong: false,
-      packZhenan: false,
+      packWuyue: false,
       packBuddhist: false,
       packDaoist: false,
     }).find((f) => f.id === "kr-hansik")!;

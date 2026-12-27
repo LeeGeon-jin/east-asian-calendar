@@ -108,42 +108,6 @@
     "imageCredit": "Interior of Kaiji Yuhuang Temple-01.2024-03-27.jpg · 阿道 · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
-    "id": "mt-yuanxiao",
-    "traditionalMonth": 1,
-    "traditionalDay": 15,
-    "color": "#FF9F0A",
-    "image": "/festivals/mt-yuanxiao.webp",
-    "titles": {
-      "zh-CN": "闽台元宵",
-      "zh-TW": "閩台元宵",
-      "en": "Minnan–Taiwan Lantern Festival",
-      "ja": "閩台元宵",
-      "ko": "민대원소",
-      "vi": "Nguyên tiêu Mân–Đài"
-    },
-    "hanzi": {
-      "zh-CN": "闽台元宵",
-      "zh-TW": "閩台元宵",
-      "en": "閩台元宵",
-      "ja": "閩台元宵",
-      "ko": "閩臺元宵",
-      "vi": "元宵閩臺"
-    },
-    "introductions": {
-      "zh-CN": "正月十五闽台元宵，上元祭天官。平溪放天灯、台南盐水蜂炮、台东炮轰寒单爷、澎湖乞龟等盛景并起，灯火与炮声把上元夜写成两岸共赏的热闹。",
-      "zh-TW": "正月十五閩台元宵，上元祭天官。平溪放天燈、臺南鹽水蜂炮、臺東炮轟寒單爺、澎湖乞龜等盛景並起，燈火與炮聲把上元夜寫成兩岸共賞的熱鬧。",
-      "en": "On the fifteenth of the first traditional month, Minnan–Taiwan marks Shangyuan with offerings to the Heaven Official. Pingxi sky lanterns, Yanshui beehive fireworks in Tainan, Handan Yeh rites in Taitung, and Penghu turtle-begging rise together — lamps and firecrackers fill the night across both shores.",
-      "ja": "正月十五日の閩台元宵は上元に天官を祭ります。平渓の天灯、台南塩水の蜂炮、台東の寒単爺、澎湖の乞亀などが並び立ち、灯火と爆竹が上元の夜を両岸の賑わいにします。",
-      "ko": "정월 보름 민대원소는 상원에 천관을 제사합니다. 평계 천등, 대남 염수 봉포, 대동 한단야, 팽호 걸귀 등 성경이 함께 일어나, 등불과 포성이 상원밤을 양안의 흥성함으로 만듭니다.",
-      "vi": "Rằm tháng Giêng Nguyên tiêu Mân–Đài tế Thiên Quan. Thả đèn trời Bình Khê, pháo ong Diêm Thủy (Đài Nam), lễ Hàn Đơn Gia (Đài Đông), khất quy Bành Hồ… đèn lửa và tiếng pháo viết đêm Thượng Nguyên thành hội vui hai bờ."
-    },
-    "system": "cn",
-    "type": "festival",
-    "isLeapMonth": false,
-    "flags": {},
-    "imageCredit": "Pingxi Sky Lantern Festival 2014 in Taiwan.jpg · Jirka Matousek · CC BY 2.0 · Wikimedia Commons"
-  },
-  {
     "id": "mt-touya",
     "traditionalMonth": 2,
     "traditionalDay": 2,
@@ -358,42 +322,6 @@
     "isLeapMonth": false,
     "flags": {},
     "imageCredit": "Dajia Dajia Mazu Temple 1.jpg · Zairon · CC BY-SA 4.0 · Wikimedia Commons"
-  },
-  {
-    "id": "mt-chenghuang",
-    "traditionalMonth": 5,
-    "traditionalDay": 13,
-    "color": "#FF9F0A",
-    "image": "/festivals/mt-chenghuang.webp",
-    "titles": {
-      "zh-CN": "霞海城隍祭",
-      "zh-TW": "霞海城隍祭",
-      "en": "Xiahai City God Festival",
-      "ja": "霞海城隍祭",
-      "ko": "하해성황제",
-      "vi": "Tế Thành Hoàng Hà Hải"
-    },
-    "hanzi": {
-      "zh-CN": "霞海城隍祭",
-      "zh-TW": "霞海城隍祭",
-      "en": "霞海城隍祭",
-      "ja": "霞海城隍祭",
-      "ko": "霞海城隍祭",
-      "vi": "祭霞海城隍"
-    },
-    "introductions": {
-      "zh-CN": "五月十三霞海城隍祭。台北俗谚「五月十三，人看人」：大稻埕霞海城隍庙人潮如潮，泉州府城隍信仰亦同日兴盛。盛夏城隍出巡，护境安民。",
-      "zh-TW": "五月十三霞海城隍祭。臺北俗諺「五月十三，人看人」：大稻埕霞海城隍廟人潮如潮，泉州府城隍信仰亦同日興盛。盛夏城隍出巡，護境安民。",
-      "en": "The thirteenth of the fifth traditional month is the Xiahai City God Festival. Taipei says “on 5/13 people watch people”: crowds fill Dihua Street’s Xiahai temple, and Quanzhou prefectural City God rites thrive the same day. Midsummer processions guard the wards and calm the people.",
-      "ja": "五月十三日は霞海城隍祭。台北の俗諺に「五月十三、人看人」とあり、大稻埕の霞海城隍廟に人が溢れ、泉州府城隍の信仰も同日盛んです。盛夏に城隍が出巡し、境を護り民を安んじます。",
-      "ko": "오월 열사흘은 하해성황제입니다. 대북 속담 「오월 십삼, 인간인」처럼 대도정 하해성황묘에 인파가 넘치고, 천주부 성황 신앙도 같은 날 성합니다. 한여름 성황이 순행하여 경계를 지키고 백성을 안도시킵니다.",
-      "vi": "Mười ba tháng Năm tế Thành Hoàng Hà Hải. Tục ngữ Đài Bắc «tháng Năm mười ba, người xem người»: miếu Thành Hoàng Hà Hải Đại Đạo Trình đông nghịt; tín ngưỡng Thành Hoàng phủ Tuyền Châu cũng thịnh cùng ngày. Giữa hè Thành Hoàng xuất tuần, hộ cảnh an dân."
-    },
-    "system": "cn",
-    "type": "festival",
-    "isLeapMonth": false,
-    "flags": {},
-    "imageCredit": "Still Life with Fruit and Napkins - Xiahai City God Temple - Dihua Street - Taipei - Taiwan (40907276983).jpg · Adam Jones from Kelowna, BC, Canada · CC BY-SA 2.0 · Wikimedia Commons"
   },
   {
     "id": "mt-bannian",
@@ -792,41 +720,5 @@
     "isLeapMonth": false,
     "flags": {},
     "imageCredit": "Taiwanese burger .jpg · Misaochan · CC BY-SA 3.0 · Wikimedia Commons"
-  },
-  {
-    "id": "mt-songshen",
-    "traditionalMonth": 12,
-    "traditionalDay": 24,
-    "color": "#FF453A",
-    "image": "/festivals/mt-songshen.webp",
-    "titles": {
-      "zh-CN": "送神日",
-      "zh-TW": "送神日",
-      "en": "Sending Off the Gods",
-      "ja": "送神日",
-      "ko": "송신일",
-      "vi": "Ngày tiễn thần"
-    },
-    "hanzi": {
-      "zh-CN": "送神日",
-      "zh-TW": "送神日",
-      "en": "送神日",
-      "ja": "送神日",
-      "ko": "送神日",
-      "vi": "𣈜送神"
-    },
-    "introductions": {
-      "zh-CN": "送神日在腊月廿四，送灶君与诸神上天述职，随后「清囤」大扫除。门庭洗净，迎正月接神。岁末送驾，把一年的烟火收成清净。",
-      "zh-TW": "送神日在臘月廿四，送灶君與眾神上天述職，隨後「清囤」大掃除。門庭洗淨，迎正月接神。歲末送駕，把一年的煙火收成清淨。",
-      "en": "Sending Off the Gods on the twenty-fourth of the twelfth traditional month sends the Kitchen God and other deities to report in Heaven, then follows with a thorough “clearing the storehouse” cleaning. Gates are washed for the first-month welcome. Year-end farewells turn a year’s hearth smoke into clarity.",
-      "ja": "送神日は十二月二十四日で、竈君と諸神を天上へ送り述職させ、のちに「清囤」の大掃除をします。門庭を清めて正月の接神を迎えます。歳末の送駕が、一年の煙火を清浄に収めます。",
-      "ko": "송신일은 섣달 스무나흘로, 조왕과 여러 신을 하늘에 보내 직무를 아뢰게 한 뒤 「청둔」 대청소를 합니다. 문뜰을 씻어 정월 접신을 맞습니다. 세말 송가가 한 해의 연화를 청정으로 거둡니다.",
-      "vi": "Ngày tiễn thần nhằm hai mươi bốn tháng Chạp — tiễn Táo Quân và chư thần lên trời báo chức, rồi «thanh đốn» đại tảo trừ. Rửa sạch cửa sân đón tiếp thần tháng Giêng. Tiễn giá cuối năm thu khói lửa cả năm thành thanh tịnh."
-    },
-    "system": "cn",
-    "type": "festival",
-    "isLeapMonth": false,
-    "flags": {},
-    "imageCredit": "利澤簡廣惠宮的灶君神像.jpg · Outlookxp · CC BY-SA 4.0 · Wikimedia Commons"
   }
 ]

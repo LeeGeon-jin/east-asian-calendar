@@ -1,0 +1,834 @@
+[
+  {
+    "id": "jn-taibo-miaohui",
+    "traditionalMonth": 1,
+    "traditionalDay": 9,
+    "color": "#5B7B3A",
+    "image": "/festivals/jn-taibo-miaohui.webp",
+    "titles": {
+      "zh-CN": "泰伯祭",
+      "zh-TW": "泰伯祭",
+      "en": "Taibo Offering",
+      "ja": "泰伯祭",
+      "ko": "태백제",
+      "vi": "Thái Bá tế"
+    },
+    "hanzi": {
+      "zh-CN": "泰伯祭",
+      "zh-TW": "泰伯祭",
+      "en": "泰伯祭",
+      "ja": "泰伯祭",
+      "ko": "泰伯祭",
+      "vi": "泰伯祭"
+    },
+    "introductions": {
+      "zh-CN": "无锡泰伯祭在正月初九，集中于梅村、鸿山一带，纪念三让天下的吴泰伯。庙市香火、社戏与行会并陈，入选国家级非遗。乡人拜祖祈福，把江南开埠与礼让之德接到新岁开头。",
+      "zh-TW": "無錫泰伯祭在正月初九，集中於梅村、鴻山一帶，紀念三讓天下的吳泰伯。廟市香火、社戲與行會並陳，入選國家級非遺。鄉人拜祖祈福，把江南開埠與禮讓之德接到新歲開頭。",
+      "en": "The Taibo Offering in Wuxi falls on the ninth of the first traditional month, centered on Meicun and Hongshan, honoring Wu Taibo who thrice yielded the realm. Market stalls, incense, folk plays and guild processions fill the grounds; it is national intangible heritage. Villagers pray to ancestors so Jiangnan’s founding courtesy opens the new year.",
+      "ja": "無錫の泰伯祭は正月九日、梅村・鴻山一帯で呉の泰伯を祀ります。廟市・香火・社戲と行会が並び、国家級の無形文化遺産です。里人は祖を拝して江南開闢の譲りの徳を新しい歳の初めに迎えます。",
+      "ko": "무석 태백제는 정월 초아흐레, 매촌·홍산 일대에서 세 번 양보한 오나라 태백을 기립니다. 묘시와 향화·사희·행회가 함께하며 국가급 무형유산입니다. 마을 사람들은 조상을 拜하며 강남 개척과 예양(禮讓)의 덕을 새 해 머리에 맞습니다.",
+      "vi": "Thái Bá tế ở Vô Tích nhằm mùng chín tháng Giêng, tập trung ở Mai Thôn, Hồng Sơn, tưởng niệm Ngô Thái Bá ba lần nhường thiên hạ. Chợ miếu, hương hỏa, hát xã và hội hàng cùng diễn ra, là di sản văn hóa phi vật thể cấp quốc gia. Dân làng bái tổ cầu phúc, đón đức khai mở Giang Nam và lễ nhượng vào đầu năm mới."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Lingxing Gate, Taibo Temple, Wuxi.jpg · Huanokinhejo · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "zn-chenshisi",
+    "traditionalMonth": 1,
+    "traditionalDay": 14,
+    "color": "#5B7B3A",
+    "image": "/festivals/zn-chenshisi.webp",
+    "titles": {
+      "zh-CN": "陈十四娘娘诞（顺天圣母）",
+      "zh-TW": "陳十四娘娘誕（順天聖母）",
+      "en": "Birthday of Lady Chen the Fourteenth (Holy Mother Shuntian)",
+      "ja": "陳十四娘娘の誕辰（順天聖母）",
+      "ko": "진십사낭낭 탄신(순천성모)",
+      "vi": "Đản Trần Thập Tứ Nương Nương (Thuận Thiên Thánh Mẫu)"
+    },
+    "hanzi": {
+      "zh-CN": "陈十四娘娘诞·顺天圣母",
+      "zh-TW": "陳十四娘娘誕·順天聖母",
+      "en": "陳十四娘娘誕·順天聖母",
+      "ja": "陳十四娘娘誕·順天聖母",
+      "ko": "陳十四娘娘誕·順天聖母",
+      "vi": "誕陳十四娘娘·順天聖母"
+    },
+    "introductions": {
+      "zh-CN": "陈十四娘娘即陈靖姑，尊称顺天圣母，浙南民间奉为护佑妇孺、降妖除疫的女神。相传她生于正月十四之夜，故名「十四」；另有正月十五诞辰之说，温州部分太阴宫即于元宵庆寿，闽东临水夫人诞也多取此日。温州鼓词以「娘娘词」《南游》唱她学法庐山、一路救人，全本须连唱七昼夜，听者彻夜不散。",
+      "zh-TW": "陳十四娘娘即陳靖姑，尊稱順天聖母，浙南民間奉為護佑婦孺、降妖除疫的女神。相傳她生於正月十四之夜，故名「十四」；另有正月十五誕辰之說，溫州部分太陰宮即於元宵慶壽，閩東臨水夫人誕也多取此日。溫州鼓詞以「娘娘詞」《南遊》唱她學法廬山、一路救人，全本須連唱七晝夜，聽者徹夜不散。",
+      "en": "Lady Chen the Fourteenth is Chen Jinggu, honored as Holy Mother Shuntian; in Southern Zhejiang she guards women and children and subdues demons and plague. She is said to have been born on the night of the fourteenth of the first traditional month, hence her name. Another tradition gives the fifteenth, kept by some Taiyin temples in Wenzhou and by many devotees of Lady Linshui in Mindong. Wenzhou drum-singers tell her story in The Southern Journey, a “Lady’s ballad” that takes seven days and nights to perform in full.",
+      "ja": "陳十四娘娘は陳靖姑のことで、順天聖母と尊ばれ、浙南では婦人と子どもを護り妖魔と疫病を鎮める女神として信仰されます。正月十四日の夜に生まれたため「十四」と呼ばれると伝わります。一方で正月十五日を誕辰とする説もあり、温州の一部の太陰宮や閩東の臨水夫人信仰では元宵に寿を祝います。温州鼓詞の「娘娘詞」『南遊』は、廬山で法を学び人々を救う旅を語り、全編を唱えるには七昼夜を要します。",
+      "ko": "진십사낭낭은 곧 진정고로 순천성모라 받들며, 절남에서는 부녀와 아이를 지키고 요괴와 역병을 물리치는 여신으로 섬깁니다. 정월 열나흘 밤에 태어나 「십사」라 불렸다고 전합니다. 한편 정월 보름을 탄신으로 보는 설도 있어, 온주의 일부 태음궁과 민동의 임수부인 신앙에서는 원소절에 축수합니다. 온주 고사의 「낭낭사」 『남유』는 여산에서 법을 배우고 사람을 구한 여정을 노래하며, 온 편을 부르는 데 이레 밤낮이 걸립니다.",
+      "vi": "Trần Thập Tứ Nương Nương tức Trần Tĩnh Cô, tôn hiệu Thuận Thiên Thánh Mẫu, được dân Chiết Nam thờ làm nữ thần che chở phụ nữ, trẻ nhỏ và trừ yêu dẹp dịch. Tương truyền Bà sinh đêm mười bốn tháng Giêng nên có tên «Thập Tứ»; lại có thuyết cho là ngày rằm, nên một số cung Thái Âm ở Ôn Châu và nhiều nơi thờ Lâm Thủy phu nhân ở Mân Đông mừng thọ đúng Nguyên tiêu. Khúc cổ từ «Nam Du» kể chuyện Bà học phép ở Lư Sơn rồi đi cứu người, hát trọn phải bảy ngày bảy đêm."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "快樂小編 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "wy-shisiye",
+    "traditionalMonth": 1,
+    "traditionalDay": 14,
+    "color": "#5B7B3A",
+    "image": "/festivals/wy-shisiye.webp",
+    "imageCredit": "ProjectManhattan · CC BY-SA 3.0 · Wikimedia Commons",
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "titles": {
+      "zh-CN": "十四夜元宵",
+      "zh-TW": "十四夜元宵",
+      "en": "Fourteenth-Night Yuanxiao",
+      "ja": "十四夜元宵",
+      "ko": "십사야원소",
+      "vi": "Nguyên tiêu thập tứ dạ"
+    },
+    "hanzi": {
+      "zh-CN": "十四夜元宵",
+      "zh-TW": "十四夜元宵",
+      "en": "十四夜元宵",
+      "ja": "十四夜元宵",
+      "ko": "十四夜元宵",
+      "vi": "元宵十四夜"
+    },
+    "introductions": {
+      "zh-CN": "十四夜元宵在正月十四。台州人家这一夜搅糟羹，米粉勾芡拌冬笋、香菇、芥菜、肉丁与海味，热腾腾分与邻里，十五再吃甜羹，取先苦后甜之意；宁波石浦、前童、宁海等地则吃汤团、糊辣羹，夜里走桥游灯，把元宵喜庆提前一夜。渔村与古镇灯火相连，吴越岁首灯市在十四夜达到高潮。",
+      "zh-TW": "十四夜元宵在正月十四。台州人家這一夜攪糟羹，米粉勾芡拌冬筍、香菇、芥菜、肉丁與海味，熱騰騰分與鄰里，十五再吃甜羹，取先苦後甜之意；寧波石浦、前童、寧海等地則吃湯團、糊辣羹，夜裏走橋遊燈，把元宵喜慶提前一夜。漁村與古鎮燈火相連，吳越歲首燈市在十四夜達到高潮。",
+      "en": "Fourteenth-Night Yuanxiao falls on the fourteenth of the first traditional month. In Taizhou households stir zaogeng—a savory stew thickened with rice flour and filled with winter bamboo shoots, mushrooms, mustard greens, pork and seafood—and share it hot with neighbors, then eat a sweet version on the fifteenth, bitterness first and sweetness after. In Ningbo’s Shipu, Qiantong and Ninghai, families eat tangyuan and spicy paste-soup, then walk bridges under lanterns, bringing Yuanxiao cheer a night early. Fishing villages and old towns link their lights as the Wu-Yue season’s lantern peak arrives on the fourteenth night.",
+      "ja": "十四夜元宵は正月十四日です。台州ではこの夜、家々が糟羹を煮ます。米の粉でとろみをつけ、冬筍、香菇、芥菜、肉、海の幸を入れて熱いまま隣近所と分け合い、翌十五日には甘い羹を食べて「苦の後に甘さが来る」意を託します。寧波の石浦・前童・寧海などでは湯團や糊辣羹を食べ、夜に橋を渡り提燈を巡り、元宵の祝いを一夜早めます。漁村と古鎮の灯がつながり、呉越の歳首の灯市はこの十四夜に盛りを迎えます。",
+      "ko": "십사야원소는 정월 열나흘입니다. 태주에서는 이날 밤 집집마다 조갱을 쑤어 쌀가루로 걸쭉하게 하고 겨울 죽순·표고·갓·고기와 해물을 넣어 뜨거울 때 이웃과 나누며, 보름에는 단 갱을 먹어 고생 끝에 낙이 온다는 뜻을 담습니다. 영파의 석포·전동·영해 등에서는 탕환과 호랄갱을 먹고 밤에 다리를 건너며 등을 구경하여 원소의 기쁨을 하루 앞당깁니다. 어촌과 고진의 등불이 이어져 오월(吳越) 세수 등시가 열나흘 밤에 절정에 이릅니다.",
+      "vi": "Nguyên tiêu thập tứ dạ nhằm mười bốn tháng Giêng. Ở Thai Châu đêm ấy nhà nhà khuấy canh tao: bột gạo làm sánh, thêm măng đông, nấm hương, rau cải, thịt và đồ biển, múc nóng chia láng giềng; hôm rằm lại ăn canh ngọt, ngụ ý trước đắng sau ngọt. Ở Thạch Phố, Tiền Đồng, Ninh Hải thuộc Ninh Ba, nhà nhà ăn bánh trôi, cháo hồ cay, đêm đi cầu chơi đèn, sớm một đêm niềm vui Nguyên tiêu. Làng chài và cổ trấn nối đèn lửa, chợ đèn đầu năm Ngô Việt lên cao trào vào đêm mười bốn."
+    }
+  },
+  {
+    "id": "zn-panan-chunshe",
+    "traditionalMonth": 1,
+    "traditionalDay": 15,
+    "color": "#5B7B3A",
+    "image": "/festivals/zn-panan-chunshe.webp",
+    "titles": {
+      "zh-CN": "磐安赶茶场·春社",
+      "zh-TW": "磐安趕茶場·春社",
+      "en": "Pan’an Tea-Market Fair: Spring She",
+      "ja": "磐安の趕茶場·春社",
+      "ko": "반안 간다장·춘사",
+      "vi": "Hội trà trường Bàn An · Xuân xã"
+    },
+    "hanzi": {
+      "zh-CN": "磐安赶茶场·春社",
+      "zh-TW": "磐安趕茶場·春社",
+      "en": "磐安趕茶場·春社",
+      "ja": "磐安趕茶場·春社",
+      "ko": "磐安趕茶場·春社",
+      "vi": "趕茶場磐安·春社"
+    },
+    "introductions": {
+      "zh-CN": "磐安玉山古茶场始建于宋，清乾隆年间重修，是少见的古代茶叶交易遗存。当地尊晋代许逊为茶神，相传他曾教山民种茶制茶。每年「赶茶场」分春秋两社，春社定在正月十五：茶农盛装祭茶神，场内演社戏、挂灯笼，各村把亭阁花灯连成长龙，来茶场庙「朝殿」。2008年列入国家级非物质文化遗产，新茶未发，祈愿已先入山。",
+      "zh-TW": "磐安玉山古茶場始建於宋，清乾隆年間重修，是少見的古代茶葉交易遺存。當地尊晉代許遜為茶神，相傳他曾教山民種茶製茶。每年「趕茶場」分春秋兩社，春社定在正月十五：茶農盛裝祭茶神，場內演社戲、掛燈籠，各村把亭閣花燈連成長龍，來茶場廟「朝殿」。2008年列入國家級非物質文化遺產，新茶未發，祈願已先入山。",
+      "en": "The old tea market of Yushan in Pan’an was founded in the Song and rebuilt under the Qianlong Emperor, a rare survivor of the historic tea trade. Local growers revere the Jin-dynasty Daoist Xu Xun as their tea god, for he is said to have taught them to plant and cure tea. The “Tea-Market Fair” meets twice a year; its Spring She falls on the fifteenth of the first traditional month, when growers in festive dress honor the god, operas are staged, and villages link pavilion lanterns into long dragons to pay court at the temple. It became national intangible heritage in 2008. Before the first buds open, the prayers have already gone up the hills.",
+      "ja": "磐安の玉山古茶場は宋代に始まり、清の乾隆年間に重修された、古い茶取引の場を今に伝える貴重な遺構です。土地の人は晋の許遜を茶神と仰ぎ、茶の栽培と製法を教えた恩人と伝えます。「趕茶場」は春秋の二社に分かれ、春社は正月十五日です。茶農は晴れ着で茶神を祀り、場内では社戯が演じられ、村々は亭閣の花灯を龍のように連ねて茶場廟に詣でます。新芽の出る前に、祈りがまず山へ入ります。",
+      "ko": "반안의 옥산 고다장은 송나라 때 세워지고 청나라 건륭 연간에 고쳐 지은, 보기 드문 옛 차 시장 유적입니다. 고장 사람들은 진나라의 허손을 차의 신으로 모시며, 그가 차를 심고 덖는 법을 가르쳤다고 전합니다. 「간다장」은 봄가을 두 차례 열리는데 춘사는 정월 보름입니다. 차 농부들이 고운 옷을 입고 차의 신께 제사하고, 마당에서는 사희를 올리며, 마을마다 누각 모양 꽃등을 용처럼 이어 다장묘에 참배합니다. 새순이 돋기 전에 기원이 먼저 산에 듭니다.",
+      "vi": "Cổ trà trường Ngọc Sơn ở Bàn An dựng từ đời Tống, trùng tu đời Càn Long nhà Thanh, là dấu tích hiếm hoi của chợ trà xưa. Dân nơi đây tôn Hứa Tốn đời Tấn làm thần trà, tương truyền ông từng dạy họ trồng và chế trà. Hội «cản trà trường» mỗi năm có hai kỳ xuân thu, xuân xã vào rằm tháng Giêng: nhà trà mặc áo đẹp tế thần, trong trường diễn tuồng, treo đèn, các làng nối đèn hình đình các thành rồng dài về chầu miếu. Búp trà chưa nhú, lời cầu đã vào núi trước."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "quinn norton · CC BY 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "zn-suichang-banchun",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "color": "#5B7B3A",
+    "image": "/festivals/zn-suichang-banchun.webp",
+    "titles": {
+      "zh-CN": "遂昌班春劝农",
+      "zh-TW": "遂昌班春勸農",
+      "en": "Suichang Spring Proclamation and Farming Rite",
+      "ja": "遂昌の班春勧農",
+      "ko": "수창 반춘권농",
+      "vi": "Ban xuân khuyến nông Toại Xương"
+    },
+    "hanzi": {
+      "zh-CN": "遂昌班春劝农",
+      "zh-TW": "遂昌班春勸農",
+      "en": "遂昌班春勸農",
+      "ja": "遂昌班春勸農",
+      "ko": "遂昌班春勸農",
+      "vi": "班春勸農遂昌"
+    },
+    "introductions": {
+      "zh-CN": "立春时节，遂昌以「班春劝农」开启一年农事。「班」通「颁」，即颁布春令。明万历年间汤显祖任遂昌知县，循例率僚属迎春于郊，祭春神、鞭土牛，向农人分赠春鞭；《牡丹亭·劝农》一出便映着这样的春郊景象。此俗2011年列入国家级非物质文化遗产，2016年随二十四节气列入人类非遗名录。",
+      "zh-TW": "立春時節，遂昌以「班春勸農」開啟一年農事。「班」通「頒」，即頒布春令。明萬曆年間湯顯祖任遂昌知縣，循例率僚屬迎春於郊，祭春神、鞭土牛，向農人分贈春鞭；《牡丹亭·勸農》一出便映著這樣的春郊景象。此俗2011年列入國家級非物質文化遺產，2016年隨二十四節氣列入人類非遺名錄。",
+      "en": "At Beginning of Spring, Suichang opens the farming year with Banchun Quannong: “proclaiming spring and encouraging the plough.” When the playwright Tang Xianzu served as magistrate here in the Wanli reign of the Ming, he led his officers to the fields to honor the spring god, whip the clay ox and hand spring whips to farmers, a scene echoed in the “Encouraging Farming” act of The Peony Pavilion. The rite became national intangible heritage in 2011 and joined UNESCO’s list with the Twenty-Four Solar Terms in 2016.",
+      "ja": "立春のころ、遂昌では「班春勧農」をもって一年の農事を始めます。「班」は「頒」に通じ、春の令を頒布する意です。明の万暦年間、知県を務めた湯顕祖は属僚を率いて郊外に春を迎え、春神を祀り、土牛を鞭打ち、農民に春鞭を贈りました。『牡丹亭』の「勧農」の場にもその春景が映ります。二〇一六年には二十四節気の一部として人類の無形文化遺産に記されました。",
+      "ko": "입춘 무렵 수창에서는 「반춘권농」으로 한 해 농사를 엽니다. 「반」은 널리 편다는 뜻으로, 봄의 영을 반포하고 농사를 권하는 의례입니다. 명나라 만력 연간 수창 지현이던 탕현조는 관속을 이끌고 들에 나가 봄신께 제사하고 흙소를 채찍질하며 농부들에게 봄 채찍을 나누어 주었습니다. 그 정경은 『모란정』의 「권농」 대목에도 비칩니다. 2016년 이십사절기와 함께 인류무형문화유산에 올랐습니다.",
+      "vi": "Tiết Lập xuân, Toại Xương mở đầu vụ mùa bằng lễ «ban xuân khuyến nông», nghĩa là ban bố lệnh xuân và khuyên việc cày cấy. Đời Vạn Lịch nhà Minh, Thang Hiển Tổ làm tri huyện nơi đây, theo lệ dẫn thuộc quan ra đồng tế thần xuân, đánh trâu đất và tặng roi xuân cho nhà nông; cảnh ấy còn in bóng trong hồi «Khuyến nông» của vở Mẫu Đơn Đình. Năm 2016, lễ được ghi danh di sản nhân loại cùng hai mươi bốn tiết khí."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Wellcome Collection · CC BY 4.0 · Wikimedia Commons",
+    "solarTermIndex": 21
+  },
+  {
+    "id": "zn-lanjiefu",
+    "traditionalMonth": 2,
+    "traditionalDay": 1,
+    "color": "#5B7B3A",
+    "image": "/festivals/zn-lanjiefu.webp",
+    "titles": {
+      "zh-CN": "温州拦街福（春祈）",
+      "zh-TW": "溫州攔街福（春祈）",
+      "en": "Wenzhou Lanjiefu Street Blessing (Spring Prayer)",
+      "ja": "温州の攔街福（春祈）",
+      "ko": "온주 난가복(춘기)",
+      "vi": "Lan nhai phúc Ôn Châu (Xuân kỳ)"
+    },
+    "hanzi": {
+      "zh-CN": "温州拦街福·春祈",
+      "zh-TW": "溫州攔街福·春祈",
+      "en": "溫州攔街福·春祈",
+      "ja": "溫州攔街福·春祈",
+      "ko": "溫州攔街福·春祈",
+      "vi": "攔街福溫州·春祈"
+    },
+    "introductions": {
+      "zh-CN": "旧时温州城自二月初一起「拦街福」，由康乐坊开头，各街择日轮值，至三月十五五马街收尾。光绪《永嘉县志》载：「二月朔，通衢设醮禳灾，名拦街福。」街上张布幔、结彩楼、陈花祭，戏台相对「斗台」，百工小吃罗列，春祈、游艺与市集合而为一。抗战前后渐歇，2002年恢复举办，2007年列入浙江省非物质文化遗产。拦住街口，也是想把春天的福气留下。",
+      "zh-TW": "舊時溫州城自二月初一起「攔街福」，由康樂坊開頭，各街擇日輪值，至三月十五五馬街收尾。光緒《永嘉縣志》載：「二月朔，通衢設醮禳災，名攔街福。」街上張布幔、結綵樓、陳花祭，戲台相對「鬥台」，百工小吃羅列，春祈、遊藝與市集合而為一。抗戰前後漸歇，2002年恢復舉辦，2007年列入浙江省非物質文化遺產。攔住街口，也是想把春天的福氣留下。",
+      "en": "From the first of the second traditional month, old Wenzhou began to “bar the street for blessing.” Kangle Lane opened the round and each street took its turn until Wuma Street closed it on the fifteenth of the third. The Guangxu-era Yongjia gazetteer records that “on the first of the second month altars are set in the thoroughfares to avert calamity; this is called Lanjiefu.” Awnings covered the streets, floral offerings were laid out, rival stages played face to face, and stalls of crafts and snacks filled the gaps, so that prayer, theater and market became one. It faded around the War of Resistance, returned in 2002 and joined the provincial heritage list in 2007. To bar the street is to keep spring’s fortune from slipping away.",
+      "ja": "昔の温州城では二月一日から「攔街福」が始まりました。康楽坊を皮切りに街ごとに日を選んで受け持ち、三月十五日の五馬街で納めます。光緒『永嘉県志』は「二月朔、通衢に醮を設けて災を禳う、攔街福と名づく」と記します。街には布幔を張り彩楼を結び、花の祭壇を並べ、向かい合う舞台が芸を競い、職人の品や小吃の店が連なって、春の祈りと芸能と市が一つになりました。抗戦のころ途絶え、二〇〇二年に復活しました。街口を攔るのは、春の福を留めたい心でもあります。",
+      "ko": "옛 온주성에서는 이월 초하루부터 「난가복」을 열었습니다. 강락방에서 시작하여 거리마다 날을 받아 차례로 맡고 삼월 보름 오마가에서 마쳤습니다. 광서 『영가현지』에는 「이월 초하루에 큰길에 초단을 차려 재앙을 물리치니 이름하여 난가복이라」고 적혀 있습니다. 거리에 천막을 치고 채색 누각을 세우며 꽃 제단을 벌이고, 마주 선 무대가 솜씨를 겨루며 장인의 물건과 먹거리가 늘어서 기원과 놀이와 장이 하나가 되었습니다. 항전 무렵 끊겼다가 2002년에 되살아났습니다. 거리를 막는 것은 봄의 복을 붙들려는 마음이기도 합니다.",
+      "vi": "Thành Ôn Châu xưa từ mùng một tháng Hai mở «lan nhai phúc», nghĩa là chặn phố giữ phúc: khởi đầu ở phường Khang Lạc, các phố chọn ngày luân phiên, đến rằm tháng Ba kết ở phố Ngũ Mã. Vĩnh Gia huyện chí đời Quang Tự chép: «Mùng một tháng Hai, lập đàn giữa đường lớn để giải tai ương, gọi là lan nhai phúc». Phố giăng màn vải, kết lầu hoa, bày án hoa, hai sân khấu đối nhau đua tài, hàng khéo và quà quê bày kín, cầu xuân, vui chơi và chợ búa hòa làm một. Hội tắt dần thời kháng chiến, năm 2002 được khôi phục. Chặn đầu phố cũng là muốn giữ phúc xuân ở lại."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "月亮灣 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "jn-xiyumiao",
+    "traditionalMonth": 3,
+    "traditionalDay": 5,
+    "color": "#5B7B3A",
+    "image": "/festivals/jn-xiyumiao.webp",
+    "titles": {
+      "zh-CN": "嬉禹庙",
+      "zh-TW": "嬉禹廟",
+      "en": "Yu Temple Outing",
+      "ja": "嬉禹廟",
+      "ko": "희우묘",
+      "vi": "Hi Vũ miếu"
+    },
+    "hanzi": {
+      "zh-CN": "嬉禹庙",
+      "zh-TW": "嬉禹廟",
+      "en": "嬉禹廟",
+      "ja": "嬉禹廟",
+      "ko": "嬉禹廟",
+      "vi": "嬉禹廟"
+    },
+    "introductions": {
+      "zh-CN": "嬉禹庙在三月初五，绍兴禹陵、禹庙一带民间游庙祭大禹，祈治水安澜。今日公祭大禹陵多在谷雨举行，而民风嬉游仍在暮春。庙前香火与禹迹相望，把越地水德接到春末。",
+      "zh-TW": "嬉禹廟在三月初五，紹興禹陵、禹廟一帶民間遊廟祭大禹，祈治水安瀾。今日公祭大禹陵多在穀雨舉行，而民風嬉遊仍在暮春。廟前香火與禹跡相望，把越地水德接到春末。",
+      "en": "The Yu Temple Outing falls on the fifth of the third traditional month around Shaoxing’s Yu Mausoleum and temple, where people tour and honor Yu the Great for calm waters. Official rites at the mausoleum are often held at Grain Rain today, while popular outings remain in late spring. Incense before the temple faces Yu’s traces so Yue’s water-virtue reaches spring’s end.",
+      "ja": "嬉禹廟は三月五日、紹興の禹陵・禹廟一帯で民が廟を巡り大禹を祀り、治水安瀾を祈ります。いま公祭は多く穀雨に行われますが、民の嬉遊は暮春に残ります。廟前の香火が禹の遺蹟と向かい合い、越地の水徳が春の終わりに届きます。",
+      "ko": "희우묘는 삼월 초닷새, 소흥 우릉·우묘 일대에서 백성이 사당을 돌며 대우를 제사하고 치수 안란을 빕니다. 오늘날 공제는 대개 곡우에 열리지만 민간의 희유는 모춘에 남습니다. 묘전 향화가 우의 유적과 마주하여 월지 수덕이 봄 끝에 닿습니다.",
+      "vi": "Hi Vũ miếu nhằm mùng năm tháng Ba, quanh Vũ Lăng, Vũ Miếu Thiệu Hưng—dân dạo miếu tế Đại Vũ cầu trị thủy yên sóng. Lễ công tế Vũ Lăng nay thường vào Cốc Vũ, còn tục chơi hội vẫn cuối xuân. Hương trước miếu đối dấu Vũ, đức nước đất Việt về với cuối xuân."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Temple of Yu the Great in Shaoxing, Zhejiang, China.jpg · Gisling · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "jn-hanshan-canhua",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "color": "#5B7B3A",
+    "image": "/festivals/jn-hanshan-canhua.webp",
+    "titles": {
+      "zh-CN": "含山蚕花节",
+      "zh-TW": "含山蠶花節",
+      "en": "Hanshan Silkworm Flower Festival",
+      "ja": "含山蚕花節",
+      "ko": "함산잠화절",
+      "vi": "Tiết tàm hoa Hàm Sơn"
+    },
+    "hanzi": {
+      "zh-CN": "含山蚕花节",
+      "zh-TW": "含山蠶花節",
+      "en": "含山蠶花節",
+      "ja": "含山蚕花節",
+      "ko": "含山蠶花節",
+      "vi": "節蠶花含山"
+    },
+    "introductions": {
+      "zh-CN": "含山蚕花节在清明前后，湖州含山与嘉兴桐乡蚕乡举行，为国家级非遗。船队水会、轧蚕花习俗祈蚕桑丰收，青年男女以「轧」热闹求缘。清明水上香火，把江南丝国的春祷接到湖荡。",
+      "zh-TW": "含山蠶花節在清明前後，湖州含山與嘉興桐鄉蠶鄉舉行，為國家級非遺。船隊水會、軋蠶花習俗祈蠶桑豐收，青年男女以「軋」熱鬧求緣。清明水上香火，把江南絲國的春禱接到湖蕩。",
+      "en": "The Hanshan Silkworm Flower Festival and water fair fall around Qingming in Huzhou’s Hanshan and Jiaxing’s Tongxiang silk country—national intangible heritage. Boat processions and “crowding for silkworm flowers” pray for a rich mulberry season; youths seek merry fate in the crush. Qingming incense on the water brings Jiangnan’s silk-land spring prayer to the lakes.",
+      "ja": "含山蚕花節・蚕花水会は清明前後、湖州含山と嘉興桐郷の蚕郷で行われ、国家級の無形文化遺産です。船隊の水会と軋蚕花の俗で蚕桑の豊作を祈り、若者は賑わいの「軋」に縁を求めます。清明の水上の香火が江南絹国の春の祈りを湖蕩に届けます。",
+      "ko": "함산잠화절·잠화수회는 청명 전후, 호주 함산과 가흥 동향 잠향에서 열려 국가급 무형유산입니다. 선대 수회와 압잠화 풍속으로 잠상의 풍작을 빌고, 청년 남녀는 붐비는 「압」에서 인연을 구합니다. 청명 수상의 향화가 강남 실국의 봄 기도를 호탕에 전합니다.",
+      "vi": "Tiết tàm hoa Hàm Sơn·tàm hoa thủy hội vào trước sau Thanh Minh, ở Hàm Sơn Hồ Châu và Đồng Hương Gia Hưng—di sản phi vật thể cấp quốc gia. Đội thuyền thủy hội và tục cấn hoa tằm cầu tằm dâu được mùa; trai gái tìm duyên trong cảnh náo nhiệt. Hương hỏa trên nước Thanh Minh đưa lời cầu xuân xứ lụa Giang Nam đến hồ đầm."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Bombyx mori.jpg · Jancy Merlin · CC BY-SA 4.0 · Wikimedia Commons",
+    "solarTermIndex": 1
+  },
+  {
+    "id": "jn-gashenxian",
+    "traditionalMonth": 4,
+    "traditionalDay": 14,
+    "color": "#5B7B3A",
+    "image": "/festivals/jn-gashenxian.webp",
+    "titles": {
+      "zh-CN": "轧神仙",
+      "zh-TW": "軋神仙",
+      "en": "Crowding the Immortals",
+      "ja": "軋神仙",
+      "ko": "압신선",
+      "vi": "Cấn thần tiên"
+    },
+    "hanzi": {
+      "zh-CN": "轧神仙",
+      "zh-TW": "軋神仙",
+      "en": "軋神仙",
+      "ja": "軋神仙",
+      "ko": "軋神仙",
+      "vi": "軋神仙"
+    },
+    "introductions": {
+      "zh-CN": "苏州轧神仙在四月十四吕洞宾诞，阊门神仙庙一带人山人海，为国家级非遗。百姓「轧」热闹求仙气，买芝草花糕，祈祛病延年。庙会喧声与仙踪传说并传，把吴中春末仙缘接到街巷。",
+      "zh-TW": "蘇州軋神仙在四月十四呂洞賓誕，閶門神仙廟一帶人山人海，為國家級非遺。百姓「軋」熱鬧求仙氣，買芝草花糕，祈祛病延年。廟會喧聲與仙蹤傳說並傳，把吳中春末仙緣接到街巷。",
+      "en": "Suzhou’s Crowding the Immortals falls on the fourteenth of the fourth traditional month—Lü Dongbin’s birthday—around Changmen Immortal Temple, a crush of people and national heritage. Folk “crowd” for immortal aura, buy herb cakes, and pray to ward illness and lengthen years. Fair noise and immortal lore bring Wu’s late-spring fairy fate to the lanes.",
+      "ja": "蘇州軋神仙は四月十四日の呂洞賓誕、閶門神仙廟一帯が人の波で、国家級無形文化遺産です。人々は賑わいの「軋」で仙気を求め芝草花糕を買い、病を払い延年を祈ります。廟会の喧騒と仙跡の伝承が並び、呉中暮春の仙縁が巷に届きます。",
+      "ko": "소주 압신선은 사월 열나흘 여동빈탄, 창문 신선묘 일대가 인산인해로 국가급 무형유산입니다. 백성은 붐비는 「압」으로 선기를 구하고 지초화고를 사며 병을 물리치고 연년을 빕니다. 묘회 떠들썩함과 선적 전설이 함께 전해져 오중 모춘의 선연이 골목에 닿습니다.",
+      "vi": "Cấn thần tiên Tô Châu nhằm mười bốn tháng Tư—đản Lữ Động Tân—quanh Thần Tiên Miếu Xương Môn, người đông nghịt, di sản quốc gia. Dân «cấn» náo nhiệt cầu tiên khí, mua bánh chi thảo, cầu trừ bệnh trường niên. Tiếng hội miếu cùng truyền thuyết tiên tích đưa tiên duyên cuối xuân Ngô Trung về phố."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Hanshan Temple.jpg · Gisling · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "zn-tiantai-nanjie",
+    "traditionalMonth": 5,
+    "traditionalDay": 13,
+    "color": "#5B7B3A",
+    "image": "/festivals/zn-tiantai-nanjie.webp",
+    "titles": {
+      "zh-CN": "天台囡节",
+      "zh-TW": "天台囡節",
+      "en": "Tiantai Daughters’ Day",
+      "ja": "天台の囡節（娘の節句）",
+      "ko": "천태 딸의 날",
+      "vi": "Tết Nữ nhi Thiên Thai"
+    },
+    "hanzi": {
+      "zh-CN": "天台囡节",
+      "zh-TW": "天台囡節",
+      "en": "天台囡節",
+      "ja": "天台囡節",
+      "ko": "天台囡節",
+      "vi": "節女兒天台"
+    },
+    "introductions": {
+      "zh-CN": "天台方言称女儿为「囡」。五月十三，雷峰乡潘岙杨村一带的出嫁女儿携儿带女回娘家，叫作「囡节」。相传元末有女阿娇，与婆家不睦便跑回娘家，父母遂约定只在这一天相聚，平日安心持家，后来乡邻相沿成俗。时值新麦登场，娘家蒸好馒头款待，临别再装一篮让女儿带回夫家，分赠亲邻。2009年列入台州市非物质文化遗产，一笼麦香系着两姓人家的和合。",
+      "zh-TW": "天台方言稱女兒為「囡」。五月十三，雷峰鄉潘岙楊村一帶的出嫁女兒攜兒帶女回娘家，叫作「囡節」。相傳元末有女阿嬌，與婆家不睦便跑回娘家，父母遂約定只在這一天相聚，平日安心持家，後來鄉鄰相沿成俗。時值新麥登場，娘家蒸好饅頭款待，臨別再裝一籃讓女兒帶回夫家，分贈親鄰。2009年列入台州市非物質文化遺產，一籠麥香繫著兩姓人家的和合。",
+      "en": "In the Tiantai dialect a daughter is a nan. On the thirteenth of the fifth traditional month, married daughters around Pan’aoyang village in Leifeng return with their children to their parents’ home. A story from the end of the Yuan tells of a girl named Ajiao who ran home whenever she quarreled with her in-laws, until her parents agreed on this one day for reunion and asked her to keep her new household in peace the rest of the year; neighbors followed suit. The new wheat is just in, so families steam buns for the visit and send a basketful back for the husband’s kin and neighbors. Listed as Taizhou city heritage in 2009, the day binds two families with the scent of fresh wheat.",
+      "ja": "天台の言葉では娘を「囡」と呼びます。五月十三日、雷峰郷の潘岙楊村あたりでは、嫁いだ娘が子を連れて里帰りし、これを「囡節」といいます。元の末、阿嬌という娘が婚家と折り合えぬたびに実家へ逃げ帰るので、両親がこの日だけを再会の日と定め、常は家を守るよう諭したのが始まりと伝わります。ちょうど新麦の取れる頃で、実家は饅頭を蒸して迎え、別れ際には籠に詰めて持たせ、婚家の親族や隣人に分けさせます。麦の香りが両家の和合を結ぶ日です。",
+      "ko": "천태 말에는 딸을 살갑게 이르는 고장 말이 있어 명절 이름도 거기서 왔습니다. 오월 열사흘, 뇌봉향 반오양촌 일대에서는 시집간 딸이 아이들을 데리고 친정에 오는데 이를 딸의 날로 지냅니다. 원나라 말 아교라는 딸이 시댁과 다툴 때마다 친정으로 달려오자, 부모가 이날 하루만 만나기로 하고 평소에는 살림에 마음을 두라 타일렀고, 이웃들이 따라 하며 풍속이 되었다고 합니다. 마침 햇밀이 나는 때라 친정에서는 찐빵을 쪄 대접하고, 헤어질 때 한 바구니 담아 보내 시댁 친척과 이웃에게 나누게 합니다. 밀 냄새가 두 집안의 화목을 잇습니다.",
+      "vi": "Tiếng Thiên Thai có chữ riêng để gọi con gái, tên ngày tết cũng từ đó mà ra. Mười ba tháng Năm, quanh làng Phan Áo Dương thuộc Lôi Phong, con gái đã lấy chồng dắt con về thăm nhà mẹ. Tương truyền cuối đời Nguyên có cô A Kiều hễ bất hòa với nhà chồng là chạy về nhà, cha mẹ bèn hẹn mỗi năm chỉ sum họp ngày này, ngày thường phải yên lòng vun vén gia đình; xóm giềng theo đó thành tục. Đúng lúc lúa mì mới về, nhà mẹ hấp bánh bao thết đãi, khi chia tay lại xếp một giỏ cho con mang về biếu họ hàng, láng giềng bên chồng. Hương lúa mì buộc tình hòa hợp của hai họ."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "RanunculZ · CC0 · Wikimedia Commons"
+  },
+  {
+    "id": "zn-meiyuan-kaili",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "color": "#5B7B3A",
+    "image": "/festivals/zn-meiyuan-kaili.webp",
+    "titles": {
+      "zh-CN": "云和梅源芒种开犁节",
+      "zh-TW": "雲和梅源芒種開犁節",
+      "en": "Yunhe Meiyuan Grain-in-Ear Ploughing Festival",
+      "ja": "雲和梅源の芒種開犁節",
+      "ko": "운화 매원 망종 개리절",
+      "vi": "Tiết khai lê Mang chủng Mai Nguyên Vân Hòa"
+    },
+    "hanzi": {
+      "zh-CN": "梅源芒种开犁节",
+      "zh-TW": "梅源芒種開犁節",
+      "en": "梅源芒種開犁節",
+      "ja": "梅源芒種開犁節",
+      "ko": "梅源芒種開犁節",
+      "vi": "節開犁芒種梅源雲和"
+    },
+    "introductions": {
+      "zh-CN": "芒种一到，云和梅源山区的梯田便等一声「开犁」。此俗又称「牛大王节」，为畲汉两族共同传承：十八村分「纽」轮值，先迎神巡游，至下垟村田头吹响芦苇长号、吼起开山号子，祭神田，以米汤与红酒犒劳耕牛，而后扶犁下水、分食红肉。畲族山歌与汉家山歌隔着层层水田相和，夜里再吃「仙娘饭」。2021年列入国家级非物质文化遗产，为二十四节气补上了芒种一页。",
+      "zh-TW": "芒種一到，雲和梅源山區的梯田便等一聲「開犁」。此俗又稱「牛大王節」，為畲漢兩族共同傳承：十八村分「紐」輪值，先迎神巡遊，至下垟村田頭吹響蘆葦長號、吼起開山號子，祭神田，以米湯與紅酒犒勞耕牛，而後扶犁下水、分食紅肉。畲族山歌與漢家山歌隔著層層水田相和，夜裡再吃「仙娘飯」。2021年列入國家級非物質文化遺產，為二十四節氣補上了芒種一頁。",
+      "en": "When Grain in Ear arrives, the terraced fields of Meiyuan in Yunhe wait for the cry, “Open the plough!” Also called the Ox King Festival, the custom belongs to the She and Han peoples alike. Eighteen villages take turns through a system of host groups; they welcome the gods in procession, then gather at Xiayang’s terraces to blow reed horns, shout the mountain-opening chant, honor the sacred field and treat the oxen to rice broth and red wine. Only then does the first plough enter the water, and red-cooked pork is shared out. She songs and Han songs answer each other across the terraces, and night brings the “Immortal Lady’s meal.” In 2021 it became national intangible heritage, giving Grain in Ear its page among the solar terms.",
+      "ja": "芒種になると、雲和梅源の棚田は「開犁」の一声を待ちます。「牛大王節」とも呼ばれるこの行事は、畲族と漢族がともに受け継いできました。十八の村が当番を分け合い、神を迎えて巡行し、下垟村の田で葦の笛を吹き鳴らし、山開きの掛け声を上げ、神田を祀り、米の汁と紅酒で耕牛をねぎらいます。それから犂を水田に入れ、紅肉を分け合います。畲の山歌と漢の山歌が幾重もの水面を越えて響き合い、夜は「仙娘飯」を囲みます。二〇二一年に国家級無形文化遺産となり、二十四節気に芒種の一頁を加えました。",
+      "ko": "망종이 되면 운화 매원의 다랑논은 「쟁기를 열어라」 하는 한마디를 기다립니다. 「소대왕절」이라고도 하는 이 풍속은 서족과 한족이 함께 이어 온 것입니다. 열여덟 마을이 차례를 나누어 맡아 신을 맞이해 돌고, 하양촌 논머리에서 갈대 나팔을 불고 산을 여는 소리를 외치며 신전에 제사하고, 쌀뜨물 죽과 붉은 술로 소를 위로합니다. 그런 다음 쟁기를 물에 넣고 붉은 고기를 나누어 먹습니다. 서족의 산노래와 한족의 산노래가 겹겹의 무논을 사이에 두고 화답하고, 밤에는 「선낭밥」을 먹습니다. 2021년 국가급 무형문화유산이 되었습니다.",
+      "vi": "Mang chủng về, ruộng bậc thang Mai Nguyên ở Vân Hòa chờ một tiếng hô «mở cày». Tục này còn gọi là tết Ngưu đại vương, do người Xa và người Hán cùng gìn giữ. Mười tám làng luân phiên chủ sự, trước rước thần tuần du, rồi tụ về ruộng làng Hạ Dương thổi kèn sậy, hò mở núi, tế ruộng thần, đem nước cháo và rượu đỏ khao trâu; sau đó mới đưa cày xuống nước, chia nhau thịt đỏ. Sơn ca người Xa và người Hán đối đáp qua từng tầng ruộng nước, đêm về ăn «cơm Tiên Nương». Năm 2021, lễ được ghi danh di sản quốc gia, thêm cho hai mươi bốn tiết khí một trang Mang chủng."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "唐代吉 · CC BY-SA 4.0 · Wikimedia Commons",
+    "solarTermIndex": 5
+  },
+  {
+    "id": "jn-xieyangjie",
+    "traditionalMonth": 6,
+    "traditionalDay": 23,
+    "color": "#5B7B3A",
+    "image": "/festivals/jn-xieyangjie.webp",
+    "titles": {
+      "zh-CN": "谢洋节",
+      "zh-TW": "謝洋節",
+      "en": "Thanking the Sea Festival",
+      "ja": "謝洋節",
+      "ko": "사양절",
+      "vi": "Tạ dương tiết"
+    },
+    "hanzi": {
+      "zh-CN": "谢洋节",
+      "zh-TW": "謝洋節",
+      "en": "謝洋節",
+      "ja": "謝洋節",
+      "ko": "謝洋節",
+      "vi": "謝洋節"
+    },
+    "introductions": {
+      "zh-CN": "渔民谢洋节在六月廿三，舟山岱山、宁波象山渔汛拢洋后祭海酬神「散福」，为国家级非遗。谢龙王、分祭品，庆丰收平安。渔港香火与满舱喜气，把东海收渔之礼接到盛夏。",
+      "zh-TW": "漁民謝洋節在六月廿三，舟山岱山、寧波象山漁汛攏洋後祭海酬神「散福」，為國家級非遺。謝龍王、分祭品，慶豐收平安。漁港香火與滿艙喜氣，把東海收漁之禮接到盛夏。",
+      "en": "Fishers’ Thanking the Sea Festival falls on the twenty-third of the sixth traditional month; after the catch returns at Daishan and Xiangshan, people offer to the sea and “share the blessing”—national heritage. They thank the Dragon King, divide offerings, and celebrate safe plenty. Harbor incense and full holds bring East China Sea closing rites to high summer.",
+      "ja": "漁民謝洋節は六月二十三日、舟山岱山・寧波象山で漁汛が港に戻ったあと海を祀り神に酬いて「散福」し、国家級無形文化遺産です。龍王に謝し供えを分け、豊収と平安を祝います。漁港の香火と満艙の喜びが東海収漁の礼を盛夏に届けます。",
+      "ko": "어민 사양절은 유월 스무사흘, 주산 대산·영파 상산에서 어기가 항구로 모인 뒤 바다를 제사하고 신에 보답하며 「산복」하니 국가급 무형유산입니다. 용왕에 감사하고 제물을 나누어 풍수와 평안을 축하합니다. 어항 향화와 만창 기쁨이 동해 수어의 예를 성하에 전합니다.",
+      "vi": "Tạ dương tiết ngư dân nhằm hai mươi ba tháng Sáu; Đại Sơn Châu Sơn, Tượng Sơn Ninh Ba sau vụ cá về bến tế biển đáp thần «tán phúc»—di sản quốc gia. Tạ Long Vương, chia lễ vật, mừng được mùa bình an. Hương cảng cá và vui đầy khoang đưa lễ thu cá Đông Hải về với giữa hạ."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "A fishery boat in Zhenhai.jpg · Siyuwj · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "jn-hehua-shengri",
+    "traditionalMonth": 6,
+    "traditionalDay": 24,
+    "color": "#5B7B3A",
+    "image": "/festivals/jn-hehua-shengri.webp",
+    "titles": {
+      "zh-CN": "观莲节",
+      "zh-TW": "觀蓮節",
+      "en": "Lotus-Viewing Festival",
+      "ja": "観蓮節",
+      "ko": "관련절",
+      "vi": "Quan liên tiết"
+    },
+    "hanzi": {
+      "zh-CN": "观莲节",
+      "zh-TW": "觀蓮節",
+      "en": "觀蓮節",
+      "ja": "観蓮節",
+      "ko": "觀蓮節",
+      "vi": "觀蓮節"
+    },
+    "introductions": {
+      "zh-CN": "观莲节在六月廿四，苏州葑门荷花荡画船箫鼓赏荷纳凉。莲叶田田、香风满塘，士女出游。水上笙歌与翠盖相映，把盛夏清凉之趣接到葑溪。",
+      "zh-TW": "觀蓮節在六月廿四，蘇州葑門荷花蕩畫船簫鼓賞荷納涼。蓮葉田田、香風滿塘，士女出遊。水上笙歌與翠蓋相映，把盛夏清涼之趣接到葑溪。",
+      "en": "The Lotus-Viewing Festival falls on the twenty-fourth of the sixth traditional month, when boats gather on Suzhou’s Hehua Dang near Fengmen to admire lotus and escape the heat. Broad leaves cover the ponds, fragrance fills the air, and townsfolk go out to enjoy the cool. Songs over the water and emerald canopies bring midsummer clarity to the Fengxi streams.",
+      "ja": "観蓮節は六月二十四日、蘇州葑門の荷花蕩で画船が簫鼓を響かせて蓮を賞で涼をとります。蓮の葉が田のように広がり、香風が塘に満ち、士女が出遊します。水上の笙歌と翠の葉が映え、盛夏の清涼の趣を葑渓に届けます。",
+      "ko": "관련절은 유월 스무나흗, 소주 봉문 하화당에서 화선이 소고를 울리며 연꽃을 보고 더위를 피합니다. 연잎이 밭처럼 펼쳐지고 향기가 못에 가득하며 남녀가 나들이합니다. 물 위 생가와 푸른 잎이 어우러져 한여름의 맑은 시원함을 봉계로 잇습니다.",
+      "vi": "Quan liên tiết nhằm ngày hai mươi bốn tháng Sáu, thuyền họa ở Hà Hoa Đãng cửa Phong Châu Tô thưởng sen tránh nắng. Lá sen như ruộng, hương đầy đầm, sĩ nữ du ngoạn. Tiếng sênh trên nước cùng tán xanh đưa thú thanh lương giữa hè về Phong Khê."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "20090809 Shanghai Zhongshan Park 2745.jpg · Jakub Hałun · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "zn-dashuchuan",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "color": "#5B7B3A",
+    "image": "/festivals/zn-dashuchuan.webp",
+    "titles": {
+      "zh-CN": "椒江送大暑船",
+      "zh-TW": "椒江送大暑船",
+      "en": "Jiaojiang Sending Off the Great Heat Boat",
+      "ja": "椒江の送大暑船",
+      "ko": "초강 대서선 보내기",
+      "vi": "Tiễn thuyền Đại thử Tiêu Giang"
+    },
+    "hanzi": {
+      "zh-CN": "椒江送大暑船",
+      "zh-TW": "椒江送大暑船",
+      "en": "椒江送大暑船",
+      "ja": "椒江送大暑船",
+      "ko": "椒江送大暑船",
+      "vi": "送船大暑椒江"
+    },
+    "introductions": {
+      "zh-CN": "大暑日，椒江葭沚的渔民把一艘彩绘木船送出海口。此俗盛于清同治年间，其时夏疫流行，乡人供奉「五圣」以求驱瘟，俞樾《右台仙馆笔记》已有记述。船仿渔船而作，长约八米，舱中设神龛，备米粮、器用；自小暑迎圣，演戏施粥，至大暑抬船巡街，江边祭海后由渔轮拖至椒江口外，焚化于潮水之上，任其载走暑气与疾疫。2021年列入国家级非物质文化遗产。",
+      "zh-TW": "大暑日，椒江葭沚的漁民把一艘彩繪木船送出海口。此俗盛於清同治年間，其時夏疫流行，鄉人供奉「五聖」以求驅瘟，俞樾《右台仙館筆記》已有記述。船仿漁船而作，長約八公尺，艙中設神龕，備米糧、器用；自小暑迎聖，演戲施粥，至大暑抬船巡街，江邊祭海後由漁輪拖至椒江口外，焚化於潮水之上，任其載走暑氣與疾疫。2021年列入國家級非物質文化遺產。",
+      "en": "On the day of Great Heat, the fishermen of Jiazhi in Jiaojiang send a painted wooden boat out to sea. The custom flourished in the Tongzhi reign of the Qing, when summer epidemics led townsfolk to honor the Five Sages and beg them to carry the sickness off; the scholar Yu Yue recorded it in his notes. Built like a fishing boat about eight meters long, it holds a shrine, grain and household goods. From Lesser Heat the gods are welcomed, operas are played and free porridge is served; on Great Heat the boat is drawn through the streets, honored at the riverside, towed beyond the estuary and burned on the ebbing tide, taking heat and disease with it. It became national intangible heritage in 2021.",
+      "ja": "大暑の日、椒江葭沚の漁民は彩り鮮やかな木の船を海へ送り出します。清の同治年間、夏の疫病に苦しんだ人々が「五聖」を祀って疫を払おうとしたことから盛んになり、俞樾の『右台仙館筆記』にもその様子が記されています。船は漁船に倣って長さ八米ほど、中に神龕を設け、米や道具を積みます。小暑に神を迎え、芝居を演じ粥を振る舞い、大暑には船を引いて街を巡り、川辺で海を祭った後、河口の外へ曳いて引き潮の上で焼き、暑さと病を運び去らせます。二〇二一年に国家級無形文化遺産となりました。",
+      "ko": "대서 날, 초강 가지의 어민들은 곱게 칠한 나무배를 바다로 떠나보냅니다. 청나라 동치 연간 여름 역병이 돌자 사람들이 「오성」을 모시고 병을 쫓아 달라 빌면서 성해졌으며, 유월의 『우태선관필기』에도 그 모습이 적혀 있습니다. 배는 고깃배를 본떠 길이가 세 길 남짓하고, 안에 신감을 두고 곡식과 세간을 싣습니다. 소서부터 신을 맞아 연희를 올리고 죽을 베풀며, 대서에는 배를 끌고 거리를 돈 뒤 강가에서 바다에 제사하고, 어귀 밖으로 끌고 나가 썰물 위에서 태워 더위와 병을 실어 보냅니다. 2021년 국가급 무형문화유산이 되었습니다.",
+      "vi": "Ngày Đại thử, dân chài Gia Chỉ ở Tiêu Giang tiễn một chiếc thuyền gỗ vẽ màu ra cửa biển. Tục thịnh từ đời Đồng Trị nhà Thanh, khi dịch mùa hè hoành hành, dân thờ «Ngũ Thánh» cầu xua ôn dịch; Du Việt đã chép lại trong «Hữu Đài tiên quán bút ký». Thuyền phỏng theo thuyền đánh cá, dài chừng tám thước tây, trong khoang có khám thờ, gạo lương và đồ dùng. Từ Tiểu thử đã đón thần, diễn tuồng, phát cháo; đến Đại thử kéo thuyền qua phố, tế biển bên sông, rồi dong ra ngoài cửa sông đốt trên con nước ròng, chở đi khí nóng và bệnh tật. Năm 2021 lễ được ghi danh di sản quốc gia."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Jesse Hull · CC BY 2.0 · Wikimedia Commons",
+    "solarTermIndex": 8
+  },
+  {
+    "id": "zn-shitang-xiaorenjie",
+    "traditionalMonth": 7,
+    "traditionalDay": 7,
+    "color": "#5B7B3A",
+    "image": "/festivals/zn-shitang-xiaorenjie.webp",
+    "titles": {
+      "zh-CN": "石塘小人节",
+      "zh-TW": "石塘小人節",
+      "en": "Shitang Children’s Festival (Seventh Night)",
+      "ja": "石塘の小人節",
+      "ko": "석당 소인절(아이들의 칠석)",
+      "vi": "Tết Nhi đồng Thạch Đường"
+    },
+    "hanzi": {
+      "zh-CN": "石塘小人节",
+      "zh-TW": "石塘小人節",
+      "en": "石塘小人節",
+      "ja": "石塘小人節",
+      "ko": "石塘小人節",
+      "vi": "節兒童石塘"
+    },
+    "introductions": {
+      "zh-CN": "「小人」在当地话里是孩子。七月初七，温岭石塘、箬山的渔家不说鹊桥，而为十六岁以下的儿女祭拜七娘妈。清晨门前设桌，摆七只酒盅、七色线、糖龟与瓜果，正中供纸扎的彩亭、彩轿，层层缀着戏文泥偶，由祖母或母亲主祭，礼毕焚化。满十六岁那年用更华美的「满金亭」，从此算作成人。此俗由闽南先民带来，已三百余年，2011年列入国家级非物质文化遗产。",
+      "zh-TW": "「小人」在當地話裡是孩子。七月初七，溫嶺石塘、箬山的漁家不說鵲橋，而為十六歲以下的兒女祭拜七娘媽。清晨門前設桌，擺七隻酒盅、七色線、糖龜與瓜果，正中供紙紮的彩亭、彩轎，層層綴著戲文泥偶，由祖母或母親主祭，禮畢焚化。滿十六歲那年用更華美的「滿金亭」，從此算作成人。此俗由閩南先民帶來，已三百餘年，2011年列入國家級非物質文化遺產。",
+      "en": "In local speech xiaoren, “little people,” simply means children. On the seventh of the seventh traditional month, fishing families of Shitang and Ruoshan in Wenling speak less of the magpie bridge than of Mother Seventh, guardian of the young. At dawn a table is set by the door with seven wine cups, seven-colored thread, molded sugar cakes and fruit; at its center stands a paper pavilion or sedan peopled with clay opera figures. A grandmother or mother leads the prayers, and the paper is burned. At sixteen the child receives a grander “full golden pavilion” and is counted grown. Settlers from southern Fujian brought the custom over three centuries ago, and it became national intangible heritage in 2011.",
+      "ja": "「小人」は土地の言葉で子どものことです。七月七日、温嶺の石塘と箬山の漁家は、鵲の橋よりも、十六歳までの子を護る七娘媽を祀ります。早朝、戸口に卓を据え、七つの杯、七色の糸、糖亀と瓜や果物を並べ、中央に紙細工の彩亭や彩轎を供えます。幾重の層には芝居の人物の泥人形が飾られ、祖母や母が祈りを捧げた後に焚き上げます。十六歳の年にはひときわ華やかな「満金亭」を用い、これをもって大人とします。閩南から移り住んだ祖先が伝えて三百年余り、二〇一一年に国家級無形文化遺産となりました。",
+      "ko": "「소인」은 이 고장 말로 아이를 뜻합니다. 칠월 초이레, 온령 석당과 약산의 어부 집에서는 오작교 이야기보다 열여섯 살 아래 자녀를 지켜 주는 칠낭마께 제사하는 일을 앞세웁니다. 새벽에 문 앞에 상을 차려 술잔 일곱, 일곱 빛 실, 거북 모양 단 떡과 과일을 놓고, 가운데에 종이로 만든 채색 정자나 가마를 올립니다. 층층이 연극 인물 흙인형이 꾸며져 있으며, 할머니나 어머니가 빌고 나서 태웁니다. 열여섯이 되는 해에는 더 화려한 「만금정」을 쓰고 그때부터 어른으로 칩니다. 민남에서 온 선조가 전한 지 삼백여 년 된 풍속입니다.",
+      "vi": "Tiếng địa phương gọi trẻ con là «tiểu nhân», nghĩa là người nhỏ. Mùng bảy tháng Bảy, nhà chài Thạch Đường và Nhược Sơn ở Ôn Lĩnh không nhắc cầu Ô Thước mà cúng Thất Nương Mụ, vị thần che chở con cái dưới mười sáu tuổi. Sáng sớm bày bàn trước cửa: bảy chén rượu, chỉ bảy màu, bánh rùa đường, hoa quả, chính giữa là đình giấy, kiệu giấy từng tầng gắn hình nhân vật tuồng nặn bằng đất. Bà hoặc mẹ đứng cúng, xong thì hóa. Năm tròn mười sáu dùng «mãn kim đình» lộng lẫy hơn, từ đó kể là người lớn. Tục do tiền nhân Mân Nam mang tới đã hơn ba trăm năm."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Taiwankengo · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "jn-wangchuanhui",
+    "traditionalMonth": 8,
+    "traditionalDay": 13,
+    "color": "#5B7B3A",
+    "image": "/festivals/jn-wangchuanhui.webp",
+    "titles": {
+      "zh-CN": "江南网船会",
+      "zh-TW": "江南網船會",
+      "en": "Jiangnan Net-Boat Gathering",
+      "ja": "江南網船会",
+      "ko": "강남망선회",
+      "vi": "Giang Nam võng thuyền hội"
+    },
+    "hanzi": {
+      "zh-CN": "江南网船会",
+      "zh-TW": "江南網船會",
+      "en": "江南網船會",
+      "ja": "江南網船会",
+      "ko": "江南網船會",
+      "vi": "江南網船會"
+    },
+    "introductions": {
+      "zh-CN": "江南网船会秋季以八月十三刘王诞为锚，在嘉兴王江泾莲泗荡举行，为国家级非遗；春季清明前后亦有会期。千帆云集、祭刘王祈渔农平安。水上庙会帆影连天，把太湖水乡信仰接到荡上。",
+      "zh-TW": "江南網船會秋季以八月十三劉王誕為錨，在嘉興王江涇蓮泗蕩舉行，為國家級非遺；春季清明前後亦有會期。千帆雲集、祭劉王祈漁農平安。水上廟會帆影連天，把太湖水鄉信仰接到蕩上。",
+      "en": "The Jiangnan Net-Boat Gathering anchors its autumn session on the thirteenth of the eighth traditional month—King Liu’s birthday—at Liansidang, Wangjiangjing, Jiaxing (national heritage); a spring session also falls around Qingming. A thousand sails gather to honor King Liu for fishing and farm safety. Sail shadows on the water fair bring Taihu water-town faith to the marsh.",
+      "ja": "江南網船会の秋は八月十三日の劉王誕を錨とし、嘉興王江涇の蓮泗蕩で行われ国家級無形文化遺産です。春は清明前後にも会期があります。千帆が集まり劉王を祀り漁農の平安を祈ります。水上廟会の帆影が天につらなり、太湖水郷の信仰が蕩に届きます。",
+      "ko": "강남망선회의 가을은 팔월 열사흘 유왕탄을 닻으로 삼아 가흥 왕강경 연사탕에서 열려 국가급 무형유산이며, 봄 청명 전후에도 회기가 있습니다. 천 돛이 모여 유왕을 제사하고 어농의 평안을 빕니다. 수상 묘회의 돛 그림자가 하늘에 이어져 태호 수향의 신앙이 호탕에 닿습니다.",
+      "vi": "Giang Nam võng thuyền hội mùa thu neo ngày mười ba tháng Tám—đản Lưu Vương—tại Liên Tứ Đãng Vương Giang Kinh Gia Hưng (di sản quốc gia); mùa xuân trước sau Thanh Minh cũng có kỳ hội. Nghìn buồm tụ họp tế Lưu Vương cầu bình an ngư nông. Bóng buồm hội miếu trên nước nối trời, tín ngưỡng nước Thái Hồ về với đầm."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Boats on Canal (5695780090).jpg · kevinmcgill from Den Bosch, Netherlands · CC BY-SA 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "zn-fangyan-hugong",
+    "traditionalMonth": 8,
+    "traditionalDay": 13,
+    "color": "#5B7B3A",
+    "image": "/festivals/zn-fangyan-hugong.webp",
+    "titles": {
+      "zh-CN": "胡公大帝祭",
+      "zh-TW": "胡公大帝祭",
+      "en": "Offering to Lord Hu the Great",
+      "ja": "胡公大帝祭",
+      "ko": "호공대제제",
+      "vi": "Tế Hồ Công Đại Đế"
+    },
+    "hanzi": {
+      "zh-CN": "胡公大帝祭",
+      "zh-TW": "胡公大帝祭",
+      "en": "胡公大帝祭",
+      "ja": "胡公大帝祭",
+      "ko": "胡公大帝祭",
+      "vi": "祭胡公大帝"
+    },
+    "introductions": {
+      "zh-CN": "胡公大帝祭在八月十三。胡公名则，北宋永康人，进士出身，历官多地。相传他奏请永免衢、婺两州身丁钱，百姓感德，立庙祀之，尊为「胡公大帝」。八月十三是他的诞辰，方岩庙会自八月初绵延至重阳，以此日前后和九月初九为两次高潮。各村抬「胡公案」上山，罗汉班列阵舞叉弄棍、叠起人塔，十八蝴蝶、九狮图随行献艺。2011年列入国家级非物质文化遗产，「为官一任，造福一方」由此成了山路上的香火。",
+      "zh-TW": "胡公大帝祭在八月十三。胡公名則，北宋永康人，進士出身，歷官多地。相傳他奏請永免衢、婺兩州身丁錢，百姓感德，立廟祀之，尊為「胡公大帝」。八月十三是他的誕辰，方巖廟會自八月初綿延至重陽，以此日前後和九月初九為兩次高潮。各村抬「胡公案」上山，羅漢班列陣舞叉弄棍、疊起人塔，十八蝴蝶、九獅圖隨行獻藝。2011年列入國家級非物質文化遺產，「為官一任，造福一方」由此成了山路上的香火。",
+      "en": "The Offering to Lord Hu the Great falls on the thirteenth of the eighth traditional month. Lord Hu is Hu Ze, a Northern Song official from Yongkang who passed the palace examination and served in many posts. He is remembered for asking the throne to abolish the poll tax of Quzhou and Wuzhou forever, and grateful people raised shrines to him as the Great Emperor Hu. His birthday is the thirteenth of the eighth traditional month; the Fangyan fair runs from early in that month to the Double Ninth, peaking around these two days. Villages carry his shrine up the cliff, Arhat troupes drill with forks and staves and build human towers, and the Eighteen Butterflies and Nine Lions follow. Listed as national intangible heritage in 2011, it turns good government into incense on a mountain path.",
+      "ja": "胡公大帝祭は八月十三日に行われます。胡公は名を則といい、北宋の永康の人で、進士となって各地の官を歴任しました。衢州と婺州の身丁銭を永く免ずるよう奏請したと伝わり、民はその徳を慕って廟を建て「胡公大帝」と仰ぎました。八月十三日はその誕辰です。方巌の廟会は八月初めから重陽まで続き、この日の前後と九月九日に最も賑わいます。村々は胡公の神座を担いで山に登り、羅漢班が叉や棍を振るって陣を組み、人の塔を築き、「十八蝴蝶」や「九獅図」が続きます。二〇一一年に国家級無形文化遺産となり、善政の記憶が山道の香火となっています。",
+      "ko": "호공대제제는 팔월 십삼일에 지냅니다.호공은 이름이 칙이며 북송 때 영강 사람으로, 진사에 올라 여러 고을의 벼슬을 지냈습니다. 구주와 무주의 인두세를 영영 면해 달라고 아뢰었다고 전하여, 백성이 그 덕을 기려 사당을 세우고 「호공대제」로 받들었습니다. 팔월 열사흘이 그의 탄신입니다. 방암 묘회는 팔월 초부터 중양까지 이어지며 이날 앞뒤와 구월 초아흐레에 가장 붐빕니다. 마을마다 호공의 신좌를 메고 산에 오르고, 나한반이 창과 봉을 휘두르며 진을 치고 사람 탑을 쌓으며, 「십팔호접」과 「구사도」가 뒤따릅니다. 2011년 국가급 무형문화유산이 되었습니다.",
+      "vi": "Tế Hồ Công Đại Đế nhằm mười ba tháng Tám. Hồ Công tên Tắc, người Vĩnh Khang đời Bắc Tống, đỗ tiến sĩ, làm quan nhiều nơi. Tương truyền ông dâng sớ xin miễn vĩnh viễn thuế thân cho hai châu Cù, Vụ; dân cảm đức lập miếu thờ, tôn là «Hồ Công Đại Đế». Mười ba tháng Tám là ngày đản của ông; hội Phương Nham kéo từ đầu tháng Tám đến Trùng dương, đông nhất quanh ngày này và mùng chín tháng Chín. Các làng khiêng án thờ Hồ Công lên núi, phường La Hán bày trận múa chĩa múa côn, chồng tháp người, theo sau là điệu «Mười tám bướm» và «Chín sư tử». Năm 2011 hội được ghi danh di sản quốc gia; tiếng thơm quan tốt hóa thành hương khói đường núi."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "江上清风1961 · CC BY 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "wy-zhongqiu-shiliuye",
+    "traditionalMonth": 8,
+    "traditionalDay": 16,
+    "color": "#5B7B3A",
+    "image": "/festivals/wy-zhongqiu-shiliuye.webp",
+    "imageCredit": "Lybil BER · CC BY-SA 3.0 · Wikimedia Commons",
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "titles": {
+      "zh-CN": "十六夜中秋",
+      "zh-TW": "十六夜中秋",
+      "en": "Sixteenth-Night Mid-Autumn",
+      "ja": "十六夜中秋",
+      "ko": "십육야중추",
+      "vi": "Trung thu thập lục dạ"
+    },
+    "hanzi": {
+      "zh-CN": "十六夜中秋",
+      "zh-TW": "十六夜中秋",
+      "en": "十六夜中秋",
+      "ja": "十六夜中秋",
+      "ko": "十六夜中秋",
+      "vi": "中秋十六夜"
+    },
+    "introductions": {
+      "zh-CN": "十六夜中秋在八月十六。台州、宁波、舟山等地不在十五而在这一夜过节。最流行的说法是元末方国珍据浙东，其母逢初一、十五持斋，他便把节日推后一日好让母亲同享团圆；也有人归于戚继光中秋破倭、次夜补节。桌上少不了鸭子炖芋头，宁波、舟山还吃苔菜月饼，海上人家候潮赏月。元宵早一日，中秋迟一日，吴越的月亮自有它的时辰。",
+      "zh-TW": "十六夜中秋在八月十六。台州、寧波、舟山等地不在十五而在這一夜過節。最流行的說法是元末方國珍據浙東，其母逢初一、十五持齋，他便把節日推後一日好讓母親同享團圓；也有人歸於戚繼光中秋破倭、次夜補節。桌上少不了鴨子燉芋頭，寧波、舟山還吃苔菜月餅，海上人家候潮賞月。元宵早一日，中秋遲一日，吳越的月亮自有它的時辰。",
+      "en": "Sixteenth-Night Mid-Autumn falls on the sixteenth of the eighth traditional month. Taizhou, Ningbo and Zhoushan keep the feast not on the fifteenth but on this night. The best-known story concerns Fang Guozhen, who held eastern Zhejiang at the end of the Yuan: his mother fasted on the first and fifteenth, so he put the feast back a day that she might share it; others credit Qi Jiguang’s troops, who beat the wokou pirates on Mid-Autumn night and feasted the next. Duck stewed with taro is on the table, Ningbo and Zhoushan add laver mooncakes, and seaside families wait on the tide to view the moon. With Yuanxiao a day early and Mid-Autumn a day late, the Wu-Yue moon keeps its own hours.",
+      "ja": "十六夜中秋は八月十六日です。台州・寧波・舟山などでは十五日ではなくこの夜に祝います。最も広く語られるのは、元末に浙東を治めた方国珍の話です。母が一日と十五日に精進をするため、ともに団らんできるよう節句を一日遅らせたといい、戚継光が中秋の夜に倭寇を破り翌晩に祝い直したとする説もあります。食卓には鴨と芋の煮物が欠かせず、寧波・舟山では苔菜月餅も並び、海上の家は潮を待ち月を賞でます。元宵は一日早く、中秋は一日遅く、呉越の月には呉越の刻があります。",
+      "ko": "십육야중추는 팔월 열엿새입니다. 태주·영파·주산 등에서는 보름이 아니라 이 밤에 싶습니다. 가장 널리 퍼진 이야기는 원나라 말 절동을 차지한 방국진에 얽힌 것입니다. 어머니가 초하루와 보름에 소식을 하자 함께 단란을 누리시도록 명절을 하루 미루었다고 하며, 척계광이 중추 밤에 왜구를 물리치고 이튿날 다시 쇠었다는 말도 있습니다. 상에는 토란을 넣고 고은 오리가 빠지지 않고, 영파·주산에서는 태채월병도 올리며, 바닷가 집은 조수를 기다려 달을 봅니다. 원소는 하루 이르고 중추는 하루 늦으니, 오월(吳越)의 달에는 제 시각이 있습니다.",
+      "vi": "Trung thu thập lục dạ nhằm mười sáu tháng Tám. Thai Châu, Ninh Ba, Chu Sơn không ăn rằm mà ăn đêm ấy. Chuyện hay kể nhất là Phương Quốc Trân giữ Chiết Đông cuối đời Nguyên: mẹ ông mùng một và rằm ăn chay, nên ông lùi ngày tết một hôm để mẹ cùng đoàn viên; cũng có thuyết Thích Kế Quang phá giặc Oa đêm Trung thu rồi hôm sau mới bổ tiết. Bàn không thiếu vịt ninh khoai sọ, Ninh Ba và Chu Sơn còn bánh trung thu rong biển, nhà biển chờ triều thưởng nguyệt. Nguyên tiêu sớm một ngày, Trung thu muộn một ngày, trăng Ngô Việt có giờ riêng của nó."
+    }
+  },
+  {
+    "id": "jn-qiantang-guanchao",
+    "traditionalMonth": 8,
+    "traditionalDay": 18,
+    "color": "#5B7B3A",
+    "image": "/festivals/jn-qiantang-guanchao.webp",
+    "titles": {
+      "zh-CN": "钱塘观潮",
+      "zh-TW": "錢塘觀潮",
+      "en": "Qiantang Tide-Watching",
+      "ja": "銭塘観潮",
+      "ko": "전당관조",
+      "vi": "Tiền Đường quan triều"
+    },
+    "hanzi": {
+      "zh-CN": "钱塘观潮",
+      "zh-TW": "錢塘觀潮",
+      "en": "錢塘觀潮",
+      "ja": "銭塘観潮",
+      "ko": "錢塘觀潮",
+      "vi": "錢塘觀潮"
+    },
+    "introductions": {
+      "zh-CN": "钱塘观潮·潮神祭祀在八月十八，杭州、海宁盐官潮峰最盛，为国家级非遗。万人岸边候潮，祭潮神祈安澜。白练翻江与庙祀并举，把浙江秋潮之壮接到塘上。",
+      "zh-TW": "錢塘觀潮·潮神祭祀在八月十八，杭州、海寧鹽官潮峰最盛，為國家級非遺。萬人岸邊候潮，祭潮神祈安瀾。白練翻江與廟祀並舉，把浙江秋潮之壯接到塘上。",
+      "en": "Qiantang Tide-Watching and tide-god rites fall on the eighteenth of the eighth traditional month; Hangzhou and Haining Yanguan see the greatest bore—national heritage. Crowds wait on the bank, honor the tide god for calm waters. White silk of the bore and temple rites bring Zhejiang’s autumn tide majesty to the embankment.",
+      "ja": "銭塘観潮・潮神祭祀は八月十八日、杭州・海寧塩官で潮峰が最も盛んで国家級無形文化遺産です。万人が岸で潮を待ち潮神を祀り安瀾を祈ります。白い練が江を翻す様と廟祀が並び、浙江秋潮の壮観が塘に届きます。",
+      "ko": "전당관조·조신제사는 팔월 열여드레, 항주·해녕 염관에서 조수가 가장 성하여 국가급 무형유산입니다. 만인이 언덕에서 조를 기다리며 조신을 제사하고 안란을 빕니다. 흰 비단이 강을 뒤집는 모습과 묘사가 함께하여 절강 추조의 장관이 방죽에 닿습니다.",
+      "vi": "Tiền Đường quan triều·tế triều thần nhằm mười tám tháng Tám; Hàng Châu, Diêm Quan Hải Ninh triều cao nhất—di sản quốc gia. Vạn người bờ chờ triều, tế thần triều cầu yên sóng. Lụa trắng lật sông cùng tế miếu đưa khí thế triều thu Chiết Giang về bờ đê."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Tidal bore at the Qiantang river, Hangzhou.jpg · gwydionwilliams · CC BY 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "jn-shihu-chuanyue",
+    "traditionalMonth": 8,
+    "traditionalDay": 18,
+    "color": "#5B7B3A",
+    "image": "/festivals/jn-shihu-chuanyue.webp",
+    "titles": {
+      "zh-CN": "石湖串月",
+      "zh-TW": "石湖串月",
+      "en": "Shihu Moon-Stringing",
+      "ja": "石湖串月",
+      "ko": "석호찬월",
+      "vi": "Thạch Hồ xuyến nguyệt"
+    },
+    "hanzi": {
+      "zh-CN": "石湖串月",
+      "zh-TW": "石湖串月",
+      "en": "石湖串月",
+      "ja": "石湖串月",
+      "ko": "石湖串月",
+      "vi": "石湖串月"
+    },
+    "introductions": {
+      "zh-CN": "苏州石湖串月在八月十八，行春桥九环洞映月如串，夜游与庙会并盛。桥影月轮相叠，士女画船往观。水光灯影，把吴中秋月之胜接到石湖。",
+      "zh-TW": "蘇州石湖串月在八月十八，行春橋九環洞映月如串，夜遊與廟會並盛。橋影月輪相疊，士女畫船往觀。水光燈影，把吳中秋月之勝接到石湖。",
+      "en": "Suzhou Shihu Moon-Stringing falls on the eighteenth of the eighth traditional month; Xingchun Bridge’s nine arches string the moon’s reflections while night outings and temple fairs thrive. Bridge shadow and moon-disk overlap as gentlefolk watch from painted boats. Water-glow and lamp-shadow bring Wu’s autumn moon glory to Stone Lake.",
+      "ja": "蘇州石湖串月は八月十八日、行春橋の九つの環洞に月が連なり、夜遊と廟会がともに賑わいます。橋影と月輪が重なり、士女が画船で観に行きます。水光と灯影が呉中秋月の勝景を石湖に届けます。",
+      "ko": "소주 석호관월은 팔월 열여드레, 행춘교 아홉 아치에 달이 꿰이듯 비치고 야유와 묘회가 함께 성합니다. 다리 그림자와 달바퀴가 겹치고 사녀가 화선으로 구경합니다. 물빛과 등 그림자가 오중 추월의 승경을 석호에 전합니다.",
+      "vi": "Thạch Hồ xuyến nguyệt Tô Châu nhằm mười tám tháng Tám; cầu Hành Xuân chín vòng ánh nguyệt như chuỗi, dạo đêm và hội miếu đều thịnh. Bóng cầu chồng vành nguyệt, sĩ nữ thuyền vẽ đến xem. Sáng nước bóng đèn đưa vẻ đẹp trăng thu Ngô Trung về Thạch Hồ."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Gated Bridge, Suzhou, Grand Canal.jpg · oinonio · CC BY-SA 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "zn-huangdaxian",
+    "traditionalMonth": 8,
+    "traditionalDay": 23,
+    "color": "#5B7B3A",
+    "image": "/festivals/zn-huangdaxian.webp",
+    "titles": {
+      "zh-CN": "金华赤松黄大仙圣诞",
+      "zh-TW": "金華赤松黃大仙聖誕",
+      "en": "Birthday of Wong Tai Sin at Chisong, Jinhua",
+      "ja": "金華赤松の黄大仙聖誕",
+      "ko": "금화 적송 황대선 성탄",
+      "vi": "Thánh đản Hoàng Đại Tiên Xích Tùng Kim Hoa"
+    },
+    "hanzi": {
+      "zh-CN": "金华赤松黄大仙圣诞",
+      "zh-TW": "金華赤松黃大仙聖誕",
+      "en": "金華赤松黃大仙聖誕",
+      "ja": "金華赤松黃大仙聖誕",
+      "ko": "金華赤松黃大仙聖誕",
+      "vi": "聖誕黃大仙赤松金華"
+    },
+    "introductions": {
+      "zh-CN": "黄大仙本名黄初平，东晋金华人。葛洪《神仙传》载他少年牧羊，随道士入金华山石室修道四十余年，兄长寻来问羊何在，他一声「羊起」，满山白石尽化为羊。后人于山中建赤松宫，香火由此南传岭南、香港与海外。八月廿三相传为大仙圣诞，信众还至祖庭诵经上香，祈安康、谢恩泽。「黄初平（黄大仙）传说」2008年列入国家级非物质文化遗产。白石无言，仍像一群等人唤醒的羊。",
+      "zh-TW": "黃大仙本名黃初平，東晉金華人。葛洪《神仙傳》載他少年牧羊，隨道士入金華山石室修道四十餘年，兄長尋來問羊何在，他一聲「羊起」，滿山白石盡化為羊。後人於山中建赤松宮，香火由此南傳嶺南、香港與海外。八月廿三相傳為大仙聖誕，信眾還至祖庭誦經上香，祈安康、謝恩澤。「黃初平（黃大仙）傳說」2008年列入國家級非物質文化遺產。白石無言，仍像一群等人喚醒的羊。",
+      "en": "Wong Tai Sin, the Great Immortal Wong, was Huang Chuping of Jinhua in the Eastern Jin. Ge Hong’s Biographies of Divine Immortals tells how the shepherd boy followed a Daoist into a stone chamber on Mount Jinhua and stayed over forty years. When his brother found him and asked after the sheep, he called, “Sheep, arise!” and the white boulders stood up as a flock. The Chisong Palace was founded on the mountain, and his incense traveled south to Lingnan, Hong Kong and overseas. The twenty-third of the eighth traditional month is kept as his birthday, when worshippers return to the ancestral temple with scripture and incense. His legend became national intangible heritage in 2008; the white stones still look like sheep waiting to be called.",
+      "ja": "黄大仙は本名を黄初平といい、東晋の金華の人です。葛洪の『神仙伝』によれば、羊飼いの少年は道士に従って金華山の石室に入り、四十年余り修行しました。探し当てた兄が羊の行方を問うと、「羊よ起きよ」の一声で山の白石がことごとく羊に変わったといいます。後に山中に赤松宮が建てられ、その香火は嶺南や香港、海の外へと伝わりました。八月二十三日はその聖誕とされ、信徒は祖廟に帰って経を誦し香を捧げ、安康を祈ります。伝説は二〇〇八年に国家級無形文化遺産となりました。白石は今も、呼び起こされるのを待つ羊のようです。",
+      "ko": "황대선의 본명은 황초평으로 동진 때 금화 사람입니다. 갈홍의 『신선전』에 따르면 양을 치던 소년은 도사를 따라 금화산 석실에 들어가 사십여 년 도를 닦았습니다. 찾아온 형이 양은 어디 있느냐고 묻자 「양들아, 일어나라」 하고 한마디 외치니 온 산의 흰 돌이 모두 양이 되었다고 합니다. 뒤에 산속에 적송궁이 서고, 그 향화는 영남과 홍콩, 바다 밖으로 퍼졌습니다. 팔월 스무사흘을 그의 성탄으로 여겨 신도들이 조정에 돌아와 경을 읽고 향을 올리며 평안을 빕니다. 이 전설은 2008년 국가급 무형문화유산이 되었습니다.",
+      "vi": "Hoàng Đại Tiên tên thật là Hoàng Sơ Bình, người Kim Hoa đời Đông Tấn. Thần Tiên Truyện của Cát Hồng kể cậu bé chăn cừu theo đạo sĩ vào thạch thất núi Kim Hoa tu hơn bốn mươi năm. Người anh tìm đến hỏi đàn cừu đâu, ông gọi một tiếng «cừu, dậy đi», đá trắng khắp núi đều hóa thành cừu. Đời sau dựng cung Xích Tùng trong núi, hương khói từ đó truyền xuống Lĩnh Nam, Hương Cảng và hải ngoại. Hai mươi ba tháng Tám tương truyền là ngày thánh đản, tín chúng về tổ đình tụng kinh dâng hương, cầu an khang. Truyền thuyết được ghi danh di sản quốc gia năm 2008; đá trắng vẫn nằm đó như đàn cừu chờ tiếng gọi."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "DestinationFearFan · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "zn-panan-qiushe",
+    "traditionalMonth": 10,
+    "traditionalDay": 15,
+    "color": "#5B7B3A",
+    "image": "/festivals/zn-panan-qiushe.webp",
+    "titles": {
+      "zh-CN": "磐安赶茶场·秋社",
+      "zh-TW": "磐安趕茶場·秋社",
+      "en": "Pan’an Tea-Market Fair: Autumn She",
+      "ja": "磐安の趕茶場·秋社",
+      "ko": "반안 간다장·추사",
+      "vi": "Hội trà trường Bàn An · Thu xã"
+    },
+    "hanzi": {
+      "zh-CN": "磐安赶茶场·秋社",
+      "zh-TW": "磐安趕茶場·秋社",
+      "en": "磐安趕茶場·秋社",
+      "ja": "磐安趕茶場·秋社",
+      "ko": "磐安趕茶場·秋社",
+      "vi": "趕茶場磐安·秋社"
+    },
+    "introductions": {
+      "zh-CN": "「赶茶场」的秋社在十月十五，秋收已了，比春社更见热闹。茶农与四乡百姓带着茶叶、药材、山货涌入玉山古茶场，先谢茶神许逊，再赶集看戏，三十六行、叠罗汉、抬八仙、大花鼓轮番登场。最壮观的是「迎大旗」：绸面绘龙虎祥云，竹木旗杆高逾三十米，须百来名壮汉同心竖起。旧时竹枝词写道：「十月中旬报赛忙，茶场卜得看场狂。」正日前后数天，旗影、茶香与社鼓一同报谢丰年。",
+      "zh-TW": "「趕茶場」的秋社在十月十五，秋收已了，比春社更見熱鬧。茶農與四鄉百姓帶著茶葉、藥材、山貨湧入玉山古茶場，先謝茶神許遜，再趕集看戲，三十六行、疊羅漢、抬八仙、大花鼓輪番登場。最壯觀的是「迎大旗」：綢面繪龍虎祥雲，竹木旗杆高逾三十公尺，須百來名壯漢同心豎起。舊時竹枝詞寫道：「十月中旬報賽忙，茶場卜得看場狂。」正日前後數天，旗影、茶香與社鼓一同報謝豐年。",
+      "en": "The Autumn She of the Tea-Market Fair falls on the fifteenth of the tenth traditional month, after the harvest, and outdoes its spring counterpart in bustle. Growers and hill folk pour into the old Yushan tea market with tea, herbs and mountain goods; they thank the tea god Xu Xun, then trade and watch the shows, from the Thirty-Six Trades and human pyramids to the Eight Immortals and flower drums. Most striking is the “welcoming of the great banner”: silk painted with dragons, tigers and clouds on a pole of fir and bamboo over thirty meters high, raised only when about a hundred men pull as one. An old verse tells of the rush of mid-tenth-month thanksgiving. For days around the full moon, banners, tea scent and drums repay a good year.",
+      "ja": "「趕茶場」の秋社は十月十五日で、収穫を終えた後だけに春社をしのぐ賑わいです。茶農や近郷の人々が茶や薬草、山の幸を携えて玉山古茶場に集い、まず茶神許遜に感謝し、市を巡り芝居を見ます。三十六行、人の塔を組む畳羅漢、八仙や大花鼓が次々に披露されます。圧巻は「迎大旗」で、龍虎と瑞雲を描いた絹の旗を、三十米を超える竹と杉の竿に掲げ、百人ほどの男が心を合わせて立てます。古い竹枝詞も十月半ばの報賽の忙しさを詠みました。満月の前後数日、旗の影と茶の香と社鼓が、豊年への感謝を告げます。",
+      "ko": "「간다장」의 추사는 시월 보름으로, 가을걷이를 마친 뒤라 춘사보다 더 붐빕니다. 차 농부와 둘레 고을 사람들이 차와 약재와 산나물을 들고 옥산 고다장에 모여, 먼저 차의 신 허손께 감사하고 장을 보며 놀이를 즐깁니다. 삼십육행, 사람 탑을 쌓는 첩나한, 팔선 메기, 큰 꽃북이 차례로 나섭니다. 가장 장관은 「대기 맞이」입니다. 용과 범, 상서로운 구름을 그린 비단 깃발을 열 길이 넘는 대나무와 삼나무 깃대에 달고, 장정 백여 명이 한마음으로 일으켜 세웁니다. 보름 앞뒤 며칠 동안 깃발 그림자와 차 향기와 북소리가 풍년에 보답합니다.",
+      "vi": "Thu xã của hội «cản trà trường» vào rằm tháng Mười, mùa gặt đã xong nên còn đông vui hơn xuân xã. Nhà trà và dân bốn phía mang chè, dược liệu, sản vật núi đổ về cổ trà trường Ngọc Sơn, trước tạ thần trà Hứa Tốn, sau đi chợ xem trò: ba mươi sáu nghề, chồng tháp La Hán, khiêng Bát Tiên, trống hoa lớn lần lượt ra sân. Hoành tráng nhất là «rước đại kỳ»: lụa vẽ rồng hổ mây lành trên cột tre gỗ cao hơn ba mươi thước tây, phải chừng trăm trai tráng đồng lòng mới dựng nổi. Mấy ngày quanh rằm, bóng cờ, hương trà và trống xã cùng báo đáp năm được mùa."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Matti & Keti · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "jn-zhaotiancan",
+    "traditionalMonth": 12,
+    "traditionalDay": 25,
+    "color": "#5B7B3A",
+    "image": "/festivals/jn-zhaotiancan.webp",
+    "titles": {
+      "zh-CN": "照田蚕",
+      "zh-TW": "照田蠶",
+      "en": "Field-Silkworm Torch Night",
+      "ja": "照田蚕",
+      "ko": "조전잠",
+      "vi": "Chiếu điền tàm"
+    },
+    "hanzi": {
+      "zh-CN": "照田蚕",
+      "zh-TW": "照田蠶",
+      "en": "照田蠶",
+      "ja": "照田蚕",
+      "ko": "照田蠶",
+      "vi": "照田蠶"
+    },
+    "introductions": {
+      "zh-CN": "照田蚕在腊月廿五，苏州及太湖水乡田间竖长竿燃火炬，占来年稻蚕丰歉，范成大有《照田蚕行》。火光映田，祈双熟。岁暮炬火与农谚相伴，把田蚕之祝接到冬夜。",
+      "zh-TW": "照田蠶在臘月廿五，蘇州及太湖水鄉田間豎長竿燃火炬，占來年稻蠶豐歉，范成大有《照田蠶行》。火光映田，祈雙熟。歲暮炬火與農諺相伴，把田蠶之祝接到冬夜。",
+      "en": "Field-Silkworm Torch Night falls on the twenty-fifth of the twelfth traditional month; around Suzhou and Taihu, long poles bear torches in the fields to divine next year’s rice and silkworm luck—Fan Chengda wrote of it. Firelight on the paddies prays for a double harvest. Year-end torches and farm lore bring field-silkworm blessing to the winter night.",
+      "ja": "照田蚕は十二月二十五日、蘇州や太湖水郷の田に長い竿を立て炬火を燃やし、来年の稲と蚕の豊凶を占い、范成大に『照田蚕行』があります。火光が田を映し双熟を祈ります。歳暮の炬火と農諺が並び、田蚕の祝いが冬の夜に届きます。",
+      "ko": "조전잠은 섣달 스물닷새, 소주와 태호 수향 논에 긴 장대를 세워 횃불을 밝혀 내년 벼·누에의 풍흉을 점하며 범성대의 『조전잠행』이 있습니다. 불빛이 논을 비춰 두 수확을 빕니다. 세모 횃불과 농언이 함께하여 전잠의 축원이 겨울밤에 닿습니다.",
+      "vi": "Chiếu điền tàm nhằm hai mươi lăm tháng Chạp; Tô Châu và nước Thái Hồ dựng sào dài đốt đuốc ngoài đồng đoán lúa tằm năm tới—Phạm Thành Đại có «Chiếu điền tàm hành». Lửa soi ruộng cầu đôi vụ. Đuốc cuối năm cùng tục ngữ nông đưa lời chúc ruộng tằm về đêm đông."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "201907 Rice Field in Yongchang, Lanxi.jpg · MNXANL · CC BY-SA 4.0 · Wikimedia Commons"
+  }
+]

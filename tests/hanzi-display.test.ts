@@ -987,22 +987,11 @@ describe("Settings sheet side-by-side labels", () => {
       formatEventFormLabel("category.mindong", "민동", "ko", true),
     ).toBe("민동 · 閩東");
     expect(
-      formatSettingsLabel("settings.packs.zhenan", "절남 산해", "ko", true),
-    ).toBe("절남 산해 · 浙南山海");
+      formatSettingsLabel("settings.packs.wuyue", "오월", "ko", true),
+    ).toBe("오월 · 吳越");
     expect(
-      formatEventFormLabel("category.zhenan", "절남 산해", "ko", true),
-    ).toBe("절남 산해 · 浙南山海");
-    expect(
-      formatSettingsLabel(
-        "settings.packs.jiangnan",
-        "강남 수향",
-        "ko",
-        true,
-      ),
-    ).toBe("강남 수향 · 江南水鄉");
-    expect(
-      formatEventFormLabel("category.jiangnan", "강남 수향", "ko", true),
-    ).toBe("강남 수향 · 江南水鄉");
+      formatEventFormLabel("category.wuyue", "오월", "ko", true),
+    ).toBe("오월 · 吳越");
     expect(
       formatSettingsLabel(
         "settings.packs.ethnic",
@@ -1116,36 +1105,20 @@ describe("Settings sheet side-by-side labels", () => {
     ).toBe("Mân Đông · 閩東");
     expect(
       formatSettingsLabel(
-        "settings.packs.zhenan",
-        "Chiết Nam Sơn Hải",
+        "settings.packs.wuyue",
+        "Ngô Việt",
         "vi",
         true,
       ),
-    ).toBe("Chiết Nam Sơn Hải · 浙南山海");
+    ).toBe("Ngô Việt · 吳越");
     expect(
       formatEventFormLabel(
-        "category.zhenan",
-        "Chiết Nam Sơn Hải",
+        "category.wuyue",
+        "Ngô Việt",
         "vi",
         true,
       ),
-    ).toBe("Chiết Nam Sơn Hải · 浙南山海");
-    expect(
-      formatSettingsLabel(
-        "settings.packs.jiangnan",
-        "Giang Nam Thủy Hương",
-        "vi",
-        true,
-      ),
-    ).toBe("Giang Nam Thủy Hương · 江南水鄉");
-    expect(
-      formatEventFormLabel(
-        "category.jiangnan",
-        "Giang Nam Thủy Hương",
-        "vi",
-        true,
-      ),
-    ).toBe("Giang Nam Thủy Hương · 江南水鄉");
+    ).toBe("Ngô Việt · 吳越");
     expect(
       formatSettingsLabel(
         "settings.packs.ethnic",
@@ -1291,36 +1264,20 @@ describe("Settings sheet side-by-side labels", () => {
     ).toBe("Min Dong · 閩東");
     expect(
       formatSettingsLabel(
-        "settings.packs.zhenan",
-        "Southern Zhejiang",
+        "settings.packs.wuyue",
+        "Wu-Yue",
         "en",
         true,
       ),
-    ).toBe("Southern Zhejiang · 浙南山海");
+    ).toBe("Wu-Yue · 吳越");
     expect(
       formatEventFormLabel(
-        "category.zhenan",
-        "Southern Zhejiang",
+        "category.wuyue",
+        "Wu-Yue",
         "en",
         true,
       ),
-    ).toBe("Southern Zhejiang · 浙南山海");
-    expect(
-      formatSettingsLabel(
-        "settings.packs.jiangnan",
-        "Jiangnan Water Towns",
-        "en",
-        true,
-      ),
-    ).toBe("Jiangnan Water Towns · 江南水鄉");
-    expect(
-      formatEventFormLabel(
-        "category.jiangnan",
-        "Jiangnan Water Towns",
-        "en",
-        true,
-      ),
-    ).toBe("Jiangnan Water Towns · 江南水鄉");
+    ).toBe("Wu-Yue · 吳越");
     expect(
       formatSettingsLabel(
         "settings.packs.ethnic",
@@ -1387,20 +1344,20 @@ describe("Settings sheet side-by-side labels", () => {
     ).toBe("민남·대만");
     expect(
       formatSettingsLabel(
-        "settings.packs.jiangnan",
-        "강남 수향",
+        "settings.packs.wuyue",
+        "오월",
         "ko",
         false,
       ),
-    ).toBe("강남 수향");
+    ).toBe("오월");
     expect(
       formatSettingsLabel(
-        "settings.packs.jiangnan",
-        "Giang Nam Thủy Hương",
+        "settings.packs.wuyue",
+        "Ngô Việt",
         "vi",
         false,
       ),
-    ).toBe("Giang Nam Thủy Hương");
+    ).toBe("Ngô Việt");
     expect(
       formatSettingsLabel(
         "settings.packs.minnanTaiwan",

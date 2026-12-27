@@ -20,14 +20,12 @@ const FIXED_DATE_ROWS = [
   { id: "mt-jieshen", month: 1, day: 4 },
   { id: "mt-qingshui", month: 1, day: 6 },
   { id: "mt-tiangong", month: 1, day: 9 },
-  { id: "mt-yuanxiao", month: 1, day: 15 },
   { id: "mt-touya", month: 2, day: 2 },
   { id: "mt-kaizhang", month: 2, day: 15 },
   { id: "mt-guangze-spring", month: 2, day: 22 },
   { id: "mt-baosheng", month: 3, day: 15 },
   { id: "mt-zhusheng", month: 3, day: 20 },
   { id: "mt-mazu", month: 3, day: 23 },
-  { id: "mt-chenghuang", month: 5, day: 13 },
   { id: "mt-bannian", month: 6, day: 15 },
   { id: "mt-kaiguimen", month: 7, day: 1 },
   { id: "mt-qiniang", month: 7, day: 7 },
@@ -38,12 +36,11 @@ const FIXED_DATE_ROWS = [
   { id: "mt-guangze-autumn", month: 8, day: 22 },
   { id: "mt-mazu-feisheng", month: 9, day: 9 },
   { id: "mt-weiya", month: 12, day: 16 },
-  { id: "mt-songshen", month: 12, day: 24 },
 ] as const;
 
 describe("Minnan·Taiwan regional folk pack", () => {
-  it("contains exactly 23 festivals", () => {
-    expect(MINNAN_TAIWAN_FESTIVALS).toHaveLength(23);
+  it("contains exactly 20 festivals", () => {
+    expect(MINNAN_TAIWAN_FESTIVALS).toHaveLength(20);
   });
 
   it("every entry has non-empty 6-locale titles, intros, hanzi, and local non-empty webp + credit", () => {
@@ -90,7 +87,7 @@ describe("Minnan·Taiwan regional folk pack", () => {
         expect(f.introductions[loc]).not.toBe(f.introductions.en);
       }
     }
-    expect(images.size).toBe(23);
+    expect(images.size).toBe(20);
   });
 
   it("pins fixed traditional dates and last-day-of-month-7 for 关鬼门", () => {
@@ -126,8 +123,7 @@ describe("Minnan·Taiwan regional folk pack", () => {
         packHakka: false,
         packGuangfu: false,
         packMindong: false,
-        packZhenan: false,
-        packJiangnan: false,
+        packWuyue: false,
         packBuddhist: false,
         packDaoist: false,
       }),
@@ -141,27 +137,27 @@ describe("Minnan·Taiwan regional folk pack", () => {
       ...DEFAULT_SETTINGS,
       calendarSystem: "cn" as const,
       packMinnanTaiwan: true,
-      packJiangnan: false,
+      packWuyue: false,
     };
     expect(
       getActiveFestivals("cn", settings),
-    ).toHaveLength(CHINESE_FESTIVALS.length + 23);
+    ).toHaveLength(CHINESE_FESTIVALS.length + 20);
 
-    const yuanxiao = toGregorian(
-      { year: 2026, month: 1, day: 15, isLeapMonth: false },
+    const jieshen = toGregorian(
+      { year: 2026, month: 1, day: 4, isLeapMonth: false },
       "cn",
     );
     const items = itemsForGregorianDate(
-      yuanxiao.date,
+      jieshen.date,
       "cn",
       "zh-CN",
       settings,
       [],
     );
-    const hit = items.find((i) => i.id === "mt-yuanxiao");
+    const hit = items.find((i) => i.id === "mt-jieshen");
     expect(hit).toBeTruthy();
     expect(hit!.introduction?.length).toBeGreaterThan(40);
-    expect(hit!.image).toBe("/festivals/mt-yuanxiao.webp");
+    expect(hit!.image).toBe("/festivals/mt-jieshen.webp");
   });
 
   it("does not deduplicate against base Chinese or Chaoshan packs", () => {
@@ -170,7 +166,7 @@ describe("Minnan·Taiwan regional folk pack", () => {
       calendarSystem: "cn" as const,
       packChaoshan: true,
       packMinnanTaiwan: true,
-      packJiangnan: false,
+      packWuyue: false,
     };
 
     // 正月初四: Chaoshan 神落天 + Minnan 接神日
@@ -206,16 +202,15 @@ describe("Minnan·Taiwan regional folk pack", () => {
     expect(d815Items.some((i) => i.id === "cs-baiyueniang")).toBe(true);
     expect(d815Items.some((i) => i.id === "mt-bobing")).toBe(true);
 
-    // 腊月廿四: base 小年廿四 + Chaoshan 神上天 + Minnan 送神日
+    // 腊月廿四: base 小年廿四 + Chaoshan 神上天
     const d1224 = toGregorian({ year: 2026, month: 12, day: 24, isLeapMonth: false }, "cn");
     const d1224Items = itemsForGregorianDate(d1224.date, "cn", "zh-CN", settings, []);
     expect(d1224Items.some((i) => i.id === "cn-xiaonian-24")).toBe(true);
     expect(d1224Items.some((i) => i.id === "cs-shenshangtian")).toBe(true);
-    expect(d1224Items.some((i) => i.id === "mt-songshen")).toBe(true);
 
     expect(
       getActiveFestivals("cn", settings),
-    ).toHaveLength(CHINESE_FESTIVALS.length + CHAOSHAN_FESTIVALS.length + 23);
+    ).toHaveLength(CHINESE_FESTIVALS.length + CHAOSHAN_FESTIVALS.length + 20);
   });
 
   it("matches 关鬼门 on the last day of traditional month 7 (29 or 30)", () => {
@@ -223,7 +218,7 @@ describe("Minnan·Taiwan regional folk pack", () => {
       ...DEFAULT_SETTINGS,
       calendarSystem: "cn" as const,
       packMinnanTaiwan: true,
-      packJiangnan: false,
+      packWuyue: false,
     };
     for (const year of [2024, 2025, 2026, 2027, 2028]) {
       const len = getMonthLength(year, 7, false, "cn");

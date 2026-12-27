@@ -1,0 +1,307 @@
+import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
+import path from "node:path";
+import { describe, expect, it } from "vitest";
+import {
+  CHAOSHAN_FESTIVALS,
+  CHINESE_FESTIVALS,
+  MINNAN_TAIWAN_FESTIVALS,
+  PACK_COLORS,
+  WUYUE_FESTIVALS,
+  festivalCategoryMessageKey,
+  getActiveFestivals,
+  localizeFestival,
+} from "@/data/festivals";
+import { toGregorian } from "@/lib/calendar-engine";
+import { itemsForGregorianDate } from "@/lib/day-items";
+import { gregorianYmdForFestivalEntry } from "@/lib/festival-date";
+import { DEFAULT_SETTINGS } from "@/lib/db/schema";
+import { LOCALES, t } from "@/i18n";
+
+const PUBLIC = path.resolve(__dirname, "../public");
+const LOCALES6 = ["zh-CN", "zh-TW", "en", "ja", "ko", "vi"] as const;
+
+const ORDERED_IDS = [
+  "jn-taibo-miaohui",
+  "zn-chenshisi",
+  "wy-shisiye",
+  "zn-panan-chunshe",
+  "zn-suichang-banchun",
+  "zn-lanjiefu",
+  "jn-xiyumiao",
+  "jn-hanshan-canhua",
+  "jn-gashenxian",
+  "zn-tiantai-nanjie",
+  "zn-meiyuan-kaili",
+  "jn-xieyangjie",
+  "jn-hehua-shengri",
+  "zn-dashuchuan",
+  "zn-shitang-xiaorenjie",
+  "jn-wangchuanhui",
+  "zn-fangyan-hugong",
+  "wy-zhongqiu-shiliuye",
+  "jn-qiantang-guanchao",
+  "jn-shihu-chuanyue",
+  "zn-huangdaxian",
+  "zn-panan-qiushe",
+  "jn-zhaotiancan",
+] as const;
+
+const FIXED_DATE_ROWS = [
+  { id: "jn-taibo-miaohui", month: 1, day: 9 },
+  { id: "zn-chenshisi", month: 1, day: 14 },
+  { id: "wy-shisiye", month: 1, day: 14 },
+  { id: "zn-panan-chunshe", month: 1, day: 15 },
+  { id: "zn-lanjiefu", month: 2, day: 1 },
+  { id: "jn-xiyumiao", month: 3, day: 5 },
+  { id: "jn-gashenxian", month: 4, day: 14 },
+  { id: "zn-tiantai-nanjie", month: 5, day: 13 },
+  { id: "jn-xieyangjie", month: 6, day: 23 },
+  { id: "jn-hehua-shengri", month: 6, day: 24 },
+  { id: "zn-shitang-xiaorenjie", month: 7, day: 7 },
+  { id: "jn-wangchuanhui", month: 8, day: 13 },
+  { id: "zn-fangyan-hugong", month: 8, day: 13 },
+  { id: "wy-zhongqiu-shiliuye", month: 8, day: 16 },
+  { id: "jn-qiantang-guanchao", month: 8, day: 18 },
+  { id: "jn-shihu-chuanyue", month: 8, day: 18 },
+  { id: "zn-huangdaxian", month: 8, day: 23 },
+  { id: "zn-panan-qiushe", month: 10, day: 15 },
+  { id: "jn-zhaotiancan", month: 12, day: 25 },
+] as const;
+
+const SOLAR_TERM_ROWS = [
+  { id: "zn-suichang-banchun", index: 21 },
+  { id: "jn-hanshan-canhua", index: 1 },
+  { id: "zn-meiyuan-kaili", index: 5 },
+  { id: "zn-dashuchuan", index: 8 },
+] as const;
+
+const ENABLED = {
+  ...DEFAULT_SETTINGS,
+  calendarSystem: "cn" as const,
+  packWuyue: true,
+  showSolarTerms: true,
+};
+
+describe("Wu-Yue (吴越) regional folk pack", () => {
+  it("contains exactly 23 festivals with independent pack identity", () => {
+    expect(WUYUE_FESTIVALS).toHaveLength(23);
+    expect(PACK_COLORS.wuyue).toBe("#5B7B3A");
+    expect(WUYUE_FESTIVALS.map((f) => f.id)).toEqual([...ORDERED_IDS]);
+    for (const f of WUYUE_FESTIVALS) {
+      expect(f.pack).toBe("wuyue");
+      expect(f.color).toBe(PACK_COLORS.wuyue);
+      expect(f.system).toBe("cn");
+      expect(f.type).toBe("festival");
+      expect(festivalCategoryMessageKey(f, "cn")).toBe("category.wuyue");
+      expect(festivalCategoryMessageKey(f, "jp")).not.toBe("category.jp");
+    }
+  });
+
+  it("renames festival titles in all 6 locales", () => {
+    const taibo = WUYUE_FESTIVALS.find((f) => f.id === "jn-taibo-miaohui")!;
+    expect(taibo.titles["zh-CN"]).toBe("泰伯祭");
+    expect(taibo.titles["zh-TW"]).toBe("泰伯祭");
+    expect(taibo.titles.en).toBe("Taibo Offering");
+    expect(taibo.titles.ja).toBe("泰伯祭");
+    expect(taibo.titles.ko).toBe("태백제");
+    expect(taibo.titles.vi).toBe("Thái Bá tế");
+
+    const canhua = WUYUE_FESTIVALS.find((f) => f.id === "jn-hanshan-canhua")!;
+    expect(canhua.titles["zh-CN"]).toBe("含山蚕花节");
+    expect(canhua.titles["zh-TW"]).toBe("含山蠶花節");
+
+    const hehua = WUYUE_FESTIVALS.find((f) => f.id === "jn-hehua-shengri")!;
+    expect(hehua.titles["zh-CN"]).toBe("观莲节");
+    expect(hehua.titles["zh-TW"]).toBe("觀蓮節");
+
+    const hugong = WUYUE_FESTIVALS.find((f) => f.id === "zn-fangyan-hugong")!;
+    expect(hugong.titles["zh-CN"]).toBe("胡公大帝祭");
+    expect(hugong.titles["zh-TW"]).toBe("胡公大帝祭");
+
+    const shisiye = WUYUE_FESTIVALS.find((f) => f.id === "wy-shisiye")!;
+    expect(shisiye.titles["zh-CN"]).toBe("十四夜元宵");
+    expect(shisiye.introductions["zh-CN"]).toMatch(/台州/);
+    expect(shisiye.introductions["zh-CN"]).toMatch(/宁波|寧波|石浦/);
+
+    const zhongqiu = WUYUE_FESTIVALS.find(
+      (f) => f.id === "wy-zhongqiu-shiliuye",
+    )!;
+    expect(zhongqiu.titles["zh-CN"]).toBe("十六夜中秋");
+    expect(zhongqiu.introductions["zh-CN"]).toMatch(/台州/);
+    expect(zhongqiu.introductions["zh-CN"]).toMatch(/宁波|舟山/);
+  });
+
+  it("every entry has non-empty 6-locale titles, intros, hanzi, unique webp + credit", () => {
+    const images = new Set<string>();
+    for (const f of WUYUE_FESTIVALS) {
+      expect(f.image).toBe(`/festivals/${f.id}.webp`);
+      expect(f.imageCredit?.length ?? 0).toBeGreaterThan(0);
+      expect(f.imageCredit, f.id).toMatch(
+        /^.+ · (?:CC BY(?:-SA)? \d\.\d|CC0|Public domain) · Wikimedia Commons$|^.+ · .+ · (?:CC BY(?:-SA)? \d\.\d|CC0|Public domain) · Wikimedia Commons$/,
+      );
+      const file = path.join(PUBLIC, "festivals", `${f.id}.webp`);
+      expect(existsSync(file), f.id).toBe(true);
+      expect(statSync(file).size, f.id).toBeGreaterThan(1000);
+      const content = readFileSync(file);
+      expect(content.subarray(0, 4).toString()).toBe("RIFF");
+      expect(content.subarray(8, 12).toString()).toBe("WEBP");
+      for (const other of readdirSync(path.join(PUBLIC, "festivals"))) {
+        if (!other.endsWith(".webp") || other === `${f.id}.webp`) continue;
+        expect(
+          content.equals(readFileSync(path.join(PUBLIC, "festivals", other))),
+          `${f.id} duplicates ${other}`,
+        ).toBe(false);
+      }
+      expect(images.has(f.image), `duplicate image ${f.image}`).toBe(false);
+      images.add(f.image);
+      for (const loc of LOCALES6) {
+        expect(f.titles[loc].trim().length, `${f.id} title ${loc}`).toBeGreaterThan(
+          0,
+        );
+        expect(
+          f.introductions[loc].trim().length,
+          `${f.id} intro ${loc}`,
+        ).toBeGreaterThan(40);
+        expect(f.hanzi[loc].trim().length, `${f.id} hanzi ${loc}`).toBeGreaterThan(
+          0,
+        );
+      }
+      expect(f.titles.en).not.toMatch(/\bLunar\b/);
+      expect(f.introductions.en).not.toMatch(/\bLunar\b/);
+      for (const loc of ["ja", "ko", "vi"] as const) {
+        expect(f.titles[loc]).not.toBe(f.titles.en);
+        expect(f.introductions[loc]).not.toBe(f.introductions.en);
+      }
+    }
+    expect(images.size).toBe(23);
+  });
+
+  it("pins fixed traditional dates and solar-term anchors", () => {
+    for (const row of FIXED_DATE_ROWS) {
+      const f = WUYUE_FESTIVALS.find((x) => x.id === row.id);
+      expect(f, row.id).toBeTruthy();
+      expect(f!.traditionalMonth).toBe(row.month);
+      expect(f!.traditionalDay).toBe(row.day);
+      expect(f!.solarTermIndex).toBeUndefined();
+    }
+    for (const row of SOLAR_TERM_ROWS) {
+      const f = WUYUE_FESTIVALS.find((x) => x.id === row.id);
+      expect(f, row.id).toBeTruthy();
+      expect(f!.solarTermIndex).toBe(row.index);
+      expect(f!.traditionalMonth).toBe(0);
+      expect(f!.traditionalDay).toBe(0);
+    }
+  });
+
+  it("hides Wu-Yue festivals when packWuyue is off (default)", () => {
+    expect(DEFAULT_SETTINGS.packWuyue).toBe(false);
+    const g = toGregorian(
+      { year: 2026, month: 1, day: 9, isLeapMonth: false },
+      "cn",
+    );
+    const off = itemsForGregorianDate(
+      g.date,
+      "cn",
+      "zh-CN",
+      { ...DEFAULT_SETTINGS, calendarSystem: "cn", packWuyue: false },
+      [],
+    );
+    expect(off.some((i) => i.id === "jn-taibo-miaohui")).toBe(false);
+    expect(
+      getActiveFestivals("cn", {
+        packChaoshan: false,
+        packMinnanTaiwan: false,
+        packHakka: false,
+        packGuangfu: false,
+        packMindong: false,
+        packWuyue: false,
+        packBuddhist: false,
+        packDaoist: false,
+      }),
+    ).toHaveLength(CHINESE_FESTIVALS.length);
+  });
+
+  it("shows Wu-Yue festivals when packWuyue is on", () => {
+    expect(getActiveFestivals("cn", ENABLED)).toHaveLength(
+      CHINESE_FESTIVALS.length + 23,
+    );
+    const taiboDay = toGregorian(
+      { year: 2026, month: 1, day: 9, isLeapMonth: false },
+      "cn",
+    );
+    const items = itemsForGregorianDate(
+      taiboDay.date,
+      "cn",
+      "zh-CN",
+      ENABLED,
+      [],
+    );
+    const hit = items.find((i) => i.id === "jn-taibo-miaohui");
+    expect(hit).toBeTruthy();
+    expect(hit!.title).toBe("泰伯祭");
+    expect(hit!.pack).toBe("wuyue");
+    expect(hit!.color).toBe("#5B7B3A");
+  });
+
+  it("does not deduplicate against base Chinese or other regional packs", () => {
+    const settings = {
+      ...DEFAULT_SETTINGS,
+      calendarSystem: "cn" as const,
+      packChaoshan: true,
+      packMinnanTaiwan: true,
+      packWuyue: true,
+    };
+
+    const d19 = toGregorian(
+      { year: 2026, month: 1, day: 9, isLeapMonth: false },
+      "cn",
+    );
+    const d19Items = itemsForGregorianDate(d19.date, "cn", "zh-CN", settings, []);
+    expect(d19Items.some((i) => i.id === "cs-tiangong")).toBe(true);
+    expect(d19Items.some((i) => i.id === "mt-tiangong")).toBe(true);
+    expect(d19Items.some((i) => i.id === "jn-taibo-miaohui")).toBe(true);
+
+    expect(getActiveFestivals("cn", settings)).toHaveLength(
+      CHINESE_FESTIVALS.length +
+        CHAOSHAN_FESTIVALS.length +
+        MINNAN_TAIWAN_FESTIVALS.length +
+        23,
+    );
+  });
+
+  it("resolves Gregorian dates for every entry", () => {
+    const anchor = "2026-06-15";
+    for (const f of WUYUE_FESTIVALS) {
+      const ymd = gregorianYmdForFestivalEntry(f, anchor, "cn");
+      expect(ymd, f.id).toBeTruthy();
+      expect(ymd).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+      const items = itemsForGregorianDate(ymd!, "cn", "zh-CN", ENABLED, []);
+      expect(
+        items.some((i) => i.id === f.id),
+        `${f.id} on ${ymd}`,
+      ).toBe(true);
+    }
+  });
+
+  it("pack category labels match Settings pack names in all locales", () => {
+    for (const locale of LOCALES) {
+      expect(t(locale, "category.wuyue")).toBe(t(locale, "settings.packs.wuyue"));
+    }
+    expect(t("zh-CN", "settings.packs.wuyue")).toBe("吴越");
+    expect(t("zh-TW", "settings.packs.wuyue")).toBe("吳越");
+    expect(t("ja", "settings.packs.wuyue")).toBe("呉越");
+    expect(t("ko", "settings.packs.wuyue")).toBe("오월");
+    expect(t("vi", "settings.packs.wuyue")).toBe("Ngô Việt");
+    expect(t("en", "settings.packs.wuyue")).toBe("Wu-Yue");
+  });
+
+  it("localizes sample titles for detail chrome", () => {
+    const sample = localizeFestival(
+      WUYUE_FESTIVALS.find((f) => f.id === "jn-qiantang-guanchao")!,
+      "zh-TW",
+    );
+    expect(sample.title).toBe("錢塘觀潮");
+    expect(sample.image).toBe("/festivals/jn-qiantang-guanchao.webp");
+    expect(sample.introduction.length).toBeGreaterThan(40);
+  });
+});
