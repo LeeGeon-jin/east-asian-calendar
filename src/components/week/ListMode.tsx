@@ -5,6 +5,7 @@ import { useApp } from "@/app/providers";
 import {
   formatEventFormLabel,
   formatGregorianDate,
+  formatRokuyoForDate,
   formatTraditionalDateTitle,
   formatYmd,
   parseYmd,
@@ -129,7 +130,9 @@ export function ListMode({ onOpenDetail }: ListModeProps) {
                 )}
               </div>
               <div className="shrink-0 text-[13px] text-[color:var(--foreground-secondary)]">
-                {formatGregorianDate(ymd, locale)}
+                {settings.showRokuyo
+                  ? `${formatGregorianDate(ymd, locale)} · ${formatRokuyoForDate(ymd, system, locale, sideBySide)}`
+                  : formatGregorianDate(ymd, locale)}
               </div>
             </div>
             {items.length === 0 ? (

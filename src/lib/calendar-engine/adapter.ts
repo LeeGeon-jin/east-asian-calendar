@@ -570,31 +570,100 @@ export function formatGregorianMonthLabel(
   return `${month}月`;
 }
 
+/** Rokuyo names in Japanese (ja / zh UI + compact month/week cells). */
+export const ROKUYO_JA = [
+  "大安",
+  "赤口",
+  "先勝",
+  "友引",
+  "先負",
+  "仏滅",
+] as const;
 /**
- * Japanese Rokuyo (六曜) for a Gregorian date.
- * Cycle of 6 starting from a known epoch near traditional New Year reckoning.
+ * Traditional Hanzi paired with ko / vi / en when `hanziSideBySide` is on.
+ * Uses 佛滅 (not Japanese 仏滅) for the sixth day.
+ */
+export const ROKUYO_HANZI = [
+  "大安",
+  "赤口",
+  "先勝",
+  "友引",
+  "先負",
+  "佛滅",
+] as const;
+/** Korean Hangul primary labels for Rokuyo. */
+export const ROKUYO_KO = [
+  "대안",
+  "적구",
+  "선승",
+  "우인",
+  "선부",
+  "불멸",
+] as const;
+/** Vietnamese quốc ngữ primary labels for Rokuyo. */
+export const ROKUYO_VI = [
+  "Đại An",
+  "Xích Khẩu",
+  "Tiên Thắng",
+  "Hữu Dẫn",
+  "Tiên Phụ",
+  "Phật Diệt",
+] as const;
+/** English romanizations for Rokuyo (index matches ROKUYO_JA). */
+export const ROKUYO_EN = [
+  "Taian",
+  "Shakku",
+  "Sensho",
+  "Tomobiki",
+  "Sembu",
+  "Butsumetsu",
+] as const;
+
+/**
+ * Rokuyo index from traditional month + day.
+ * Formula: `(month + day) % 6` with 0=大安 … 5=仏滅.
+ * Leap months use the same month number as the regular month.
+ */
+export function rokuyoIndex(traditionalMonth: number, traditionalDay: number): number {
+  return (((traditionalMonth + traditionalDay) % 6) + 6) % 6;
+}
+
+function rokuyoSlot(index: number): number {
+  return ((index % 6) + 6) % 6;
+}
+
+/** Primary Rokuyo label for a locale (no Hanzi pairing). */
+export function rokuyoName(index: number, locale: AppLocale = "ja"): string {
+  const i = rokuyoSlot(index);
+  if (locale === "en") return ROKUYO_EN[i];
+  if (locale === "ko") return ROKUYO_KO[i];
+  if (locale === "vi") return ROKUYO_VI[i];
+  return ROKUYO_JA[i];
+}
+
+/** Hanzi form used for ko / vi / en `hanziSideBySide` pairing. */
+export function rokuyoHanzi(index: number): string {
+  return ROKUYO_HANZI[rokuyoSlot(index)];
+}
+
+/** Compact 2-char Japanese glyph for month / week strip cells. */
+export function rokuyoCompactName(index: number): string {
+  return ROKUYO_JA[rokuyoSlot(index)];
+}
+
+/**
+ * Japanese Rokuyo (六曜) for a Gregorian date under the active calendar system.
+ * Uses traditional month/day: `(month + day) % 6` (leap month keeps the same month number).
+ * `name` is the locale primary label only — use `formatRokuyo` for side-by-side.
  */
 export function getRokuyo(
   date: string | GregorianDate,
+  system: CalendarSystem = "jp",
   locale: AppLocale = "ja",
 ): { index: number; name: string } {
-  const namesJa = ["大安", "赤口", "先勝", "友引", "先負", "仏滅"];
-  const namesEn = [
-    "Taian",
-    "Sekkgu",
-    "Sensho",
-    "Tomobiki",
-    "Sembu",
-    "Butsumetsu",
-  ];
-  const ymd = typeof date === "string" ? parseYmd(date) : date;
-  // Simple continuous cycle from a fixed epoch (1900-01-01 → index 0)
-  const utc = Date.UTC(ymd.year, ymd.month - 1, ymd.day);
-  const epoch = Date.UTC(1900, 0, 1);
-  const days = Math.floor((utc - epoch) / 86400000);
-  const index = ((days % 6) + 6) % 6;
-  const name = locale === "en" ? namesEn[index] : namesJa[index];
-  return { index, name };
+  const trad = toTraditional(date, system, locale);
+  const index = rokuyoIndex(trad.month, trad.day);
+  return { index, name: rokuyoName(index, locale) };
 }
 
 export function getYearStemBranch(

@@ -24,13 +24,20 @@ import {
 } from "@/lib/calendar-engine";
 import type { MessageKey } from "@/i18n/messages/en";
 
-type SettingsTab = "general" | "appearance";
+type SettingsTab = "general" | "festivals" | "appearance";
+
+const SETTINGS_TABS: readonly SettingsTab[] = [
+  "general",
+  "festivals",
+  "appearance",
+];
 
 export function SettingsSheet() {
   const { sheet, closeSheet, t, settings, updateSettings, events, locale } =
     useApp();
   const open = sheet === "settings";
   const sideBySide = settings.hanziSideBySide;
+  const nomClass = locale === "vi" && sideBySide ? " font-nom" : "";
   const label = (key: MessageKey) =>
     formatSettingsLabel(key, t(key), locale, sideBySide);
   const fileRef = useRef<HTMLInputElement>(null);
@@ -180,9 +187,15 @@ export function SettingsSheet() {
             aria-label={label("settings")}
             className="settings-segmented"
             onKeyDown={(e) => {
+              const index = SETTINGS_TABS.indexOf(tab);
               let next: SettingsTab;
-              if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
-                next = tab === "general" ? "appearance" : "general";
+              if (e.key === "ArrowLeft") {
+                next =
+                  SETTINGS_TABS[
+                    (index - 1 + SETTINGS_TABS.length) % SETTINGS_TABS.length
+                  ]!;
+              } else if (e.key === "ArrowRight") {
+                next = SETTINGS_TABS[(index + 1) % SETTINGS_TABS.length]!;
               } else if (e.key === "Home") {
                 next = "general";
               } else if (e.key === "End") {
@@ -199,13 +212,13 @@ export function SettingsSheet() {
               aria-hidden="true"
               className="settings-segmented-thumb"
               style={{
-                transform:
-                  tab === "appearance" ? "translateX(100%)" : "translateX(0)",
+                transform: `translateX(${SETTINGS_TABS.indexOf(tab) * 100}%)`,
               }}
             />
             {(
               [
                 ["general", "settings.tab.general"],
+                ["festivals", "settings.tab.festivals"],
                 ["appearance", "settings.tab.appearance"],
               ] as const
             ).map(([id, labelKey]) => {
@@ -219,7 +232,7 @@ export function SettingsSheet() {
                   aria-selected={selected}
                   aria-controls={`settings-panel-${id}`}
                   tabIndex={selected ? 0 : -1}
-                  className="settings-segmented-tab"
+                  className={`settings-segmented-tab${nomClass}`}
                   onClick={(e) => selectTab(e.currentTarget, id)}
                 >
                   {label(labelKey)}
@@ -236,7 +249,7 @@ export function SettingsSheet() {
           id="settings-panel-general"
           aria-labelledby="settings-tab-general"
         >
-          <Section title={label("settings.language")}>
+          <Section title={label("settings.language")} titleClassName={nomClass}>
             <Radio
               checked={settings.localeMode === "system"}
               label={t("settings.language.system")}
@@ -266,7 +279,10 @@ export function SettingsSheet() {
             </div>
           </Section>
 
-          <Section title={label("settings.calendarSystem")}>
+          <Section
+            title={label("settings.calendarSystem")}
+            titleClassName={nomClass}
+          >
             {(["cn", "vi", "kr", "jp"] as CalendarSystem[]).map((sys) => (
               <Radio
                 key={sys}
@@ -277,7 +293,7 @@ export function SettingsSheet() {
             ))}
           </Section>
 
-          <Section title={label("settings.festivals")}>
+          <Section title={label("settings.festivals")} titleClassName={nomClass}>
             <Toggle
               label={label("settings.festivals.hanziSideBySide")}
               checked={settings.hanziSideBySide}
@@ -299,33 +315,13 @@ export function SettingsSheet() {
               onChange={(v) => toggle("showSanfuShujiu", v)}
             />
             <Toggle
-              label={t("settings.festivals.pack.ethnic")}
-              checked={settings.packEthnic}
-              onChange={(v) => toggle("packEthnic", v)}
-            />
-            <Toggle
-              label={t("settings.festivals.pack.regional")}
-              checked={settings.packRegional}
-              onChange={(v) => toggle("packRegional", v)}
-            />
-            <Toggle
-              label={t("settings.festivals.pack.daoist")}
-              checked={settings.packDaoist}
-              onChange={(v) => toggle("packDaoist", v)}
-            />
-            <Toggle
-              label={t("settings.festivals.pack.buddhist")}
-              checked={settings.packBuddhist}
-              onChange={(v) => toggle("packBuddhist", v)}
-            />
-            <Toggle
               label={label("settings.festivals.rokuyo")}
               checked={settings.showRokuyo}
               onChange={(v) => toggle("showRokuyo", v)}
             />
           </Section>
 
-          <Section title={label("settings.weekStart")}>
+          <Section title={label("settings.weekStart")} titleClassName={nomClass}>
             {(["monday", "sunday"] as const).map((day) => (
               <Radio
                 key={day}
@@ -336,7 +332,7 @@ export function SettingsSheet() {
             ))}
           </Section>
 
-          <Section title={label("settings.data")}>
+          <Section title={label("settings.data")} titleClassName={nomClass}>
             <button
               type="button"
               className="block w-full border-b border-[color:var(--separator)] py-3 text-left text-[15px]"
@@ -370,13 +366,57 @@ export function SettingsSheet() {
             </button>
           </Section>
         </div>
+      ) : tab === "festivals" ? (
+        <div
+          role="tabpanel"
+          id="settings-panel-festivals"
+          aria-labelledby="settings-tab-festivals"
+        >
+          <Section
+            title={label("settings.packs.religions")}
+            titleClassName={nomClass}
+          >
+            {(
+              ["settings.packs.buddhist", "settings.packs.daoist"] as const
+            ).map((key) => (
+              <div
+                key={key}
+                className={`border-t border-[color:var(--separator)] py-3 text-[15px] leading-snug break-words${nomClass}`}
+              >
+                {label(key)}
+              </div>
+            ))}
+          </Section>
+
+          <Section
+            title={label("settings.packs.regional")}
+            titleClassName={nomClass}
+          >
+            <p className="border-t border-[color:var(--separator)] py-3 text-[15px] leading-relaxed break-words text-[color:var(--foreground-secondary)]">
+              {t("settings.packs.regional.hint")}
+            </p>
+          </Section>
+
+          <Section
+            title={label("settings.packs.ethnic")}
+            titleClassName={nomClass}
+          >
+            <p className="border-t border-[color:var(--separator)] py-3 text-[15px] leading-relaxed break-words text-[color:var(--foreground-secondary)]">
+              {t("settings.packs.ethnic.hint")}
+            </p>
+          </Section>
+        </div>
       ) : (
         <div
           role="tabpanel"
           id="settings-panel-appearance"
           aria-labelledby="settings-tab-appearance"
         >
-          <Section title={label("settings.theme")} translucent>
+          <Section
+            title={label("settings.theme")}
+            translucent
+            titleClassName={nomClass}
+          >
             <div
               role="radiogroup"
               aria-label={label("settings.theme")}
@@ -412,7 +452,11 @@ export function SettingsSheet() {
             </div>
           </Section>
 
-          <Section title={label("settings.background")} translucent>
+          <Section
+            title={label("settings.background")}
+            translucent
+            titleClassName={nomClass}
+          >
             <div className="grid grid-cols-4 gap-2 py-1">
               <BackgroundChip
                 checked={(settings.backgroundMode ?? "none") === "none"}
@@ -543,10 +587,12 @@ function Section({
   title,
   children,
   translucent = false,
+  titleClassName = "",
 }: {
   title: string;
   children: React.ReactNode;
   translucent?: boolean;
+  titleClassName?: string;
 }) {
   return (
     <section
@@ -556,7 +602,9 @@ function Section({
           : "mb-5 bg-[color:var(--surface-elevated)] px-4"
       }`}
     >
-      <div className="py-2 text-[13px] font-semibold leading-snug break-words text-[color:var(--foreground-secondary)]">
+      <div
+        className={`py-2 text-[13px] font-semibold leading-snug break-words text-[color:var(--foreground-secondary)]${titleClassName}`}
+      >
         {title}
       </div>
       {children}
