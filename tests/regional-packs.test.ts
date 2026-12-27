@@ -10,13 +10,15 @@ import {
 } from "@/lib/db/schema";
 
 describe("Chinese regional folk pack settings", () => {
-  it("defaults packChaoshan and packMinnanTaiwan to false", () => {
+  it("defaults packChaoshan, packMinnanTaiwan, and packMindong to false", () => {
     expect(DEFAULT_SETTINGS.packChaoshan).toBe(false);
     expect(DEFAULT_SETTINGS.packMinnanTaiwan).toBe(false);
+    expect(DEFAULT_SETTINGS.packMindong).toBe(false);
 
     const parsed = SettingsSchema.parse({ id: "app" });
     expect(parsed.packChaoshan).toBe(false);
     expect(parsed.packMinnanTaiwan).toBe(false);
+    expect(parsed.packMindong).toBe(false);
   });
 
   it("loads omitted pack fields as false for backward compatibility", () => {
@@ -33,16 +35,19 @@ describe("Chinese regional folk pack settings", () => {
     });
     expect(parsed.packChaoshan).toBe(false);
     expect(parsed.packMinnanTaiwan).toBe(false);
+    expect(parsed.packMindong).toBe(false);
   });
 
-  it("persists toggled packChaoshan and packMinnanTaiwan through schema parse", () => {
+  it("persists toggled packChaoshan, packMinnanTaiwan, and packMindong through schema parse", () => {
     const toggled = SettingsSchema.parse({
       ...DEFAULT_SETTINGS,
       packChaoshan: true,
       packMinnanTaiwan: true,
+      packMindong: true,
     });
     expect(toggled.packChaoshan).toBe(true);
     expect(toggled.packMinnanTaiwan).toBe(true);
+    expect(toggled.packMindong).toBe(true);
 
     const chaoshanOnly = SettingsSchema.parse({
       ...DEFAULT_SETTINGS,
@@ -66,11 +71,13 @@ describe("Chinese regional folk pack settings", () => {
       ...DEFAULT_SETTINGS,
       packChaoshan: true,
       packMinnanTaiwan: true,
+      packMindong: true,
     });
     const json = JSON.stringify(buildBackupPayload(settings, []), null, 2);
     const restored = parseBackupJson(json);
     expect(restored.settings.packChaoshan).toBe(true);
     expect(restored.settings.packMinnanTaiwan).toBe(true);
+    expect(restored.settings.packMindong).toBe(true);
   });
 
   it("finalizeSettings leaves regional pack toggles unchanged", () => {
@@ -79,25 +86,29 @@ describe("Chinese regional folk pack settings", () => {
         ...DEFAULT_SETTINGS,
         packChaoshan: true,
         packMinnanTaiwan: true,
+        packMindong: true,
       }),
     );
     expect(on.packChaoshan).toBe(true);
     expect(on.packMinnanTaiwan).toBe(true);
+    expect(on.packMindong).toBe(true);
 
     const off = finalizeSettings(
       SettingsSchema.parse({
         ...DEFAULT_SETTINGS,
         packChaoshan: false,
         packMinnanTaiwan: false,
+        packMindong: false,
       }),
     );
     expect(off.packChaoshan).toBe(false);
     expect(off.packMinnanTaiwan).toBe(false);
+    expect(off.packMindong).toBe(false);
   });
 });
 
 describe("Festivals tab regional folk Toggle rendering", () => {
-  it("uses Toggle checkboxes for Chaoshan and Minnan Taiwan under regional", () => {
+  it("uses Toggle checkboxes for Chaoshan, Minnan Taiwan, and Mindong under regional", () => {
     const source = readFileSync(
       resolve(__dirname, "../src/components/settings/SettingsSheet.tsx"),
       "utf8",
@@ -113,12 +124,15 @@ describe("Festivals tab regional folk Toggle rendering", () => {
 
     expect(regionalSection).toContain('label("settings.packs.chaoshan")');
     expect(regionalSection).toContain('label("settings.packs.minnanTaiwan")');
+    expect(regionalSection).toContain('label("settings.packs.mindong")');
     expect(regionalSection).toContain('toggle("packChaoshan", v)');
     expect(regionalSection).toContain('toggle("packMinnanTaiwan", v)');
+    expect(regionalSection).toContain('toggle("packMindong", v)');
     expect(regionalSection).toMatch(/<Toggle[\s\S]*settings\.packs\.chaoshan/);
     expect(regionalSection).toMatch(
       /<Toggle[\s\S]*settings\.packs\.minnanTaiwan/,
     );
+    expect(regionalSection).toMatch(/<Toggle[\s\S]*settings\.packs\.mindong/);
     expect(regionalSection).not.toContain("settings.packs.regional.hint");
     expect(regionalSection).not.toContain("settings.packs.buddhist");
     expect(regionalSection).not.toContain("settings.packs.daoist");

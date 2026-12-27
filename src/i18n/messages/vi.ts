@@ -52,6 +52,7 @@ const vi: Record<MessageKey, string> = {
   "settings.packs.regional": "Dân gian địa phương Hoa Hạ",
   "settings.packs.chaoshan": "Triều Sán",
   "settings.packs.minnanTaiwan": "Mân Nam · Đài Loan",
+  "settings.packs.mindong": "Mân Đông",
   "settings.packs.ethnic": "Dân tộc thiểu số Trung Quốc",
   "settings.packs.ethnic.hint":
     "Các lễ hội liên quan sẽ được cấu hình tại đây trong bản cập nhật sau.",
@@ -167,6 +168,7 @@ const vi: Record<MessageKey, string> = {
   "category.jp": "Lịch cũ Nhật Bản",
   "category.chaoshan": "Triều Sán",
   "category.minnanTaiwan": "Mân Nam · Đài Loan",
+  "category.mindong": "Mân Đông",
   "category.buddhist": "Phật giáo Đại thừa",
   "category.daoist": "Đạo giáo",
   "category.ethnic": "Dân tộc thiểu số Trung Quốc",

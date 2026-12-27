@@ -1,0 +1,624 @@
+[
+  {
+    "id": "md-youshen",
+    "traditionalMonth": 1,
+    "traditionalDay": 10,
+    "color": "#1B7A8C",
+    "image": "/festivals/md-youshen.webp",
+    "titles": {
+      "zh-CN": "福州游神",
+      "zh-TW": "福州遊神",
+      "en": "Fuzhou God Procession",
+      "ja": "福州遊神",
+      "ko": "복주 유신",
+      "vi": "Du thần Phúc Châu"
+    },
+    "hanzi": {
+      "zh-CN": "福州游神",
+      "zh-TW": "福州遊神",
+      "en": "福州遊神",
+      "ja": "福州遊神",
+      "ko": "福州遊神",
+      "vi": "遊神福州"
+    },
+    "introductions": {
+      "zh-CN": "正月初十，闽东各地迎神出巡。长乐厚福游神最为盛大：神轿、十番、鼓乐绕境，村社轮流接驾，祈一年风调雨顺。游神把乡里的守护与节庆欢腾写进开年的街巷。",
+      "zh-TW": "正月初十，閩東各地迎神出巡。長樂厚福遊神最為盛大：神轎、十番、鼓樂繞境，村社輪流接駕，祈一年風調雨順。遊神把鄉里的守護與節慶歡騰寫進開年的街巷。",
+      "en": "On the tenth of the first traditional month, Mindong towns escort local deities through the streets. The Houfu procession in Changle is especially grand: palanquins, shifan ensembles and drums circle the village as neighborhoods take turns receiving the gods, praying for a calm and fruitful year. The parade writes guardianship and festivity into the year’s opening lanes.",
+      "ja": "正月十日、閩東各地で神を迎えて巡行します。長楽厚福の遊神がことに盛大で、神轎・十番・鼓楽が村里を巡り、村々が順に接駕し、一年の順雨順風を祈ります。遊神は郷里の守護と祝いを歳始めの街路に記します。",
+      "ko": "정월 초열흘, 민동 곳곳에서 신을 맞아 순행합니다. 장락 후복의 유신이 가장 성대하여, 신교·십번·고악이 마을을 돌고 촌사가 차례로 맞이하며 한 해의 순조로움을 빕니다. 유신은 향리의 수호와 잔치 흥을 세수 거리에 적습니다.",
+      "vi": "Mùng mười tháng Giêng, khắp Mân Đông rước thần tuần du. Du thần Hậu Phúc Trường Lạc đặc biệt lớn: kiệu thần, thập phiên, trống nhạc nhiễu cảnh, thôn xã lần lượt tiếp giá, cầu mưa thuận gió hòa cả năm. Du thần ghi sự hộ trì và niềm vui lễ hội vào phố xá đầu năm."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Cyclohexane233 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "md-baiming",
+    "traditionalMonth": 1,
+    "traditionalDay": 12,
+    "color": "#1B7A8C",
+    "image": "/festivals/md-baiming.webp",
+    "titles": {
+      "zh-CN": "闽东摆暝",
+      "zh-TW": "閩東擺暝",
+      "en": "Mindong Night Lantern Vigil",
+      "ja": "閩東擺暝",
+      "ko": "민동 배명",
+      "vi": "Bãi minh Mân Đông"
+    },
+    "hanzi": {
+      "zh-CN": "闽东摆暝",
+      "zh-TW": "閩東擺暝",
+      "en": "閩東擺暝",
+      "ja": "閩東擺暝",
+      "ko": "閩東擺暝",
+      "vi": "擺暝閩東"
+    },
+    "introductions": {
+      "zh-CN": "正月十二起，福州排暝、马祖摆暝文化祭拉开元宵灯火：挂风灯、点路灯，十三北竿烧马粮，十五大遶境与食福。通宵灯彩把闽东年节的热闹一直送到月圆。",
+      "zh-TW": "正月十二起，福州排暝、馬祖擺暝文化祭拉開元宵燈火：掛風燈、點路燈，十三北竿燒馬糧，十五大遶境與食福。通宵燈彩把閩東年節的熱鬧一直送到月圓。",
+      "en": "From the twelfth of the first traditional month, Fuzhou’s Pai Ming and the Matsu Bai Ming Cultural Festival open Lantern Festival lights: wind lanterns and roadside lamps go up, Beigan burns “horse fodder” offerings on the thirteenth, and the fifteenth brings a great circuit and shared feast. All-night lantern color carries Mindong New Year cheer through to the full moon.",
+      "ja": "正月十二日から、福州の排暝と馬祖の擺暝文化祭が元宵の灯火を開きます。風燈を掛け路燈を点し、十三日には北竿で馬糧を焚き、十五日には大遶境と食福があります。終夜の灯彩が閩東の歳の賑わいを満月まで運びます。",
+      "ko": "정월 열이틀부터 복주의 배명과 마조의 배명 문화제가 원소 등불을 엽니다. 풍등을 걸고 노등을 켜며, 열사흘 북간에서 마량을 사르고, 보름에 대요경과 식복이 이어집니다. 밤새 등채가 민동 세시의 흥을 보름달까지 전합니다.",
+      "vi": "Từ mùng mười hai tháng Giêng, bài minh Phúc Châu và lễ văn hóa bãi minh Mã Tổ mở đèn Nguyên tiêu: treo phong đăng, thắp lộ đăng; mười ba Bắc Can đốt mã lương; rằm đại nhiễu cảnh và thực phúc. Đèn suốt đêm đưa niềm vui năm mới Mân Đông đến trăng tròn."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Lennartbj · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "md-songdeng",
+    "traditionalMonth": 1,
+    "traditionalDay": 13,
+    "color": "#1B7A8C",
+    "image": "/festivals/md-songdeng.webp",
+    "titles": {
+      "zh-CN": "福州元宵送灯与转三桥",
+      "zh-TW": "福州元宵送燈與轉三橋",
+      "en": "Fuzhou Lantern Gifts and Crossing Three Bridges",
+      "ja": "福州元宵の送燈と三橋巡り",
+      "ko": "복주 원소 송등·삼교 돌기",
+      "vi": "Tống đăng và chuyển tam kiều Nguyên tiêu Phúc Châu"
+    },
+    "hanzi": {
+      "zh-CN": "福州送灯·转三桥",
+      "zh-TW": "福州送燈·轉三橋",
+      "en": "福州送燈·轉三橋",
+      "ja": "福州送燈・三橋巡り",
+      "ko": "福州送燈·轉三橋",
+      "vi": "送燈·轉三橋福州"
+    },
+    "introductions": {
+      "zh-CN": "正月十三至十五，福州人家有娘家送灯添丁的习俗；南后街灯市灯笼成林。青年男女「转三桥」，过桥求顺、讨彩头。灯火与桥影把元宵的祝福送到街巷与心头。",
+      "zh-TW": "正月十三至十五，福州人家有娘家送燈添丁的習俗；南後街燈市燈籠成林。青年男女「轉三橋」，過橋求順、討彩頭。燈火與橋影把元宵的祝福送到街巷與心頭。",
+      "en": "From the thirteenth to the fifteenth of the first traditional month, Fuzhou families keep the custom of the bride’s natal home sending lanterns to wish for children; Nanhou Street becomes a forest of lantern stalls. Young people “cross three bridges,” seeking smooth passage and auspicious signs. Lantern light and bridge shadows carry Lantern Festival blessings into streets and hearts.",
+      "ja": "正月十三日から十五日まで、福州では娘家が送燈して添丁を願う習わしがあり、南後街の灯市は提灯の林となります。若者は「三橋巡り」で橋を渡り順と吉兆を求めます。灯火と橋影が元宵の祝福を街と心に届けます。",
+      "ko": "정월 열사흘부터 보름까지, 복주에서는 친정에서 등을 보내 자손을 비는 풍습이 있고 남후가 등시는 등롱 숲이 됩니다. 젊은이는 「삼교 돌기」로 다리를 건너 순조로움과 길조를 구합니다. 등불과 다리 그림자가 원소의 축복을 거리와 마음에 전합니다.",
+      "vi": "Từ mười ba đến rằm tháng Giêng, nhà Phúc Châu có tục nhà mẹ gửi đèn cầu thêm con; chợ đèn Nam Hậu thành rừng đèn lồng. Trai gái «chuyển tam kiều», qua cầu cầu thuận và lấy điềm lành. Ánh đèn và bóng cầu đưa lời chúc Nguyên tiêu vào phố và lòng người."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "徐然宽 · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "md-chenjinggu",
+    "traditionalMonth": 1,
+    "traditionalDay": 15,
+    "color": "#1B7A8C",
+    "image": "/festivals/md-chenjinggu.webp",
+    "titles": {
+      "zh-CN": "临水夫人陈靖姑诞",
+      "zh-TW": "臨水夫人陳靖姑誕",
+      "en": "Birthday of Lady Linshui Chen Jinggu",
+      "ja": "臨水夫人陳靖姑の誕辰",
+      "ko": "임수부인 진정고 탄신",
+      "vi": "Đản lâm thủy phu nhân Trần Tĩnh Cô"
+    },
+    "hanzi": {
+      "zh-CN": "临水夫人陈靖姑诞",
+      "zh-TW": "臨水夫人陳靖姑誕",
+      "en": "臨水夫人陳靖姑誕",
+      "ja": "臨水夫人陳靖姑誕",
+      "ko": "臨水夫人陳靖姑誕",
+      "vi": "誕臨水夫人陳靖姑"
+    },
+    "introductions": {
+      "zh-CN": "正月十五恭祝临水夫人陈靖姑诞辰。闽东妇孺守护神，主顺产、护幼、镇邪。临水宫香火鼎盛，信众献花烛、求保赤。元宵月圆之夜，把母佑与乡望一并托付给她。",
+      "zh-TW": "正月十五恭祝臨水夫人陳靖姑誕辰。閩東婦孺守護神，主順產、護幼、鎮邪。臨水宮香火鼎盛，信眾獻花燭、求保赤。元宵月圓之夜，把母佑與鄉望一併託付給她。",
+      "en": "The fifteenth of the first traditional month honors the birthday of Lady Linshui, Chen Jinggu — Mindong’s guardian of women and children, prayed to for safe birth, protection of the young, and the quelling of harm. Linshui temples throng with incense; devotees offer flowers and candles for the children’s safety. On the Lantern Festival full moon, maternal care and village hopes are entrusted to her together.",
+      "ja": "正月十五日は臨水夫人陳靖姑の誕辰を祝います。閩東の婦人と子どもの守護神で、安産・護幼・鎮邪を司ります。臨水宮は香火が盛んで、信徒は花燭を捧げ赤子の加護を求めます。元宵の満月の夜、母の加護と郷里の望みをともに託します。",
+      "ko": "정월 보름은 임수부인 진정고의 탄신을 경하합니다. 민동의 부녀와 어린이 수호신으로 순산·호유·진사를 주관합니다. 임수궁 향화가 성하고 신도는 화촉을 올려 보적을 구합니다. 원소 보름밤에 모佑와 향망을 함께 맡깁니다.",
+      "vi": "Rằm tháng Giêng kính chúc đản lâm thủy phu nhân Trần Tĩnh Cô. Thần hộ trì phụ nữ và trẻ nhỏ Mân Đông, chủ thuận sản, hộ ấu, trấn tà. Hương hỏa Lâm Thủy Cung thịnh; tín chúng dâng hoa đèn cầu bảo xích. Đêm trăng tròn Nguyên tiêu, gửi cả ơn mẹ và mong ước quê hương nơi Ngài."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "LuHungnguong · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "md-aojiujie",
+    "traditionalMonth": 1,
+    "traditionalDay": 29,
+    "color": "#1B7A8C",
+    "image": "/festivals/md-aojiujie.webp",
+    "titles": {
+      "zh-CN": "福州拗九节",
+      "zh-TW": "福州拗九節",
+      "en": "Fuzhou Aojiu Festival",
+      "ja": "福州拗九節",
+      "ko": "복주 요구절",
+      "vi": "Tiết Áu Cửu Phúc Châu"
+    },
+    "hanzi": {
+      "zh-CN": "福州拗九节",
+      "zh-TW": "福州拗九節",
+      "en": "福州拗九節",
+      "ja": "福州拗九節",
+      "ko": "福州拗九節",
+      "vi": "節拗九福州"
+    },
+    "introductions": {
+      "zh-CN": "正月廿九拗九节，又称后九节、孝顺节。家家煮拗九粥敬奉父母；明九、暗九年岁者吃太平面、太平蛋「过九」。马祖芹壁则有龙角峰祈梦的古俗，把孝思与祈愿写入岁首末尾。",
+      "zh-TW": "正月廿九拗九節，又稱後九節、孝順節。家家煮拗九粥敬奉父母；明九、暗九年歲者吃太平麵、太平蛋「過九」。馬祖芹壁則有龍角峰祈夢的古俗，把孝思與祈願寫入歲首末尾。",
+      "en": "On the twenty-ninth of the first traditional month falls Aojiu, also called Later Nine or the Filial Festival. Families cook Aojiu porridge for parents; those whose ages hold a “bright” or “hidden” nine eat Taiping noodles and eggs to “pass the nine.” In Qinbi on Matsu, the old custom of dream-prayer at Longjiao Peak writes filial thought and vows into the close of New Year.",
+      "ja": "正月二十九日の拗九節は、後九節・孝順節とも呼ばれます。家ごとに拗九粥を煮て父母に供え、明九・暗九の年の者は太平麵と太平蛋を食べて「過九」します。馬祖の芹壁では龍角峰で祈夢する古俗があり、孝思と願いを歳首の末に記します。",
+      "ko": "정월 스무아흐레 요구절은 후구절·효순절이라고도 합니다. 집집마다 요구죽을 쑤어 부모께 올리고, 명구·암구 나이를 맞은 이는 태평면과 태평란을 먹어 「과구」합니다. 마조 근벽에는 용각봉에서 기몽하는 옛 풍속이 있어, 효심과 소원을 세수 끝에 적습니다.",
+      "vi": "Mùng hai mươi chín tháng Giêng là tiết Áu Cửu, còn gọi hậu cửu tiết, hiếu thuận tiết. Nhà nhà nấu cháo áu cửu kính phụ mẫu; người tuổi minh cửu, ám cửu ăn mì thái bình và trứng thái bình «qua cửu». Ở Cần Bích Mã Tổ có tục cổ cầu mộng Long Giác Phong, ghi chữ hiếu và lời nguyện vào cuối đầu năm."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Cyclohexane233 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "md-huotong-eryueer",
+    "traditionalMonth": 2,
+    "traditionalDay": 2,
+    "color": "#1B7A8C",
+    "image": "/festivals/md-huotong-eryueer.webp",
+    "titles": {
+      "zh-CN": "宁德霍童二月二灯会",
+      "zh-TW": "寧德霍童二月二燈會",
+      "en": "Ningde Huotong Second-Day Lantern Fair",
+      "ja": "寧徳霍童二月二の灯会",
+      "ko": "영덕 곽동 이월 초이렛날 등회",
+      "vi": "Hội đèn Hắc Đồng Ninh Đức mùng hai tháng Hai"
+    },
+    "hanzi": {
+      "zh-CN": "霍童二月二灯会",
+      "zh-TW": "霍童二月二燈會",
+      "en": "霍童二月二燈會",
+      "ja": "霍童二月二燈會",
+      "ko": "霍童二月二燈會",
+      "vi": "會燈霍童二月二"
+    },
+    "introductions": {
+      "zh-CN": "二月初二宁德霍童灯会闻名八闽：纸扎灯彩游街，霍童线狮腾跃飞舞，鼓乐震天。线狮以长绳操控，上下翻飞如生。灯会把龙抬头的节气热闹与闽东匠艺一并点亮。",
+      "zh-TW": "二月初二寧德霍童燈會聞名八閩：紙紮燈彩遊街，霍童線獅騰躍飛舞，鼓樂震天。線獅以長繩操控，上下翻飛如生。燈會把龍抬頭的節氣熱鬧與閩東匠藝一併點亮。",
+      "en": "On the second of the second traditional month, Ningde’s Huotong lantern fair is famed across Fujian: paper lanterns parade the streets, Huotong wire-lions leap and soar, and drums shake the air. Long cords work the lions so they flip as if alive. The fair lights both the “dragon raises its head” season and Mindong craft.",
+      "ja": "二月二日、寧徳霍童の灯会は八閩に名高く、紙細工の灯彩が街を巡り、霍童線獅が舞い躍り、鼓楽が天を震わせます。線獅は長い綱で操り、上下に飛び生きているようです。灯会は龍抬頭の節気の賑わいと閩東の匠芸をともに灯します。",
+      "ko": "이월 초이틀 영덕 곽동 등회는 팔민에 이름이 납니다. 지紮 등채가 거리를 돌고 곽동 선사가 날뛰며 고악이 하늘을 울립니다. 선사는 긴 줄로 조종되어 위아래로 살아 움직입니다. 등회는 용태두 절기의 흥과 민동 장예를 함께 밝힙니다.",
+      "vi": "Mùng hai tháng Hai, hội đèn Hắc Đồng Ninh Đức nổi danh Bát Mân: đèn giấy du phố, sư dây Hắc Đồng nhảy múa, trống nhạc rung trời. Sư dây điều khiển bằng dây dài, lộn lên xuống như sống. Hội đèn thắp cả niềm vui tiết khí long thai đầu và nghề khéo Mân Đông."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Assifbus · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "md-baimazunwang",
+    "traditionalMonth": 2,
+    "traditionalDay": 2,
+    "color": "#1B7A8C",
+    "image": "/festivals/md-baimazunwang.webp",
+    "titles": {
+      "zh-CN": "白马尊王诞",
+      "zh-TW": "白馬尊王誕",
+      "en": "Birthday of the White Horse Venerable King",
+      "ja": "白馬尊王の誕辰",
+      "ko": "백마존왕 탄신",
+      "vi": "Đản Bạch Mã Tôn Vương"
+    },
+    "hanzi": {
+      "zh-CN": "白马尊王诞",
+      "zh-TW": "白馬尊王誕",
+      "en": "白馬尊王誕",
+      "ja": "白馬尊王誕",
+      "ko": "白馬尊王誕",
+      "vi": "誕白馬尊王"
+    },
+    "introductions": {
+      "zh-CN": "二月初二恭祝白马尊王诞辰。闽东水陆商旅多奉其为守护神，白马庙香火旺盛，祀以牲醴、演戏酬神。与霍童灯会同日，乡里既迎灯彩，也拜尊王护境安澜。",
+      "zh-TW": "二月初二恭祝白馬尊王誕辰。閩東水陸商旅多奉其為守護神，白馬廟香火旺盛，祀以牲醴、演戲酬神。與霍童燈會同日，鄉里既迎燈彩，也拜尊王護境安瀾。",
+      "en": "The second of the second traditional month honors the birthday of the White Horse Venerable King. Mindong travelers by river and road often take him as guardian; White Horse temples burn with incense, offerings of meat and wine, and opera for the god. Sharing the day with Huotong’s lantern fair, villages greet lanterns and also pray the King keep the realm calm.",
+      "ja": "二月二日は白馬尊王の誕辰を祝います。閩東の水陸の商旅は多くこれを守護神とし、白馬廟の香火は盛んで、牲醴を供え芝居で酬神します。霍童の灯会と同じ日、郷里は灯彩を迎えつつ尊王に護境安瀾を祈ります。",
+      "ko": "이월 초이틀은 백마존왕의 탄신을 경하합니다. 민동 수륙 상로는 그를 수호신으로 모시는 이가 많고, 백마묘 향화가 성하여 생례를 올리고 연희로 보답합니다. 곽동 등회와 같은 날, 향리는 등채를 맞으며 존왕께 호경안란을 빕니다.",
+      "vi": "Mùng hai tháng Hai kính chúc đản Bạch Mã Tôn Vương. Thương khách thủy lục Mân Đông nhiều vị thờ làm thần hộ trì; hương hỏa Bạch Mã Miếu thịnh, tế sinh lễ, diễn tuồng đáp thần. Cùng ngày hội đèn Hắc Đồng, thôn xã vừa đón đèn vừa bái Tôn Vương hộ cảnh an lan."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Lennartbj · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "md-chenwenlong",
+    "traditionalMonth": 2,
+    "traditionalDay": 17,
+    "color": "#1B7A8C",
+    "image": "/festivals/md-chenwenlong.webp",
+    "titles": {
+      "zh-CN": "水部尚书陈文龙诞",
+      "zh-TW": "水部尚書陳文龍誕",
+      "en": "Birthday of Minister Chen Wenlong",
+      "ja": "水部尚書陳文龍の誕辰",
+      "ko": "수부 상서 진문룡 탄신",
+      "vi": "Đản Thủy bộ thượng thư Trần Văn Long"
+    },
+    "hanzi": {
+      "zh-CN": "水部尚书陈文龙诞",
+      "zh-TW": "水部尚書陳文龍誕",
+      "en": "水部尚書陳文龍誕",
+      "ja": "水部尚書陳文龍誕",
+      "ko": "水部尚書陳文龍誕",
+      "vi": "誕水部尚書陳文龍"
+    },
+    "introductions": {
+      "zh-CN": "二月十七恭祝南宋忠臣陈文龙诞辰，福州尊称尚书公。水部尚书庙香火不绝，祀忠义、祈护航。闽江上下舟楫往来，把对忠烈的纪念写进春日的香案。",
+      "zh-TW": "二月十七恭祝南宋忠臣陳文龍誕辰，福州尊稱尚書公。水部尚書廟香火不絕，祀忠義、祈護航。閩江上下舟楫往來，把對忠烈的紀念寫進春日的香案。",
+      "en": "The seventeenth of the second traditional month honors Southern Song loyalist Chen Wenlong, whom Fuzhou calls Minister Gong. The Shuibu Shangshu Temple never lacks incense; people honor loyalty and pray for safe passage. Boats ply the Min River while remembrance of the martyr is written onto springtime offering tables.",
+      "ja": "二月十七日は南宋の忠臣陳文龍の誕辰を祝います。福州では尚書公と尊称します。水部尚書廟の香火は絶えず、忠義を祀り護航を祈ります。閩江を上下する舟の往来とともに、忠烈の記念を春の香案に記します。",
+      "ko": "이월 열이렛날은 남송 충신 진문룡의 탄신을 경하합니다. 복주에서는 상서공이라 존칭합니다. 수부 상서묘 향화가 끊이지 않아 충의를 제사하고 호항을 빕니다. 민강을 오가는 배와 함께 충렬의 기념을 봄 향안에 적습니다.",
+      "vi": "Mười bảy tháng Hai kính chúc đản trung thần Nam Tống Trần Văn Long; Phúc Châu tôn xưng Thượng thư công. Hương hỏa Thủy bộ Thượng thư miếu không dứt, tế trung nghĩa, cầu hộ hàng. Thuyền bè trên dưới Mân Giang đưa kỷ niệm trung liệt vào án hương ngày xuân."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "猫猫的日记本 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "md-boboguo",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "color": "#1B7A8C",
+    "image": "/festivals/md-boboguo.webp",
+    "titles": {
+      "zh-CN": "福州压纸与吃菠菠粿",
+      "zh-TW": "福州壓紙與吃菠菠粿",
+      "en": "Fuzhou Grave Paper and Bobo Cakes",
+      "ja": "福州の壓紙と菠菠粿",
+      "ko": "복주 압지와 파파과",
+      "vi": "Ép giấy và bánh ba ba Phúc Châu"
+    },
+    "hanzi": {
+      "zh-CN": "福州压纸·菠菠粿",
+      "zh-TW": "福州壓紙·菠菠粿",
+      "en": "福州壓紙·菠菠粿",
+      "ja": "福州壓紙・菠菠粿",
+      "ko": "福州壓紙·菠菠粿",
+      "vi": "壓紙·粿菠菠福州"
+    },
+    "introductions": {
+      "zh-CN": "清明时节，福州人家上坟压纸、培土修茔，归家必吃菠菠粿：以鼠曲草汁和米粉作皮，包豆沙或菜馅，青翠清香。扫墓与时令粿把慎终追远写进春日餐桌。",
+      "zh-TW": "清明時節，福州人家上墳壓紙、培土修塋，歸家必吃菠菠粿：以鼠曲草汁和米粉作皮，包豆沙或菜餡，青翠清香。掃墓與時令粿把慎終追遠寫進春日餐桌。",
+      "en": "At Qingming, Fuzhou families visit graves to weigh paper charms and tend the mounds, then come home for bobo cakes — rice-flour skins tinted with mugwort juice, filled with bean paste or greens, bright and fragrant. Tomb-sweeping and the seasonal cake write remembrance onto the spring table.",
+      "ja": "清明のころ、福州の家は墓に壓紙をし土を整え、帰宅すれば必ず菠菠粿を食べます。鼠曲草の汁で米粉の皮を練り、餡や菜を包み、青く香り高い菓子です。掃墓と時令の粿が慎終追遠を春の食卓に記します。",
+      "ko": "청명 무렵 복주 집안은 묘에 올라가 압지를 하고 봉분을 다듬은 뒤, 집에 돌아와 반드시 파파과를 먹습니다. 서곡초 즙으로 쌀가루 피를 반죽해 두사나 나물소를 넣고 푸르고 향기롭습니다. 소묘와 시절 과가 신종추원을 봄 밥상에 적습니다.",
+      "vi": "Tiết Thanh minh, nhà Phúc Châu lên mộ ép giấy, bồi đất sửa phần; về nhà ắt ăn bánh ba ba: bột gạo hòa nước cỏ thử khúc làm vỏ, nhân đậu hoặc rau, xanh thơm. Quét mộ và bánh theo mùa ghi thận chung truy viễn vào bàn ăn ngày xuân."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "coolmanjackey · CC BY-SA 3.0 · Wikimedia Commons",
+    "solarTermIndex": 1
+  },
+  {
+    "id": "md-wulinggong",
+    "traditionalMonth": 5,
+    "traditionalDay": 5,
+    "color": "#1B7A8C",
+    "image": "/festivals/md-wulinggong.webp",
+    "titles": {
+      "zh-CN": "福州五灵公诞",
+      "zh-TW": "福州五靈公誕",
+      "en": "Birthday of Fuzhou’s Five Spirit Lords",
+      "ja": "福州五靈公の誕辰",
+      "ko": "복주 오령공 탄신",
+      "vi": "Đản Ngũ Linh Công Phúc Châu"
+    },
+    "hanzi": {
+      "zh-CN": "福州五灵公诞",
+      "zh-TW": "福州五靈公誕",
+      "en": "福州五靈公誕",
+      "ja": "福州五靈公誕",
+      "ko": "福州五靈公誕",
+      "vi": "誕五靈公福州"
+    },
+    "introductions": {
+      "zh-CN": "五月初五恭祝五灵公（五福大帝）诞辰。福州水上迎神独具特色：神驾登舟沿江巡游，锣鼓喧天。端午同日，既赛龙舟，也拜五帝驱瘟护民，江风把香火送到两岸。",
+      "zh-TW": "五月初五恭祝五靈公（五福大帝）誕辰。福州水上迎神獨具特色：神駕登舟沿江巡遊，鑼鼓喧天。端午同日，既賽龍舟，也拜五帝驅瘟護民，江風把香火送到兩岸。",
+      "en": "The fifth of the fifth traditional month honors the Five Spirit Lords (the Five Fortune Emperors). Fuzhou’s riverside greeting is distinctive: the gods board boats and tour the river amid gongs and drums. Sharing the day with the Double Fifth, people race dragon boats and also pray the Five Emperors drive plague and protect the people, incense carried on the river wind to both banks.",
+      "ja": "五月五日は五靈公（五福大帝）の誕辰を祝います。福州の水上迎神は特色があり、神駕が舟に乗り江を巡游し、鑼鼓が天を響かせます。端午と同じ日、龍舟を競うとともに五帝を拝み瘟を退け民を護り、江風が香火を両岸へ届けます。",
+      "ko": "오월 초닷새는 오령공(오복대제)의 탄신을 경하합니다. 복주의 수상 영신은 특색이 있어 신가가 배에 올라 강을 순유하고 나고가 하늘을 울립니다. 단오와 같은 날 용선을 겨루며 오제를 배알해 역병을 물리치고 민을 지키니, 강바람이 향화를 양안으로 전합니다.",
+      "vi": "Mùng năm tháng Năm kính chúc đản Ngũ Linh Công (Ngũ Phúc Đại Đế). Nghênh thần trên nước Phúc Châu riêng có nét: thần giá lên thuyền tuần du dọc sông, chiêng trống vang trời. Cùng ngày Đoan Ngọ, vừa đua long thuyền vừa bái ngũ đế trừ ôn hộ dân; gió sông đưa hương hỏa đến hai bờ."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Cyclohexane233 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "md-zuobanduan",
+    "traditionalMonth": 7,
+    "traditionalDay": 15,
+    "color": "#1B7A8C",
+    "image": "/festivals/md-zuobanduan.webp",
+    "titles": {
+      "zh-CN": "福州做半段",
+      "zh-TW": "福州做半段",
+      "en": "Fuzhou Half-Year Banquet",
+      "ja": "福州の做半段",
+      "ko": "복주 반단 잔치",
+      "vi": "Làm bán đoạn Phúc Châu"
+    },
+    "hanzi": {
+      "zh-CN": "福州做半段",
+      "zh-TW": "福州做半段",
+      "en": "福州做半段",
+      "ja": "福州做半段",
+      "ko": "福州做半段",
+      "vi": "做半段福州"
+    },
+    "introductions": {
+      "zh-CN": "七月十五中元，福州城乡「做半段」：宴请亲邻、酬谢帮工，酒席连开数日。与普度并行，重在人情往来与丰收致谢。半段酒香把一年农事的辛苦换成席间的暖意。",
+      "zh-TW": "七月十五中元，福州城鄉「做半段」：宴請親鄰、酬謝幫工，酒席連開數日。與普度並行，重在人情往來與豐收致謝。半段酒香把一年農事的辛苦換成席間的暖意。",
+      "en": "On the fifteenth of the seventh traditional month (Middle Prime), Fuzhou towns and villages hold “Half-Year” banquets: relatives and neighbors are hosted, helpers thanked, and feasts may run for days. Alongside Universal Salvation rites, the focus is human warmth and thanks for the harvest. Banquet aroma turns a year’s farm labor into the warmth of the table.",
+      "ja": "七月十五日の中元、福州の町と村では「做半段」を行い、親隣を宴し手伝いを酬い、酒席が数日続きます。普度と並び、人情と豊作への感謝を重んじます。半段の酒香が一年の農の労苦を席の温もりに替えます。",
+      "ko": "칠월 보름 중원에 복주 향촌은 「반단」을 열어 친린을 잔치하고 일손을 사례하며 주석이 여러 날 이어집니다. 보도와 함께하며 인정 往来와 풍작 사례를 중히 합니다. 반단 술향이 한 해 농사의 수고를 자리의 온기로 바꿉니다.",
+      "vi": "Rằm tháng Bảy Trung nguyên, thôn thị Phúc Châu «làm bán đoạn»: đãi thân lân, đáp ơn người giúp việc, tiệc rượu nối vài ngày. Song song phổ độ, trọng tình người và tạ ơn mùa màng. Hương rượu bán đoạn đổi công nông cả năm thành ấm áp bàn tiệc."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Jason M. C., Han · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "md-qitiandasheng",
+    "traditionalMonth": 7,
+    "traditionalDay": 25,
+    "color": "#1B7A8C",
+    "image": "/festivals/md-qitiandasheng.webp",
+    "titles": {
+      "zh-CN": "福州齐天大圣诞",
+      "zh-TW": "福州齊天大聖誕",
+      "en": "Birthday of the Great Sage Equal to Heaven",
+      "ja": "福州齊天大聖の誕辰",
+      "ko": "복주 제천대성 탄신",
+      "vi": "Đản Tề Thiên Đại Thánh Phúc Châu"
+    },
+    "hanzi": {
+      "zh-CN": "福州齐天大圣诞",
+      "zh-TW": "福州齊天大聖誕",
+      "en": "福州齊天大聖誕",
+      "ja": "福州齊天大聖誕",
+      "ko": "福州齊天大聖誕",
+      "vi": "誕齊天大聖福州"
+    },
+    "introductions": {
+      "zh-CN": "七月廿五恭祝齐天大圣诞辰。福州猴王庙火塔拜寿：叠塔燃灯、烟花冲天，信众诵经献果。火光映红庙宇，把对大圣的敬意与夏夜的热闹一并点燃。",
+      "zh-TW": "七月廿五恭祝齊天大聖誕辰。福州猴王廟火塔拜壽：疊塔燃燈、煙花沖天，信眾誦經獻果。火光映紅廟宇，把對大聖的敬意與夏夜的熱鬧一併點燃。",
+      "en": "The twenty-fifth of the seventh traditional month honors the Great Sage Equal to Heaven. At Fuzhou Monkey King temples, fire-tower birthday rites stack towers of lamps and send fireworks skyward while devotees chant and offer fruit. Firelight reddens the halls, kindling reverence for the Sage together with summer-night cheer.",
+      "ja": "七月二十五日は齊天大聖の誕辰を祝います。福州の猴王廟では火塔拝寿を行い、塔を重ねて灯を燃やし煙花を天へ上げ、信徒は経を誦し果を捧げます。火光が廟を赤く染め、大聖への敬意と夏の夜の賑わいをともに点火します。",
+      "ko": "칠월 스무닷새는 제천대성의 탄신을 경하합니다. 복주 후왕묘에서는 화탑 배수로 탑을 쌓아 등을 켜고 연화를 하늘로 올리며 신도가 송경과 헌과를 합니다. 화광이 사당을 붉게 물들여 대성에 대한 공경과 여름밤의 흥을 함께 밝힙니다.",
+      "vi": "Hai mươi lăm tháng Bảy kính chúc đản Tề Thiên Đại Thánh. Chùa Hầu Vương Phúc Châu bái thọ tháp lửa: chồng tháp thắp đèn, pháo hoa xông trời, tín chúng tụng kinh dâng quả. Ánh lửa nhuộm đỏ điện, thắp cùng lòng kính Đại Thánh và niềm vui đêm hạ."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "*angys* · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "md-qiushe-zuofu",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "color": "#1B7A8C",
+    "image": "/festivals/md-qiushe-zuofu.webp",
+    "titles": {
+      "zh-CN": "闽东做福",
+      "zh-TW": "閩東做福",
+      "en": "Mindong Autumn She Blessing",
+      "ja": "閩東の做福",
+      "ko": "민동 조복",
+      "vi": "Làm phúc Mân Đông"
+    },
+    "hanzi": {
+      "zh-CN": "闽东做福·秋社",
+      "zh-TW": "閩東做福·秋社",
+      "en": "閩東做福·秋社",
+      "ja": "閩東做福・秋社",
+      "ko": "閩東做福·秋社",
+      "vi": "做福·秋社閩東"
+    },
+    "introductions": {
+      "zh-CN": "秋社在立秋后第五个戊日。闽东乡村「做福」：祭社公、分福肉、宴亲邻，答谢秋成。社日聚餐把土地与人情的纽带重新系紧，丰收的喜悦落在同一张桌上。",
+      "zh-TW": "秋社在立秋後第五個戊日。閩東鄉村「做福」：祭社公、分福肉、宴親鄰，答謝秋成。社日聚餐把土地與人情的紐帶重新繫緊，豐收的喜悅落在同一張桌上。",
+      "en": "Autumn She falls on the fifth Wu day on or after Beginning of Autumn. Mindong villages hold “zuofu”: they sacrifice to the earth altar spirit, share blessed meat, and feast neighbors in thanks for the autumn crop. The She-day meal reties the bond of land and people; harvest joy settles on one table.",
+      "ja": "秋社は立秋ののち第五の戊の日です。閩東の村里では「做福」を行い、社公を祀り福肉を分かち親隣を宴し、秋の実りに答えます。社日の聚餐が土地と人情の絆を結び直し、豊作の喜びが同じ卓に落ちます。",
+      "ko": "추사는 입추 뒤 다섯째 무일입니다. 민동 향촌은 「조복」을 열어 사공을 제사하고 복육을 나누며 친린을 잔치해 가을 결실에 보답합니다. 사일 모임이 땅과 인정의 끈을 다시 매고, 풍작의 기쁨이 한 상에 앉습니다.",
+      "vi": "Thu xã nhằm ngày Mậu thứ năm từ Lập thu trở đi. Thôn Mân Đông «làm phúc»: tế xã công, chia thịt phúc, đãi thân lân, đáp ơn mùa thu. Bữa hội ngày xã buộc lại mối đất và tình người; vui mùa màng ngồi chung một bàn."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {
+      "nthHeavenlyStemOnOrAfterTerm": {
+        "stem": "戊",
+        "n": 5,
+        "solarTermIndex": 9
+      }
+    },
+    "imageCredit": "JULIANISME · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "md-baita-shaota",
+    "traditionalMonth": 8,
+    "traditionalDay": 15,
+    "color": "#1B7A8C",
+    "image": "/festivals/md-baita-shaota.webp",
+    "titles": {
+      "zh-CN": "福州中秋摆塔与马祖烧塔",
+      "zh-TW": "福州中秋擺塔與馬祖燒塔",
+      "en": "Fuzhou Mid-Autumn Pagoda Display and Matsu Tower Burning",
+      "ja": "福州中秋の擺塔と馬祖の燒塔",
+      "ko": "복주 중추 배탑·마조 소탑",
+      "vi": "Bày tháp Trung thu Phúc Châu và đốt tháp Mã Tổ"
+    },
+    "hanzi": {
+      "zh-CN": "福州摆塔·马祖烧塔",
+      "zh-TW": "福州擺塔·馬祖燒塔",
+      "en": "福州擺塔·馬祖燒塔",
+      "ja": "福州擺塔・馬祖燒塔",
+      "ko": "福州擺塔·馬祖燒塔",
+      "vi": "擺塔福州·燒塔馬祖"
+    },
+    "introductions": {
+      "zh-CN": "八月十五中秋，福州人家摆塔：叠砖瓦塔、点烛赏月。马祖铁板等地烧塔节，以砖石垒塔燃火冲天，烟花贺月圆。塔影与火光把团圆写进海峡两岸的秋夜。",
+      "zh-TW": "八月十五中秋，福州人家擺塔：疊磚瓦塔、點燭賞月。馬祖鐵板等地燒塔節，以磚石壘塔燃火沖天，煙花賀月圓。塔影與火光把團圓寫進海峽兩岸的秋夜。",
+      "en": "On the fifteenth of the eighth traditional month, Fuzhou households display pagodas of stacked tiles and bricks with candles for moon-viewing. On Matsu’s Tieban and elsewhere, Tower Burning stacks brick towers, sets them ablaze, and fireworks salute the full moon. Pagoda shadows and firelight write reunion into autumn nights on both shores.",
+      "ja": "八月十五日の中秋、福州の家は擺塔をし、磚瓦の塔を重ね燭を点して月を賞します。馬祖の鐵板などでは燒塔節があり、磚石で塔を積み火を天へ上げ、煙花で月圓を祝います。塔影と火光が団らんを海峡両岸の秋の夜に記します。",
+      "ko": "팔월 보름 중추에 복주 집안은 배탑을 하여 전와 탑을 쌓고 촛불을 켜 달을 감상합니다. 마조 철판 등지 소탑절은 전석으로 탑을 쌓아 불을 사르고 연화로 보름달을 축하합니다. 탑 그림자와 화광이 단란을 해협 양안의 가을밤에 적습니다.",
+      "vi": "Rằm tháng Tám Trung thu, nhà Phúc Châu bày tháp: chồng gạch ngói, thắp nến thưởng nguyệt. Tiết đốt tháp Thiết Bản Mã Tổ chồng gạch đá đốt lửa xông trời, pháo hoa mừng trăng tròn. Bóng tháp và ánh lửa ghi đoàn viên vào đêm thu hai bờ eo biển."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "GeorgeTan · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "md-chongyang-mazu",
+    "traditionalMonth": 9,
+    "traditionalDay": 9,
+    "color": "#1B7A8C",
+    "image": "/festivals/md-chongyang-mazu.webp",
+    "titles": {
+      "zh-CN": "福州重阳放风筝与马祖妈祖升天祭",
+      "zh-TW": "福州重陽放風箏與馬祖媽祖升天祭",
+      "en": "Fuzhou Chongyang Kites and Matsu Mazu Ascension Rite",
+      "ja": "福州重陽の凧揚げと馬祖媽祖昇天祭",
+      "ko": "복주 중양 연 날리기와 마조 천후 승천제",
+      "vi": "Thả diều Trùng dương Phúc Châu và tế thăng thiên Ma Tổ Mã Tổ"
+    },
+    "hanzi": {
+      "zh-CN": "福州重阳风筝·马祖妈祖升天",
+      "zh-TW": "福州重陽風箏·馬祖媽祖升天",
+      "en": "福州重陽風箏·馬祖媽祖升天",
+      "ja": "福州重陽凧・馬祖媽祖昇天",
+      "ko": "福州重陽風箏·馬祖媽祖升天",
+      "vi": "風箏重陽福州·升天媽祖馬祖"
+    },
+    "introductions": {
+      "zh-CN": "九月初九重阳，福州人登高放风筝，纸鸢满天。马祖则于是日行妈祖升天祭，缅怀林默升天成神。风筝与香火同日升腾，把秋高气爽的遥思写进天际。",
+      "zh-TW": "九月初九重陽，福州人登高放風箏，紙鳶滿天。馬祖則於是日行媽祖升天祭，緬懷林默升天成神。風箏與香火同日升騰，把秋高氣爽的遙思寫進天際。",
+      "en": "On the ninth of the ninth traditional month, Fuzhou people climb high and fly kites until the sky fills with paper birds. Matsu holds the Mazu Ascension rite that day, remembering Lin Mo’s ascent to divinity. Kites and incense rise together, writing autumn’s clear longing into the horizon.",
+      "ja": "九月九日の重陽、福州の人は高く登り凧を揚げ、紙鳶が天を埋めます。馬祖ではこの日に媽祖昇天祭を行い、林默が昇天して神となったことを偲びます。凧と香火が同じ日に昇り、秋高く澄んだ思いを天際に記します。",
+      "ko": "구월 초아흐레 중양에 복주 사람은 높은 곳에 올라 연을 날려 지연이 하늘을 메웁니다. 마조는 이날 마조 승천제를 올려 임묵이 승천하여 신이 된 일을 기립니다. 연과 향화가 같은 날 오르며 가을 높은 먼 생각을 하늘가에 적습니다.",
+      "vi": "Mùng chín tháng Chín Trùng dương, người Phúc Châu lên cao thả diều, giấy diều đầy trời. Mã Tổ cử tế thăng thiên Ma Tổ, nhớ Lâm Mặc thăng thiên thành thần. Diều và hương hỏa cùng ngày bay lên, ghi nỗi nhớ trời thu cao vào chân trời."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "lienyuan lee · CC BY 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "md-cuoci",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "color": "#1B7A8C",
+    "image": "/festivals/md-cuoci.webp",
+    "titles": {
+      "zh-CN": "福州搓𥻵",
+      "zh-TW": "福州搓𥻵",
+      "en": "Fuzhou Rolling Winter Solstice Balls",
+      "ja": "福州の搓𥻵",
+      "ko": "복주 동지원 비비기",
+      "vi": "Vo viên Đông chí Phúc Châu"
+    },
+    "hanzi": {
+      "zh-CN": "福州搓𥻵",
+      "zh-TW": "福州搓𥻵",
+      "en": "福州搓𥻵",
+      "ja": "福州搓𥻵",
+      "ko": "福州搓𥻵",
+      "vi": "搓𥻵福州"
+    },
+    "introductions": {
+      "zh-CN": "冬至当日，福州人家「搓𥻵」：全家围坐搓冬至丸，白丸祭祖、红丸敬神，煮汤合家共食。一阳来复，圆滚滚的𥻵子把团圆与报本写进一年最短的白昼。",
+      "zh-TW": "冬至當日，福州人家「搓𥻵」：全家圍坐搓冬至丸，白丸祭祖、紅丸敬神，煮湯合家共食。一陽來復，圓滾滾的𥻵子把團圓與報本寫進一年最短的白晝。",
+      "en": "On Winter Solstice day, Fuzhou families “roll ci”: all sit together rolling Winter Solstice balls — white for ancestors, red for the gods — then simmer and share them. As yang returns, the round balls write reunion and gratitude onto the year’s shortest day.",
+      "ja": "冬至当日、福州の家は「搓𥻵」をし、全家で冬至丸を搓ります。白丸は祖先に、赤丸は神に供え、湯に煮て一家で食べます。一陽来復、ころころの𥻵が団らんと報本を一年でいちばん短い日に記します。",
+      "ko": "동지 당일 복주 집안은 「搓𥻵」하여 온 가족이 둘러앉아 동지원을 비빕니다. 백환은 조상께, 홍환은 신께 올리고 국으로 삶아 함께 먹습니다. 일양이 돌아오니 동글동글한 𥻵가 단란과 보본을 한 해에서 가장 짧은 낮에 적습니다.",
+      "vi": "Ngày Đông chí, nhà Phúc Châu «vo 𥻵»: cả nhà ngồi vo viên Đông chí; viên trắng tế tổ, viên đỏ kính thần, nấu canh cùng ăn. Một dương lai phục; viên tròn ghi đoàn viên và báo bản vào ngày ngắn nhất trong năm."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Ralff Nestor Nacor · CC BY-SA 4.0 · Wikimedia Commons",
+    "solarTermIndex": 18
+  },
+  {
+    "id": "md-fennian-zuosui",
+    "traditionalMonth": 12,
+    "traditionalDay": 30,
+    "color": "#1B7A8C",
+    "image": "/festivals/md-fennian-zuosui.webp",
+    "titles": {
+      "zh-CN": "福州分年与做岁",
+      "zh-TW": "福州分年與做歲",
+      "en": "Fuzhou Year Division and New Year’s Eve Vigil",
+      "ja": "福州の分年と做歳",
+      "ko": "복주 분년과 세수 지키기",
+      "vi": "Phân niên và làm tuổi Phúc Châu"
+    },
+    "hanzi": {
+      "zh-CN": "福州分年·做岁",
+      "zh-TW": "福州分年·做歲",
+      "en": "福州分年·做歲",
+      "ja": "福州分年・做歳",
+      "ko": "福州分年·做歲",
+      "vi": "分年·做歲福州"
+    },
+    "introductions": {
+      "zh-CN": "腊月廿三或廿四祭灶「分年」，除夕三十暝晡「做岁」：围炉守岁、吃年糕、放鞭炮。闽东人家把送灶与阖家团圆连成一整段岁末礼俗，灯火通宵迎新岁。",
+      "zh-TW": "臘月廿三或廿四祭灶「分年」，除夕三十暝晡「做歲」：圍爐守歲、吃年糕、放鞭炮。閩東人家把送灶與闔家團圓連成一整段歲末禮俗，燈火通宵迎新歲。",
+      "en": "On the twenty-third or twenty-fourth of the twelfth traditional month, families worship the stove god in “Year Division”; on New Year’s Eve they keep “Doing the Year” — gathering by the stove, eating New Year cake, setting off firecrackers. Mindong homes link the stove send-off to a whole stretch of year-end custom, lanterns burning all night to greet the new year.",
+      "ja": "十二月二十三日または二十四日に竈を祀る「分年」、除夕の三十暝晡に「做歳」を行い、囲炉裏で守歳し年糕を食べ爆竹を鳴らします。閩東の家は送竈と一家団らんを歳末の礼俗の一連とし、灯火を通宵して新歳を迎えます。",
+      "ko": "섣달 스무사흘 또는 스무나흘에 조왕을 제사하는 「분년」, 섣달그믐 삼십명오에 「세」를 하여 화로를 둘러 수세하고 연고를 먹으며 폭죽을 터뜨립니다. 민동 집안은 송조와 온 집안 단란을 세말 예속으로 잇고, 등불을 밤새 켜 새해를 맞습니다.",
+      "vi": "Hai mươi ba hoặc hai mươi bốn tháng Chạp tế táo «phân niên»; đêm trừ tịch ba mươi «làm tuổi»: quây lò thủ tuế, ăn bánh năm mới, đốt pháo. Nhà Mân Đông nối tiễn táo với đoàn viên cả nhà thành một mạch lễ cuối năm; đèn suốt đêm đón tuổi mới."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {
+      "lastDayOfMonth12": true
+    },
+    "imageCredit": "Geoffreyrabbit · CC BY-SA 4.0 · Wikimedia Commons"
+  }
+]

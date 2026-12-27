@@ -82,6 +82,9 @@ describe("expansion pack identity", () => {
       expect(t(locale, "category.minnanTaiwan")).toBe(
         t(locale, "settings.packs.minnanTaiwan"),
       );
+      expect(t(locale, "category.mindong")).toBe(
+        t(locale, "settings.packs.mindong"),
+      );
       expect(t(locale, "category.buddhist")).toBe(
         t(locale, "settings.packs.buddhist"),
       );
@@ -178,19 +181,24 @@ describe("expansion pack identity", () => {
     expect(jieshenItem!.color).toBe(PACK_COLORS["minnan-taiwan"]);
   });
 
-  it("packCategoryMessageKey stays extensible for buddhist / daoist / ethnic", () => {
+  it("packCategoryMessageKey stays extensible for mindong / buddhist / daoist / ethnic", () => {
+    expect(packCategoryMessageKey("mindong")).toBe("category.mindong");
     expect(packCategoryMessageKey("buddhist")).toBe("category.buddhist");
     expect(packCategoryMessageKey("daoist")).toBe("category.daoist");
     expect(packCategoryMessageKey("ethnic")).toBe("category.ethnic");
+    expect(PACK_COLORS.mindong).toBe("#1B7A8C");
     expect(PACK_COLORS.buddhist).toBe("#C99716");
     expect(PACK_COLORS.daoist).toBe("#0F8A6B");
     expect(PACK_COLORS.ethnic).toBeTruthy();
     const reserved = new Set([
       PACK_COLORS.chaoshan,
       PACK_COLORS["minnan-taiwan"],
+      PACK_COLORS.mindong,
       "#FF375F",
       "#30D158",
       "#FF9F0A",
+      "#6D4C9E",
+      "#B8336A",
     ]);
     expect(reserved.has(PACK_COLORS.buddhist)).toBe(false);
     expect(reserved.has(PACK_COLORS.daoist)).toBe(false);
