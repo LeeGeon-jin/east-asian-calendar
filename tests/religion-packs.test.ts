@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import {
   DEFAULT_SETTINGS,
@@ -91,5 +93,27 @@ describe("traditional religion pack settings", () => {
     );
     expect(off.packBuddhist).toBe(false);
     expect(off.packDaoist).toBe(false);
+  });
+
+  it("uses Toggle checkboxes for Buddhist and Daoist under traditional religions", () => {
+    const source = readFileSync(
+      resolve(__dirname, "../src/components/settings/SettingsSheet.tsx"),
+      "utf8",
+    );
+    const festivalsPanel = source.slice(
+      source.indexOf('id="settings-panel-festivals"'),
+      source.indexOf('id="settings-panel-appearance"'),
+    );
+    const religionsSection = festivalsPanel.slice(
+      festivalsPanel.indexOf('label("settings.packs.religions")'),
+      festivalsPanel.indexOf('label("settings.packs.regional")'),
+    );
+
+    expect(religionsSection).toContain('label("settings.packs.buddhist")');
+    expect(religionsSection).toContain('label("settings.packs.daoist")');
+    expect(religionsSection).toContain('toggle("packBuddhist", v)');
+    expect(religionsSection).toContain('toggle("packDaoist", v)');
+    expect(religionsSection).toMatch(/<Toggle[\s\S]*settings\.packs\.buddhist/);
+    expect(religionsSection).toMatch(/<Toggle[\s\S]*settings\.packs\.daoist/);
   });
 });

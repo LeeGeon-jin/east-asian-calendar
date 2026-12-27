@@ -164,6 +164,10 @@ const zhTW: Record<MessageKey, string> = {
   "category.kr": "韓國傳統",
   "category.vi": "越南傳統",
   "category.jp": "日本舊曆",
+  "category.daoist": "道教",
+  "category.chaoshan": "潮汕",
+  "category.minnanTaiwan": "閩南·臺灣",
+  "category.buddhist": "大乘佛教",
   "common.loading": "載入中…",
   "common.error": "出錯了",
 };

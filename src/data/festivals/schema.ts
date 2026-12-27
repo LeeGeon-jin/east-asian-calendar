@@ -9,10 +9,25 @@ export const LocaleStringSchema = z.object({
   vi: z.string(),
 });
 
+/** Optional expansion-pack identity (never mixed into base calendar systems). */
+export const FestivalPackSchema = z.enum([
+  "chaoshan",
+  "minnanTaiwan",
+  "daoist",
+  "buddhist",
+]);
+export type FestivalPack = z.infer<typeof FestivalPackSchema>;
+
 export const FestivalEntrySchema = z.object({
   id: z.string(),
   system: z.enum(["cn", "kr", "vi", "jp", "all"]),
   type: z.enum(["festival", "solarTerm", "seasonalMarker"]),
+  /**
+   * Independent expansion-pack identity. When set, Detail / Search
+   * "Calendar" labels use `category.<pack>` instead of the active
+   * base calendar system (`category.cn` / `kr` / `vi` / `jp`).
+   */
+  pack: FestivalPackSchema.optional(),
   traditionalMonth: z.number().int().min(0).max(12),
   traditionalDay: z.number().int().min(0).max(30),
   isLeapMonth: z.boolean().default(false),
@@ -36,6 +51,25 @@ export const FestivalEntrySchema = z.object({
        * (solar-term index 18) in this calendar's timezone + N days.
        */
       daysAfterPrevWinterSolstice: z.number().int().positive().optional(),
+      /**
+       * Match any Gregorian day whose day stem-branch (traditional Hanzi)
+       * equals this value, e.g. Daoist 守庚申 → "庚申".
+       */
+      dayStemBranch: z.string().min(2).optional(),
+      /**
+       * Seasonal stem-branch rules (Daoist 天赦日): match `stemBranch` only
+       * within the solar-term half-open window [startTerm, endTerm).
+       * Windows may wrap across the year boundary (e.g. 立冬 → next 立春).
+       */
+      seasonalStemBranches: z
+        .array(
+          z.object({
+            startTerm: z.number().int().min(0).max(23),
+            endTerm: z.number().int().min(0).max(23),
+            stemBranch: z.string().min(2),
+          }),
+        )
+        .optional(),
     })
     .default({}),
 });

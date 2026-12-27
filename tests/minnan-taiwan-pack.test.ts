@@ -103,7 +103,13 @@ describe("Minnan·Taiwan regional folk pack", () => {
       [],
     );
     expect(off.some((i) => i.id.startsWith("mt-"))).toBe(false);
-    expect(getActiveFestivals("cn", { packChaoshan: false, packMinnanTaiwan: false })).toHaveLength(
+    expect(
+      getActiveFestivals("cn", {
+        packChaoshan: false,
+        packMinnanTaiwan: false,
+        packDaoist: false,
+      }),
+    ).toHaveLength(
       CHINESE_FESTIVALS.length,
     );
   });

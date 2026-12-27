@@ -175,6 +175,10 @@ const en = {
   "category.kr": "Korean traditional",
   "category.vi": "Vietnamese traditional",
   "category.jp": "Japanese old calendar",
+  "category.daoist": "Daoism",
+  "category.chaoshan": "Chaoshan",
+  "category.minnanTaiwan": "Minnan · Taiwan",
+  "category.buddhist": "Mahayana Buddhism",
 
   "common.loading": "Loading…",
   "common.error": "Something went wrong",

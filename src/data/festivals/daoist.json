@@ -3,7 +3,7 @@
     "id": "dj-tianla",
     "traditionalMonth": 1,
     "traditionalDay": 1,
-    "color": "#FF453A",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-tianla.webp",
     "titles": {
       "zh-CN": "天腊之辰",
@@ -33,13 +33,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "Haldini / Sam Haldane · CC BY-SA 2.0 · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-juqian",
     "traditionalMonth": 1,
     "traditionalDay": 7,
-    "color": "#FF9F0A",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-juqian.webp",
     "titles": {
       "zh-CN": "举迁赏会",
@@ -69,13 +70,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "Anders Johnson · CC BY 3.0 · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-shangyuan",
     "traditionalMonth": 1,
     "traditionalDay": 15,
-    "color": "#FFD60A",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-shangyuan.webp",
     "titles": {
       "zh-CN": "上元天官赐福节·张道陵圣诞",
@@ -105,13 +107,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "Haldini / Sam Haldane · CC BY-SA 2.0 · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-yanjiu",
     "traditionalMonth": 1,
     "traditionalDay": 19,
-    "color": "#30D158",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-yanjiu.webp",
     "titles": {
       "zh-CN": "燕九节·丘处机圣诞",
@@ -141,13 +144,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "Baiyun.jpg · CC BY-SA 3.0 · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-dila",
     "traditionalMonth": 5,
     "traditionalDay": 5,
-    "color": "#64D2FF",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-dila.webp",
     "titles": {
       "zh-CN": "地腊之辰",
@@ -177,13 +181,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "Felix Andrews (Floybix) · CC BY-SA 3.0 · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-leizhai-start",
     "traditionalMonth": 6,
     "traditionalDay": 1,
-    "color": "#0A84FF",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-leizhai-start.webp",
     "titles": {
       "zh-CN": "雷斋月启",
@@ -213,13 +218,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "Unknown authorUnknown author · Public domain · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-tiankuang",
     "traditionalMonth": 6,
     "traditionalDay": 6,
-    "color": "#5E5CE6",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-tiankuang.webp",
     "titles": {
       "zh-CN": "天贶节·开天门",
@@ -249,13 +255,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "xiquinhosilva · CC BY 2.0 · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-leizu",
     "traditionalMonth": 6,
     "traditionalDay": 24,
-    "color": "#BF5AF2",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-leizu.webp",
     "titles": {
       "zh-CN": "雷祖示现日·雷斋圆满",
@@ -285,13 +292,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "Gan Bozong (Tang period, 618-907) · CC BY 4.0 · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-daodela",
     "traditionalMonth": 7,
     "traditionalDay": 7,
-    "color": "#FF375F",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-daodela.webp",
     "titles": {
       "zh-CN": "道德腊之辰",
@@ -321,13 +329,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "Daderot · Public domain · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-qingsheng",
     "traditionalMonth": 7,
     "traditionalDay": 7,
-    "color": "#AC8E68",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-qingsheng.webp",
     "titles": {
       "zh-CN": "庆生中会",
@@ -357,7 +366,8 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "MNXANL · CC BY-SA 4.0 · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-zhongyuan",
@@ -393,13 +403,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "Halazhang · CC BY-SA 4.0 · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-jiuhuang-start",
     "traditionalMonth": 9,
     "traditionalDay": 1,
-    "color": "#FF6B22",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-jiuhuang-start.webp",
     "titles": {
       "zh-CN": "九皇斋启·北斗礼斗",
@@ -429,13 +440,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "B-Doumou.JPG · CC BY-SA 3.0 · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-jiuhuang-end",
     "traditionalMonth": 9,
     "traditionalDay": 9,
-    "color": "#32ADE6",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-jiuhuang-end.webp",
     "titles": {
       "zh-CN": "九皇会圆满·斗姆圣诞",
@@ -465,13 +477,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "阿文 · CC BY-SA 4.0 · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-minsuila",
     "traditionalMonth": 10,
     "traditionalDay": 1,
-    "color": "#AF52DE",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-minsuila.webp",
     "titles": {
       "zh-CN": "民岁腊之辰",
@@ -501,13 +514,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "​沙畹 · Public domain · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-jiansheng",
     "traditionalMonth": 10,
     "traditionalDay": 5,
-    "color": "#34C759",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-jiansheng.webp",
     "titles": {
       "zh-CN": "建生大会",
@@ -537,13 +551,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "Anders Johnson · CC BY 3.0 · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-xiayuan",
     "traditionalMonth": 10,
     "traditionalDay": 15,
-    "color": "#FF2D55",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-xiayuan.webp",
     "titles": {
       "zh-CN": "下元水官解厄节",
@@ -573,13 +588,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "源義信 · CC BY-SA 4.0 · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-wanghoula",
     "traditionalMonth": 12,
     "traditionalDay": 8,
-    "color": "#5856D6",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-wanghoula.webp",
     "titles": {
       "zh-CN": "王侯腊之辰",
@@ -609,13 +625,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "Haldini / Sam Haldane · CC BY-SA 2.0 · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-yuhuang-xuntian",
     "traditionalMonth": 12,
     "traditionalDay": 25,
-    "color": "#A2845E",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-yuhuang-xuntian.webp",
     "titles": {
       "zh-CN": "玉皇巡天日·接玉皇",
@@ -645,13 +662,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "AnonymousUnknown author · Public domain · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-tianshe",
     "traditionalMonth": 0,
     "traditionalDay": 0,
-    "color": "#00A7A0",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-tianshe.webp",
     "titles": {
       "zh-CN": "四季天赦日",
@@ -704,13 +722,14 @@
         }
       ]
     },
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "David Stanley from Nanaimo, Canada · CC BY 2.0 · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-gengshen",
     "traditionalMonth": 0,
     "traditionalDay": 0,
-    "color": "#E86A33",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-gengshen.webp",
     "titles": {
       "zh-CN": "守庚申日",
@@ -742,13 +761,14 @@
     "flags": {
       "dayStemBranch": "庚申"
     },
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "Nikolaj Potanin from Russia · CC BY-SA 2.0 · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-yuhuang",
     "traditionalMonth": 1,
     "traditionalDay": 9,
-    "color": "#007AFF",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-yuhuang.webp",
     "titles": {
       "zh-CN": "玉皇上帝圣诞·玉皇会",
@@ -778,13 +798,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "Saimmx · Public domain · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-wenchang",
     "traditionalMonth": 2,
     "traditionalDay": 3,
-    "color": "#C9348F",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-wenchang.webp",
     "titles": {
       "zh-CN": "文昌帝君圣诞",
@@ -814,13 +835,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "Photo Dharma from Sadao, Thailand · CC BY 2.0 · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-daode",
     "traditionalMonth": 2,
     "traditionalDay": 15,
-    "color": "#28A745",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-daode.webp",
     "titles": {
       "zh-CN": "道德天尊圣诞·道教节",
@@ -850,13 +872,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "No machine-readable author provided. Elijahmeeks~commonswiki assumed (based on c · CC BY-SA 3.0 · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-zhenwu",
     "traditionalMonth": 3,
     "traditionalDay": 3,
-    "color": "#D4A017",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-zhenwu.webp",
     "titles": {
       "zh-CN": "真武大帝圣诞",
@@ -886,13 +909,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "猫猫的日记本 · CC BY-SA 3.0 · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-zhaogongming",
     "traditionalMonth": 3,
     "traditionalDay": 15,
-    "color": "#FF6482",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-zhaogongming.webp",
     "titles": {
       "zh-CN": "财神赵公明圣诞",
@@ -922,13 +946,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "瑞丽江的河水 · CC BY-SA 4.0 · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-dongyue",
     "traditionalMonth": 3,
     "traditionalDay": 28,
-    "color": "#1C9E8F",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-dongyue.webp",
     "titles": {
       "zh-CN": "东岳大帝圣诞",
@@ -958,13 +983,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "Anagoria · CC BY 3.0 · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-lvzu",
     "traditionalMonth": 4,
     "traditionalDay": 14,
-    "color": "#7D5FFF",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-lvzu.webp",
     "titles": {
       "zh-CN": "吕洞宾圣诞·纯阳帝君",
@@ -994,13 +1020,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "anonymous · Public domain · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-bixia",
     "traditionalMonth": 4,
     "traditionalDay": 18,
-    "color": "#E5484D",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-bixia.webp",
     "titles": {
       "zh-CN": "碧霞元君圣诞",
@@ -1030,13 +1057,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "xiquinhosilva · CC BY 2.0 · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-lingbao",
     "traditionalMonth": 0,
     "traditionalDay": 0,
-    "color": "#2F80ED",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-lingbao.webp",
     "titles": {
       "zh-CN": "灵宝天尊圣诞",
@@ -1066,14 +1094,15 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons",
-    "solarTermIndex": 6
+    "imageCredit": "Daderot · Public domain · Wikimedia Commons",
+    "solarTermIndex": 6,
+    "pack": "daoist"
   },
   {
     "id": "dj-guandi",
     "traditionalMonth": 6,
     "traditionalDay": 24,
-    "color": "#B5651D",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-guandi.webp",
     "titles": {
       "zh-CN": "关圣帝君圣诞",
@@ -1103,13 +1132,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "Ngguls · CC BY-SA 4.0 · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-xiwangmu",
     "traditionalMonth": 7,
     "traditionalDay": 18,
-    "color": "#DB5A9B",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-xiwangmu.webp",
     "titles": {
       "zh-CN": "西王母圣诞·王母娘娘",
@@ -1139,13 +1169,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "anonymous · Public domain · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-taiyi",
     "traditionalMonth": 11,
     "traditionalDay": 11,
-    "color": "#4C6EF5",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-taiyi.webp",
     "titles": {
       "zh-CN": "太乙救苦天尊圣诞",
@@ -1175,13 +1206,14 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "Photo Dharma from Penang, Malaysia · CC BY 2.0 · Wikimedia Commons",
+    "pack": "daoist"
   },
   {
     "id": "dj-yuanshi",
     "traditionalMonth": 0,
     "traditionalDay": 0,
-    "color": "#3D9970",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-yuanshi.webp",
     "titles": {
       "zh-CN": "元始天尊圣诞",
@@ -1211,14 +1243,15 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons",
-    "solarTermIndex": 18
+    "imageCredit": "Unknown authorUnknown author · Public domain · Wikimedia Commons",
+    "solarTermIndex": 18,
+    "pack": "daoist"
   },
   {
     "id": "dj-wangchongyang",
     "traditionalMonth": 12,
     "traditionalDay": 22,
-    "color": "#C77D0A",
+    "color": "#0F8A6B",
     "image": "/festivals/dj-wangchongyang.webp",
     "titles": {
       "zh-CN": "王重阳祖师圣诞",
@@ -1248,6 +1281,7 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "PLACEHOLDER · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "Photo taken by User:Vmenkov. Painter's name is not known to the photographer. Al · Public domain · Wikimedia Commons",
+    "pack": "daoist"
   }
 ]

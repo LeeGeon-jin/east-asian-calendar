@@ -543,6 +543,10 @@ const UI_LABEL_SIDE: Partial<
     "category.kr": "傳統韓國",
     "category.vi": "傳統越南",
     "category.jp": "曆舊日本",
+    "category.daoist": "道教", // Đạo giáo
+    "category.chaoshan": "潮汕",
+    "category.minnanTaiwan": "閩南·臺灣",
+    "category.buddhist": "佛教大乘",
     settings: "掑達", // Cài đặt — cài=掑, đặt=達 (Wiktionary)
     "settings.tab.general": "終", // Chung
     "settings.tab.festivals": "禮會", // Lễ hội
@@ -594,6 +598,10 @@ const UI_LABEL_SIDE: Partial<
     "event.category": "日曆",
     "event.details": "詳細",
     "category.solarTerm": "二十四節氣",
+    "category.daoist": "道教",
+    "category.chaoshan": "潮汕",
+    "category.minnanTaiwan": "閩南·臺灣",
+    "category.buddhist": "大乘佛教",
     settings: "設定",
     "settings.tab.general": "一般",
     "settings.tab.festivals": "節慶",
@@ -649,6 +657,10 @@ const UI_LABEL_SIDE: Partial<
     "category.kr": "韓國 傳統",
     "category.vi": "越南 傳統",
     "category.jp": "日本 舊曆",
+    "category.daoist": "道教",
+    "category.chaoshan": "潮汕",
+    "category.minnanTaiwan": "閩南·臺灣",
+    "category.buddhist": "大乘佛教",
     settings: "設定",
     "settings.tab.general": "一般",
     "settings.tab.festivals": "名節",
