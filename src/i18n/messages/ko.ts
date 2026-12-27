@@ -164,10 +164,11 @@ const ko: Record<MessageKey, string> = {
   "category.kr": "한국 전통",
   "category.vi": "월남 전통",
   "category.jp": "일본 구력",
-  "category.daoist": "도교",
   "category.chaoshan": "조산",
   "category.minnanTaiwan": "민남·대만",
   "category.buddhist": "대승불교",
+  "category.daoist": "도교",
+  "category.ethnic": "중국 소수민족",
   "common.loading": "불러오는 중…",
   "common.error": "오류가 발생했습니다",
 };

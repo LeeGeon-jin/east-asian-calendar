@@ -4,8 +4,7 @@ import { useEffect, useState } from "react";
 import { useApp } from "@/app/providers";
 import { BottomSheet } from "./BottomSheet";
 import {
-  festivalAccentColor,
-  festivalCategoryKey,
+  festivalCategoryMessageKey,
   getActiveFestivals,
   SANFU_SHUJIU_MARKERS,
   SOLAR_TERM_FESTIVALS,
@@ -19,7 +18,6 @@ import {
 } from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
 import { SideBySideTitle } from "@/components/ui/SideBySideTitle";
-import type { MessageKey } from "@/i18n";
 
 export function EventDetailSheet() {
   const {
@@ -61,11 +59,7 @@ export function EventDetailSheet() {
     item?.kind === "user"
       ? undefined
       : (item?.hanzi ?? (sideBySide ? localized?.hanzi : undefined));
-  const color =
-    item?.color ||
-    user?.color ||
-    (festival ? festivalAccentColor(festival) : undefined) ||
-    "#007AFF";
+  const color = item?.color || user?.color || festival?.color || "#007AFF";
   const intro =
     item?.introduction ||
     user?.notes ||
@@ -74,40 +68,6 @@ export function EventDetailSheet() {
   const image = item?.image || festival?.image;
   const trad = toTraditional(selectedYmd, system, locale);
   const [imageFailed, setImageFailed] = useState(false);
-
-  const categoryLabel = (() => {
-    if (item?.kind === "solarTerm" || festival?.type === "solarTerm") {
-      return formatEventFormLabel(
-        "category.solarTerm",
-        t("category.solarTerm"),
-        locale,
-        sideBySide,
-      );
-    }
-    if (item?.kind === "seasonalMarker" || festival?.type === "seasonalMarker") {
-      return formatEventFormLabel(
-        "category.sanfuShujiu",
-        t("category.sanfuShujiu"),
-        locale,
-        sideBySide,
-      );
-    }
-    if (item?.kind === "user") {
-      return formatEventFormLabel(
-        "category.user",
-        t("category.user"),
-        locale,
-        sideBySide,
-      );
-    }
-    const source =
-      festival ??
-      (item?.source && "titles" in item.source ? item.source : undefined);
-    const key = (
-      source ? festivalCategoryKey(source, system) : `category.${system}`
-    ) as MessageKey;
-    return formatEventFormLabel(key, t(key), locale, sideBySide);
-  })();
 
   // Reset load-failure state whenever the displayed image URL changes.
   useEffect(() => {
@@ -130,7 +90,8 @@ export function EventDetailSheet() {
           <div className="flex items-start justify-between gap-2">
             <SideBySideTitle
               as="h2"
-              className="text-[28px] font-bold leading-tight"
+              wrapLongText
+              className="min-w-0 flex-1 text-[28px] font-bold leading-tight"
               title={rawTitle}
               hanzi={rawHanzi}
               enabled={sideBySide}
@@ -212,7 +173,33 @@ export function EventDetailSheet() {
               locale === "vi" && sideBySide ? "font-nom" : undefined
             }
           >
-            {categoryLabel}
+            {item?.kind === "user"
+              ? formatEventFormLabel(
+                  "category.user",
+                  t("category.user"),
+                  locale,
+                  sideBySide,
+                )
+              : (() => {
+                  const categoryKey = festival
+                    ? festivalCategoryMessageKey(festival, system)
+                    : item?.pack
+                      ? festivalCategoryMessageKey(
+                          { pack: item.pack, type: "festival" },
+                          system,
+                        )
+                      : item?.kind === "solarTerm"
+                        ? ("category.solarTerm" as const)
+                        : item?.kind === "seasonalMarker"
+                          ? ("category.sanfuShujiu" as const)
+                          : (`category.${system}` as const);
+                  return formatEventFormLabel(
+                    categoryKey,
+                    t(categoryKey),
+                    locale,
+                    sideBySide,
+                  );
+                })()}
           </span>
         </div>
       </div>

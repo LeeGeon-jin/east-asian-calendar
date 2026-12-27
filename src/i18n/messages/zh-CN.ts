@@ -170,10 +170,11 @@ const zhCN: Record<MessageKey, string> = {
   "category.kr": "韩国传统",
   "category.vi": "越南传统",
   "category.jp": "日本旧历",
-  "category.daoist": "道教",
   "category.chaoshan": "潮汕",
   "category.minnanTaiwan": "闽南·台湾",
   "category.buddhist": "大乘佛教",
+  "category.daoist": "道教",
+  "category.ethnic": "中国少数民族",
 
   "common.loading": "加载中…",
   "common.error": "出错了",

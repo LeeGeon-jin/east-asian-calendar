@@ -9,6 +9,7 @@ import {
   JAPANESE_FESTIVALS,
   CHAOSHAN_FESTIVALS,
   MINNAN_TAIWAN_FESTIVALS,
+  BUDDHIST_FESTIVALS,
   DAOIST_FESTIVALS,
   SOLAR_TERM_FESTIVALS,
   SANFU_SHUJIU_MARKERS,
@@ -92,6 +93,7 @@ function festivalLocaleBlob(
     ...JAPANESE_FESTIVALS,
     ...CHAOSHAN_FESTIVALS,
     ...MINNAN_TAIWAN_FESTIVALS,
+    ...BUDDHIST_FESTIVALS,
     ...DAOIST_FESTIVALS,
     ...SOLAR_TERM_FESTIVALS,
     ...SANFU_SHUJIU_MARKERS,
@@ -175,6 +177,7 @@ describe("ja / ko / vi strict traditional vocabulary", () => {
         ...JAPANESE_FESTIVALS,
         ...CHAOSHAN_FESTIVALS,
         ...MINNAN_TAIWAN_FESTIVALS,
+        ...BUDDHIST_FESTIVALS,
         ...DAOIST_FESTIVALS,
         ...SOLAR_TERM_FESTIVALS,
       ].flatMap((f) => [

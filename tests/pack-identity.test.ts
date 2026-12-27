@@ -1,0 +1,199 @@
+import { describe, expect, it } from "vitest";
+import {
+  CHAOSHAN_FESTIVALS,
+  MINNAN_TAIWAN_FESTIVALS,
+  PACK_COLORS,
+  festivalAccentColor,
+  festivalCategoryMessageKey,
+  getActiveFestivals,
+  packCategoryMessageKey,
+} from "@/data/festivals";
+import {
+  formatEventFormLabel,
+  toGregorian,
+  type CalendarSystem,
+} from "@/lib/calendar-engine";
+import { itemsForGregorianDate } from "@/lib/day-items";
+import { DEFAULT_SETTINGS } from "@/lib/db/schema";
+import { LOCALES, t } from "@/i18n";
+
+const SYSTEMS: CalendarSystem[] = ["cn", "kr", "vi", "jp"];
+const BASE_CATEGORY_KEYS = [
+  "category.cn",
+  "category.kr",
+  "category.vi",
+  "category.jp",
+] as const;
+
+const ENABLED = {
+  ...DEFAULT_SETTINGS,
+  packChaoshan: true,
+  packMinnanTaiwan: true,
+};
+
+describe("expansion pack identity", () => {
+  it("stamps every Chaoshan / Minnan·Taiwan entry with its own pack id", () => {
+    expect(CHAOSHAN_FESTIVALS.length).toBeGreaterThan(0);
+    expect(MINNAN_TAIWAN_FESTIVALS.length).toBeGreaterThan(0);
+    for (const f of CHAOSHAN_FESTIVALS) {
+      expect(f.pack).toBe("chaoshan");
+    }
+    for (const f of MINNAN_TAIWAN_FESTIVALS) {
+      expect(f.pack).toBe("minnan-taiwan");
+    }
+  });
+
+  it("uses distinct pack accent colors, separate from base regional accents", () => {
+    const baseAccents = new Set(["#FF375F", "#30D158", "#FF9F0A"]);
+    expect(PACK_COLORS.chaoshan).not.toEqual(PACK_COLORS["minnan-taiwan"]);
+    expect(baseAccents.has(PACK_COLORS.chaoshan)).toBe(false);
+    expect(baseAccents.has(PACK_COLORS["minnan-taiwan"])).toBe(false);
+
+    for (const f of CHAOSHAN_FESTIVALS) {
+      expect(f.color).toBe(PACK_COLORS.chaoshan);
+      expect(festivalAccentColor(f)).toBe(PACK_COLORS.chaoshan);
+    }
+    for (const f of MINNAN_TAIWAN_FESTIVALS) {
+      expect(f.color).toBe(PACK_COLORS["minnan-taiwan"]);
+      expect(festivalAccentColor(f)).toBe(PACK_COLORS["minnan-taiwan"]);
+    }
+  });
+
+  it("resolves Calendar-row labels to pack names — never base regional labels", () => {
+    for (const system of SYSTEMS) {
+      for (const f of CHAOSHAN_FESTIVALS) {
+        const key = festivalCategoryMessageKey(f, system);
+        expect(key).toBe("category.chaoshan");
+        expect(BASE_CATEGORY_KEYS).not.toContain(key);
+      }
+      for (const f of MINNAN_TAIWAN_FESTIVALS) {
+        const key = festivalCategoryMessageKey(f, system);
+        expect(key).toBe("category.minnanTaiwan");
+        expect(BASE_CATEGORY_KEYS).not.toContain(key);
+      }
+    }
+  });
+
+  it("pack category labels match Settings → 节日 pack names in all 6 locales", () => {
+    for (const locale of LOCALES) {
+      expect(t(locale, "category.chaoshan")).toBe(
+        t(locale, "settings.packs.chaoshan"),
+      );
+      expect(t(locale, "category.minnanTaiwan")).toBe(
+        t(locale, "settings.packs.minnanTaiwan"),
+      );
+      expect(t(locale, "category.buddhist")).toBe(
+        t(locale, "settings.packs.buddhist"),
+      );
+      expect(t(locale, "category.daoist")).toBe(
+        t(locale, "settings.packs.daoist"),
+      );
+      expect(t(locale, "category.ethnic")).toBe(
+        t(locale, "settings.packs.ethnic"),
+      );
+    }
+  });
+
+  it("formatEventFormLabel never yields base regional names for pack festivals", () => {
+    const sampleCs = CHAOSHAN_FESTIVALS[0]!;
+    const sampleMt = MINNAN_TAIWAN_FESTIVALS[0]!;
+    for (const system of SYSTEMS) {
+      for (const locale of LOCALES) {
+        for (const sideBySide of [false, true] as const) {
+          for (const f of [sampleCs, sampleMt]) {
+            const key = festivalCategoryMessageKey(f, system);
+            const label = formatEventFormLabel(
+              key,
+              t(locale, key),
+              locale,
+              sideBySide,
+            );
+            // Must not be any of the four base regional calendar labels
+            // (with or without side-by-side Hanzi pairing).
+            for (const baseKey of BASE_CATEGORY_KEYS) {
+              const basePrimary = t(locale, baseKey);
+              const baseLabel = formatEventFormLabel(
+                baseKey,
+                basePrimary,
+                locale,
+                sideBySide,
+              );
+              expect(label).not.toBe(basePrimary);
+              expect(label).not.toBe(baseLabel);
+            }
+            // Must contain the pack's own Settings name
+            const packPrimary = t(locale, key);
+            expect(label).toContain(packPrimary);
+          }
+        }
+      }
+    }
+  });
+
+  it("DayItem carries pack id + pack accent on every base calendar system", () => {
+    // 出花园 · 生公婆母 — Chaoshan month 7 day 7
+    // Pick a Gregorian date that lands on traditional 7/7 for cn (and works
+    // as a representative lookup across systems via festival list color).
+    for (const system of SYSTEMS) {
+      const active = getActiveFestivals(system, ENABLED);
+      const cs = active.find((f) => f.id === "cs-chuhuayuan");
+      const mt = active.find((f) => f.id === "mt-jieshen");
+      expect(cs?.pack).toBe("chaoshan");
+      expect(mt?.pack).toBe("minnan-taiwan");
+      expect(cs?.color).toBe(PACK_COLORS.chaoshan);
+      expect(mt?.color).toBe(PACK_COLORS["minnan-taiwan"]);
+    }
+
+    // Concrete DayItem color/pack for Chaoshan 出花园 on traditional 7/7.
+    const qixi = toGregorian(
+      { year: 2026, month: 7, day: 7, isLeapMonth: false },
+      "cn",
+    );
+    const items = itemsForGregorianDate(
+      qixi.date,
+      "cn",
+      "zh-CN",
+      ENABLED,
+      [],
+    );
+    const chuhuayuan = items.find((i) => i.id === "cs-chuhuayuan");
+    expect(chuhuayuan).toBeTruthy();
+    expect(chuhuayuan!.pack).toBe("chaoshan");
+    expect(chuhuayuan!.color).toBe(PACK_COLORS.chaoshan);
+
+    const jieshen = toGregorian(
+      { year: 2026, month: 1, day: 4, isLeapMonth: false },
+      "cn",
+    );
+    const mtItems = itemsForGregorianDate(
+      jieshen.date,
+      "cn",
+      "zh-CN",
+      ENABLED,
+      [],
+    );
+    const jieshenItem = mtItems.find((i) => i.id === "mt-jieshen");
+    expect(jieshenItem).toBeTruthy();
+    expect(jieshenItem!.pack).toBe("minnan-taiwan");
+    expect(jieshenItem!.color).toBe(PACK_COLORS["minnan-taiwan"]);
+  });
+
+  it("packCategoryMessageKey stays extensible for buddhist / daoist / ethnic", () => {
+    expect(packCategoryMessageKey("buddhist")).toBe("category.buddhist");
+    expect(packCategoryMessageKey("daoist")).toBe("category.daoist");
+    expect(packCategoryMessageKey("ethnic")).toBe("category.ethnic");
+    expect(PACK_COLORS.buddhist).toBe("#C99716");
+    expect(PACK_COLORS.daoist).toBe("#0F8A6B");
+    expect(PACK_COLORS.ethnic).toBeTruthy();
+    const reserved = new Set([
+      PACK_COLORS.chaoshan,
+      PACK_COLORS["minnan-taiwan"],
+      "#FF375F",
+      "#30D158",
+      "#FF9F0A",
+    ]);
+    expect(reserved.has(PACK_COLORS.buddhist)).toBe(false);
+    expect(reserved.has(PACK_COLORS.daoist)).toBe(false);
+    expect(reserved.has(PACK_COLORS.ethnic)).toBe(false);
+  });
+});

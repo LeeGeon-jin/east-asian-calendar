@@ -5,10 +5,10 @@ import {
   CHAOSHAN_FESTIVALS,
   CHINESE_FESTIVALS,
   DAOIST_FESTIVALS,
-  FESTIVAL_PACK_COLORS,
   MINNAN_TAIWAN_FESTIVALS,
+  PACK_COLORS,
   festivalAccentColor,
-  festivalCategoryKey,
+  festivalCategoryMessageKey,
   getActiveFestivals,
   localizeFestival,
 } from "@/data/festivals";
@@ -70,7 +70,7 @@ describe("Daoist festival & fasting-period pack", () => {
       expect(f.system).toBe("cn");
       expect(f.type).toBe("festival");
       expect(f.pack).toBe("daoist");
-      expect(f.color).toBe(FESTIVAL_PACK_COLORS.daoist);
+      expect(f.color).toBe(PACK_COLORS.daoist);
       expect(festivalAccentColor(f)).toBe("#0F8A6B");
       expect(f.image).toBe(`/festivals/${f.id}.webp`);
       expect(f.imageCredit?.length ?? 0).toBeGreaterThan(0);
@@ -154,6 +154,7 @@ describe("Daoist festival & fasting-period pack", () => {
       getActiveFestivals("cn", {
         packChaoshan: false,
         packMinnanTaiwan: false,
+        packBuddhist: false,
         packDaoist: false,
       }),
     ).toHaveLength(CHINESE_FESTIVALS.length);
@@ -454,26 +455,31 @@ describe("Daoist festival & fasting-period pack", () => {
     const expectedLabels = {
       "zh-CN": "道教",
       "zh-TW": "道教",
-      en: "Daoism",
+      en: "Taoist",
       ja: "道教",
       ko: "도교",
       vi: "Đạo giáo",
     } as const;
 
     for (const system of systems) {
-      expect(festivalCategoryKey(sample, system)).toBe("category.daoist");
-      expect(festivalCategoryKey(sample, system)).not.toBe(`category.${system}`);
-      expect(festivalAccentColor(sample)).toBe("#0F8A6B");
+      expect(festivalCategoryMessageKey(sample, system)).toBe("category.daoist");
+      expect(festivalCategoryMessageKey(sample, system)).not.toBe(
+        `category.${system}`,
+      );
+      expect(festivalAccentColor(sample)).toBe(PACK_COLORS.daoist);
 
       const active = getActiveFestivals(system, {
         packChaoshan: false,
         packMinnanTaiwan: false,
+        packBuddhist: false,
         packDaoist: true,
       });
       expect(active.some((f) => f.id === "dj-yuhuang")).toBe(true);
       const fromActive = active.find((f) => f.id === "dj-yuhuang")!;
-      expect(festivalCategoryKey(fromActive, system)).toBe("category.daoist");
-      expect(festivalAccentColor(fromActive)).toBe("#0F8A6B");
+      expect(festivalCategoryMessageKey(fromActive, system)).toBe(
+        "category.daoist",
+      );
+      expect(festivalAccentColor(fromActive)).toBe(PACK_COLORS.daoist);
     }
 
     // Day-item color/pack identity when shown under the Chinese system date.
@@ -495,7 +501,7 @@ describe("Daoist festival & fasting-period pack", () => {
     );
     const hit = items.find((i) => i.id === "dj-yuhuang");
     expect(hit).toBeTruthy();
-    expect(hit!.color).toBe("#0F8A6B");
+    expect(hit!.color).toBe(PACK_COLORS.daoist);
     expect(hit!.pack).toBe("daoist");
 
     for (const loc of LOCALES) {

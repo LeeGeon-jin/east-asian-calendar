@@ -34,7 +34,8 @@ function matchesTraditionalDay(
   if (entry.flags?.dayStemBranch != null) return false;
   if (entry.flags?.seasonalStemBranches != null) return false;
   // Northern (腊月廿三) and Southern (腊月廿四) Xiaonian both always display.
-  // Chaoshan 关孤门 / Minnan·Taiwan 关鬼门 use lastDayOfMonth: 7 (29 or 30).
+  // Chaoshan 关孤门 / Minnan·Taiwan 关鬼门 / Buddhist 地藏·药师 use
+  // lastDayOfMonth (29 or 30 depending on the year).
   const lastDayMonth = entry.flags?.lastDayOfMonth12
     ? 12
     : entry.flags?.lastDayOfMonth;
@@ -139,11 +140,18 @@ export function itemsForGregorianDate(
   const year = Number(ymd.slice(0, 4));
   const termsAround = solarTermsAroundYear(year, system, locale);
 
-  // Stem-branch seasons (天赦) may wrap across New Year — include year+1 terms.
-  const termsForStemBranch = [
-    ...termsAround,
-    ...getSolarTerms(year + 1, system, locale),
-  ];
+  // Stem-branch seasons (天赦) may wrap across New Year — include year+1
+  // terms only when an active entry needs them (Daoist 天赦日).
+  let termsForStemBranch: SolarTermMoment[] | undefined;
+  const stemBranchTerms = (): SolarTermMoment[] => {
+    if (!termsForStemBranch) {
+      termsForStemBranch = [
+        ...termsAround,
+        ...getSolarTerms(year + 1, system, locale),
+      ];
+    }
+    return termsForStemBranch;
+  };
 
   for (const f of getActiveFestivals(system, settings)) {
     const hit =
@@ -152,7 +160,7 @@ export function itemsForGregorianDate(
         : f.flags?.dayStemBranch != null
           ? matchesDayStemBranch(f, ymd)
           : f.flags?.seasonalStemBranches != null
-            ? matchesSeasonalStemBranch(f, ymd, termsForStemBranch)
+            ? matchesSeasonalStemBranch(f, ymd, stemBranchTerms())
             : f.solarTermIndex != null
               ? matchesSolarTermLinkedFestival(f, ymd, termsAround)
               : matchesTraditionalDay(f, t, system);

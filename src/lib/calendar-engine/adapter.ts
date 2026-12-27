@@ -273,6 +273,8 @@ export function getLeapMonth(
  * (with same-day 23:59 clamp) so near-midnight instants like 2030 Rain Water
  * at 23:59:45 UTC+9 stay on 02-18 instead of rolling to 00:00 on 02-19.
  */
+const solarTermsCache = new Map<string, SolarTermMoment[]>();
+
 export function getSolarTerms(
   year: number,
   system: CalendarSystem,
@@ -280,6 +282,9 @@ export function getSolarTerms(
 ): SolarTermMoment[] {
   const timeZone = SYSTEMS[system].timeZoneHours;
   const lang = amLang(locale);
+  const cacheKey = `${year}|${system}|${lang}`;
+  const cached = solarTermsCache.get(cacheKey);
+  if (cached) return cached;
 
   // Labels from am-lich (timezone-independent); civil date/time recomputed below.
   const metaByLon = new Map<
@@ -320,6 +325,7 @@ export function getSolarTerms(
   out.sort((a, b) =>
     a.date === b.date ? a.time.localeCompare(b.time) : a.date.localeCompare(b.date),
   );
+  solarTermsCache.set(cacheKey, out);
   return out;
 }
 

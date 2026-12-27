@@ -4,6 +4,7 @@ import { describe, expect, it } from "vitest";
 import {
   CHAOSHAN_FESTIVALS,
   CHINESE_FESTIVALS,
+  PACK_COLORS,
   getActiveFestivals,
   localizeFestival,
 } from "@/data/festivals";
@@ -42,6 +43,8 @@ describe("Chaoshan regional folk pack", () => {
   it("every entry has non-empty 6-locale titles, intros, hanzi, and local webp + credit", () => {
     for (const f of CHAOSHAN_FESTIVALS) {
       expect(f.system).toBe("cn");
+      expect(f.pack).toBe("chaoshan");
+      expect(f.color).toBe(PACK_COLORS.chaoshan);
       expect(f.type).toBe("festival");
       expect(f.image).toBe(`/festivals/${f.id}.webp`);
       expect(f.imageCredit?.length ?? 0).toBeGreaterThan(0);
@@ -104,6 +107,7 @@ describe("Chaoshan regional folk pack", () => {
       getActiveFestivals("cn", {
         packChaoshan: false,
         packMinnanTaiwan: false,
+        packBuddhist: false,
         packDaoist: false,
       }),
     ).toEqual(
@@ -115,6 +119,7 @@ describe("Chaoshan regional folk pack", () => {
       getActiveFestivals("cn", {
         packChaoshan: false,
         packMinnanTaiwan: false,
+        packBuddhist: false,
         packDaoist: false,
       }),
     ).toHaveLength(CHINESE_FESTIVALS.length);

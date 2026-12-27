@@ -9,29 +9,30 @@ export const LocaleStringSchema = z.object({
   vi: z.string(),
 });
 
-/** Optional expansion-pack identity (never mixed into base calendar systems). */
+/**
+ * Optional expansion festival packs. Base regional calendars (cn/kr/vi/jp)
+ * omit this field; expansion packs always carry their own pack identity.
+ */
 export const FestivalPackSchema = z.enum([
   "chaoshan",
-  "minnanTaiwan",
-  "daoist",
+  "minnan-taiwan",
   "buddhist",
+  "daoist",
+  "ethnic",
 ]);
-export type FestivalPack = z.infer<typeof FestivalPackSchema>;
+
+export type FestivalPackId = z.infer<typeof FestivalPackSchema>;
 
 export const FestivalEntrySchema = z.object({
   id: z.string(),
   system: z.enum(["cn", "kr", "vi", "jp", "all"]),
   type: z.enum(["festival", "solarTerm", "seasonalMarker"]),
-  /**
-   * Independent expansion-pack identity. When set, Detail / Search
-   * "Calendar" labels use `category.<pack>` instead of the active
-   * base calendar system (`category.cn` / `kr` / `vi` / `jp`).
-   */
-  pack: FestivalPackSchema.optional(),
   traditionalMonth: z.number().int().min(0).max(12),
   traditionalDay: z.number().int().min(0).max(30),
   isLeapMonth: z.boolean().default(false),
   solarTermIndex: z.number().int().min(0).max(23).optional(),
+  /** Expansion pack identity; base festivals omit this. */
+  pack: FestivalPackSchema.optional(),
   color: z.string(),
   image: z.string(),
   imageCredit: z.string().optional(),
