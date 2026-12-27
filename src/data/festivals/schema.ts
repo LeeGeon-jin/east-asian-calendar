@@ -9,6 +9,20 @@ export const LocaleStringSchema = z.object({
   vi: z.string(),
 });
 
+/**
+ * Optional expansion festival packs. Base regional calendars (cn/kr/vi/jp)
+ * omit this field; expansion packs always carry their own pack identity.
+ */
+export const FestivalPackSchema = z.enum([
+  "chaoshan",
+  "minnan-taiwan",
+  "buddhist",
+  "daoist",
+  "ethnic",
+]);
+
+export type FestivalPackId = z.infer<typeof FestivalPackSchema>;
+
 export const FestivalEntrySchema = z.object({
   id: z.string(),
   system: z.enum(["cn", "kr", "vi", "jp", "all"]),
@@ -17,6 +31,8 @@ export const FestivalEntrySchema = z.object({
   traditionalDay: z.number().int().min(0).max(30),
   isLeapMonth: z.boolean().default(false),
   solarTermIndex: z.number().int().min(0).max(23).optional(),
+  /** Expansion pack identity; base festivals omit this. */
+  pack: FestivalPackSchema.optional(),
   color: z.string(),
   image: z.string(),
   imageCredit: z.string().optional(),

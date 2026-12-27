@@ -190,11 +190,26 @@ describe("i18n key completeness", () => {
     expect(vi["settings.packs.minnanTaiwan"]).toBe("Mân Nam · Đài Loan");
     expect(vi["settings.packs.ethnic"]).toBe("Dân tộc thiểu số Trung Quốc");
     expect(en["settings.packs.religions"]).toBe("Traditional Religions");
-    expect(en["settings.packs.buddhist"]).toBe("Mahayana Buddhist");
+    expect(en["settings.packs.buddhist"]).toBe("Mahayana Buddhism");
     expect(en["settings.packs.daoist"]).toBe("Taoist");
     expect(en["settings.packs.regional"]).toBe("Chinese Regional Folk");
     expect(en["settings.packs.chaoshan"]).toBe("Chaoshan");
     expect(en["settings.packs.minnanTaiwan"]).toBe("Minnan · Taiwan");
     expect(en["settings.packs.ethnic"]).toBe("Chinese Ethnic Minorities");
+  });
+
+  it("expansion pack category labels mirror Settings pack names in every locale", () => {
+    const pairs = [
+      ["category.chaoshan", "settings.packs.chaoshan"],
+      ["category.minnanTaiwan", "settings.packs.minnanTaiwan"],
+      ["category.buddhist", "settings.packs.buddhist"],
+      ["category.daoist", "settings.packs.daoist"],
+      ["category.ethnic", "settings.packs.ethnic"],
+    ] as const;
+    for (const locale of LOCALES) {
+      for (const [categoryKey, settingsKey] of pairs) {
+        expect(tables[locale][categoryKey]).toBe(tables[locale][settingsKey]);
+      }
+    }
   });
 });
