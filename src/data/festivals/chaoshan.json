@@ -540,42 +540,6 @@
     "imageCredit": "Ixioini · CC BY-SA 3.0 · Wikimedia Commons"
   },
   {
-    "id": "cs-guanyin",
-    "traditionalMonth": 2,
-    "traditionalDay": 19,
-    "color": "#5AC8FA",
-    "image": "/festivals/cs-guanyin.webp",
-    "titles": {
-      "zh-CN": "观音生·阿娘生",
-      "zh-TW": "觀音生·阿娘生",
-      "en": "Guanyin’s Birthday · A-Niang’s Day",
-      "ja": "観音生・阿娘生",
-      "ko": "관음성·아낭생",
-      "vi": "Sinh nhật Quan Âm · Ngày A Nương"
-    },
-    "hanzi": {
-      "zh-CN": "观音生·阿娘生",
-      "zh-TW": "觀音生·阿娘生",
-      "en": "觀音生·阿娘生",
-      "ja": "観音生・阿娘生",
-      "ko": "觀音生·阿娘生",
-      "vi": "生觀音·生阿娘"
-    },
-    "introductions": {
-      "zh-CN": "观音生在二月十九，潮汕妇孺最重视的「阿娘生」。备斋果香花拜观音，祈慈航普度、家宅安宁。一炷清香，把慈悲与守护托付给阿娘。",
-      "zh-TW": "觀音生在二月十九，潮汕婦孺最重視的「阿娘生」。備齋果香花拜觀音，祈慈航普度、家宅安寧。一炷清香，把慈悲與守護託付給阿娘。",
-      "en": "Guanyin’s birthday on the nineteenth of the second traditional month is Chaoshan women’s and children’s treasured “A-Niang’s day.” Fruit, incense and flowers honor Guanyin for compassionate ferrying and household calm. One stick of pure incense entrusts mercy and protection to A-Niang.",
-      "ja": "観音生は二月十九日。潮汕の婦女子が最も大切にする「阿娘生」です。斎果と香花を備え観音を拝み、慈航普度と家宅の安寧を祈ります。一炷の清香が、慈悲と守護を阿娘に託します。",
-      "ko": "관음성은 이월 열아흐레로, 조산 부녀와 아이가 가장 중히 여기는 「아낭생」입니다. 재과와 향화로 관음을 배알하며 자항보도와 집안 안녕을 빕니다. 맑은 향 한 줄기가 자비와 수호를 아낭께 맡깁니다.",
-      "vi": "Sinh nhật Quan Âm nhằm mười chín tháng Hai — «ngày A Nương» phụ nữ trẻ em Triều Sán coi trọng nhất. Bày trái chay hương hoa bái Quan Âm, cầu từ hàng phổ độ và nhà yên. Một nén hương trong gửi từ bi và che chở cho A Nương."
-    },
-    "system": "cn",
-    "type": "festival",
-    "isLeapMonth": false,
-    "flags": {},
-    "imageCredit": "Thyj · CC BY-SA 4.0 · Wikimedia Commons"
-  },
-  {
     "id": "cs-sanshan-1",
     "traditionalMonth": 2,
     "traditionalDay": 25,
@@ -790,42 +754,6 @@
     "isLeapMonth": false,
     "flags": {},
     "imageCredit": "Auongkinghe · CC BY-SA 4.0 · Wikimedia Commons"
-  },
-  {
-    "id": "cs-guanye",
-    "traditionalMonth": 5,
-    "traditionalDay": 13,
-    "color": "#FF9F0A",
-    "image": "/festivals/cs-guanye.webp",
-    "titles": {
-      "zh-CN": "关爷生",
-      "zh-TW": "關爺生",
-      "en": "Lord Guan’s Birthday",
-      "ja": "関爺生",
-      "ko": "관야생",
-      "vi": "Sinh nhật Quan Gia"
-    },
-    "hanzi": {
-      "zh-CN": "关爷生",
-      "zh-TW": "關爺生",
-      "en": "關爺生",
-      "ja": "関爺生",
-      "ko": "關爺生",
-      "vi": "生關爺"
-    },
-    "introductions": {
-      "zh-CN": "关爷生在五月十三，潮汕商帮与乡里极为隆重的关帝诞。演戏酬神、备三牲，祈忠义护佑、行商顺利。夏日香火，把义气与信用托付给关爷。",
-      "zh-TW": "關爺生在五月十三，潮汕商幫與鄉里極為隆重的關帝誕。演戲酬神、備三牲，祈忠義護佑、行商順利。夏日香火，把義氣與信用託付給關爺。",
-      "en": "Lord Guan’s birthday on the thirteenth of the fifth traditional month is among Chaoshan merchants’ and villages’ grandest Guandi feasts. Opera, meat offerings and prayers seek loyal protection and smooth trade. Summer incense entrusts honor and credit to Lord Guan.",
-      "ja": "関爺生は五月十三日。潮汕の商幇と郷里で極めて鄭重な関帝誕です。芝居で神に報い三牲を備え、忠義の加護と商いの順調を祈ります。夏の香火が、義気と信用を関爺に託します。",
-      "ko": "관야생은 오월 열사흘로, 조산 상방과 향리에서 매우 성대한 관제탄입니다. 연희로 신에 보답하고 삼생을 올리며 충의의 가호와 장사의 순조로움을 빕니다. 여름 향화가 의기와 신용을 관야께 맡깁니다.",
-      "vi": "Sinh nhật Quan Gia nhằm mười ba tháng Năm — vía Quan Đế thương bang và hương lý Triều Sán rất trọng. Diễn tuồng đáp thần, bày tam sinh, cầu trung nghĩa hộ trì và buôn bán thuận. Hương hỏa mùa hạ gửi nghĩa khí và tín dụng cho Quan Gia."
-    },
-    "system": "cn",
-    "type": "festival",
-    "isLeapMonth": false,
-    "flags": {},
-    "imageCredit": "Ixioini · CC BY-SA 3.0 · Wikimedia Commons"
   },
   {
     "id": "cs-wugu",
@@ -1188,43 +1116,6 @@
     "isLeapMonth": false,
     "flags": {},
     "imageCredit": "三猎 · CC BY-SA 4.0 · Wikimedia Commons"
-  },
-  {
-    "id": "cs-dongjie",
-    "traditionalMonth": 0,
-    "traditionalDay": 0,
-    "color": "#5AC8FA",
-    "image": "/festivals/cs-dongjie.webp",
-    "titles": {
-      "zh-CN": "冬节",
-      "zh-TW": "冬節",
-      "en": "Winter Festival",
-      "ja": "冬節",
-      "ko": "동절",
-      "vi": "Tết Đông"
-    },
-    "hanzi": {
-      "zh-CN": "冬节",
-      "zh-TW": "冬節",
-      "en": "冬節",
-      "ja": "冬節",
-      "ko": "冬節",
-      "vi": "節冬"
-    },
-    "introductions": {
-      "zh-CN": "冬节正当节气冬至当日。潮汕俗称「冬节大如年」：祭祖、挂冬纸，全家搓吃冬节圆。一阳初生，把团圆与报本写在一年最短的白昼。",
-      "zh-TW": "冬節正當節氣冬至當日。潮汕俗稱「冬節大如年」：祭祖、掛冬紙，全家搓吃冬節圓。一陽初生，把團圓與報本寫在一年最短的白晝。",
-      "en": "Winter Festival falls on the Winter Solstice solar term. Chaoshan says it is “as great as New Year”: families honor ancestors, hang winter paper charms, and roll and eat winter glutinous-rice balls together. As yang returns, reunion and gratitude are written on the year’s shortest day.",
-      "ja": "冬節は節気の冬至当日です。潮汕では「冬節は年の如く大きい」といい、祖先を祀り冬紙を掛け、一家で冬節圓を搓って食べます。一陽が初めて生じ、団らんと報本を一年でいちばん短い日に記します。",
-      "ko": "동절은 절기 동지 당일입니다. 조산에서는 「동절이 설만큼 크다」 하여 조상을 제사하고 동지를 걸고, 온 가족이 동절원을 비벼 먹습니다. 일양이 처음 돋아, 단란과 보본을 한 해에서 가장 짧은 낮에 적습니다.",
-      "vi": "Tết Đông đúng ngày tiết khí Đông chí. Triều Sán nói «Tết Đông lớn như năm»: tế tổ, treo giấy đông, cả nhà vo viên Tết Đông mà ăn. Một dương sơ sinh; đoàn viên và báo bản ghi trên ngày ngắn nhất trong năm."
-    },
-    "system": "cn",
-    "type": "festival",
-    "isLeapMonth": false,
-    "flags": {},
-    "imageCredit": "GT#4 · CC0 · Wikimedia Commons",
-    "solarTermIndex": 18
   },
   {
     "id": "cs-dafeng",

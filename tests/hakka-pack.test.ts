@@ -29,12 +29,7 @@ const BASE_CATEGORY_KEYS = [
 const FIXED_DATE_ROWS = [
   { id: "hk-chunianjie", month: 1, day: 5 },
   { id: "hk-dingguang", month: 1, day: 6 },
-  { id: "hk-meinong", month: 1, day: 9 },
   { id: "hk-shangdeng", month: 1, day: 11 },
-  { id: "hk-gutian-long", month: 1, day: 15 },
-  { id: "hk-puzhai", month: 1, day: 15 },
-  { id: "hk-miaoli-long", month: 1, day: 15 },
-  { id: "hk-liudui", month: 1, day: 15 },
   { id: "hk-guazhi", month: 1, day: 16 },
   { id: "hk-tianchuan", month: 1, day: 20 },
   { id: "hk-xuzhenjun", month: 1, day: 28 },
@@ -43,8 +38,6 @@ const FIXED_DATE_ROWS = [
   { id: "hk-wugu", month: 4, day: 26 },
   { id: "hk-qiyueban", month: 7, day: 14 },
   { id: "hk-yimin", month: 7, day: 20 },
-  { id: "hk-pinganxi", month: 8, day: 2 },
-  { id: "hk-zuodafu", month: 9, day: 11 },
   { id: "hk-wuxian", month: 9, day: 28 },
   { id: "hk-shiyuezhao", month: 10, day: 1 },
   { id: "hk-wanfu", month: 10, day: 15 },
@@ -57,15 +50,14 @@ const PACK_OFF = {
   packHakka: false,
   packGuangfu: false,
   packMindong: false,
-  packZhenan: false,
-  packJiangnan: false,
+  packWuyue: false,
   packBuddhist: false,
   packDaoist: false,
 } as const;
 
 describe("Hakka regional folk pack", () => {
-  it("contains exactly 22 festivals", () => {
-    expect(HAKKA_FESTIVALS).toHaveLength(22);
+  it("contains exactly 15 festivals", () => {
+    expect(HAKKA_FESTIVALS).toHaveLength(15);
   });
 
   it("uses independent pack accent #6D4C9E and category.hakka label", () => {
@@ -135,10 +127,10 @@ describe("Hakka regional folk pack", () => {
         expect(BASE_CATEGORY_KEYS).not.toContain(key);
       }
     }
-    expect(images.size).toBe(22);
+    expect(images.size).toBe(15);
   });
 
-  it("pins all 22 fixed traditional dates", () => {
+  it("pins all 15 fixed traditional dates", () => {
     for (const row of FIXED_DATE_ROWS) {
       const f = HAKKA_FESTIVALS.find((x) => x.id === row.id);
       expect(f, row.id).toBeTruthy();
@@ -179,29 +171,26 @@ describe("Hakka regional folk pack", () => {
       packMindong: false,
     };
     expect(getActiveFestivals("cn", settings)).toHaveLength(
-      CHINESE_FESTIVALS.length + 22,
+      CHINESE_FESTIVALS.length + 15,
     );
 
-    const yuanxiao = toGregorian(
-      { year: 2026, month: 1, day: 15, isLeapMonth: false },
+    const chunian = toGregorian(
+      { year: 2026, month: 1, day: 5, isLeapMonth: false },
       "cn",
     );
     const items = itemsForGregorianDate(
-      yuanxiao.date,
+      chunian.date,
       "cn",
       "zh-CN",
       settings,
       [],
     );
-    expect(items.some((i) => i.id === "hk-puzhai")).toBe(true);
-    expect(items.some((i) => i.id === "hk-gutian-long")).toBe(true);
-    expect(items.some((i) => i.id === "hk-miaoli-long")).toBe(true);
-    expect(items.some((i) => i.id === "hk-liudui")).toBe(true);
-    const puzhai = items.find((i) => i.id === "hk-puzhai");
-    expect(puzhai?.pack).toBe("hakka");
-    expect(puzhai?.color).toBe(HAKKA_VIOLET);
-    expect(puzhai?.introduction?.length).toBeGreaterThan(40);
-    expect(puzhai?.image).toBe("/festivals/hk-puzhai.webp");
+    const hit = items.find((i) => i.id === "hk-chunianjie");
+    expect(hit).toBeTruthy();
+    expect(hit?.pack).toBe("hakka");
+    expect(hit?.color).toBe(HAKKA_VIOLET);
+    expect(hit?.introduction?.length).toBeGreaterThan(40);
+    expect(hit?.image).toBe("/festivals/hk-chunianjie.webp");
   });
 
   it("does not deduplicate overlapping dates with base Chinese festivals or other packs", () => {
@@ -216,20 +205,19 @@ describe("Hakka regional folk pack", () => {
       showSolarTerms: true,
     };
 
-    const yuanxiao = toGregorian(
-      { year: 2026, month: 1, day: 15, isLeapMonth: false },
+    const chunian = toGregorian(
+      { year: 2026, month: 1, day: 5, isLeapMonth: false },
       "cn",
     );
-    const yxItems = itemsForGregorianDate(
-      yuanxiao.date,
+    const cnItems = itemsForGregorianDate(
+      chunian.date,
       "cn",
       "zh-CN",
       settings,
       [],
     );
-    expect(yxItems.some((i) => i.id === "cn-yuanxiao")).toBe(true);
-    expect(yxItems.some((i) => i.id === "hk-puzhai")).toBe(true);
-    expect(yxItems.some((i) => i.id === "mt-yuanxiao")).toBe(true);
+    expect(cnItems.some((i) => i.id === "hk-chunianjie")).toBe(true);
+    expect(cnItems.some((i) => i.id === "cn-yingcaishen")).toBe(true);
 
     const sanshan = toGregorian(
       { year: 2026, month: 2, day: 25, isLeapMonth: false },
@@ -318,7 +306,7 @@ describe("Hakka regional folk pack", () => {
         { years: 1, fromYear: 2026 },
       ).replace(/\r\n /g, "");
       const events = ics.split("BEGIN:VEVENT").slice(1);
-      expect(events).toHaveLength(22);
+      expect(events).toHaveLength(15);
       for (const f of HAKKA_FESTIVALS) {
         const matches = events.filter((e) => e.includes(`UID:${f.id}-`));
         expect(matches, f.id).toHaveLength(1);
