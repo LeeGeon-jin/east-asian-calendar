@@ -1,4 +1,4 @@
-import { existsSync, statSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import {
@@ -52,6 +52,19 @@ describe("Minnan·Taiwan regional folk pack", () => {
       expect(f.type).toBe("festival");
       expect(f.image).toBe(`/festivals/${f.id}.webp`);
       expect(f.imageCredit?.length ?? 0).toBeGreaterThan(0);
+      expect(f.imageCredit, f.id).toMatch(
+        /^.+ · .+ · (?:CC BY(?:-SA)? \d\.\d|CC0|Public domain) · Wikimedia Commons$/,
+      );
+      const content = readFileSync(path.join(PUBLIC, "festivals", `${f.id}.webp`));
+      expect(content.subarray(0, 4).toString()).toBe("RIFF");
+      expect(content.subarray(8, 12).toString()).toBe("WEBP");
+      for (const other of readdirSync(path.join(PUBLIC, "festivals"))) {
+        if (!other.endsWith(".webp") || other === `${f.id}.webp`) continue;
+        expect(
+          content.equals(readFileSync(path.join(PUBLIC, "festivals", other))),
+          `${f.id} duplicates ${other}`,
+        ).toBe(false);
+      }
       const file = path.join(PUBLIC, "festivals", `${f.id}.webp`);
       expect(existsSync(file), f.id).toBe(true);
       expect(statSync(file).size, f.id).toBeGreaterThan(1000);
