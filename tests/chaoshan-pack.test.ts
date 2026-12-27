@@ -1,4 +1,5 @@
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync, statSync } from "node:fs";
+import { createHash } from "node:crypto";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import {
@@ -11,36 +12,59 @@ import {
 import { getMonthLength, toGregorian, toTraditional } from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
 import { DEFAULT_SETTINGS } from "@/lib/db/schema";
+import {
+  gregorianYmdForFestivalEntry,
+  searchDetailOpenForFestival,
+} from "@/lib/festival-date";
 
 const PUBLIC = path.resolve(__dirname, "../public");
 const LOCALES = ["zh-CN", "zh-TW", "en", "ja", "ko", "vi"] as const;
 
 const FIXED_DATE_ROWS = [
   { id: "cs-shenluotian", month: 1, day: 4 },
+  { id: "cs-yangmei-huoba", month: 1, day: 6 },
   { id: "cs-renri", month: 1, day: 7 },
   { id: "cs-tiangong", month: 1, day: 9 },
+  { id: "cs-qiaolin-shaolong", month: 1, day: 10 },
   { id: "cs-yinglaoye", month: 1, day: 11 },
+  { id: "cs-xingcaiqiao", month: 1, day: 11 },
+  { id: "cs-dachanglong-hedeng", month: 1, day: 15 },
+  { id: "cs-chuanzhexiang", month: 1, day: 16 },
+  { id: "cs-saidazhu", month: 1, day: 17 },
+  { id: "cs-yanzao-tuoshen", month: 1, day: 21 },
+  { id: "cs-jieyang-chenghuang", month: 1, day: 23 },
+  { id: "cs-qinglong-miaohui", month: 1, day: 24 },
+  { id: "cs-touya", month: 2, day: 2 },
+  { id: "cs-shuangzhong", month: 2, day: 10 },
+  { id: "cs-guanyin", month: 2, day: 19 },
   { id: "cs-sanshan-1", month: 2, day: 25 },
+  { id: "cs-dadaogong", month: 3, day: 15 },
   { id: "cs-taiyanggong", month: 3, day: 19 },
   { id: "cs-mazu", month: 3, day: 23 },
   { id: "cs-bogong", month: 3, day: 29 },
   { id: "cs-zhusheng", month: 4, day: 18 },
+  { id: "cs-guanye", month: 5, day: 13 },
   { id: "cs-wugu", month: 6, day: 15 },
+  { id: "cs-bannianjie", month: 6, day: 15 },
   { id: "cs-sanshan-2", month: 6, day: 25 },
   { id: "cs-kaigumen", month: 7, day: 1 },
   { id: "cs-chuhuayuan", month: 7, day: 7 },
   { id: "cs-shigu", month: 7, day: 15 },
   { id: "cs-baiyueniang", month: 8, day: 15 },
+  { id: "cs-jiuhuangye", month: 9, day: 9 },
   { id: "cs-sanshan-3", month: 9, day: 25 },
+  { id: "cs-dafeng", month: 10, day: 29 },
   { id: "cs-shenshangtian", month: 12, day: 24 },
 ] as const;
 
 describe("Chaoshan regional folk pack", () => {
-  it("contains exactly 19 festivals", () => {
-    expect(CHAOSHAN_FESTIVALS).toHaveLength(19);
+  it("contains exactly 36 festivals", () => {
+    expect(CHAOSHAN_FESTIVALS).toHaveLength(36);
   });
 
-  it("every entry has non-empty 6-locale titles, intros, hanzi, and local webp + credit", () => {
+  it("every entry has non-empty 6-locale titles, intros, hanzi, and unique local webp + credit", () => {
+    const images = new Set<string>();
+    const hashes = new Set<string>();
     for (const f of CHAOSHAN_FESTIVALS) {
       expect(f.system).toBe("cn");
       expect(f.pack).toBe("chaoshan");
@@ -48,9 +72,15 @@ describe("Chaoshan regional folk pack", () => {
       expect(f.type).toBe("festival");
       expect(f.image).toBe(`/festivals/${f.id}.webp`);
       expect(f.imageCredit?.length ?? 0).toBeGreaterThan(0);
-      expect(existsSync(path.join(PUBLIC, "festivals", `${f.id}.webp`)), f.id).toBe(
-        true,
-      );
+      expect(f.imageCredit).toMatch(/Wikimedia Commons/);
+      const file = path.join(PUBLIC, "festivals", `${f.id}.webp`);
+      expect(existsSync(file), f.id).toBe(true);
+      expect(statSync(file).size, f.id).toBeGreaterThan(1000);
+      const hash = createHash("md5").update(readFileSync(file)).digest("hex");
+      expect(hashes.has(hash), `duplicate bytes ${f.id}`).toBe(false);
+      hashes.add(hash);
+      expect(images.has(f.image), `duplicate image ${f.image}`).toBe(false);
+      images.add(f.image);
       for (const loc of LOCALES) {
         expect(f.titles[loc].trim().length, `${f.id} title ${loc}`).toBeGreaterThan(
           0,
@@ -68,6 +98,8 @@ describe("Chaoshan regional folk pack", () => {
         expect(f.introductions[loc]).not.toBe(f.introductions.en);
       }
     }
+    expect(images.size).toBe(36);
+    expect(hashes.size).toBe(36);
   });
 
   it("pins fixed traditional dates and Winter Solstice / last-day-of-month-7 rules", () => {
@@ -136,7 +168,7 @@ describe("Chaoshan regional folk pack", () => {
       packChaoshan: true,
     };
     expect(getActiveFestivals("cn", settings)).toHaveLength(
-      CHINESE_FESTIVALS.length + 19,
+      CHINESE_FESTIVALS.length + 36,
     );
 
     const ying = toGregorian(
@@ -151,12 +183,27 @@ describe("Chaoshan regional folk pack", () => {
       [],
     );
     expect(items.some((i) => i.id === "cs-yinglaoye")).toBe(true);
+    expect(items.some((i) => i.id === "cs-xingcaiqiao")).toBe(true);
     expect(items.find((i) => i.id === "cs-yinglaoye")?.introduction?.length).toBeGreaterThan(
       40,
     );
     expect(items.find((i) => i.id === "cs-yinglaoye")?.image).toBe(
       "/festivals/cs-yinglaoye.webp",
     );
+
+    const half = toGregorian(
+      { year: 2026, month: 6, day: 15, isLeapMonth: false },
+      "cn",
+    );
+    const halfItems = itemsForGregorianDate(
+      half.date,
+      "cn",
+      "zh-CN",
+      settings,
+      [],
+    );
+    expect(halfItems.some((i) => i.id === "cs-wugu")).toBe(true);
+    expect(halfItems.some((i) => i.id === "cs-bannianjie")).toBe(true);
   });
 
   it("does not deduplicate overlapping dates with base Chinese festivals", () => {
@@ -328,5 +375,40 @@ describe("Chaoshan regional folk pack", () => {
     );
     expect(chu.title).toContain("vườn hoa");
     expect(chu.hanzi).toContain("出花園");
+
+    const torch = localizeFestival(
+      CHAOSHAN_FESTIVALS.find((f) => f.id === "cs-yangmei-huoba")!,
+      "zh-CN",
+    );
+    expect(torch.title).toBe("阳美火把节");
+    expect(torch.image).toBe("/festivals/cs-yangmei-huoba.webp");
+  });
+
+  it("resolves Search → EventDetailSheet dates for newly added Chaoshan festivals", () => {
+    const today = "2026-12-27";
+    const samples = [
+      "cs-yangmei-huoba",
+      "cs-qiaolin-shaolong",
+      "cs-jieyang-chenghuang",
+      "cs-bannianjie",
+      "cs-dafeng",
+    ] as const;
+    for (const id of samples) {
+      const festival = CHAOSHAN_FESTIVALS.find((f) => f.id === id)!;
+      const ymd = gregorianYmdForFestivalEntry(festival, today, "cn");
+      expect(ymd, id).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+      expect(ymd, id).not.toBe(today);
+      const open = searchDetailOpenForFestival(festival, today, "cn");
+      expect(open?.id).toBe(id);
+      expect(open?.ymd).toBe(ymd);
+      const items = itemsForGregorianDate(
+        ymd!,
+        "cn",
+        "zh-CN",
+        { ...DEFAULT_SETTINGS, calendarSystem: "cn", packChaoshan: true },
+        [],
+      );
+      expect(items.some((i) => i.id === id), id).toBe(true);
+    }
   });
 });

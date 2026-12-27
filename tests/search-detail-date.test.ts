@@ -177,6 +177,15 @@ describe("Search → EventDetailSheet date resolution", () => {
     expect(open?.ymd).toBe(ymd);
     const items = itemsForGregorianDate(ymd!, "cn", "zh-CN", settings, []);
     expect(items.map((i) => i.id)).toContain("cs-guangumen");
+
+    const qinglong = active.find((f) => f.id === "cs-qinglong-miaohui");
+    expect(qinglong).toBeTruthy();
+    const qYmd = gregorianYmdForFestivalEntry(qinglong!, TODAY, "cn");
+    expect(qYmd).not.toBe(TODAY);
+    expect(searchDetailOpenForFestival(qinglong!, TODAY, "cn")?.ymd).toBe(qYmd);
+    expect(
+      itemsForGregorianDate(qYmd!, "cn", "zh-CN", settings, []).map((i) => i.id),
+    ).toContain("cs-qinglong-miaohui");
   });
 
   it("keeps Korean Dongji / Hansik rules when resolving from Search", () => {
