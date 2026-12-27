@@ -10,6 +10,7 @@ import {
   prependTraditionalMonths,
   prependYears,
   previousTraditionalMonth,
+  reconcileTraditionalMonthWindow,
   sameTraditionalMonth,
   sameTraditionalMonthWindow,
   traditionalMonthKey,
@@ -56,6 +57,39 @@ describe("month-scroll helpers", () => {
         ),
       ),
     ).toBe(false);
+  });
+
+  it("reconciles nav windows without dropping year→month focus scroll", () => {
+    const center = { year: 2026, month: 11, isLeapMonth: false };
+    const nav = buildTraditionalMonthWindow(center, "cn", 2, 3);
+    // Initial mount: same content keeps identity (PR #40).
+    expect(
+      reconcileTraditionalMonthWindow(nav, [...nav], { forceRemount: false }),
+    ).toBe(nav);
+
+    // Today / re-tap with the same months: new identity so focus-scroll runs
+    // after this commit (not via a scrollToken race on the old DOM).
+    const remounted = reconcileTraditionalMonthWindow(nav, [...nav], {
+      forceRemount: true,
+    });
+    expect(remounted).not.toBe(nav);
+    expect(sameTraditionalMonthWindow(remounted, nav)).toBe(true);
+
+    // Infinite-scroll expansion must collapse back to the nav window on Today.
+    const expanded = prependTraditionalMonths(nav, "cn", 8);
+    expect(expanded.length).toBeGreaterThan(nav.length);
+    const collapsed = reconcileTraditionalMonthWindow(expanded, nav, {
+      forceRemount: true,
+    });
+    expect(collapsed).toEqual(nav);
+    expect(collapsed).toHaveLength(6);
+    // Stale scrollTop against this short window would show the last month
+    // (二月 when today is 十一月) — MonthView zeroes scrollTop on content change.
+    expect(collapsed[collapsed.length - 1]).toEqual({
+      year: 2027,
+      month: 2,
+      isLeapMonth: false,
+    });
   });
 
   it("follows the sticky label pinned at the scroller top", () => {

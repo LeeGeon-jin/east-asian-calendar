@@ -321,6 +321,9 @@ body {
 .scroll-touch {
   -webkit-overflow-scrolling: touch;
   overscroll-behavior: contain;
+  /* Infinite-scroll prepends adjust scrollTop manually; disable browser
+     anchoring so it does not fight that restore (esp. mobile WebKit). */
+  overflow-anchor: none;
 }
 
 .underline-month {
