@@ -36,6 +36,42 @@
     "imageCredit": "Huangdan2060 · CC BY 2.0 · Wikimedia Commons"
   },
   {
+    "id": "bd-zhaiyue-1",
+    "traditionalMonth": 1,
+    "traditionalDay": 1,
+    "color": "#FFB340",
+    "image": "/festivals/bd-zhaiyue-1.webp",
+    "titles": {
+      "zh-CN": "正月斋月启",
+      "zh-TW": "正月齋月啟",
+      "en": "Beginning of the First Fasting Month",
+      "ja": "正月の長斎月入り",
+      "ko": "정월 장재월 개시",
+      "vi": "Khai trường trai tháng Giêng"
+    },
+    "hanzi": {
+      "zh-CN": "正月斋月启",
+      "zh-TW": "正月齋月啟",
+      "en": "正月齋月啟",
+      "ja": "正月齋月啟",
+      "ko": "正月 長齋月 開始",
+      "vi": "開長齋𣎃正"
+    },
+    "introductions": {
+      "zh-CN": "正月初一开启汉传佛教一年中的第一个长斋月。正月、五月、九月合称「年三长斋月」，相关戒行见于《梵网经》与《敕修百丈清规》。传统上，这一时期停止屠宰，信众整月持素，并礼佛、诵经、修善持戒，以慈悲护生的心开始新的一年。",
+      "zh-TW": "正月初一開啟漢傳佛教一年中的第一個長齋月。正月、五月、九月合稱「年三長齋月」，相關戒行見於《梵網經》與《敕修百丈清規》。傳統上，這一時期停止屠宰，信眾整月持素，並禮佛、誦經、修善持戒，以慈悲護生的心開始新的一年。",
+      "en": "The first day of the first traditional month opens the first of the three long fasting months of Chinese Mahayana Buddhism. The first, fifth and ninth months are known collectively as the three annual long fasting months, with related precepts recorded in the Brahma Net Sutra and the Imperial Revision of Baizhang's Pure Rules. Traditionally, slaughtering ceased and devotees ate vegetarian food throughout the month, worshipped the Buddha, recited sutras, did good deeds and observed the precepts, beginning the year with compassion for all living beings.",
+      "ja": "正月一日は、漢伝仏教の一年で最初の長斎月の始まりです。正月・五月・九月を「年三長斎月」と呼び、その戒行は『梵網経』や『敕修百丈清規』に見られます。古くからこの期間は屠殺を控え、信者は一月を通して精進し、礼仏・読経を行い、善を修めて戒を守り、生きものを慈しむ心で新年を始めます。",
+      "ko": "정월 초하루는 한전불교의 한 해 첫 장재월이 시작되는 날입니다. 정월·오월·구월을 연삼장재월이라 하며, 관련 계행은 『범망경』과 『칙수백장청규』에 나옵니다. 예로부터 이 기간에는 살생을 멈추고 신도들이 한 달 내내 채식하며 예불하고 독경하고 선을 행하며 계를 지켜, 생명을 아끼는 자비로운 마음으로 새해를 시작합니다.",
+      "vi": "Mùng một tháng Giêng mở đầu tháng trường trai đầu tiên trong năm của Phật giáo Đại thừa Hán truyền. Tháng Giêng, tháng Năm và tháng Chín hợp thành ba tháng trường trai hằng năm, với giới hạnh liên quan được ghi trong Kinh Phạm Võng và Sắc tu Bách Trượng Thanh Quy. Theo truyền thống, thời gian này ngừng việc giết mổ; tín đồ ăn chay suốt tháng, lễ Phật, tụng kinh, làm việc thiện và giữ giới, bắt đầu năm mới bằng lòng từ bi thương yêu muôn loài."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Huangdan2060 · CC BY 3.0 · Wikimedia Commons"
+  },
+  {
     "id": "bd-chujia",
     "traditionalMonth": 2,
     "traditionalDay": 8,
@@ -324,6 +360,42 @@
     "imageCredit": "Guilhem Vellut from Annecy, France · CC BY 2.0 · Wikimedia Commons"
   },
   {
+    "id": "bd-jiexia",
+    "traditionalMonth": 4,
+    "traditionalDay": 15,
+    "color": "#30D158",
+    "image": "/festivals/bd-jiexia.webp",
+    "titles": {
+      "zh-CN": "结夏安居",
+      "zh-TW": "結夏安居",
+      "en": "Beginning of the Summer Retreat",
+      "ja": "夏安居入り（結制）",
+      "ko": "결하안거",
+      "vi": "Kết hạ an cư"
+    },
+    "hanzi": {
+      "zh-CN": "结夏安居",
+      "zh-TW": "結夏安居",
+      "en": "結夏安居",
+      "ja": "結夏安居",
+      "ko": "結夏安居",
+      "vi": "結夏安居"
+    },
+    "introductions": {
+      "zh-CN": "结夏安居又称结制，在四月十五开始。汉传丛林依《百丈清规》的传统，于雨季安居九十日。僧众停止游方，留在寺院专心坐禅、讲经学律，也避免行走时伤及雨季繁生的虫蚁。安居至七月十五解夏自恣结束，与盂兰盆节即佛欢喜日首尾相应。",
+      "zh-TW": "結夏安居又稱結制，在四月十五開始。漢傳叢林依《百丈清規》的傳統，於雨季安居九十日。僧眾停止遊方，留在寺院專心坐禪、講經學律，也避免行走時傷及雨季繁生的蟲蟻。安居至七月十五解夏自恣結束，與盂蘭盆節即佛歡喜日首尾相應。",
+      "en": "The summer retreat begins on the fifteenth of the fourth traditional month. Following the tradition of Baizhang's Pure Rules, Chinese Buddhist monasteries observe a ninety-day retreat during the rainy season. Monastics stop traveling and remain in the monastery to devote themselves to meditation, lectures on the sutras and study of the monastic rules, while also avoiding harm to the insects that abound in the rains. The retreat concludes on the fifteenth of the seventh month with mutual confession, on Ullambana, the day of the Buddha's joy.",
+      "ja": "夏安居は結制ともいい、四月十五日に始まります。漢伝の禅林は『百丈清規』の伝統に従い、雨の季節に九十日間安居します。僧衆は遊行をやめて寺院にとどまり、坐禅や講経、戒律の学びに専心し、雨季に増える虫を踏み傷つけることも避けます。七月十五日の解夏と自恣で終わり、盂蘭盆、すなわち仏歓喜日へとつながります。",
+      "ko": "결하안거는 결제라고도 하며 사월 보름에 시작합니다. 한전 선림은 『백장청규』의 전통에 따라 우기에 아흔 날 동안 안거합니다. 스님들은 유행을 멈추고 사찰에 머물며 좌선과 경전 강의, 계율 공부에 전념하고, 우기에 번성하는 벌레를 밟아 해치지 않도록 합니다. 칠월 보름 해제와 자자로 마치며, 이날은 우란분절이자 부처님이 기뻐하시는 날입니다.",
+      "vi": "Kết hạ an cư, còn gọi là kết chế, bắt đầu vào rằm tháng Tư. Các tòng lâm Hán truyền theo truyền thống Bách Trượng Thanh Quy an cư chín mươi ngày trong mùa mưa. Tăng chúng ngừng vân du, ở lại chùa chuyên tâm tọa thiền, giảng kinh và học luật, đồng thời tránh giẫm đạp côn trùng sinh sôi trong mùa mưa. Kỳ an cư kết thúc vào rằm tháng Bảy với lễ giải hạ tự tứ, trùng với lễ Vu Lan, ngày Phật hoan hỷ."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Ryan McFarland · CC BY 2.0 · Wikimedia Commons"
+  },
+  {
     "id": "bd-yaowang",
     "traditionalMonth": 4,
     "traditionalDay": 28,
@@ -358,6 +430,42 @@
     "isLeapMonth": false,
     "flags": {},
     "imageCredit": "STW932 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "bd-zhaiyue-5",
+    "traditionalMonth": 5,
+    "traditionalDay": 1,
+    "color": "#64D2FF",
+    "image": "/festivals/bd-zhaiyue-5.webp",
+    "titles": {
+      "zh-CN": "五月斋月启",
+      "zh-TW": "五月齋月啟",
+      "en": "Beginning of the Fifth-Month Fast",
+      "ja": "五月の長斎月入り",
+      "ko": "오월 장재월 개시",
+      "vi": "Khai trường trai tháng Năm"
+    },
+    "hanzi": {
+      "zh-CN": "五月斋月启",
+      "zh-TW": "五月齋月啟",
+      "en": "五月齋月啟",
+      "ja": "五月齋月啟",
+      "ko": "五月 長齋月 開始",
+      "vi": "開長齋𣎃𠄼"
+    },
+    "introductions": {
+      "zh-CN": "五月初一开启「年三长斋月」中的仲夏斋月。此时万物茂盛，信众整月吃长素，以不杀生、惜物命来实践慈悲。寺院与在家信众诵经、供佛、布施，将修行所得回向一切众生，祈求身心清净、世间安和。",
+      "zh-TW": "五月初一開啟「年三長齋月」中的仲夏齋月。此時萬物茂盛，信眾整月吃長素，以不殺生、惜物命來實踐慈悲。寺院與在家信眾誦經、供佛、布施，將修行所得迴向一切眾生，祈求身心清淨、世間安和。",
+      "en": "The first day of the fifth traditional month opens the midsummer period among the three annual long fasting months. As all living things flourish, devotees keep a vegetarian diet for the whole month, practicing compassion by refraining from killing and cherishing life. Temples and lay devotees recite sutras, make offerings to the Buddha and give alms, dedicating the merit of their practice to all beings and praying for clarity of body and mind and peace in the world.",
+      "ja": "五月一日は「年三長斎月」のうち、夏のさなかの斎月の始まりです。万物が茂るこの時期、信者は一月を通して精進し、殺生をせず命を大切にして慈悲を実践します。寺院と在家の信者は読経・供仏・布施を行い、修行の功徳を一切の生きものに回向して、心身の清らかさと世の安らぎを祈ります。",
+      "ko": "오월 초하루는 연삼장재월 가운데 한여름의 재월이 시작되는 날입니다. 만물이 무성하게 자라는 이때 신도들은 한 달 내내 채식하며 살생하지 않고 생명을 아껴 자비를 실천합니다. 사찰과 재가 신도는 독경하고 부처님께 공양하며 보시하고, 수행의 공덕을 모든 중생에게 회향하여 몸과 마음의 청정함과 세상의 평안을 빕니다.",
+      "vi": "Mùng một tháng Năm mở đầu tháng trường trai giữa mùa hạ, tháng thứ hai trong ba tháng trường trai hằng năm. Khi muôn vật sinh sôi, tín đồ ăn chay suốt tháng, thực hành lòng từ bi bằng cách không sát sinh và quý trọng sự sống. Chùa chiền và Phật tử tại gia tụng kinh, cúng Phật, bố thí, hồi hướng công đức tu tập cho tất cả chúng sinh, cầu thân tâm thanh tịnh và thế gian bình an."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Szabolcs Arany · CC BY 2.0 · Wikimedia Commons"
   },
   {
     "id": "bd-qielan",
@@ -430,6 +538,42 @@
     "isLeapMonth": false,
     "flags": {},
     "imageCredit": "Photo Dharma from Sadao, Thailand · CC BY 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "bd-fanjing",
+    "traditionalMonth": 6,
+    "traditionalDay": 6,
+    "color": "#FF9F0A",
+    "image": "/festivals/bd-fanjing.webp",
+    "titles": {
+      "zh-CN": "翻经节",
+      "zh-TW": "翻經節",
+      "en": "Scripture Airing Festival",
+      "ja": "翻経節（晒経節）",
+      "ko": "번경절",
+      "vi": "Lễ phơi kinh"
+    },
+    "hanzi": {
+      "zh-CN": "翻经节",
+      "zh-TW": "翻經節",
+      "en": "翻經節",
+      "ja": "翻經節",
+      "ko": "翻經節",
+      "vi": "禮𣆏經"
+    },
+    "introductions": {
+      "zh-CN": "翻经节又称晒经节，在六月初六。汉传寺院趁初夏晴日取出《大藏经》，逐卷翻检、通风晾晒，以防潮湿和虫蛀，并诵经祈福。民间将此俗与唐僧取经归来、在通天河边晾晒被水浸湿的经卷的传说相连，也延续了丛林夏季晒藏经的清规，表达对法宝的珍重。",
+      "zh-TW": "翻經節又稱曬經節，在六月初六。漢傳寺院趁初夏晴日取出《大藏經》，逐卷翻檢、通風晾曬，以防潮濕和蟲蛀，並誦經祈福。民間將此俗與唐僧取經歸來、在通天河邊晾曬被水浸濕的經卷的傳說相連，也延續了叢林夏季曬藏經的清規，表達對法寶的珍重。",
+      "en": "The Scripture Airing Festival falls on the sixth day of the sixth traditional month. On clear early-summer days, Chinese Buddhist temples bring out the Tripitaka and turn through each volume to air it, protecting the scriptures from damp and insects, while reciting sutras and praying for blessings. Folk tradition links the custom to the legend of the Tang monk Xuanzang drying his water-soaked scriptures beside the Tongtian River on his return journey. It also continues the monastic rule of airing the Buddhist canon in summer, expressing reverence for the treasure of the Dharma.",
+      "ja": "翻経節は晒経節ともいい、六月六日に行われます。漢伝の寺院では初夏の晴れた日に『大蔵経』を取り出し、一巻ずつ開いて風を通し、湿気や虫食いを防ぎ、読経して福を祈ります。民間では、唐の僧が経典を持ち帰った際、通天河のほとりで水に濡れた経巻を干したという伝説と結びつけられています。夏に蔵経を干す禅林の清規を受け継ぎ、法宝を大切にする日でもあります。",
+      "ko": "번경절은 쇄경절이라고도 하며 유월 초엿새입니다. 한전 사찰은 초여름 맑은 날에 『대장경』을 꺼내 한 권씩 넘겨 바람을 쐬어 습기와 벌레 먹은 것을 막고, 독경하며 복을 빕니다. 민간에서는 당나라 스님이 경전을 가지고 돌아오다가 통천하 가에서 물에 젖은 경전을 말렸다는 전설과 연결합니다. 여름에 장경을 말리는 선림의 청규를 이어 가며 법보를 소중히 여기는 날입니다.",
+      "vi": "Lễ phơi kinh nhằm mùng sáu tháng Sáu. Vào những ngày nắng đầu hạ, các chùa Hán truyền mang Đại Tạng Kinh ra, lật từng quyển cho thoáng gió để phòng ẩm mốc và mối mọt, đồng thời tụng kinh cầu phúc. Dân gian gắn tục này với truyền thuyết Đường Tăng trên đường thỉnh kinh trở về đã phơi những cuộn kinh bị thấm nước bên sông Thông Thiên. Ngày lễ cũng tiếp nối thanh quy phơi kinh mùa hạ của tòng lâm, thể hiện lòng trân trọng Pháp bảo."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Augoustoshai · CC BY-SA 4.0 · Wikimedia Commons"
   },
   {
     "id": "bd-guanyin-chengdao",
@@ -686,6 +830,42 @@
     "imageCredit": "Urluvlyfren · CC BY-SA 3.0 · Wikimedia Commons"
   },
   {
+    "id": "bd-zhaiyue-9",
+    "traditionalMonth": 9,
+    "traditionalDay": 1,
+    "color": "#BF5AF2",
+    "image": "/festivals/bd-zhaiyue-9.webp",
+    "titles": {
+      "zh-CN": "九月斋月启",
+      "zh-TW": "九月齋月啟",
+      "en": "Beginning of the Ninth-Month Fast",
+      "ja": "九月の長斎月入り",
+      "ko": "구월 장재월 개시",
+      "vi": "Khai trường trai tháng Chín"
+    },
+    "hanzi": {
+      "zh-CN": "九月斋月启",
+      "zh-TW": "九月齋月啟",
+      "en": "九月齋月啟",
+      "ja": "九月齋月啟",
+      "ko": "九月 長齋月 開始",
+      "vi": "開長齋𣎃𠃩"
+    },
+    "introductions": {
+      "zh-CN": "九月初一开启「年三长斋月」的最后一个斋月，时值季秋。信众整月持素念佛，随秋日收敛的气息减少外务、收摄身心，静心反省一年来的言行。寺院诵经礼忏，信众布施修善，将一年中最后一段长斋的功德回向家人与一切众生。",
+      "zh-TW": "九月初一開啟「年三長齋月」的最後一個齋月，時值季秋。信眾整月持素念佛，隨秋日收斂的氣息減少外務、收攝身心，靜心反省一年來的言行。寺院誦經禮懺，信眾布施修善，將一年中最後一段長齋的功德迴向家人與一切眾生。",
+      "en": "The first day of the ninth traditional month opens the last of the three annual long fasting months, in late autumn. Devotees eat vegetarian food and recite the Buddha's name throughout the month. As nature draws inward in autumn, they reduce outside activities, settle body and mind, and quietly reflect on their words and deeds over the year. Temples recite sutras and hold repentance services, while devotees give alms and do good deeds, dedicating the merit of this final long fast to their families and all living beings.",
+      "ja": "九月一日は「年三長斎月」の最後の斎月の始まりで、秋の終わりにあたります。信者は一月を通して精進し念仏を唱え、秋の収まる気配に合わせて外の務めを減らし、心身を静めて一年の言動を省みます。寺院では読経と礼懺を行い、信者は布施をして善を修め、一年最後の長斎の功徳を家族と一切の生きものに回向します。",
+      "ko": "구월 초하루는 늦가을에 드는 연삼장재월의 마지막 재월이 시작되는 날입니다. 신도들은 한 달 내내 채식하며 염불하고, 거두어들이는 가을을 따라 바깥일을 줄이고 몸과 마음을 거두어 한 해 동안의 말과 행동을 조용히 돌아봅니다. 사찰에서는 독경하고 예참하며, 신도들은 보시하고 선을 행하여 한 해 마지막 장재의 공덕을 가족과 모든 중생에게 회향합니다.",
+      "vi": "Mùng một tháng Chín mở đầu tháng trường trai cuối cùng trong ba tháng trường trai hằng năm, vào cuối mùa thu. Tín đồ ăn chay và niệm Phật suốt tháng. Theo nhịp thu liễm của mùa thu, họ bớt việc bên ngoài, nhiếp thân tâm và lặng lẽ xét lại lời nói, việc làm trong năm. Chùa tụng kinh lễ sám; tín đồ bố thí làm việc thiện, hồi hướng công đức của kỳ trường trai cuối năm cho gia đình và tất cả chúng sinh."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Luka Peternel · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
     "id": "bd-guanyin-chujia",
     "traditionalMonth": 9,
     "traditionalDay": 19,
@@ -794,6 +974,42 @@
     "isLeapMonth": false,
     "flags": {},
     "imageCredit": "Jiulongtang · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "bd-jiedong",
+    "traditionalMonth": 10,
+    "traditionalDay": 15,
+    "color": "#5E5CE6",
+    "image": "/festivals/bd-jiedong.webp",
+    "titles": {
+      "zh-CN": "结冬安居",
+      "zh-TW": "結冬安居",
+      "en": "Beginning of the Winter Retreat",
+      "ja": "冬安居入り（江湖会）",
+      "ko": "결동안거",
+      "vi": "Kết đông an cư"
+    },
+    "hanzi": {
+      "zh-CN": "结冬安居",
+      "zh-TW": "結冬安居",
+      "en": "結冬安居",
+      "ja": "結冬安居",
+      "ko": "結冬安居",
+      "vi": "結冬安居"
+    },
+    "introductions": {
+      "zh-CN": "结冬安居在十月十五开始，是汉传禅宗丛林冬季集中修行的起点。四方僧众齐聚寺院，因此又称「江湖会」。寺院自此开启冬季禅七，僧众以七日为一期，在禅堂中连续坐禅、经行、参话头，立定期限力求开悟，冬安居通常延续至次年正月十五。",
+      "zh-TW": "結冬安居在十月十五開始，是漢傳禪宗叢林冬季集中修行的起點。四方僧眾齊聚寺院，因此又稱「江湖會」。寺院自此開啟冬季禪七，僧眾以七日為一期，在禪堂中連續坐禪、經行、參話頭，立定期限力求開悟，冬安居通常延續至次年正月十五。",
+      "en": "The winter retreat begins on the fifteenth of the tenth traditional month, opening the season of intensive winter practice in Chinese Chan monasteries. It is also called the gathering of traveling monks, because monastics assemble from all directions. Temples begin the winter meditation weeks, in which monastics spend successive seven-day periods in the meditation hall sitting, walking in meditation and contemplating Chan questions, striving for awakening within the set time. The winter retreat usually lasts until the fifteenth of the first month of the following year.",
+      "ja": "冬安居は十月十五日に始まり、漢伝禅宗の禅林で冬の集中修行が始まる日です。四方の僧衆が寺院に集まることから「江湖会」とも呼ばれます。寺院はこの日から冬の禅七を始め、僧衆は七日を一期として禅堂で坐禅・経行・話頭の参究を続け、期限を定めて悟りを求めます。冬安居は通常、翌年の正月十五日まで続きます。",
+      "ko": "결동안거는 시월 보름에 시작하며, 한전 선종 선림에서 겨울 집중 수행을 여는 날입니다. 사방의 스님들이 사찰에 모이므로 강호회라고도 합니다. 사찰은 이날부터 겨울 선칠을 시작하며, 스님들은 이레를 한 기간으로 삼아 선당에서 좌선과 경행을 하고 화두를 참구하며 기한을 정해 깨달음을 구합니다. 동안거는 보통 이듬해 정월 보름까지 이어집니다.",
+      "vi": "Kết đông an cư bắt đầu vào rằm tháng Mười, mở đầu mùa tu tập chuyên sâu mùa đông của các tòng lâm Thiền tông Hán truyền. Tăng chúng từ bốn phương cùng về chùa nên ngày này còn gọi là Giang Hồ hội. Từ đây chùa bắt đầu các tuần thiền mùa đông; tăng chúng lấy bảy ngày làm một kỳ, liên tục tọa thiền, kinh hành và tham công án trong thiền đường, đặt thời hạn để cầu khai ngộ. Kỳ an cư mùa đông thường kéo dài đến rằm tháng Giêng năm sau."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Lepke99 · CC BY 4.0 · Wikimedia Commons"
   },
   {
     "id": "bd-amituo",
