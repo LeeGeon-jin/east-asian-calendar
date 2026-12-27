@@ -969,6 +969,12 @@ describe("Settings sheet side-by-side labels", () => {
       formatEventFormLabel("category.minnanTaiwan", "민남·대만", "ko", true),
     ).toBe("민남·대만 · 閩南·臺灣");
     expect(
+      formatSettingsLabel("settings.packs.guangfu", "광부", "ko", true),
+    ).toBe("광부 · 廣府");
+    expect(
+      formatEventFormLabel("category.guangfu", "광부", "ko", true),
+    ).toBe("광부 · 廣府");
+    expect(
       formatSettingsLabel(
         "settings.packs.ethnic",
         "중국 소수민족",
@@ -1061,6 +1067,12 @@ describe("Settings sheet side-by-side labels", () => {
         true,
       ),
     ).toBe("Mân Nam · Đài Loan · 閩南·臺灣");
+    expect(
+      formatSettingsLabel("settings.packs.guangfu", "Quảng Phủ", "vi", true),
+    ).toBe("Quảng Phủ · 廣府");
+    expect(
+      formatEventFormLabel("category.guangfu", "Quảng Phủ", "vi", true),
+    ).toBe("Quảng Phủ · 廣府");
     expect(
       formatSettingsLabel(
         "settings.packs.ethnic",
@@ -1186,6 +1198,12 @@ describe("Settings sheet side-by-side labels", () => {
         true,
       ),
     ).toBe("Minnan · Taiwan · 閩南·臺灣");
+    expect(
+      formatSettingsLabel("settings.packs.guangfu", "Guangfu", "en", true),
+    ).toBe("Guangfu · 廣府");
+    expect(
+      formatEventFormLabel("category.guangfu", "Guangfu", "en", true),
+    ).toBe("Guangfu · 廣府");
     expect(
       formatSettingsLabel(
         "settings.packs.ethnic",

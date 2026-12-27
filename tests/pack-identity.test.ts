@@ -82,6 +82,9 @@ describe("expansion pack identity", () => {
       expect(t(locale, "category.minnanTaiwan")).toBe(
         t(locale, "settings.packs.minnanTaiwan"),
       );
+      expect(t(locale, "category.guangfu")).toBe(
+        t(locale, "settings.packs.guangfu"),
+      );
       expect(t(locale, "category.buddhist")).toBe(
         t(locale, "settings.packs.buddhist"),
       );
