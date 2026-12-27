@@ -548,6 +548,7 @@ const UI_LABEL_SIDE: Partial<
     "category.hakka": "客家", // Khách Gia
     "category.guangfu": "廣府", // Quảng Phủ
     "category.mindong": "閩東", // Mân Đông
+    "category.zhenan": "浙南山海", // Chiết Nam Sơn Hải
     "category.buddhist": "佛教大乘", // Phật giáo Đại thừa
     "category.daoist": "道教", // Đạo giáo
     "category.ethnic": "民族少數中國", // Dân tộc thiểu số Trung Quốc
@@ -582,6 +583,7 @@ const UI_LABEL_SIDE: Partial<
     "settings.packs.hakka": "客家", // Khách Gia
     "settings.packs.guangfu": "廣府", // Quảng Phủ
     "settings.packs.mindong": "閩東", // Mân Đông
+    "settings.packs.zhenan": "浙南山海", // Chiết Nam Sơn Hải
     "settings.packs.ethnic": "民族少數中國", // Dân tộc thiểu số Trung Quốc
     "category.sanfuShujiu": "數伏與數九",
     "settings.data": "抄留與料",
@@ -629,12 +631,14 @@ const UI_LABEL_SIDE: Partial<
     "settings.packs.hakka": "客家",
     "settings.packs.guangfu": "廣府",
     "settings.packs.mindong": "閩東",
+    "settings.packs.zhenan": "浙南山海",
     "settings.packs.ethnic": "中國少數民族",
     "category.chaoshan": "潮汕",
     "category.minnanTaiwan": "閩南·臺灣",
     "category.hakka": "客家",
     "category.guangfu": "廣府",
     "category.mindong": "閩東",
+    "category.zhenan": "浙南山海",
     "category.buddhist": "大乘佛教",
     "category.daoist": "道教",
     "category.ethnic": "中國少數民族",
@@ -676,6 +680,7 @@ const UI_LABEL_SIDE: Partial<
     "category.hakka": "客家",
     "category.guangfu": "廣府",
     "category.mindong": "閩東",
+    "category.zhenan": "浙南山海",
     "category.buddhist": "大乘佛教",
     "category.daoist": "道教",
     "category.ethnic": "中國 少數民族",
@@ -706,6 +711,7 @@ const UI_LABEL_SIDE: Partial<
     "settings.packs.hakka": "客家",
     "settings.packs.guangfu": "廣府",
     "settings.packs.mindong": "閩東",
+    "settings.packs.zhenan": "浙南山海",
     "settings.packs.ethnic": "中國 少數民族",
     "category.sanfuShujiu": "三伏·數九",
     "settings.data": "資料 保管",
