@@ -30,7 +30,8 @@ function matchesTraditionalDay(
   if (entry.solarTermIndex != null) return false;
   if (entry.flags?.daysAfterPrevWinterSolstice != null) return false;
   // Northern (腊月廿三) and Southern (腊月廿四) Xiaonian both always display.
-  // Chaoshan 关孤门 / Minnan·Taiwan 关鬼门 use lastDayOfMonth: 7 (29 or 30).
+  // Chaoshan 关孤门 / Minnan·Taiwan 关鬼门 / Buddhist 地藏·药师 use
+  // lastDayOfMonth (29 or 30 depending on the year).
   const lastDayMonth = entry.flags?.lastDayOfMonth12
     ? 12
     : entry.flags?.lastDayOfMonth;

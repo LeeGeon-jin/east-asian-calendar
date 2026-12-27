@@ -5,13 +5,14 @@ import {
   type FestivalEntry,
   type FestivalPackId,
 } from "./schema";
-import { stampFestivalPack } from "./packs";
+import { festivalAccentColor, stampFestivalPack } from "./packs";
 import chinese from "./chinese.json";
 import korean from "./korean.json";
 import vietnamese from "./vietnamese.json";
 import japanese from "./japanese.json";
 import chaoshan from "./chaoshan.json";
 import minnanTaiwan from "./minnan-taiwan.json";
+import buddhist from "./buddhist.json";
 import solarTerms from "./solar-terms.json";
 import sanfuShujiu from "./sanfu-shujiu.json";
 import type { AppSettings } from "@/lib/db/schema";
@@ -34,6 +35,11 @@ export const MINNAN_TAIWAN_FESTIVALS = stampFestivalPack(
   parseAll(minnanTaiwan as unknown[]),
   "minnan-taiwan",
 );
+/** Mahayana Buddhist pack — independent pack identity + saffron accent. */
+export const BUDDHIST_FESTIVALS = stampFestivalPack(
+  parseAll(buddhist as unknown[]),
+  "buddhist",
+);
 export const SOLAR_TERM_FESTIVALS = parseAll(solarTerms as unknown[]);
 export const SANFU_SHUJIU_MARKERS = parseAll(sanfuShujiu as unknown[]);
 
@@ -50,14 +56,18 @@ export function getBaseFestivals(system: CalendarSystem): FestivalEntry[] {
   }
 }
 
-/** Base pack plus optional regional folk packs enabled in settings. */
+/** Base pack plus optional regional folk / religion packs enabled in settings. */
 export function getActiveFestivals(
   system: CalendarSystem,
-  settings: Pick<AppSettings, "packChaoshan" | "packMinnanTaiwan">,
+  settings: Pick<
+    AppSettings,
+    "packChaoshan" | "packMinnanTaiwan" | "packBuddhist"
+  >,
 ): FestivalEntry[] {
   const out = [...getBaseFestivals(system)];
   if (settings.packChaoshan) out.push(...CHAOSHAN_FESTIVALS);
   if (settings.packMinnanTaiwan) out.push(...MINNAN_TAIWAN_FESTIVALS);
+  if (settings.packBuddhist) out.push(...BUDDHIST_FESTIVALS);
   return out;
 }
 
@@ -66,7 +76,7 @@ export function localizeFestival(entry: FestivalEntry, locale: Locale) {
     title: entry.titles[locale],
     hanzi: entry.hanzi[locale],
     introduction: entry.introductions[locale],
-    color: entry.color,
+    color: festivalAccentColor(entry),
     image: entry.image,
     imageCredit: entry.imageCredit,
     id: entry.id,

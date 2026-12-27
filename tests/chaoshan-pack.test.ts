@@ -104,14 +104,22 @@ describe("Chaoshan regional folk pack", () => {
     );
     expect(off.some((i) => i.id.startsWith("cs-"))).toBe(false);
     expect(
-      getActiveFestivals("cn", { packChaoshan: false, packMinnanTaiwan: false }),
+      getActiveFestivals("cn", {
+        packChaoshan: false,
+        packMinnanTaiwan: false,
+        packBuddhist: false,
+      }),
     ).toEqual(
       expect.not.arrayContaining(
         CHAOSHAN_FESTIVALS.map((f) => expect.objectContaining({ id: f.id })),
       ),
     );
     expect(
-      getActiveFestivals("cn", { packChaoshan: false, packMinnanTaiwan: false }),
+      getActiveFestivals("cn", {
+        packChaoshan: false,
+        packMinnanTaiwan: false,
+        packBuddhist: false,
+      }),
     ).toHaveLength(CHINESE_FESTIVALS.length);
   });
 

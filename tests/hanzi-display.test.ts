@@ -1148,11 +1148,11 @@ describe("Settings sheet side-by-side labels", () => {
     expect(
       formatSettingsLabel(
         "settings.packs.buddhist",
-        "Mahayana Buddhist",
+        "Mahayana Buddhism",
         "en",
         true,
       ),
-    ).toBe("Mahayana Buddhist · 大乘佛教");
+    ).toBe("Mahayana Buddhism · 大乘佛教");
     expect(
       formatSettingsLabel("settings.packs.daoist", "Taoist", "en", true),
     ).toBe("Taoist · 道教");

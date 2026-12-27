@@ -6,11 +6,12 @@ import type { FestivalEntry, FestivalPackId } from "./schema";
  * Distinct accent colors for optional expansion packs.
  * Kept separate from the four base regional calendars
  * (cn mixed / kr #FF375F / vi #30D158 / jp #FF9F0A).
+ * Mahayana Buddhist uses warm saffron/amber gold `#C99716`.
  */
 export const PACK_COLORS: Record<FestivalPackId, string> = {
   chaoshan: "#C45C26",
   "minnan-taiwan": "#2F6FED",
-  buddhist: "#8B5CF6",
+  buddhist: "#C99716",
   daoist: "#0F8A6B",
   ethnic: "#AC8E68",
 };

@@ -47,7 +47,7 @@ const en = {
   "settings.festivals.sanfuShujiu": "Sanfu & Shujiu",
   "settings.festivals.rokuyo": "Japanese Rokuyo",
   "settings.packs.religions": "Traditional Religions",
-  "settings.packs.buddhist": "Mahayana Buddhist",
+  "settings.packs.buddhist": "Mahayana Buddhism",
   "settings.packs.daoist": "Taoist",
   "settings.packs.regional": "Chinese Regional Folk",
   "settings.packs.chaoshan": "Chaoshan",
@@ -178,7 +178,7 @@ const en = {
   // Expansion packs — mirror settings.packs.* exactly
   "category.chaoshan": "Chaoshan",
   "category.minnanTaiwan": "Minnan · Taiwan",
-  "category.buddhist": "Mahayana Buddhist",
+  "category.buddhist": "Mahayana Buddhism",
   "category.daoist": "Taoist",
   "category.ethnic": "Chinese Ethnic Minorities",
 
