@@ -955,12 +955,18 @@ describe("Settings sheet side-by-side labels", () => {
       formatSettingsLabel("settings.packs.chaoshan", "조산", "ko", true),
     ).toBe("조산 · 潮汕");
     expect(
+      formatEventFormLabel("category.chaoshan", "조산", "ko", true),
+    ).toBe("조산 · 潮汕");
+    expect(
       formatSettingsLabel(
         "settings.packs.minnanTaiwan",
         "민남·대만",
         "ko",
         true,
       ),
+    ).toBe("민남·대만 · 閩南·臺灣");
+    expect(
+      formatEventFormLabel("category.minnanTaiwan", "민남·대만", "ko", true),
     ).toBe("민남·대만 · 閩南·臺灣");
     expect(
       formatSettingsLabel(
@@ -1037,8 +1043,19 @@ describe("Settings sheet side-by-side labels", () => {
       formatSettingsLabel("settings.packs.chaoshan", "Triều Sán", "vi", true),
     ).toBe("Triều Sán · 潮汕");
     expect(
+      formatEventFormLabel("category.chaoshan", "Triều Sán", "vi", true),
+    ).toBe("Triều Sán · 潮汕");
+    expect(
       formatSettingsLabel(
         "settings.packs.minnanTaiwan",
+        "Mân Nam · Đài Loan",
+        "vi",
+        true,
+      ),
+    ).toBe("Mân Nam · Đài Loan · 閩南·臺灣");
+    expect(
+      formatEventFormLabel(
+        "category.minnanTaiwan",
         "Mân Nam · Đài Loan",
         "vi",
         true,
@@ -1151,8 +1168,19 @@ describe("Settings sheet side-by-side labels", () => {
       formatSettingsLabel("settings.packs.chaoshan", "Chaoshan", "en", true),
     ).toBe("Chaoshan · 潮汕");
     expect(
+      formatEventFormLabel("category.chaoshan", "Chaoshan", "en", true),
+    ).toBe("Chaoshan · 潮汕");
+    expect(
       formatSettingsLabel(
         "settings.packs.minnanTaiwan",
+        "Minnan · Taiwan",
+        "en",
+        true,
+      ),
+    ).toBe("Minnan · Taiwan · 閩南·臺灣");
+    expect(
+      formatEventFormLabel(
+        "category.minnanTaiwan",
         "Minnan · Taiwan",
         "en",
         true,

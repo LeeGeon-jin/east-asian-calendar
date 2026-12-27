@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { useApp } from "@/app/providers";
 import { BottomSheet } from "./BottomSheet";
 import {
+  festivalCategoryMessageKey,
   getActiveFestivals,
   SANFU_SHUJIU_MARKERS,
   SOLAR_TERM_FESTIVALS,
@@ -89,7 +90,8 @@ export function EventDetailSheet() {
           <div className="flex items-start justify-between gap-2">
             <SideBySideTitle
               as="h2"
-              className="text-[28px] font-bold leading-tight"
+              wrapLongText
+              className="min-w-0 flex-1 text-[28px] font-bold leading-tight"
               title={rawTitle}
               hanzi={rawHanzi}
               enabled={sideBySide}
@@ -171,34 +173,33 @@ export function EventDetailSheet() {
               locale === "vi" && sideBySide ? "font-nom" : undefined
             }
           >
-            {item?.kind === "solarTerm" || festival?.type === "solarTerm"
+            {item?.kind === "user"
               ? formatEventFormLabel(
-                  "category.solarTerm",
-                  t("category.solarTerm"),
+                  "category.user",
+                  t("category.user"),
                   locale,
                   sideBySide,
                 )
-              : item?.kind === "seasonalMarker" ||
-                  festival?.type === "seasonalMarker"
-                ? formatEventFormLabel(
-                    "category.sanfuShujiu",
-                    t("category.sanfuShujiu"),
+              : (() => {
+                  const categoryKey = festival
+                    ? festivalCategoryMessageKey(festival, system)
+                    : item?.pack
+                      ? festivalCategoryMessageKey(
+                          { pack: item.pack, type: "festival" },
+                          system,
+                        )
+                      : item?.kind === "solarTerm"
+                        ? ("category.solarTerm" as const)
+                        : item?.kind === "seasonalMarker"
+                          ? ("category.sanfuShujiu" as const)
+                          : (`category.${system}` as const);
+                  return formatEventFormLabel(
+                    categoryKey,
+                    t(categoryKey),
                     locale,
                     sideBySide,
-                  )
-                : item?.kind === "user"
-                  ? formatEventFormLabel(
-                      "category.user",
-                      t("category.user"),
-                      locale,
-                      sideBySide,
-                    )
-                  : formatEventFormLabel(
-                      `category.${system}`,
-                      t(`category.${system}` as "category.cn"),
-                      locale,
-                      sideBySide,
-                    )}
+                  );
+                })()}
           </span>
         </div>
       </div>

@@ -5,6 +5,7 @@ import {
   CHAOSHAN_FESTIVALS,
   CHINESE_FESTIVALS,
   MINNAN_TAIWAN_FESTIVALS,
+  PACK_COLORS,
   getActiveFestivals,
   localizeFestival,
 } from "@/data/festivals";
@@ -49,6 +50,8 @@ describe("Minnan·Taiwan regional folk pack", () => {
     const images = new Set<string>();
     for (const f of MINNAN_TAIWAN_FESTIVALS) {
       expect(f.system).toBe("cn");
+      expect(f.pack).toBe("minnan-taiwan");
+      expect(f.color).toBe(PACK_COLORS["minnan-taiwan"]);
       expect(f.type).toBe("festival");
       expect(f.image).toBe(`/festivals/${f.id}.webp`);
       expect(f.imageCredit?.length ?? 0).toBeGreaterThan(0);
