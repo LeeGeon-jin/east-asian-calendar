@@ -52,7 +52,7 @@ const vi: Record<MessageKey, string> = {
   "settings.packs.ethnic": "Lễ hội dân tộc thiểu số",
   "settings.packs.regional": "Lễ hội địa phương",
   "settings.packs.daoist": "Lễ hội Đạo giáo",
-  "settings.packs.buddhist": "Lễ hội Phật giáo",
+  "settings.packs.buddhist": "Lễ hội Phật giáo Đại thừa",
   "settings.data": "Sao lưu dữ liệu",
   "settings.backup": "Sao lưu dữ liệu (.json)",
   "settings.restore": "Khôi phục dữ liệu (.json)",

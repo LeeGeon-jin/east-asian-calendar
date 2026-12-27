@@ -52,7 +52,7 @@ const zhTW: Record<MessageKey, string> = {
   "settings.packs.ethnic": "少數民族節日",
   "settings.packs.regional": "地方民俗節日",
   "settings.packs.daoist": "道教節日",
-  "settings.packs.buddhist": "漢傳佛教節日",
+  "settings.packs.buddhist": "大乘佛教節日",
   "settings.data": "資料與同步",
   "settings.backup": "備份 JSON",
   "settings.restore": "還原 JSON",

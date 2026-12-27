@@ -970,11 +970,27 @@ describe("Settings sheet side-by-side labels", () => {
     expect(
       formatSettingsLabel(
         "settings.packs.buddhist",
-        "Lễ hội Phật giáo",
+        "Lễ hội Phật giáo Đại thừa",
         "vi",
         true,
       ),
-    ).toBe("Lễ hội Phật giáo · 禮會佛教");
+    ).toBe("Lễ hội Phật giáo Đại thừa · 禮會佛教大乘");
+    expect(
+      formatSettingsLabel(
+        "settings.packs.buddhist",
+        "대승불교 명절",
+        "ko",
+        true,
+      ),
+    ).toBe("대승불교 명절 · 大乘佛教 名節");
+    expect(
+      formatSettingsLabel(
+        "settings.packs.buddhist",
+        "Mahayana Buddhist festivals",
+        "en",
+        true,
+      ),
+    ).toBe("Mahayana Buddhist festivals · 大乘佛教節日");
     expect(
       formatSettingsLabel("settings.language", "Ngôn ngữ hiển thị", "vi", true),
     ).toBe("Ngôn ngữ hiển thị · 言語顯示");

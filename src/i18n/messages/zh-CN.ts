@@ -53,7 +53,7 @@ const zhCN: Record<MessageKey, string> = {
   "settings.packs.ethnic": "少数民族节日",
   "settings.packs.regional": "地方民俗节日",
   "settings.packs.daoist": "道教节日",
-  "settings.packs.buddhist": "汉传佛教节日",
+  "settings.packs.buddhist": "大乘佛教节日",
   "settings.data": "数据与同步",
   "settings.backup": "备份 JSON",
   "settings.restore": "恢复 JSON",

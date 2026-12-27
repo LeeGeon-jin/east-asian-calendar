@@ -158,6 +158,11 @@ describe("i18n key completeness", () => {
     expect(zhCN["settings.packs.ethnic"]).toBe("少数民族节日");
     expect(zhCN["settings.packs.regional"]).toBe("地方民俗节日");
     expect(zhCN["settings.packs.daoist"]).toBe("道教节日");
-    expect(zhCN["settings.packs.buddhist"]).toBe("汉传佛教节日");
+    expect(zhCN["settings.packs.buddhist"]).toBe("大乘佛教节日");
+    expect(zhTW["settings.packs.buddhist"]).toBe("大乘佛教節日");
+    expect(ja["settings.packs.buddhist"]).toBe("大乗仏教の祭日");
+    expect(ko["settings.packs.buddhist"]).toBe("대승불교 명절");
+    expect(vi["settings.packs.buddhist"]).toBe("Lễ hội Phật giáo Đại thừa");
+    expect(en["settings.packs.buddhist"]).toBe("Mahayana Buddhist festivals");
   });
 });

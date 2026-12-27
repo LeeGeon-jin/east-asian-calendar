@@ -52,7 +52,7 @@ const ja: Record<MessageKey, string> = {
   "settings.packs.ethnic": "少数民族の祭日",
   "settings.packs.regional": "地方民俗の祭日",
   "settings.packs.daoist": "道教の祭日",
-  "settings.packs.buddhist": "仏教の祭日",
+  "settings.packs.buddhist": "大乗仏教の祭日",
   "settings.data": "記録の保管",
   "settings.backup": "控え保存（JSON）",
   "settings.restore": "控えの復元（JSON）",
