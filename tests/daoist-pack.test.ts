@@ -157,6 +157,7 @@ describe("Daoist festival & fasting-period pack", () => {
         packHakka: false,
         packGuangfu: false,
         packMindong: false,
+        packZhenan: false,
         packBuddhist: false,
         packDaoist: false,
       }),
@@ -477,6 +478,7 @@ describe("Daoist festival & fasting-period pack", () => {
         packHakka: false,
         packGuangfu: false,
         packMindong: false,
+        packZhenan: false,
         packBuddhist: false,
         packDaoist: true,
       });

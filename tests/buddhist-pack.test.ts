@@ -159,6 +159,7 @@ describe("Mahayana Buddhist festival pack", () => {
         packHakka: false,
         packGuangfu: false,
         packMindong: false,
+        packZhenan: false,
         packBuddhist: false,
         packDaoist: false,
       }),

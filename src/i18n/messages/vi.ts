@@ -55,6 +55,7 @@ const vi: Record<MessageKey, string> = {
   "settings.packs.hakka": "Khách Gia",
   "settings.packs.guangfu": "Quảng Phủ",
   "settings.packs.mindong": "Mân Đông",
+  "settings.packs.zhenan": "Chiết Nam Sơn Hải",
   "settings.packs.ethnic": "Dân tộc thiểu số Trung Quốc",
   "settings.packs.ethnic.hint":
     "Các lễ hội liên quan sẽ được cấu hình tại đây trong bản cập nhật sau.",
@@ -173,6 +174,7 @@ const vi: Record<MessageKey, string> = {
   "category.hakka": "Khách Gia",
   "category.guangfu": "Quảng Phủ",
   "category.mindong": "Mân Đông",
+  "category.zhenan": "Chiết Nam Sơn Hải",
   "category.buddhist": "Phật giáo Đại thừa",
   "category.daoist": "Đạo giáo",
   "category.ethnic": "Dân tộc thiểu số Trung Quốc",
