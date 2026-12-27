@@ -32,6 +32,7 @@ import {
   pickVisibleMonthKey,
   prependTraditionalMonths,
   sameTraditionalMonth,
+  sameTraditionalMonthWindow,
   traditionalMonthKey,
   type TraditionalMonthKey,
 } from "@/lib/month-scroll";
@@ -93,8 +94,8 @@ export function MonthView({
   // Rebuild the window when intentional navigation changes the focus month.
   useEffect(() => {
     pendingFocusScrollRef.current = true;
-    setBlocks(
-      buildTraditionalMonthWindow(
+    setBlocks((prev) => {
+      const next = buildTraditionalMonthWindow(
         {
           year: center.year,
           month: center.month,
@@ -103,8 +104,13 @@ export function MonthView({
         system,
         2,
         3,
-      ),
-    );
+      );
+      // Keep the same array when the window is unchanged so the focus-scroll
+      // effect is not cleaned up mid-scroll (cleanup would drop the
+      // programmatic guard and let a near-top prepend cancel smooth
+      // scrollIntoView, leaving the view two months before the target).
+      return sameTraditionalMonthWindow(prev, next) ? prev : next;
+    });
   }, [scrollToken, center.year, center.month, center.isLeapMonth, system]);
 
   function publishVisible(next: TraditionalMonthKey) {
@@ -250,9 +256,11 @@ export function MonthView({
       if (releaseId) clearTimeout(releaseId);
       programmaticScrollRef.current = false;
     };
-    // Gated by pendingFocusScrollRef; re-run after blocks rebuild from navigation.
+    // Gated by pendingFocusScrollRef; re-run after blocks rebuild from
+    // navigation, or when scrollToken changes with an unchanged window
+    // (e.g. Today while already centered on that month).
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [blocks]);
+  }, [blocks, scrollToken]);
 
   useEffect(() => {
     const root = scrollRef.current;

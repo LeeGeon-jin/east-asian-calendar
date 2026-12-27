@@ -21,6 +21,17 @@ export function sameTraditionalMonth(
   );
 }
 
+/** True when two month windows list the same traditional months in order. */
+export function sameTraditionalMonthWindow(
+  a: TraditionalMonthKey[],
+  b: TraditionalMonthKey[],
+): boolean {
+  return (
+    a.length === b.length &&
+    a.every((month, i) => sameTraditionalMonth(month, b[i]!))
+  );
+}
+
 export function traditionalMonthKey(m: TraditionalMonthKey): string {
   return `${m.year}-${m.month}-${m.isLeapMonth ? 1 : 0}`;
 }
