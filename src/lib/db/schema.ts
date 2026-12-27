@@ -62,6 +62,7 @@ export const SettingsSchema = z.object({
   showRokuyoManual: z.boolean().default(false),
   /** Kept for old backup JSON compatibility; both Xiaonian days always display. */
   xiaonianDay: z.union([z.literal(23), z.literal(24)]).default(23),
+  /** Legacy placeholder; kept so old IndexedDB / backup JSON still parse. */
   packEthnic: z.boolean().default(false),
   packRegional: z.boolean().default(false),
   packChaoshan: z.boolean().default(false),
@@ -72,6 +73,9 @@ export const SettingsSchema = z.object({
   packWuyue: z.boolean().default(false),
   packDaoist: z.boolean().default(false),
   packBuddhist: z.boolean().default(false),
+  packZhongnan: z.boolean().default(false),
+  packXinan: z.boolean().default(false),
+  packBeifang: z.boolean().default(false),
   backgroundMode: z.enum(["none", "preset", "upload"]).default("none"),
   backgroundPresetId: z.string().nullable().optional(),
   backgroundOverlay: z.number().min(0.3).max(0.9).default(0.68),
@@ -105,6 +109,9 @@ export const DEFAULT_SETTINGS: AppSettings = {
   packWuyue: false,
   packDaoist: false,
   packBuddhist: false,
+  packZhongnan: false,
+  packXinan: false,
+  packBeifang: false,
   backgroundMode: "none",
   backgroundPresetId: null,
   backgroundOverlay: 0.68,

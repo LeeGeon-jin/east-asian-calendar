@@ -1,0 +1,182 @@
+[
+  {
+    "id": "bf-dawoer-mohei",
+    "traditionalMonth": 1,
+    "traditionalDay": 16,
+    "color": "#8B3A3A",
+    "image": "/festivals/bf-dawoer-mohei.webp",
+    "titles": {
+      "zh-CN": "达斡尔族抹黑节",
+      "zh-TW": "達斡爾族抹黑節",
+      "en": "Daur Face-Blackening Festival",
+      "ja": "達斡爾族抹黑節",
+      "ko": "달알이족 말흑절",
+      "vi": "Tiết Mạt Hắc của người Đạt Oát Nhĩ"
+    },
+    "hanzi": {
+      "zh-CN": "达斡尔族抹黑节",
+      "zh-TW": "達斡爾族抹黑節",
+      "en": "達斡爾族抹黑節",
+      "ja": "達斡爾族抹黑節",
+      "ko": "達斡爾族抹黑節",
+      "vi": "節抹黑𧵑𠊚達斡爾"
+    },
+    "introductions": {
+      "zh-CN": "达斡尔族的传统节日，又称黑灰日、抹灰节。正月十六天刚亮，长辈便在熟睡的孩子脸上抹锅底黑灰，祝他们新的一年平安无病。孩子们起床向长辈请安后，也给老人抹黑；随后人们走出家门，与邻居互相涂抹，年轻人还互相追逐嬉闹。",
+      "zh-TW": "達斡爾族的傳統節日，又稱黑灰日、抹灰節。正月十六天剛亮，長輩便在熟睡的孩子臉上抹鍋底黑灰，祝他們新的一年平安無病。孩子們起床向長輩請安後，也給老人抹黑；隨後人們走出家門，與鄰居互相塗抹，年輕人還互相追逐嬉鬧。",
+      "en": "A traditional Daur festival, also called Black Ash Day or the Ash-Smearing Festival. At dawn on the sixteenth of the first month, elders smear soot from the bottom of cooking pots on the faces of sleeping children, wishing them safety and health in the new year. After waking and greeting their elders, the children smear soot on the older people too. People then go outside to do the same with their neighbors, while young people chase one another playfully.",
+      "ja": "達斡爾族の伝統祭で、黒灰日や抹灰節とも呼ばれます。正月十六日の明け方、年長者が眠っている子供の顔に鍋底の煤を塗り、新しい年の平安と健康を願います。子供たちは起きて年長者に挨拶した後、今度は老人たちに煤を塗ります。その後、人々は外に出て近所の人とも塗り合い、若者たちは追いかけ合って遊びます。",
+      "ko": "달알이족의 전통 명절로 흑회일이나 말회절이라고도 합니다. 정월 열엿새 날이 밝자마자 어른들은 잠든 아이들의 얼굴에 솥바닥 그을음을 발라 새해에 아프지 않고 평안하기를 빕니다. 아이들은 일어나 어른께 문안한 뒤 노인들의 얼굴에도 그을음을 바릅니다. 이어 사람들은 밖으로 나가 이웃과 서로 바르고, 젊은이들은 서로를 쫓아다니며 장난칩니다.",
+      "vi": "Lễ hội truyền thống của người Đạt Oát Nhĩ, còn gọi là ngày tro đen hoặc lễ bôi tro. Vào rạng sáng ngày mười sáu tháng Giêng, người lớn bôi tro dưới đáy nồi lên mặt trẻ em đang ngủ, chúc các em năm mới bình an, không ốm đau. Trẻ em thức dậy chào người lớn rồi cũng bôi tro lên mặt các cụ. Sau đó mọi người ra ngoài bôi tro cho hàng xóm, còn thanh niên đuổi bắt nhau nô đùa."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Minna Sa · CC BY 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "bf-xibo-xiqian",
+    "traditionalMonth": 4,
+    "traditionalDay": 18,
+    "color": "#8B3A3A",
+    "image": "/festivals/bf-xibo-xiqian.webp",
+    "titles": {
+      "zh-CN": "锡伯族西迁节",
+      "zh-TW": "錫伯族西遷節",
+      "en": "Xibe Westward Migration Festival",
+      "ja": "錫伯族西遷節",
+      "ko": "석백족 서천절",
+      "vi": "Tiết Tây Thiên của người Tích Bá"
+    },
+    "hanzi": {
+      "zh-CN": "锡伯族西迁节",
+      "zh-TW": "錫伯族西遷節",
+      "en": "錫伯族西遷節",
+      "ja": "錫伯族西遷節",
+      "ko": "錫伯族西遷節",
+      "vi": "節西遷𧵑𠊚錫伯"
+    },
+    "introductions": {
+      "zh-CN": "新疆察布查尔锡伯族的传统节日，纪念1764年锡伯族奉清朝之命从东北西迁伊犁戍边，又称四一八节。清朝时，人们在这一天怀念留在东北的亲属，因此也叫怀亲节。节日里，人们到野外做饭聚餐，举行射箭、比武，并唱歌跳舞。",
+      "zh-TW": "新疆察布查爾錫伯族的傳統節日，紀念1764年錫伯族奉清朝之命從東北西遷伊犁戍邊，又稱四一八節。清朝時，人們在這一天懷念留在東北的親屬，因此也叫懷親節。節日裡，人們到野外做飯聚餐，舉行射箭、比武，並唱歌跳舞。",
+      "en": "A traditional festival of the Xibe in Qapqal, Xinjiang, commemorating their westward migration in 1764, when the Qing court ordered them from the northeast to garrison Ili. Also called the Fourth Month Eighteenth Festival, it was known during the Qing as the Festival of Remembering Relatives, because people remembered family members who remained in the northeast. People cook and eat together outdoors, hold archery and martial arts contests, and sing and dance.",
+      "ja": "新疆の察布查爾に住む錫伯族の伝統祭で、一七六四年に錫伯族が清朝の命を受け、東北から伊犁へ西に移って国境を守ったことを記念します。四一八節とも呼ばれます。清朝の時代には東北に残った親族を偲んだため、懐親節とも呼ばれました。祭りでは野に出て料理をして共に食事をし、弓射や武術の試合を行い、歌い踊ります。",
+      "ko": "신강 찰포찰이의 석백족 전통 명절로, 1764년 석백족이 청나라의 명을 받아 동북에서 이리로 옮겨 가서 국경을 지킨 일을 기리며 사일팔절이라고도 합니다. 청나라 때에는 이날 동북에 남은 친척을 그리워했기 때문에 회친절이라고도 했습니다. 명절에는 들판에서 음식을 만들어 함께 먹고, 활쏘기와 무예 겨루기를 하며 노래하고 춤춥니다.",
+      "vi": "Lễ hội truyền thống của người Tích Bá ở Sát Bố Sát Nhĩ, Tân Cương, tưởng niệm năm 1764 người Tích Bá theo lệnh nhà Thanh di cư từ Đông Bắc về phía tây đến Y Lê để giữ biên cương, còn gọi là tiết mười tám tháng Tư. Thời nhà Thanh, vào ngày này người ta tưởng nhớ họ hàng còn ở Đông Bắc nên lễ cũng có tên là tiết nhớ người thân. Trong dịp lễ, mọi người nấu ăn và dùng bữa ngoài trời, thi bắn cung, đấu võ và ca hát nhảy múa."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "HaziiDozen · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "bf-ewenke-mikolu",
+    "traditionalMonth": 5,
+    "traditionalDay": 22,
+    "color": "#8B3A3A",
+    "image": "/festivals/bf-ewenke-mikolu.webp",
+    "titles": {
+      "zh-CN": "鄂温克族米阔鲁节",
+      "zh-TW": "鄂溫克族米闊魯節",
+      "en": "Evenki Mikolu Festival",
+      "ja": "鄂温克族米闊魯節",
+      "ko": "악온극족 미활로절",
+      "vi": "Tiết Mễ Khoát Lỗ của người Ngạc Ôn Khắc"
+    },
+    "hanzi": {
+      "zh-CN": "鄂温克族米阔鲁节",
+      "zh-TW": "鄂溫克族米闊魯節",
+      "en": "鄂溫克族米闊魯節",
+      "ja": "鄂温克族米闊魯節",
+      "ko": "鄂溫克族米闊魯節",
+      "vi": "節米闊魯𧵑𠊚鄂溫克"
+    },
+    "introductions": {
+      "zh-CN": "陈巴尔虎旗一带鄂温克牧民的丰收节，在五月二十二举行，庆贺幼畜增多。青年们逐户给马烙印、修剪鬃毛和尾巴，照料牲畜。老人们会送给晚辈母羊羔，祝愿他们今后的羊群兴旺。",
+      "zh-TW": "陳巴爾虎旗一帶鄂溫克牧民的豐收節，在五月二十二舉行，慶賀幼畜增多。青年們逐戶給馬烙印、修剪鬃毛和尾巴，照料牲畜。老人們會送給晚輩母羊羔，祝願他們今後的羊群興旺。",
+      "en": "A harvest festival of the Evenki herders around Old Barag Banner, held on the twenty-second of the fifth month to celebrate the birth of new livestock. Young people go from household to household to brand horses, trim their manes and tails, and tend the animals. Elders give young people female lambs, wishing that their flocks will prosper.",
+      "ja": "陳巴爾虎旗一帯の鄂温克族の牧民が祝う豊穣の祭りで、五月二十二日に行われ、家畜の子が増えたことを祝います。若者たちは一軒ずつ訪ねて馬に焼印を押し、たてがみや尾を切り整えて家畜の世話をします。年長者は若い人に雌の子羊を贈り、今後の羊の群れが栄えるよう願います。",
+      "ko": "진파이호기 일대 악온극족 목축민의 풍요를 기리는 명절로, 오월 스무이틀에 새끼 가축이 늘어난 것을 축하합니다. 젊은이들은 집집마다 찾아가 말에 낙인을 찍고 갈기와 꼬리를 다듬으며 가축을 돌봅니다. 노인들은 아랫사람에게 암컷 어린 양을 선물하며 앞으로 양 떼가 번성하기를 빕니다.",
+      "vi": "Lễ hội mừng mùa của những người chăn nuôi Ngạc Ôn Khắc vùng Trần Ba Nhĩ Hổ, tổ chức vào ngày hai mươi hai tháng Năm để mừng đàn gia súc sinh thêm con non. Thanh niên đi đến từng nhà đóng dấu ngựa, cắt bờm và đuôi ngựa, chăm sóc gia súc. Người cao tuổi tặng người trẻ những con cừu non cái, mong đàn cừu của họ ngày càng sinh sôi."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "wanghongliu · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "bf-tu-nadun",
+    "traditionalMonth": 7,
+    "traditionalDay": 12,
+    "color": "#8B3A3A",
+    "image": "/festivals/bf-tu-nadun.webp",
+    "titles": {
+      "zh-CN": "土族纳顿节",
+      "zh-TW": "土族納頓節",
+      "en": "Tu Nadun Festival",
+      "ja": "土族納頓節",
+      "ko": "토족 납돈절",
+      "vi": "Tiết Nạp Đốn của người Thổ"
+    },
+    "hanzi": {
+      "zh-CN": "土族纳顿节",
+      "zh-TW": "土族納頓節",
+      "en": "土族納頓節",
+      "ja": "土族納頓節",
+      "ko": "土族納頓節",
+      "vi": "節納頓𧵑𠊚土"
+    },
+    "introductions": {
+      "zh-CN": "青海民和三川地区土族庆丰收的节日，「纳顿」在土语中意为游戏。节日按庄稼收割的先后，从七月十二的宋家纳顿开始，一村接一村，到九月十五结束，历时六十三天。节前一天，村民敲锣打鼓，用轿子迎来二郎神像；节庆中有上百人表演的会手舞和戴面具的傩戏。",
+      "zh-TW": "青海民和三川地區土族慶豐收的節日，「納頓」在土語中意為遊戲。節日按莊稼收割的先後，從七月十二的宋家納頓開始，一村接一村，到九月十五結束，歷時六十三天。節前一天，村民敲鑼打鼓，用轎子迎來二郎神像；節慶中有上百人表演的會手舞和戴面具的儺戲。",
+      "en": "A harvest festival of the Tu people in the Sanchuan area of Minhe, Qinghai; Nadun means play in the Tu language. Following the order of the harvest, it begins with the Songjia Nadun on the twelfth of the seventh month and passes from village to village until the fifteenth of the ninth month, lasting sixty-three days. On the day before, villagers beat gongs and drums and bring in the statue of the god Erlang in a sedan chair. Celebrations include a communal dance performed by over a hundred people and masked folk plays.",
+      "ja": "青海の民和三川地域の土族が豊作を祝う祭りで、「納頓」は土族の言葉で遊びを意味します。作物の収穫の順に従い、七月十二日の宋家納頓から村ごとに移り、九月十五日に終わるまで六十三日間続きます。前日には村人が銅鑼や太鼓を打ち鳴らし、輿に乗せた二郎神の像を迎えます。祭りでは百人以上が踊る会手舞や、仮面をつけた儺戯が演じられます。",
+      "ko": "청해 민화 삼천 지역 토족이 풍년을 축하하는 명절로, 「납돈」은 토족 말로 놀이라는 뜻입니다. 곡식을 거두는 순서에 따라 칠월 열이틀 송가 납돈에서 시작하여 마을에서 마을로 이어지며, 구월 보름에 끝날 때까지 예순사흘 동안 지냅니다. 전날 마을 사람들은 징과 북을 치며 가마에 모신 이랑신의 상을 맞이합니다. 명절에는 백 명이 넘는 사람들이 추는 회수무와 탈을 쓰는 나희가 펼쳐집니다.",
+      "vi": "Lễ hội mừng mùa của người Thổ vùng Tam Xuyên, Dân Hòa, Thanh Hải; 「Nạp Đốn」 trong tiếng Thổ nghĩa là trò chơi. Theo thứ tự thu hoạch mùa màng, lễ bắt đầu từ Nạp Đốn Tống Gia vào ngày mười hai tháng Bảy, lần lượt chuyển từ làng này sang làng khác và kết thúc vào rằm tháng Chín, kéo dài sáu mươi ba ngày. Hôm trước lễ, dân làng đánh chiêng, đánh trống và rước tượng thần Nhị Lang bằng kiệu. Lễ hội có điệu múa Hội Thủ với hơn một trăm người tham gia và các vở tuồng đeo mặt nạ."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Alexjhu · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "bf-man-banjin",
+    "traditionalMonth": 10,
+    "traditionalDay": 13,
+    "color": "#8B3A3A",
+    "image": "/festivals/bf-man-banjin.webp",
+    "titles": {
+      "zh-CN": "满族颁金节",
+      "zh-TW": "滿族頒金節",
+      "en": "Manchu Banjin Festival",
+      "ja": "満族頒金節",
+      "ko": "만족 반금절",
+      "vi": "Tiết Ban Kim của người Mãn"
+    },
+    "hanzi": {
+      "zh-CN": "满族颁金节",
+      "zh-TW": "滿族頒金節",
+      "en": "滿族頒金節",
+      "ja": "満族頒金節",
+      "ko": "滿族頒金節",
+      "vi": "節頒金𧵑𠊚滿"
+    },
+    "introductions": {
+      "zh-CN": "满族纪念民族得名的节日。「颁金」在满语中意为出生，因此这一天被视为满族的诞生日。1635年十月十三，皇太极下诏以「满洲」取代「女真」作为族名。1989年，全国各地的满族代表在丹东议定，每年十月十三庆祝颁金节；也有部分满族人按公历10月13日或12月3日纪念。",
+      "zh-TW": "滿族紀念民族得名的節日。「頒金」在滿語中意為出生，因此這一天被視為滿族的誕生日。1635年十月十三，皇太極下詔以「滿洲」取代「女真」作為族名。1989年，全國各地的滿族代表在丹東議定，每年十月十三慶祝頒金節；也有部分滿族人按公曆10月13日或12月3日紀念。",
+      "en": "The Manchu festival commemorating the naming of the Manchu people. Banjin means birth in Manchu, so the day is regarded as the Manchu people's birthday. On the thirteenth of the tenth traditional month in 1635, Hong Taiji decreed that Manchu would replace Jurchen as the name of the people. In 1989, Manchu representatives from across China met in Dandong and agreed to celebrate Banjin every year on the thirteenth of the tenth traditional month; some Manchu instead observe October 13 or December 3 of the Gregorian calendar.",
+      "ja": "満族が民族の名を得たことを記念する祭りです。「頒金」は満州語で生まれるという意味で、この日は満族の誕生日とされています。一六三五年十月十三日、皇太極は詔を下し、民族名を「女真」から「満洲」に改めました。一九八九年、全国各地の満族代表が丹東で話し合い、毎年十月十三日に頒金節を祝うと定めました。新暦の十月十三日や十二月三日に記念する満族の人もいます。",
+      "ko": "만족이 민족의 이름을 얻은 일을 기리는 명절입니다. 「반금」은 만주어로 태어남을 뜻하므로 이날을 만족의 생일로 여깁니다. 1635년 시월 열사흘에 황태극은 조서를 내려 민족의 이름을 「여진」에서 「만주」로 바꾸었습니다. 1989년 전국 각지의 만족 대표들이 단동에서 해마다 시월 열사흘에 반금절을 지내기로 정했습니다. 일부 만족은 양력 10월 13일이나 12월 3일에 기념하기도 합니다.",
+      "vi": "Lễ hội của người Mãn tưởng niệm ngày dân tộc được đặt tên. 「Ban Kim」 trong tiếng Mãn nghĩa là sinh ra, vì vậy ngày này được coi là ngày sinh của người Mãn. Vào ngày mười ba tháng Mười năm 1635, Hoàng Thái Cực ban chiếu lấy 「Mãn Châu」 thay cho 「Nữ Chân」 làm tên dân tộc. Năm 1989, đại biểu người Mãn trên khắp cả nước họp tại Đan Đông và thống nhất hằng năm tổ chức tiết Ban Kim vào ngày mười ba tháng Mười; một số người Mãn kỷ niệm vào ngày 13 tháng 10 hoặc ngày 3 tháng 12 dương lịch."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Šolon · CC BY-SA 3.0 · Wikimedia Commons"
+  }
+]

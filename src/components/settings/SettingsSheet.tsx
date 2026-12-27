@@ -436,9 +436,21 @@ export function SettingsSheet() {
             title={label("settings.packs.ethnic")}
             titleClassName={nomClass}
           >
-            <p className="border-t border-[color:var(--separator)] py-3 text-[15px] leading-relaxed break-words text-[color:var(--foreground-secondary)]">
-              {t("settings.packs.ethnic.hint")}
-            </p>
+            <Toggle
+              label={label("settings.packs.zhongnan")}
+              checked={settings.packZhongnan}
+              onChange={(v) => toggle("packZhongnan", v)}
+            />
+            <Toggle
+              label={label("settings.packs.xinan")}
+              checked={settings.packXinan}
+              onChange={(v) => toggle("packXinan", v)}
+            />
+            <Toggle
+              label={label("settings.packs.beifang")}
+              checked={settings.packBeifang}
+              onChange={(v) => toggle("packBeifang", v)}
+            />
           </Section>
         </div>
       ) : (

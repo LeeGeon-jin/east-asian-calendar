@@ -1,0 +1,292 @@
+[
+  {
+    "id": "zn2-zhuang-sanyuesan",
+    "traditionalMonth": 3,
+    "traditionalDay": 3,
+    "color": "#A0522D",
+    "image": "/festivals/zn2-zhuang-sanyuesan.webp",
+    "titles": {
+      "zh-CN": "壮族三月三",
+      "zh-TW": "壯族三月三",
+      "en": "Zhuang Third of the Third Month",
+      "ja": "壮族三月三",
+      "ko": "장족 삼월삼",
+      "vi": "Lễ Tam nguyệt tam của người Tráng"
+    },
+    "hanzi": {
+      "zh-CN": "壮族三月三",
+      "zh-TW": "壯族三月三",
+      "en": "壯族三月三",
+      "ja": "壮族三月三",
+      "ko": "壯族三月三",
+      "vi": "禮三月三𧵑𠊚壯"
+    },
+    "introductions": {
+      "zh-CN": "壮族最隆重的节日，家家做五色糯米饭祭祖、祭布洛陀，青年男女聚在歌圩对唱山歌、抛绣球。广西武鸣一带还举行抢花炮：花炮将红圈射上高空，各队争相抢夺。此节已列入国家级非物质文化遗产。",
+      "zh-TW": "壯族最隆重的節日，家家做五色糯米飯祭祖、祭布洛陀，青年男女聚在歌圩對唱山歌、拋繡球。廣西武鳴一帶還舉行搶花炮：花炮將紅圈射上高空，各隊爭相搶奪。此節已列入國家級非物質文化遺產。",
+      "en": "The Zhuang people's grandest festival. Families prepare five-colored sticky rice for ancestors and Buluotuo, while young people gather at song fairs to exchange mountain songs and toss embroidered balls. In Wuming, Guangxi, teams compete to catch red rings launched into the sky. The festival is national intangible cultural heritage.",
+      "ja": "壮族のもっとも盛大な祭りで、各家庭が五色の糯米飯を作って祖先と布洛陀を祀り、若い男女は歌の集いに参加して山歌を掛け合い、刺繍の鞠を投げます。広西の武鳴一帯では、空高く打ち上げられた赤い輪を各組が奪い合う競技も行われます。国家級無形文化遺産です。",
+      "ko": "장족의 가장 성대한 명절입니다. 집집마다 오색 찹쌀밥을 지어 조상과 불락타에게 제사를 지내고, 젊은 남녀는 노래 마당에 모여 산가를 주고받으며 수놓은 공을 던집니다. 광서 무명 일대에서는 하늘 높이 쏘아 올린 붉은 고리를 여러 편이 다투어 잡는 놀이도 합니다. 국가급 무형문화유산입니다.",
+      "vi": "Lễ hội lớn nhất của người Tráng. Mỗi nhà nấu cơm nếp năm màu để cúng tổ tiên và Bố Lạc Đà; trai gái tụ họp hát đối đáp và ném cầu thêu. Ở vùng Vũ Minh, Quảng Tây, các đội còn tranh nhau bắt những vòng đỏ được bắn lên trời. Đây là di sản văn hóa phi vật thể cấp quốc gia."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Cangminzho · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "zn2-li-sanyuesan",
+    "traditionalMonth": 3,
+    "traditionalDay": 3,
+    "color": "#A0522D",
+    "image": "/festivals/zn2-li-sanyuesan.webp",
+    "titles": {
+      "zh-CN": "黎族三月三",
+      "zh-TW": "黎族三月三",
+      "en": "Li Third of the Third Month",
+      "ja": "黎族三月三",
+      "ko": "여족 삼월삼",
+      "vi": "Lễ Tam nguyệt tam của người Lê"
+    },
+    "hanzi": {
+      "zh-CN": "黎族三月三",
+      "zh-TW": "黎族三月三",
+      "en": "黎族三月三",
+      "ja": "黎族三月三",
+      "ko": "黎族三月三",
+      "vi": "禮三月三𧵑𠊚黎"
+    },
+    "introductions": {
+      "zh-CN": "海南黎族最盛大的传统节日，又称爱情节，黎语称「孚念孚」。人们身着盛装，带着山兰米酒和竹筒饭相聚，祭拜祖先，青年男女对歌、跳竹竿舞。1984年定为黎族传统节日，已列入国家级非物质文化遗产。",
+      "zh-TW": "海南黎族最盛大的傳統節日，又稱愛情節，黎語稱「孚念孚」。人們身著盛裝，帶著山蘭米酒和竹筒飯相聚，祭拜祖先，青年男女對歌、跳竹竿舞。1984年定為黎族傳統節日，已列入國家級非物質文化遺產。",
+      "en": "The grandest traditional festival of the Li people in Hainan, also known as the Love Festival and called Funianfu in the Li language. People gather in festive dress with mountain rice wine and rice cooked in bamboo, honor their ancestors, and enjoy antiphonal singing and bamboo pole dancing. It was designated a Li traditional festival in 1984 and is national intangible cultural heritage.",
+      "ja": "海南の黎族でもっとも盛大な伝統祭で、愛情節とも呼ばれ、黎語では「孚念孚」といいます。盛装した人々が山蘭米の酒や竹筒飯を携えて集まり、祖先を祀ります。若い男女は歌を掛け合い、竹竿の踊りを楽しみます。一九八四年に黎族の伝統祭と定められ、国家級無形文化遺産となっています。",
+      "ko": "해남 여족의 가장 성대한 전통 명절로, 애정절이라고도 하며 여족 말로는 「부념부」라고 합니다. 사람들은 명절 옷을 입고 산란쌀 술과 대나무통 밥을 가지고 모여 조상에게 제사를 지내며, 젊은 남녀는 노래를 주고받고 대나무춤을 춥니다. 1984년 여족의 전통 명절로 정해졌고 국가급 무형문화유산입니다.",
+      "vi": "Lễ hội truyền thống lớn nhất của người Lê ở Hải Nam, còn gọi là Tết tình yêu, tiếng Lê gọi là 「Phu Niệm Phu」. Mọi người mặc trang phục lễ hội, mang rượu gạo rẫy và cơm lam đến cùng cúng tổ tiên; trai gái hát đối đáp và múa sạp. Năm 1984, ngày này được xác định là lễ hội truyền thống của người Lê và hiện là di sản văn hóa phi vật thể cấp quốc gia."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "FradonStar · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "zn2-she-sanyuesan",
+    "traditionalMonth": 3,
+    "traditionalDay": 3,
+    "color": "#A0522D",
+    "image": "/festivals/zn2-she-sanyuesan.webp",
+    "titles": {
+      "zh-CN": "畲族三月三",
+      "zh-TW": "畬族三月三",
+      "en": "She Third of the Third Month",
+      "ja": "畬族三月三",
+      "ko": "사족 삼월삼",
+      "vi": "Lễ Tam nguyệt tam của người Xà"
+    },
+    "hanzi": {
+      "zh-CN": "畲族三月三",
+      "zh-TW": "畬族三月三",
+      "en": "畬族三月三",
+      "ja": "畬族三月三",
+      "ko": "畬族三月三",
+      "vi": "禮三月三𧵑𠊚畬"
+    },
+    "introductions": {
+      "zh-CN": "又称乌饭节，是畲族最重要的传统节日之一，重视程度可与春节相比。人们用乌稔树嫩叶的汁液浸泡糯米，蒸成带有清香的乌米饭，纪念祖先和民族英雄，并用来款待宾客。浙江景宁的畲族白天身着盛装跳舞，夜里围着篝火唱山歌。",
+      "zh-TW": "又稱烏飯節，是畬族最重要的傳統節日之一，重視程度可與春節相比。人們用烏稔樹嫩葉的汁液浸泡糯米，蒸成帶有清香的烏米飯，紀念祖先和民族英雄，並用來款待賓客。浙江景寧的畬族白天身著盛裝跳舞，夜裡圍著篝火唱山歌。",
+      "en": "Also called the Black Rice Festival, this is one of the She people's most important traditional festivals, regarded as highly as the Spring Festival. Sticky rice is soaked in juice from young leaves of the black rice tree and steamed into fragrant black rice, offered in memory of ancestors and ethnic heroes and served to guests. In Jingning, Zhejiang, the She dance in festive dress by day and sing around bonfires at night.",
+      "ja": "烏飯節とも呼ばれ、春節に並ぶほど大切な畬族の伝統祭の一つです。烏稔の若葉の汁に糯米を浸し、香り豊かな黒い飯を蒸して祖先や民族の英雄を偲び、客にも振る舞います。浙江の景寧では、昼に盛装して踊り、夜は篝火を囲んで山歌をうたいます。",
+      "ko": "오반절이라고도 하며, 설에 견줄 만큼 중히 여기는 사족의 전통 명절입니다. 오임나무 어린잎의 즙에 찹쌀을 담갔다가 향긋한 검은 밥을 쪄서 조상과 민족 영웅을 기리고 손님에게 대접합니다. 절강 경녕의 사족은 낮에는 명절 옷을 입고 춤추며, 밤에는 모닥불을 둘러싸고 산가를 부릅니다.",
+      "vi": "Còn gọi là Tết cơm đen, đây là một trong những lễ hội truyền thống quan trọng nhất của người Xà, được coi trọng như Tết. Người ta ngâm gạo nếp trong nước lá cây cơm đen non rồi đồ thành cơm đen thơm để tưởng nhớ tổ tiên, anh hùng dân tộc và đãi khách. Ở Cảnh Ninh, Chiết Giang, ban ngày người Xà mặc trang phục đẹp đi nhảy múa, tối đến quây quần bên lửa hát dân ca."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Lishuilynn · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "zn2-yao-zhuzhu",
+    "traditionalMonth": 5,
+    "traditionalDay": 29,
+    "color": "#A0522D",
+    "image": "/festivals/zn2-yao-zhuzhu.webp",
+    "titles": {
+      "zh-CN": "瑶族祝著节",
+      "zh-TW": "瑤族祝著節",
+      "en": "Yao Zhuzhu Festival",
+      "ja": "瑶族祝著節",
+      "ko": "요족 축저절",
+      "vi": "Tiết Chúc Trứ của người Dao"
+    },
+    "hanzi": {
+      "zh-CN": "瑶族祝著节",
+      "zh-TW": "瑤族祝著節",
+      "en": "瑤族祝著節",
+      "ja": "瑶族祝著節",
+      "ko": "瑤族祝著節",
+      "vi": "節祝著𧵑𠊚瑤"
+    },
+    "introductions": {
+      "zh-CN": "布努瑶纪念创世始祖密洛陀的节日，又称达努节、瑶年、廿九节。五月二十九正式举行，前后欢庆三天；也有地方以五月二十六至二十九为达努节。广西巴马等地的瑶族身着盛装背着铜鼓上山祭祀，长者吟诵史诗《密洛陀》，随后打陀螺、唱山歌。",
+      "zh-TW": "布努瑤紀念創世始祖密洛陀的節日，又稱達努節、瑤年、廿九節。五月二十九正式舉行，前後歡慶三天；也有地方以五月二十六至二十九為達努節。廣西巴馬等地的瑤族身著盛裝背著銅鼓上山祭祀，長者吟誦史詩《密洛陀》，隨後打陀螺、唱山歌。",
+      "en": "A festival of the Bunu Yao honoring the creator ancestor Miluotuo, also known as the Danu Festival, Yao New Year, and the Twenty-Ninth Festival. The main day is the twenty-ninth of the fifth month within a three-day celebration; some communities observe Danu from the twenty-sixth to the twenty-ninth. In Bama, Guangxi, and nearby areas, Yao people in festive dress carry bronze drums up the mountain for rites, elders recite the epic of Miluotuo, and people spin tops and sing.",
+      "ja": "布努瑶が創世の始祖密洛陀を偲ぶ祭りで、達努節、瑶年、廿九節とも呼ばれます。五月二十九日を本祭として前後三日間祝い、五月二十六日から二十九日まで行う土地もあります。広西の巴馬などでは、盛装した瑶族が銅鼓を背負って山へ登り、長老が叙事詩「密洛陀」を語り、その後、独楽回しや山歌を楽しみます。",
+      "ko": "부누 요족이 세상을 만든 시조 밀락타를 기리는 명절로, 달노절·요년·이십구절이라고도 합니다. 오월 스무아흐레에 본 행사를 열고 앞뒤로 사흘 동안 즐기며, 어떤 곳에서는 오월 스무엿새부터 스무아흐레까지 지냅니다. 광서 파마 등의 요족은 명절 옷을 입고 동고를 짊어지고 산에 올라 제사를 지내며, 어른이 서사시 「밀락타」를 읊은 뒤 팽이를 치고 산가를 부릅니다.",
+      "vi": "Lễ hội của người Dao Bố Nỗ tưởng niệm thủy tổ sáng thế Mật Lạc Đà, còn gọi là lễ Đạt Nỗ, Tết Dao hoặc lễ ngày hai mươi chín. Ngày chính là hai mươi chín tháng Năm trong dịp hội ba ngày; có nơi tổ chức từ hai mươi sáu đến hai mươi chín tháng Năm. Ở Ba Mã, Quảng Tây và vùng lân cận, người Dao mặc trang phục đẹp, đeo trống đồng lên núi làm lễ; các bậc cao niên kể sử thi 「Mật Lạc Đà」, sau đó mọi người chơi quay và hát dân ca."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "MspreilsCN · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "zn2-tujia-liuyueliu",
+    "traditionalMonth": 6,
+    "traditionalDay": 6,
+    "color": "#A0522D",
+    "image": "/festivals/zn2-tujia-liuyueliu.webp",
+    "titles": {
+      "zh-CN": "土家族六月六",
+      "zh-TW": "土家族六月六",
+      "en": "Tujia Sixth of the Sixth Month",
+      "ja": "土家族六月六",
+      "ko": "토가족 육월육",
+      "vi": "Lễ Lục nguyệt lục của người Thổ Gia"
+    },
+    "hanzi": {
+      "zh-CN": "土家族六月六",
+      "zh-TW": "土家族六月六",
+      "en": "土家族六月六",
+      "ja": "土家族六月六",
+      "ko": "土家族六月六",
+      "vi": "禮六月六𧵑𠊚土家"
+    },
+    "introductions": {
+      "zh-CN": "湘西土家族重要的纪念性节日，又称晒龙袍，纪念遇难的土司王覃垕。家家户户在这一天晾晒衣物、棉被和鞋子，相传这样可以防霉防蛀。酉水流域的土家族还会做糍粑、豆腐，邀请亲友相聚，跳摆手舞祭祀土王。",
+      "zh-TW": "湘西土家族重要的紀念性節日，又稱曬龍袍，紀念遇難的土司王覃垕。家家戶戶在這一天晾曬衣物、棉被和鞋子，相傳這樣可以防霉防蛀。酉水流域的土家族還會做糍粑、豆腐，邀請親友相聚，跳擺手舞祭祀土王。",
+      "en": "An important commemorative festival of the Tujia in western Hunan, also called Airing the Dragon Robe, honoring the chieftain Qin Hou, who was killed. Households air clothes, quilts, and shoes in the sun, believing this prevents mold and insects. Along the Youshui River, Tujia families make rice cakes and tofu, invite relatives and friends, and perform the hand-waving dance to honor their king.",
+      "ja": "湘西の土家族にとって大切な記念の祭りで、「龍袍干し」とも呼ばれ、命を落とした土司王の覃垕を偲びます。各家庭が衣服や綿の掛け布団、履物を日に干し、こうすると黴や虫を防げるといわれます。酉水流域では餅や豆腐を作り、親族や友人を招いて、擺手舞を踊りながら土王を祀ります。",
+      "ko": "상서 토가족의 중요한 기념 명절로, 「용포 말리기」라고도 하며 목숨을 잃은 토사왕 담후를 기립니다. 집집마다 이날 옷과 솜이불, 신발을 햇볕에 말리는데, 이렇게 하면 곰팡이와 벌레를 막을 수 있다고 합니다. 유수 유역의 토가족은 찰떡과 두부를 만들어 친척과 벗을 초대하고 손을 흔드는 춤을 추며 토왕에게 제사를 지냅니다.",
+      "vi": "Lễ kỷ niệm quan trọng của người Thổ Gia ở phía tây Hồ Nam, còn gọi là lễ phơi long bào, tưởng niệm thổ ty vương Đàm Hậu đã qua đời. Mỗi nhà đem quần áo, chăn bông và giày ra phơi, tin rằng làm vậy sẽ chống ẩm mốc và mối mọt. Người Thổ Gia lưu vực sông Dậu Thủy còn làm bánh nếp, đậu phụ, mời họ hàng bạn bè và múa vung tay để cúng thổ vương."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Liuxingy · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "zn2-jing-hajie",
+    "traditionalMonth": 6,
+    "traditionalDay": 10,
+    "color": "#A0522D",
+    "image": "/festivals/zn2-jing-hajie.webp",
+    "titles": {
+      "zh-CN": "京族哈节",
+      "zh-TW": "京族哈節",
+      "en": "Jing Ha Festival",
+      "ja": "京族哈節",
+      "ko": "경족 합절",
+      "vi": "Lễ Hát của người Kinh"
+    },
+    "hanzi": {
+      "zh-CN": "京族哈节",
+      "zh-TW": "京族哈節",
+      "en": "京族哈節",
+      "ja": "京族哈節",
+      "ko": "京族哈節",
+      "vi": "禮咭𧵑𠊚京"
+    },
+    "introductions": {
+      "zh-CN": "京族最隆重的节日，「哈」意为唱歌，节期通常持续三至七天。村民到海边迎神入哈亭，祭神祈愿出海平安，再听歌手在独弦琴伴奏下唱哈。万尾、巫头在六月初十，或从初九开始；山心在八月初十，红坎在正月十五，部分海边村落在正月二十五。",
+      "zh-TW": "京族最隆重的節日，「哈」意為唱歌，節期通常持續三至七天。村民到海邊迎神入哈亭，祭神祈願出海平安，再聽歌手在獨弦琴伴奏下唱哈。萬尾、巫頭在六月初十，或從初九開始；山心在八月初十，紅坎在正月十五，部分海邊村落在正月二十五。",
+      "en": "The grandest festival of the Jing people; Ha means singing, and celebrations usually last three to seven days. Villagers welcome the deities from the seashore into the Ha pavilion, pray for safety at sea, and listen to singers accompanied by the monochord. Wanwei and Wutou hold it on the tenth of the sixth month, or begin on the ninth; Shanxin on the tenth of the eighth month, Hongkan on the fifteenth of the first month, and some coastal villages on the twenty-fifth of the first month.",
+      "ja": "京族のもっとも盛大な祭りで、「哈」は歌うという意味です。通常は三日から七日間続きます。村人は海辺で神を迎えて哈亭へ導き、海に出る人々の平安を祈り、一弦琴の伴奏で歌う哈に耳を傾けます。万尾・巫頭では六月十日、または九日から始まり、山心では八月十日、紅坎では正月十五日、一部の海辺の村では正月二十五日に行われます。",
+      "ko": "경족의 가장 성대한 명절로, 「합」은 노래를 뜻하며 보통 사흘에서 이레 동안 이어집니다. 마을 사람들은 바닷가에서 신을 맞아 합정으로 모시고, 바다에 나가는 이들의 평안을 빌며 외줄 현악기 반주에 맞춘 노래를 듣습니다. 만미와 무두에서는 유월 초열흘에 열거나 초아흐레부터 시작하고, 산심에서는 팔월 초열흘, 홍감에서는 정월 보름, 일부 바닷가 마을에서는 정월 스무닷새에 엽니다.",
+      "vi": "Lễ hội lớn nhất của người Kinh, thường kéo dài ba đến bảy ngày; 「hát」 có nghĩa là ca hát. Dân làng ra bờ biển rước thần về đình Hát, cúng thần cầu đi biển bình an, rồi nghe các nghệ nhân hát cùng tiếng đàn bầu. Vạn Vĩ và Vu Đầu tổ chức vào mùng mười tháng Sáu hoặc bắt đầu từ mùng chín; Sơn Tâm vào mùng mười tháng Tám, Hồng Khảm vào rằm tháng Giêng, và một số làng ven biển vào ngày hai mươi lăm tháng Giêng."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "China News Service · CC BY 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "zn2-yao-panwang",
+    "traditionalMonth": 10,
+    "traditionalDay": 16,
+    "color": "#A0522D",
+    "image": "/festivals/zn2-yao-panwang.webp",
+    "titles": {
+      "zh-CN": "瑶族盘王节",
+      "zh-TW": "瑤族盤王節",
+      "en": "Yao Panwang Festival",
+      "ja": "瑶族盤王節",
+      "ko": "요족 반왕절",
+      "vi": "Tiết Bàn Vương của người Dao"
+    },
+    "hanzi": {
+      "zh-CN": "瑶族盘王节",
+      "zh-TW": "瑤族盤王節",
+      "en": "瑤族盤王節",
+      "ja": "瑶族盤王節",
+      "ko": "瑤族盤王節",
+      "vi": "節盤王𧵑𠊚瑤"
+    },
+    "introductions": {
+      "zh-CN": "瑶族最有代表性的全族性节日，纪念始祖盘王。各地瑶族相聚唱《盘王大歌》、跳长鼓舞，唢呐声贯穿仪式；长篇史诗讲述瑶族的神话、历史与生活。部分过山瑶的还盘王愿仪式由一户或全村举行，持续三天三夜或七天七夜。",
+      "zh-TW": "瑤族最有代表性的全族性節日，紀念始祖盤王。各地瑤族相聚唱《盤王大歌》、跳長鼓舞，嗩吶聲貫穿儀式；長篇史詩講述瑤族的神話、歷史與生活。部分過山瑤的還盤王願儀式由一戶或全村舉行，持續三天三夜或七天七夜。",
+      "en": "The most representative festival shared by the Yao people, honoring their ancestor King Pan. Yao communities gather to sing the Great Song of King Pan and perform the long-drum dance, with suona horns accompanying the rites; the epic recounts Yao myths, history, and daily life. Among some Guoshan Yao, a single household or an entire village holds rites to fulfill vows to King Pan, lasting three or seven days and nights.",
+      "ja": "瑶族を代表する民族全体の祭りで、始祖の盤王を偲びます。各地の瑶族が集まり、「盤王大歌」をうたい、長鼓舞を踊ります。儀式の間は嗩吶が鳴り響き、長い叙事詩が瑶族の神話や歴史、暮らしを伝えます。過山瑶の一部では、一戸または村全体で盤王への願返しを行い、三昼夜または七昼夜続けます。",
+      "ko": "요족 전체를 대표하는 명절로 시조 반왕을 기립니다. 여러 곳의 요족이 모여 「반왕대가」를 부르고 장고무를 추며, 의식 내내 태평소 소리가 울립니다. 긴 서사시는 요족의 신화와 역사, 생활을 전합니다. 일부 과산 요족은 한 집이나 온 마을이 반왕에게 서원을 갚는 의식을 사흘 밤낮 또는 이레 밤낮 동안 지냅니다.",
+      "vi": "Lễ hội tiêu biểu nhất của toàn thể người Dao, tưởng niệm thủy tổ Bàn Vương. Người Dao khắp nơi cùng hát 《Đại ca Bàn Vương》 và múa trống dài, với tiếng kèn suốt buổi lễ; thiên sử thi kể về thần thoại, lịch sử và đời sống của người Dao. Một số người Dao Quá Sơn tổ chức lễ trả ơn Bàn Vương trong một gia đình hoặc cả làng, kéo dài ba ngày ba đêm hoặc bảy ngày bảy đêm."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Pauloleong2002 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "zn2-tujia-guogannian",
+    "traditionalMonth": 12,
+    "traditionalDay": 29,
+    "color": "#A0522D",
+    "image": "/festivals/zn2-tujia-guogannian.webp",
+    "titles": {
+      "zh-CN": "土家族过赶年",
+      "zh-TW": "土家族過趕年",
+      "en": "Tujia Early New Year",
+      "ja": "土家族過趕年",
+      "ko": "토가족 과간년",
+      "vi": "Tết sớm của người Thổ Gia"
+    },
+    "hanzi": {
+      "zh-CN": "土家族过赶年",
+      "zh-TW": "土家族過趕年",
+      "en": "土家族過趕年",
+      "ja": "土家族過趕年",
+      "ko": "土家族過趕年",
+      "vi": "節歛𧵑𠊚土家"
+    },
+    "introductions": {
+      "zh-CN": "土家族的新年，又称土家年，比除夕提前一天：腊月大月在二十九，小月在二十八。人们打扫房屋、打糍粑，在门上插柏枝和梅花，祭祖后全家吃合菜、唱祝酒歌。相传明代永顺土司率兵出征，为不误行期而提前过年，此俗沿袭至今。",
+      "zh-TW": "土家族的新年，又稱土家年，比除夕提前一天：臘月大月在二十九，小月在二十八。人們打掃房屋、打糍粑，在門上插柏枝和梅花，祭祖後全家吃合菜、唱祝酒歌。相傳明代永順土司率兵出征，為不誤行期而提前過年，此俗沿襲至今。",
+      "en": "The Tujia New Year, also called Tujia Year, celebrated one day before New Year's Eve: on the twenty-ninth when the twelfth month has thirty days, and on the twenty-eighth when it has twenty-nine. People clean their homes, pound rice cakes, and place cypress and plum branches at the door; after honoring ancestors, families share a stew of mixed vegetables and sing drinking songs. Tradition says a Ming-dynasty chieftain of Yongshun held the New Year early before leading troops to war, and the custom has continued ever since.",
+      "ja": "土家族の新年で、土家年とも呼ばれ、除夜の前日に祝います。十二月が大の月なら二十九日、小の月なら二十八日です。家を掃除し、餅をつき、戸口に柏や梅の枝を挿します。祖先を祀った後、家族で野菜を煮合わせた料理を食べ、酒の歌をうたいます。明の時代、永順の土司が出兵に遅れないよう年を早めて祝ったのが始まりと伝わります。",
+      "ko": "토가족의 새해로 토가년이라고도 하며, 섣달그믐보다 하루 앞서 지냅니다. 섣달이 큰달이면 스무아흐레, 작은달이면 스무여드레입니다. 집을 청소하고 찰떡을 치며 문에 측백나무와 매화 가지를 꽂습니다. 조상에게 제사를 지낸 뒤 온 가족이 여러 채소를 함께 끓인 음식을 먹고 술노래를 부릅니다. 명나라 때 영순의 토사가 출병 날짜를 놓치지 않으려고 일찍 설을 지낸 데서 시작되었다고 전해집니다.",
+      "vi": "Tết của người Thổ Gia, còn gọi là năm Thổ Gia, tổ chức trước Giao thừa một ngày: ngày hai mươi chín nếu tháng Chạp đủ ba mươi ngày và ngày hai mươi tám nếu tháng Chạp có hai mươi chín ngày. Người ta dọn nhà, giã bánh nếp, cắm cành bách và cành mai trước cửa; sau khi cúng tổ, cả nhà ăn món rau hầm thập cẩm và hát mừng rượu. Tương truyền thời Minh, thổ ty Vĩnh Thuận cho ăn Tết sớm để kịp dẫn quân ra trận, và tục này còn giữ đến nay."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {
+      "dayBeforeLastDayOfMonth12": true
+    },
+    "imageCredit": "fortes · CC BY-SA 2.0 · Wikimedia Commons"
+  }
+]

@@ -247,4 +247,31 @@ describe("Festivals tab regional folk Toggle rendering", () => {
     expect(regionalSection).not.toContain("settings.packs.buddhist");
     expect(regionalSection).not.toContain("settings.packs.daoist");
   });
+
+  it("uses Toggle checkboxes for ethnic-minority packs under 中国少数民族", () => {
+    const source = readFileSync(
+      resolve(__dirname, "../src/components/settings/SettingsSheet.tsx"),
+      "utf8",
+    );
+    const festivalsPanel = source.slice(
+      source.indexOf('id="settings-panel-festivals"'),
+      source.indexOf('id="settings-panel-appearance"'),
+    );
+    const ethnicSection = festivalsPanel.slice(
+      festivalsPanel.indexOf('label("settings.packs.ethnic")'),
+    );
+    expect(ethnicSection).toContain('label("settings.packs.zhongnan")');
+    expect(ethnicSection).toContain('label("settings.packs.xinan")');
+    expect(ethnicSection).toContain('label("settings.packs.beifang")');
+    expect(ethnicSection).toContain('toggle("packZhongnan", v)');
+    expect(ethnicSection).toContain('toggle("packXinan", v)');
+    expect(ethnicSection).toContain('toggle("packBeifang", v)');
+    expect(ethnicSection).not.toContain("settings.packs.ethnic.hint");
+    expect(
+      ethnicSection.indexOf("settings.packs.zhongnan"),
+    ).toBeLessThan(ethnicSection.indexOf("settings.packs.xinan"));
+    expect(
+      ethnicSection.indexOf("settings.packs.xinan"),
+    ).toBeLessThan(ethnicSection.indexOf("settings.packs.beifang"));
+  });
 });

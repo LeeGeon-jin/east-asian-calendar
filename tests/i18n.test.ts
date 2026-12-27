@@ -152,7 +152,9 @@ describe("i18n key completeness", () => {
       "settings.packs.mindong",
       "settings.packs.wuyue",
       "settings.packs.ethnic",
-      "settings.packs.ethnic.hint",
+      "settings.packs.zhongnan",
+      "settings.packs.xinan",
+      "settings.packs.beifang",
     ] as const;
     for (const key of packKeys) {
       expect(en[key].length).toBeGreaterThan(0);
@@ -172,6 +174,9 @@ describe("i18n key completeness", () => {
     expect(zhCN["settings.packs.mindong"]).toBe("闽东");
     expect(zhCN["settings.packs.wuyue"]).toBe("吴越");
     expect(zhCN["settings.packs.ethnic"]).toBe("中国少数民族");
+    expect(zhCN["settings.packs.zhongnan"]).toBe("中南");
+    expect(zhCN["settings.packs.xinan"]).toBe("西南");
+    expect(zhCN["settings.packs.beifang"]).toBe("北方");
     expect(zhTW["settings.packs.religions"]).toBe("傳統宗教");
     expect(zhTW["settings.packs.regional"]).toBe("華夏地方民俗");
     expect(zhTW["settings.packs.chaoshan"]).toBe("潮汕");
@@ -181,6 +186,9 @@ describe("i18n key completeness", () => {
     expect(zhTW["settings.packs.mindong"]).toBe("閩東");
     expect(zhTW["settings.packs.wuyue"]).toBe("吳越");
     expect(zhTW["settings.packs.ethnic"]).toBe("中國少數民族");
+    expect(zhTW["settings.packs.zhongnan"]).toBe("中南");
+    expect(zhTW["settings.packs.xinan"]).toBe("西南");
+    expect(zhTW["settings.packs.beifang"]).toBe("北方");
     expect(ja["settings.packs.religions"]).toBe("伝統宗教");
     expect(ja["settings.packs.buddhist"]).toBe("大乗仏教");
     expect(ja["settings.packs.regional"]).toBe("華夏地方民俗");
@@ -191,6 +199,9 @@ describe("i18n key completeness", () => {
     expect(ja["settings.packs.mindong"]).toBe("閩東");
     expect(ja["settings.packs.wuyue"]).toBe("呉越");
     expect(ja["settings.packs.ethnic"]).toBe("中国少数民族");
+    expect(ja["settings.packs.zhongnan"]).toBe("中南");
+    expect(ja["settings.packs.xinan"]).toBe("西南");
+    expect(ja["settings.packs.beifang"]).toBe("北方");
     expect(ko["settings.packs.religions"]).toBe("전통 종교");
     expect(ko["settings.packs.buddhist"]).toBe("대승불교");
     expect(ko["settings.packs.daoist"]).toBe("도교");
@@ -202,6 +213,9 @@ describe("i18n key completeness", () => {
     expect(ko["settings.packs.mindong"]).toBe("민동");
     expect(ko["settings.packs.wuyue"]).toBe("오월 지방");
     expect(ko["settings.packs.ethnic"]).toBe("중국 소수민족");
+    expect(ko["settings.packs.zhongnan"]).toBe("중남");
+    expect(ko["settings.packs.xinan"]).toBe("서남");
+    expect(ko["settings.packs.beifang"]).toBe("북방");
     expect(vi["settings.packs.religions"]).toBe("Tôn giáo truyền thống");
     expect(vi["settings.packs.buddhist"]).toBe("Phật giáo Đại thừa");
     expect(vi["settings.packs.daoist"]).toBe("Đạo giáo");
@@ -213,6 +227,9 @@ describe("i18n key completeness", () => {
     expect(vi["settings.packs.mindong"]).toBe("Mân Đông");
     expect(vi["settings.packs.wuyue"]).toBe("Ngô Việt");
     expect(vi["settings.packs.ethnic"]).toBe("Dân tộc thiểu số Trung Quốc");
+    expect(vi["settings.packs.zhongnan"]).toBe("Trung Nam");
+    expect(vi["settings.packs.xinan"]).toBe("Tây Nam");
+    expect(vi["settings.packs.beifang"]).toBe("Bắc Phương");
     expect(en["settings.packs.religions"]).toBe("Traditional Religions");
     expect(en["settings.packs.buddhist"]).toBe("Mahayana Buddhism");
     expect(en["settings.packs.daoist"]).toBe("Taoist");
@@ -224,6 +241,9 @@ describe("i18n key completeness", () => {
     expect(en["settings.packs.mindong"]).toBe("Min Dong");
     expect(en["settings.packs.wuyue"]).toBe("Wu-Yue");
     expect(en["settings.packs.ethnic"]).toBe("Chinese Ethnic Minorities");
+    expect(en["settings.packs.zhongnan"]).toBe("Central-South China");
+    expect(en["settings.packs.xinan"]).toBe("Southwest China");
+    expect(en["settings.packs.beifang"]).toBe("North China");
   });
 
   it("expansion pack category labels mirror Settings pack names in every locale", () => {
@@ -236,7 +256,9 @@ describe("i18n key completeness", () => {
       ["category.wuyue", "settings.packs.wuyue"],
       ["category.buddhist", "settings.packs.buddhist"],
       ["category.daoist", "settings.packs.daoist"],
-      ["category.ethnic", "settings.packs.ethnic"],
+      ["category.zhongnan", "settings.packs.zhongnan"],
+      ["category.xinan", "settings.packs.xinan"],
+      ["category.beifang", "settings.packs.beifang"],
     ] as const;
     for (const locale of LOCALES) {
       for (const [categoryKey, settingsKey] of pairs) {

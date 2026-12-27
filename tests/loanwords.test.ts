@@ -15,6 +15,9 @@ import {
   WUYUE_FESTIVALS,
   BUDDHIST_FESTIVALS,
   DAOIST_FESTIVALS,
+  ZHONGNAN_FESTIVALS,
+  XINAN_FESTIVALS,
+  BEIFANG_FESTIVALS,
   SOLAR_TERM_FESTIVALS,
   SANFU_SHUJIU_MARKERS,
 } from "@/data/festivals";
@@ -103,6 +106,9 @@ function festivalLocaleBlob(
     ...WUYUE_FESTIVALS,
     ...BUDDHIST_FESTIVALS,
     ...DAOIST_FESTIVALS,
+    ...ZHONGNAN_FESTIVALS,
+    ...XINAN_FESTIVALS,
+    ...BEIFANG_FESTIVALS,
     ...SOLAR_TERM_FESTIVALS,
     ...SANFU_SHUJIU_MARKERS,
   ];
@@ -191,6 +197,9 @@ describe("ja / ko / vi strict traditional vocabulary", () => {
         ...WUYUE_FESTIVALS,
         ...BUDDHIST_FESTIVALS,
         ...DAOIST_FESTIVALS,
+        ...ZHONGNAN_FESTIVALS,
+        ...XINAN_FESTIVALS,
+        ...BEIFANG_FESTIVALS,
         ...SOLAR_TERM_FESTIVALS,
       ].flatMap((f) => [
         [`${f.id}.title`, f.titles.ja],
