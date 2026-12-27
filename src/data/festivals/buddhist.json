@@ -1,0 +1,906 @@
+[
+  {
+    "id": "bd-mile",
+    "traditionalMonth": 1,
+    "traditionalDay": 1,
+    "color": "#FFD60A",
+    "image": "/festivals/bd-mile.webp",
+    "titles": {
+      "zh-CN": "弥勒菩萨圣诞",
+      "zh-TW": "彌勒菩薩聖誕",
+      "en": "Maitreya Bodhisattva's Birthday",
+      "ja": "弥勒菩薩の誕生日",
+      "ko": "미륵보살 성탄",
+      "vi": "Đản sinh Bồ-tát Di-lặc"
+    },
+    "hanzi": {
+      "zh-CN": "弥勒菩萨圣诞",
+      "zh-TW": "彌勒菩薩聖誕",
+      "en": "彌勒菩薩聖誕",
+      "ja": "弥勒菩薩誕生日",
+      "ko": "彌勒菩薩聖誕",
+      "vi": "誕生菩薩彌勒"
+    },
+    "introductions": {
+      "zh-CN": "弥勒菩萨圣诞在正月初一。汉传佛教以未来佛弥勒为当来下生之佛，寺院于新春头香日礼佛诵经，祈愿慈心增长、人间清净。岁首第一炷香，把对未来佛的虔敬写进开门的日子。",
+      "zh-TW": "彌勒菩薩聖誕在正月初一。漢傳佛教以未來佛彌勒為當來下生之佛，寺院於新春頭香日禮佛誦經，祈願慈心增長、人間清淨。歲首第一炷香，把對未來佛的虔敬寫進開門的日子。",
+      "en": "Maitreya Bodhisattva’s Birthday falls on the first day of the first traditional month. Chinese Mahayana regards Maitreya as the Buddha yet to come; temples offer the New Year’s first incense, chant, and pray for growing kindness and a clearer world. The year’s first stick of incense writes devotion to the future Buddha into the season’s opening.",
+      "ja": "弥勒菩薩の誕生日は正月一日です。漢伝仏教では未来仏としての弥勒を尊び、寺院は新年の初香の日に礼仏し経を誦して、慈しみの心と清らかな世を祈ります。歳の初めの一炷の香が、未来仏への信心を門出に記します。",
+      "ko": "미륵보살 성탄은 정월 초하루입니다. 한전불교는 미래불 미륵을 받들며, 사찰은 새해 첫 향의 날 예불·독경으로 자비심과 청정한 세상을 빕니다. 세수 첫 향이 미래불에 대한 경건을 문 여는 날에 적습니다.",
+      "vi": "Đản sinh Bồ-tát Di-lặc nhằm mùng một tháng Giêng. Phật giáo Hán truyền tôn Di-lặc là vị Phật sẽ hạ sinh; chùa lễ Phật tụng kinh ngày hương đầu năm mới, cầu từ tâm tăng trưởng và cõi người thanh tịnh. Nén hương đầu năm ghi lòng kính Phật vị lai vào ngày mở cửa."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Huangdan2060 · CC BY 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "bd-chujia",
+    "traditionalMonth": 2,
+    "traditionalDay": 8,
+    "color": "#64D2FF",
+    "image": "/festivals/bd-chujia.webp",
+    "titles": {
+      "zh-CN": "释迦牟尼佛出家日",
+      "zh-TW": "釋迦牟尼佛出家日",
+      "en": "Shakyamuni Buddha's Renunciation Day",
+      "ja": "釈迦牟尼仏の出家の日",
+      "ko": "석가모니불 출가일",
+      "vi": "Ngày Đức Phật Thích-ca xuất gia"
+    },
+    "hanzi": {
+      "zh-CN": "释迦牟尼佛出家日",
+      "zh-TW": "釋迦牟尼佛出家日",
+      "en": "釋迦牟尼佛出家日",
+      "ja": "釈迦牟尼仏出家日",
+      "ko": "釋迦牟尼佛出家日",
+      "vi": "𣈜釋迦牟尼佛出家"
+    },
+    "introductions": {
+      "zh-CN": "释迦牟尼佛出家日在二月初八，纪念悉达多太子逾城出家、舍王位求道。寺院多诵出家因缘，勉励信众以少欲知足之心行于世间。春寒料峭中，这一天提醒人把志向转向解脱之路。",
+      "zh-TW": "釋迦牟尼佛出家日在二月初八，紀念悉達多太子逾城出家、捨王位求道。寺院多誦出家因緣，勉勵信眾以少欲知足之心行於世間。春寒料峭中，這一天提醒人把志向轉向解脫之路。",
+      "en": "Shakyamuni Buddha’s Renunciation Day falls on the eighth of the second traditional month, marking Prince Siddhartha’s departure from the city to seek the Way. Temples often recite the story of going forth and urge devotees to live with few desires and contentment. In the chill of early spring, the day turns resolve toward liberation.",
+      "ja": "釈迦牟尼仏の出家の日は二月八日で、悉達多太子が城を出て王位を捨て求道したことを記念します。寺院では出家の因縁を誦し、少欲知足の心で世を歩むよう勧めます。春の寒さの中、志を解脱の道へ向ける日です。",
+      "ko": "석가모니불 출가일은 이월 초여드렛날로, 싯다르타 태자가 성을 넘어 왕위를 버리고 도를 구한 일을 기립니다. 사찰은 출가 인연을 읽고, 욕심을 줄이며 족함을 아는 마음으로 세상을 살라 권합니다. 이른 봄 추위 속에 뜻을 해탈의 길로 돌리는 날입니다.",
+      "vi": "Ngày Đức Phật Thích-ca xuất gia nhằm mùng tám tháng Hai, tưởng niệm Thái tử Tất-đạt-đa vượt thành xuất gia, bỏ ngôi cầu đạo. Chùa thường tụng nhân duyên xuất gia, khuyên tín đồ sống với ít dục biết đủ. Trong giá lạnh đầu xuân, ngày này nhắc hướng chí nguyện về đường giải thoát."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Anandajoti · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "bd-huineng",
+    "traditionalMonth": 2,
+    "traditionalDay": 9,
+    "color": "#30D158",
+    "image": "/festivals/bd-huineng.webp",
+    "titles": {
+      "zh-CN": "六祖慧能大师圣诞",
+      "zh-TW": "六祖慧能大師聖誕",
+      "en": "Sixth Patriarch Huineng's Birthday",
+      "ja": "六祖慧能大師の誕生日",
+      "ko": "육조 혜능 대사 성탄",
+      "vi": "Đản sinh Lục Tổ Huệ Năng"
+    },
+    "hanzi": {
+      "zh-CN": "六祖慧能大师圣诞",
+      "zh-TW": "六祖慧能大師聖誕",
+      "en": "六祖慧能大師聖誕",
+      "ja": "六祖慧能大師誕生日",
+      "ko": "六祖慧能大師聖誕",
+      "vi": "誕生六祖慧能大師"
+    },
+    "introductions": {
+      "zh-CN": "六祖慧能大师圣诞在二月初九。慧能以「菩提本无树」开顿悟法门，是中国禅宗本土化的标志性祖师。南华寺等道场于是日诵《坛经》、礼祖，缅怀直指人心的禅风。",
+      "zh-TW": "六祖慧能大師聖誕在二月初九。慧能以「菩提本無樹」開頓悟法門，是中國禪宗本土化的標誌性祖師。南華寺等道場於是日誦《壇經》、禮祖，緬懷直指人心的禪風。",
+      "en": "Sixth Patriarch Huineng’s Birthday falls on the ninth of the second traditional month. Huineng opened the sudden-awakening path with “Bodhi is originally without a tree,” a landmark of Chan rooted in China. At Nanhua Temple and other seats, devotees recite the Platform Sutra and honor the patriarch’s mind-pointing Zen.",
+      "ja": "六祖慧能大師の誕生日は二月九日です。慧能は「菩提もと樹なし」で頓悟の法門を開き、中国禅の土着化を象徴する祖師です。南華寺などの道場ではこの日に『壇経』を誦し祖を礼して、心を直指する禅風を偲びます。",
+      "ko": "육조 혜능 대사 성탄은 이월 초아흐레입니다. 혜능은 「보리는 본디 나무가 없다」로 돈오 법문을 열어, 중국 선종이 땅에 뿌리내린 표지 조사입니다. 남화사 등 도량에서는 이날 『단경』을 읽고 조를 예경하며 직지인심의 선풍을 기립니다.",
+      "vi": "Đản sinh Lục Tổ Huệ Năng nhằm mùng chín tháng Hai. Huệ Năng mở pháp môn đốn ngộ với câu «Bồ-đề vốn không cây», là tổ sư tiêu biểu cho thiền Trung Hoa hội nhập bản địa. Nam Hoa Tự và các đạo tràng tụng Đàn Kinh, lễ tổ, ôn lại thiền phong trực chỉ nhân tâm."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Huangdan2060 · CC0 · Wikimedia Commons"
+  },
+  {
+    "id": "bd-niepan",
+    "traditionalMonth": 2,
+    "traditionalDay": 15,
+    "color": "#8E8E93",
+    "image": "/festivals/bd-niepan.webp",
+    "titles": {
+      "zh-CN": "释迦牟尼佛涅槃日",
+      "zh-TW": "釋迦牟尼佛涅槃日",
+      "en": "Shakyamuni Buddha's Parinirvana Day",
+      "ja": "釈迦牟尼仏の涅槃の日",
+      "ko": "석가모니불 열반일",
+      "vi": "Ngày Đức Phật Thích-ca nhập Niết-bàn"
+    },
+    "hanzi": {
+      "zh-CN": "释迦牟尼佛涅槃日",
+      "zh-TW": "釋迦牟尼佛涅槃日",
+      "en": "釋迦牟尼佛涅槃日",
+      "ja": "釈迦牟尼仏涅槃日",
+      "ko": "釋迦牟尼佛涅槃日",
+      "vi": "𣈜釋迦牟尼佛涅槃"
+    },
+    "introductions": {
+      "zh-CN": "释迦牟尼佛涅槃日在二月十五，纪念佛陀于娑罗双树间入灭。寺院多诵《佛遗教经》，思惟无常与精进。冬去春来之际，以寂静之心缅怀最后的教诲。",
+      "zh-TW": "釋迦牟尼佛涅槃日在二月十五，紀念佛陀於娑羅雙樹間入滅。寺院多誦《佛遺教經》，思惟無常與精進。冬去春來之際，以寂靜之心緬懷最後的教誨。",
+      "en": "Shakyamuni Buddha’s Parinirvana Day falls on the fifteenth of the second traditional month, marking the Buddha’s passing between twin sala trees. Temples often recite the Sutra of the Buddha’s Bequeathed Teaching, reflecting on impermanence and diligence. As winter yields to spring, a quiet mind recalls the final counsel.",
+      "ja": "釈迦牟尼仏の涅槃の日は二月十五日で、仏陀が娑羅双樹の間で入滅したことを記念します。寺院では『仏遺教経』を誦し、無常と精進を思惟します。冬が去り春が来るころ、静かな心で最後の教えを偲びます。",
+      "ko": "석가모니불 열반일은 이월 보름으로, 부처님께서 사라 쌍수 사이에서 입멸하신 일을 기립니다. 사찰은 『불유교경』을 읽고 무상과 정진을 생각합니다. 겨울이 가고 봄이 오는 때, 고요한 마음으로 마지막 가르침을 기립니다.",
+      "vi": "Ngày Đức Phật Thích-ca nhập Niết-bàn nhằm rằm tháng Hai, tưởng niệm Đức Phật diệt độ giữa đôi cây sala. Chùa thường tụng Di Giáo Kinh, quán vô thường và tinh tấn. Khi đông tàn xuân tới, lấy tâm tịch tĩnh nhớ lời dạy cuối."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Anibal Miranda from Matosinhos, Portugal · CC BY 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "bd-guanyin-sheng",
+    "traditionalMonth": 2,
+    "traditionalDay": 19,
+    "color": "#BF5AF2",
+    "image": "/festivals/bd-guanyin-sheng.webp",
+    "titles": {
+      "zh-CN": "观世音菩萨圣诞",
+      "zh-TW": "觀世音菩薩聖誕",
+      "en": "Avalokitesvara's Birthday",
+      "ja": "観世音菩薩の誕生日",
+      "ko": "관세음보살 성탄",
+      "vi": "Đản sinh Bồ-tát Quán Thế Âm"
+    },
+    "hanzi": {
+      "zh-CN": "观世音菩萨圣诞",
+      "zh-TW": "觀世音菩薩聖誕",
+      "en": "觀世音菩薩聖誕",
+      "ja": "観世音菩薩誕生日",
+      "ko": "觀世音菩薩聖誕",
+      "vi": "誕生菩薩觀世音"
+    },
+    "introductions": {
+      "zh-CN": "观世音菩萨圣诞在二月十九，为观音三大香会之一。寺院礼佛祈福，信众持素、放生、诵《普门品》，求大悲感应。春日香火中，把寻声救苦的愿力记在心上。",
+      "zh-TW": "觀世音菩薩聖誕在二月十九，為觀音三大香會之一。寺院禮佛祈福，信眾持素、放生、誦《普門品》，求大悲感應。春日香火中，把尋聲救苦的願力記在心上。",
+      "en": "Avalokitesvara’s Birthday falls on the nineteenth of the second traditional month, one of Guanyin’s three great incense festivals. Temples worship and pray; devotees keep vegetarian meals, free captive animals, and recite the Universal Gate chapter, seeking great compassion. Spring incense writes the vow to answer cries of suffering onto the heart.",
+      "ja": "観世音菩薩の誕生日は二月十九日で、観音三大香会の一つです。寺院は礼仏して祈り、信者は斎を持ち放生し『普門品』を誦して大悲の感応を求めます。春の香の中で、声を尋ね苦を救う願力を心に記します。",
+      "ko": "관세음보살 성탄은 이월 열아흐렛날로, 관음 삼대 향회의 하나입니다. 사찰은 예불로 복을 빌고, 신도는 채식·방생·『보문품』 독송으로 대비 감응을 구합니다. 봄 향불 속에 소리를 찾아 고를 구하는 원력을 마음에 적습니다.",
+      "vi": "Đản sinh Bồ-tát Quán Thế Âm nhằm mười chín tháng Hai, một trong ba hội hương lớn của Quán Âm. Chùa lễ Phật cầu phúc; tín đồ giữ trai, phóng sinh, tụng Phổ Môn phẩm, cầu đại bi cảm ứng. Trong hương xuân, ghi nguyện lực tầm thanh cứu khổ vào lòng."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Daderot · CC0 · Wikimedia Commons"
+  },
+  {
+    "id": "bd-puxian",
+    "traditionalMonth": 2,
+    "traditionalDay": 21,
+    "color": "#FF9F0A",
+    "image": "/festivals/bd-puxian.webp",
+    "titles": {
+      "zh-CN": "普贤菩萨圣诞",
+      "zh-TW": "普賢菩薩聖誕",
+      "en": "Samantabhadra Bodhisattva's Birthday",
+      "ja": "普賢菩薩の誕生日",
+      "ko": "보현보살 성탄",
+      "vi": "Đản sinh Bồ-tát Phổ Hiền"
+    },
+    "hanzi": {
+      "zh-CN": "普贤菩萨圣诞",
+      "zh-TW": "普賢菩薩聖誕",
+      "en": "普賢菩薩聖誕",
+      "ja": "普賢菩薩誕生日",
+      "ko": "普賢菩薩聖誕",
+      "vi": "誕生菩薩普賢"
+    },
+    "introductions": {
+      "zh-CN": "普贤菩萨圣诞在二月廿一。普贤为四大菩萨之一，以大行著称，道场在峨眉山。寺院是日礼普贤、发十大愿，愿行相资，把「恒顺众生」落在脚下。",
+      "zh-TW": "普賢菩薩聖誕在二月廿一。普賢為四大菩薩之一，以大行著稱，道場在峨眉山。寺院是日禮普賢、發十大願，願行相資，把「恆順眾生」落在腳下。",
+      "en": "Samantabhadra Bodhisattva’s Birthday falls on the twenty-first of the second traditional month. One of the Four Great Bodhisattvas, famed for great practice, his seat is Mount Emei. Temples honor Samantabhadra and raise the Ten Great Vows, joining vow and practice so “constantly following living beings” walks in each step.",
+      "ja": "普賢菩薩の誕生日は二月二十一日です。普賢は四大菩薩の一人で大行に優れ、道場は峨眉山にあります。寺院はこの日に普賢を礼し十大願を発して、願と行を支え合い、「常に衆生に随う」を足もとに落とします。",
+      "ko": "보현보살 성탄은 이월 스무하루입니다. 보현은 사대보살 중 하나로 대행으로 이름 높고, 도량은 아미산에 있습니다. 사찰은 이날 보현을 예하고 십대원을 세워, 원과 행이 서로 도우며 「항상 중생을 따른다」를 발밑에 놓습니다.",
+      "vi": "Đản sinh Bồ-tát Phổ Hiền nhằm hai mươi một tháng Hai. Phổ Hiền là một trong Tứ đại Bồ-tát, nổi tiếng đại hạnh, đạo tràng ở núi Nga Mi. Chùa lễ Phổ Hiền, phát Thập đại nguyện, nguyện hạnh tương trợ, đặt «hằng thuận chúng sinh» dưới chân."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Gary Todd from Xinzheng, China · CC0 · Wikimedia Commons"
+  },
+  {
+    "id": "bd-zhunti",
+    "traditionalMonth": 3,
+    "traditionalDay": 16,
+    "color": "#5E5CE6",
+    "image": "/festivals/bd-zhunti.webp",
+    "titles": {
+      "zh-CN": "准提菩萨圣诞",
+      "zh-TW": "準提菩薩聖誕",
+      "en": "Cundi Bodhisattva's Birthday",
+      "ja": "准提菩薩の誕生日",
+      "ko": "준제보살 성탄",
+      "vi": "Đản sinh Bồ-tát Chuẩn Đề"
+    },
+    "hanzi": {
+      "zh-CN": "准提菩萨圣诞",
+      "zh-TW": "準提菩薩聖誕",
+      "en": "準提菩薩聖誕",
+      "ja": "准提菩薩誕生日",
+      "ko": "準提菩薩聖誕",
+      "vi": "誕生菩薩準提"
+    },
+    "introductions": {
+      "zh-CN": "准提菩萨圣诞在三月十六。准提佛母为汉传禅净与唐密共尊，持准提咒以求消灾增慧。寺院是日诵咒礼忏，信众以清净身口意亲近这位慈悲的佛母。",
+      "zh-TW": "準提菩薩聖誕在三月十六。準提佛母為漢傳禪淨與唐密共尊，持準提咒以求消災增慧。寺院是日誦咒禮懺，信眾以清淨身口意親近這位慈悲的佛母。",
+      "en": "Cundi Bodhisattva’s Birthday falls on the sixteenth of the third traditional month. Cundi Buddha-Mother is honored in Chinese Chan, Pure Land, and Tang esoteric lineages; devotees recite her mantra for relief and wisdom. Temples chant and repent; clear body, speech, and mind draw near this compassionate mother of awakening.",
+      "ja": "准提菩薩の誕生日は三月十六日です。准提仏母は漢伝の禅浄と唐密に共に尊ばれ、准提咒を持して災を消し慧を増すことを求めます。寺院はこの日に咒を誦し礼懺し、信者は清らかな身口意でこの慈悲の仏母に近づきます。",
+      "ko": "준제보살 성탄은 삼월 열엿샛날입니다. 준제불모는 한전 선·정토와 당밀이 함께 받들며, 준제주를 지녀 재앙을 없애고 지혜를 더하길 구합니다. 사찰은 이날 주문을 읽고 예참하며, 신도는 맑은 신구의로 이 자비로운 불모께 다가갑니다.",
+      "vi": "Đản sinh Bồ-tát Chuẩn Đề nhằm mười sáu tháng Ba. Phật mẫu Chuẩn Đề được Thiền–Tịnh Hán truyền và Đường mật cùng tôn; trì chú Chuẩn Đề cầu tiêu tai tăng tuệ. Chùa tụng chú lễ sám; tín đồ lấy thân khẩu ý thanh tịnh gần gũi vị Phật mẫu từ bi."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Underwaterbuffalo · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "bd-wenshu",
+    "traditionalMonth": 4,
+    "traditionalDay": 4,
+    "color": "#64D2FF",
+    "image": "/festivals/bd-wenshu.webp",
+    "titles": {
+      "zh-CN": "文殊菩萨圣诞",
+      "zh-TW": "文殊菩薩聖誕",
+      "en": "Manjushri Bodhisattva's Birthday",
+      "ja": "文殊菩薩の誕生日",
+      "ko": "문수보살 성탄",
+      "vi": "Đản sinh Bồ-tát Văn Thù"
+    },
+    "hanzi": {
+      "zh-CN": "文殊菩萨圣诞",
+      "zh-TW": "文殊菩薩聖誕",
+      "en": "文殊菩薩聖誕",
+      "ja": "文殊菩薩誕生日",
+      "ko": "文殊菩薩聖誕",
+      "vi": "誕生菩薩文殊"
+    },
+    "introductions": {
+      "zh-CN": "文殊菩萨圣诞在四月初四。文殊为四大菩萨之一，以大智著称，道场在五台山。寺院礼文殊、求开智慧，愿愚痴转为明照，把「般若」带到日常抉择之中。",
+      "zh-TW": "文殊菩薩聖誕在四月初四。文殊為四大菩薩之一，以大智著稱，道場在五臺山。寺院禮文殊、求開智慧，願愚癡轉為明照，把「般若」帶到日常抉擇之中。",
+      "en": "Manjushri Bodhisattva’s Birthday falls on the fourth of the fourth traditional month. One of the Four Great Bodhisattvas, famed for great wisdom, his seat is Mount Wutai. Temples honor Manjushri and seek opened insight, wishing ignorance turn to clear light so prajna guides everyday choices.",
+      "ja": "文殊菩薩の誕生日は四月四日です。文殊は四大菩薩の一人で大智に優れ、道場は五台山にあります。寺院は文殊を礼して智慧を開き、愚痴が明照に転じ、般若が日々の選択に届くことを願います。",
+      "ko": "문수보살 성탄은 사월 초나흘입니다. 문수는 사대보살 중 하나로 대지혜로 이름 높고, 도량은 오대산에 있습니다. 사찰은 문수를 예하고 지혜를 구하며, 우치가 밝은 비춤으로 바뀌어 반야가 일상 선택에 닿기를 빕니다.",
+      "vi": "Đản sinh Bồ-tát Văn Thù nhằm mùng bốn tháng Tư. Văn Thù là một trong Tứ đại Bồ-tát, nổi tiếng đại trí, đạo tràng ở núi Ngũ Đài. Chùa lễ Văn Thù cầu mở trí tuệ, nguyện ngu si hóa thành ánh sáng, đưa Bát-nhã vào chọn lựa hàng ngày."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Gary Todd from Xinzheng, China · CC0 · Wikimedia Commons"
+  },
+  {
+    "id": "bd-fodian",
+    "traditionalMonth": 4,
+    "traditionalDay": 8,
+    "color": "#FF375F",
+    "image": "/festivals/bd-fodian.webp",
+    "titles": {
+      "zh-CN": "佛诞节",
+      "zh-TW": "佛誕節",
+      "en": "Buddha's Birthday",
+      "ja": "仏誕節",
+      "ko": "불탄절",
+      "vi": "Lễ Phật Đản"
+    },
+    "hanzi": {
+      "zh-CN": "佛诞节",
+      "zh-TW": "佛誕節",
+      "en": "佛誕節",
+      "ja": "仏誕節",
+      "ko": "佛誕節",
+      "vi": "禮佛誕"
+    },
+    "introductions": {
+      "zh-CN": "佛诞节在四月初八，又称浴佛节，是汉传佛教最盛大的节日之一，纪念释迦牟尼佛诞辰。寺院设香汤浴太子像，信众礼佛、放生、斋僧。花雨与清泉，把诞生写成天下共庆的清净日。",
+      "zh-TW": "佛誕節在四月初八，又稱浴佛節，是漢傳佛教最盛大的節日之一，紀念釋迦牟尼佛誕辰。寺院設香湯浴太子像，信眾禮佛、放生、齋僧。花雨與清泉，把誕生寫成天下共慶的清淨日。",
+      "en": "Buddha’s Birthday falls on the eighth of the fourth traditional month, also called the Bathing Buddha Festival, among the grandest days in Chinese Mahayana, marking Shakyamuni’s birth. Temples bathe the infant prince image with fragrant water; devotees worship, free animals, and offer meals to monastics. Flower rain and clear springs write the birth as a shared day of purity.",
+      "ja": "仏誕節は四月八日で、灌仏会とも呼ばれ、漢伝仏教で最も盛大な節日の一つとして釈迦牟尼仏の誕生を記念します。寺院は香湯で太子像を浴し、信者は礼仏・放生・斎僧を行います。花の雨と清い泉が、誕生を共に祝う清浄の日にします。",
+      "ko": "불탄절은 사월 초파일로, 욕불절이라고도 하며 한전불교에서 가장 성대한 명절 중 하나로 석가모니불 탄생을 기립니다. 사찰은 향탕으로 태자상을 목욕시키고, 신도는 예불·방생·재승을 합니다. 꽃비와 맑은 샘이 탄생을 함께 기리는 청정의 날로 적습니다.",
+      "vi": "Lễ Phật Đản nhằm mùng tám tháng Tư, còn gọi lễ tắm Phật, là một trong những ngày lớn nhất của Phật giáo Hán truyền, tưởng niệm đản sinh Đức Thích-ca. Chùa dùng nước thơm tắm tượng Thái tử; tín đồ lễ Phật, phóng sinh, trai tăng. Mưa hoa và suối trong hóa ngày đản thành ngày thanh tịnh cùng mừng."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Guilhem Vellut from Annecy, France · CC BY 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "bd-yaowang",
+    "traditionalMonth": 4,
+    "traditionalDay": 28,
+    "color": "#30D158",
+    "image": "/festivals/bd-yaowang.webp",
+    "titles": {
+      "zh-CN": "药王菩萨圣诞",
+      "zh-TW": "藥王菩薩聖誕",
+      "en": "Medicine King Bodhisattva's Birthday",
+      "ja": "薬王菩薩の誕生日",
+      "ko": "약왕보살 성탄",
+      "vi": "Đản sinh Bồ-tát Dược Vương"
+    },
+    "hanzi": {
+      "zh-CN": "药王菩萨圣诞",
+      "zh-TW": "藥王菩薩聖誕",
+      "en": "藥王菩薩聖誕",
+      "ja": "薬王菩薩誕生日",
+      "ko": "藥王菩薩聖誕",
+      "vi": "誕生菩薩藥王"
+    },
+    "introductions": {
+      "zh-CN": "药王菩萨圣诞在四月廿八。药王菩萨护持医道、济世疗疾，寺院与民间医馆常于是日礼敬，祈求病人离苦、医者明察。春末香火里，把疗愈的愿力献给众生。",
+      "zh-TW": "藥王菩薩聖誕在四月廿八。藥王菩薩護持醫道、濟世療疾，寺院與民間醫館常於是日禮敬，祈求病人離苦、醫者明察。春末香火裏，把療癒的願力獻給眾生。",
+      "en": "Medicine King Bodhisattva’s Birthday falls on the twenty-eighth of the fourth traditional month. Guardian of the healing arts who relieves illness, he is honored in temples and clinics that day, praying patients leave suffering and healers see clearly. Late-spring incense offers the vow of healing to all beings.",
+      "ja": "薬王菩薩の誕生日は四月二十八日です。薬王菩薩は医道を護り世を済って病を癒し、寺院や医館はこの日に礼敬し、病者が苦を離れ医者が明察することを祈ります。春の終わりの香の中で、癒しの願力を衆生に捧げます。",
+      "ko": "약왕보살 성탄은 사월 스무여드렛날입니다. 약왕보살은 의도를 지키고 세상을 구하며 병을 치료하니, 사찰과 의관은 이날 예경하며 환자가 괴로움을 떠나고 의사가 밝히 살피기를 빕니다. 늦봄 향불 속에 치유의 원력을 중생께 올립니다.",
+      "vi": "Đản sinh Bồ-tát Dược Vương nhằm hai mươi tám tháng Tư. Bồ-tát hộ trì y đạo, cứu đời trị bệnh; chùa và quán thuốc lễ kính ngày ấy, cầu bệnh nhân khỏi khổ, thầy thuốc sáng suốt. Trong hương cuối xuân, dâng nguyện lực chữa lành cho chúng sinh."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "STW932 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "bd-qielan",
+    "traditionalMonth": 5,
+    "traditionalDay": 13,
+    "color": "#FF453A",
+    "image": "/festivals/bd-qielan.webp",
+    "titles": {
+      "zh-CN": "伽蓝菩萨圣诞",
+      "zh-TW": "伽藍菩薩聖誕",
+      "en": "Sangharama Bodhisattva's Birthday",
+      "ja": "伽藍菩薩の誕生日",
+      "ko": "가람보살 성탄",
+      "vi": "Đản sinh Bồ-tát Già-lam"
+    },
+    "hanzi": {
+      "zh-CN": "伽蓝菩萨圣诞",
+      "zh-TW": "伽藍菩薩聖誕",
+      "en": "伽藍菩薩聖誕",
+      "ja": "伽藍菩薩誕生日",
+      "ko": "伽藍菩薩聖誕",
+      "vi": "誕生菩薩伽藍"
+    },
+    "introductions": {
+      "zh-CN": "伽蓝菩萨圣诞在五月十三。汉传寺院常以关羽为伽蓝护法，守护道场清净。是日诵经礼护法，祈庙宇安宁、僧俗和合。夏初雷雨前，把忠义护教的精神安在山门。",
+      "zh-TW": "伽藍菩薩聖誕在五月十三。漢傳寺院常以關羽為伽藍護法，守護道場清淨。是日誦經禮護法，祈廟宇安寧、僧俗和合。夏初雷雨前，把忠義護教的精神安在山門。",
+      "en": "Sangharama Bodhisattva’s Birthday falls on the thirteenth of the fifth traditional month. Chinese temples often honor Guan Yu as the monastery guardian who keeps the grounds pure. That day they chant and salute the protector, praying for a peaceful temple and harmony among monastics and laity. Before early-summer storms, loyal guardianship is set at the mountain gate.",
+      "ja": "伽藍菩薩の誕生日は五月十三日です。漢伝寺院ではしばしば関羽を伽藍の護法とし、道場の清浄を守ります。この日は経を誦して護法を礼し、廟の安寧と僧俗の和合を祈ります。初夏の雷雨の前に、忠義で教えを護る心を山門に安んじます。",
+      "ko": "가람보살 성탄은 오월 열사흘입니다. 한전 사찰은 흔히 관우를 가람 호법으로 모셔 도량의 청정을 지킵니다. 이날 독경하며 호법을 예하고, 사우의 안녕과 승속의 화합을 빕니다. 초여름 뇌우 전에 충의로 가르침을 지키는 마음을 산문에 둡니다.",
+      "vi": "Đản sinh Bồ-tát Già-lam nhằm mười ba tháng Năm. Chùa Hán truyền thường thờ Quan Vũ làm hộ pháp già-lam, giữ đạo tràng thanh tịnh. Ngày ấy tụng kinh lễ hộ pháp, cầu miếu yên, tăng tục hòa hợp. Trước mưa sấm đầu hạ, đặt tinh thần trung nghĩa hộ giáo nơi sơn môn."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Morio · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "bd-weituo",
+    "traditionalMonth": 6,
+    "traditionalDay": 3,
+    "color": "#FF9F0A",
+    "image": "/festivals/bd-weituo.webp",
+    "titles": {
+      "zh-CN": "韦驮菩萨圣诞",
+      "zh-TW": "韋馱菩薩聖誕",
+      "en": "Skanda Bodhisattva's Birthday",
+      "ja": "韋駄菩薩の誕生日",
+      "ko": "위타보살 성탄",
+      "vi": "Đản sinh Bồ-tát Vi-đà"
+    },
+    "hanzi": {
+      "zh-CN": "韦驮菩萨圣诞",
+      "zh-TW": "韋馱菩薩聖誕",
+      "en": "韋馱菩薩聖誕",
+      "ja": "韋駄菩薩誕生日",
+      "ko": "韋馱菩薩聖誕",
+      "vi": "誕生菩薩韋馱"
+    },
+    "introductions": {
+      "zh-CN": "韦驮菩萨圣诞在六月初三。韦驮为寺院大殿常见的护法尊天，双手合十或降魔杵，护持正法。是日礼韦驮、绕殿诵咒，祈道场无扰、行人安稳。",
+      "zh-TW": "韋馱菩薩聖誕在六月初三。韋馱為寺院大殿常見的護法尊天，雙手合十或降魔杵，護持正法。是日禮韋馱、繞殿誦咒，祈道場無擾、行人安穩。",
+      "en": "Skanda Bodhisattva’s Birthday falls on the third of the sixth traditional month. Weituo, the armored guardian often facing the main hall, holds palms together or a demon-quelling staff to protect the true Dharma. That day devotees honor him, circumambulate, and chant, praying the grounds stay undisturbed and travelers safe.",
+      "ja": "韋駄菩薩の誕生日は六月三日です。韋駄は大殿に多く立つ護法の尊天で、合掌または降魔の杵を持ち正法を護ります。この日は韋駄を礼し殿を遶って咒を誦し、道場が乱れず行人が安穏であることを祈ります。",
+      "ko": "위타보살 성탄은 유월 초사흘입니다. 위타는 대전에 흔히 모신 호법 존천으로, 합장하거나 항마저를 들어 정법을 지킵니다. 이날 위타를 예하고 전각을 돌며 주문을 읽어, 도량이 흔들리지 않고 행인이 편안하기를 빕니다.",
+      "vi": "Đản sinh Bồ-tát Vi-đà nhằm mùng ba tháng Sáu. Vi-đà là tôn thiên hộ pháp thường đứng giữa đại điện, chắp tay hoặc cầm chày hàng ma, hộ trì chánh pháp. Ngày ấy lễ Vi-đà, nhiễu điện tụng chú, cầu đạo tràng không nhiễu, người đi bình an."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Photo Dharma from Sadao, Thailand · CC BY 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "bd-guanyin-chengdao",
+    "traditionalMonth": 6,
+    "traditionalDay": 19,
+    "color": "#BF5AF2",
+    "image": "/festivals/bd-guanyin-chengdao.webp",
+    "titles": {
+      "zh-CN": "观世音菩萨成道日",
+      "zh-TW": "觀世音菩薩成道日",
+      "en": "Avalokitesvara's Enlightenment Day",
+      "ja": "観世音菩薩の成道の日",
+      "ko": "관세음보살 성도일",
+      "vi": "Ngày Bồ-tát Quán Thế Âm thành đạo"
+    },
+    "hanzi": {
+      "zh-CN": "观世音菩萨成道日",
+      "zh-TW": "觀世音菩薩成道日",
+      "en": "觀世音菩薩成道日",
+      "ja": "観世音菩薩成道日",
+      "ko": "觀世音菩薩成道日",
+      "vi": "𣈜菩薩觀世音成道"
+    },
+    "introductions": {
+      "zh-CN": "观世音菩萨成道日在六月十九，为观音三大香会之二。寺院诵《心经》《普门品》，礼大悲忏，纪念菩萨圆证慈悲。盛夏香会，把「闻思修」化成脚下的清凉。",
+      "zh-TW": "觀世音菩薩成道日在六月十九，為觀音三大香會之二。寺院誦《心經》《普門品》，禮大悲懺，紀念菩薩圓證慈悲。盛夏香會，把「聞思修」化成腳下的清涼。",
+      "en": "Avalokitesvara’s Enlightenment Day falls on the nineteenth of the sixth traditional month, the second of Guanyin’s three great incense festivals. Temples recite the Heart Sutra and Universal Gate chapter, perform the Great Compassion repentance, and mark the Bodhisattva’s full realization of compassion. Midsummer incense turns hearing, reflection, and practice into coolness underfoot.",
+      "ja": "観世音菩薩の成道の日は六月十九日で、観音三大香会の第二です。寺院は『心経』『普門品』を誦し大悲懺を礼して、菩薩が慈悲を円証したことを記念します。盛夏の香会が、聞思修を足もとの清涼に変えます。",
+      "ko": "관세음보살 성도일은 유월 열아흐렛날로, 관음 삼대 향회의 둘째입니다. 사찰은 『심경』『보문품』을 읽고 대비참을 올려 보살이 자비를 원증한 일을 기립니다. 한여름 향회가 문사수를 발밑의 청량으로 바꿉니다.",
+      "vi": "Ngày Bồ-tát Quán Thế Âm thành đạo nhằm mười chín tháng Sáu, hội hương Quán Âm thứ hai. Chùa tụng Tâm Kinh, Phổ Môn phẩm, lễ Đại Bi sám, tưởng niệm Bồ-tát viên chứng từ bi. Hội hương giữa hạ hóa văn tư tu thành mát dịu dưới chân."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Photo Dharma from Sadao, Thailand · CC BY 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "bd-dashizhi",
+    "traditionalMonth": 7,
+    "traditionalDay": 13,
+    "color": "#FFD60A",
+    "image": "/festivals/bd-dashizhi.webp",
+    "titles": {
+      "zh-CN": "大势至菩萨圣诞",
+      "zh-TW": "大勢至菩薩聖誕",
+      "en": "Mahasthamaprapta Bodhisattva's Birthday",
+      "ja": "大勢至菩薩の誕生日",
+      "ko": "대세지보살 성탄",
+      "vi": "Đản sinh Bồ-tát Đại Thế Chí"
+    },
+    "hanzi": {
+      "zh-CN": "大势至菩萨圣诞",
+      "zh-TW": "大勢至菩薩聖誕",
+      "en": "大勢至菩薩聖誕",
+      "ja": "大勢至菩薩誕生日",
+      "ko": "大勢至菩薩聖誕",
+      "vi": "誕生菩薩大勢至"
+    },
+    "introductions": {
+      "zh-CN": "大势至菩萨圣诞在七月十三。大势至为西方三圣之一，以念佛圆通著称，是净土行人依止的智慧光明。寺院是日礼势至、诵佛号，愿一念相应，心光遍照。",
+      "zh-TW": "大勢至菩薩聖誕在七月十三。大勢至為西方三聖之一，以念佛圓通著稱，是淨土行人依止的智慧光明。寺院是日禮勢至、誦佛號，願一念相應，心光遍照。",
+      "en": "Mahasthamaprapta Bodhisattva’s Birthday falls on the thirteenth of the seventh traditional month. One of the Three Saints of the West, famed for perfect mastery through Buddha-recitation, he is the wisdom-light Pure Land practitioners rely on. Temples honor him and chant the Name, wishing one thought respond and the mind’s light shine everywhere.",
+      "ja": "大勢至菩薩の誕生日は七月十三日です。大勢至は西方三聖の一人で念仏円通に優れ、浄土の行人の依りどころとなる智慧の光です。寺院はこの日に勢至を礼し仏号を誦して、一念相応と心光の遍照を願います。",
+      "ko": "대세지보살 성탄은 칠월 열사흘입니다. 대세지는 서방삼성 중 하나로 염불원통으로 이름 높아, 정토 행인이 의지하는 지혜의 빛입니다. 사찰은 이날 세지를 예하고 불호를 외어, 일념상응과 심광 편조를 빕니다.",
+      "vi": "Đản sinh Bồ-tát Đại Thế Chí nhằm mười ba tháng Bảy. Đại Thế Chí là một trong Tây phương Tam Thánh, nổi tiếng niệm Phật viên thông, là ánh sáng trí tuệ hành nhân Tịnh độ nương tựa. Chùa lễ Thế Chí, trì danh hiệu, nguyện một niệm tương ưng, tâm quang biến chiếu."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "MirokunomichiProject · CC0 · Wikimedia Commons"
+  },
+  {
+    "id": "bd-yulanpen",
+    "traditionalMonth": 7,
+    "traditionalDay": 15,
+    "color": "#FF453A",
+    "image": "/festivals/bd-yulanpen.webp",
+    "titles": {
+      "zh-CN": "盂兰盆节",
+      "zh-TW": "盂蘭盆節",
+      "en": "Ullambana Festival",
+      "ja": "盂蘭盆の節",
+      "ko": "우란분절",
+      "vi": "Lễ Vu Lan Bồn"
+    },
+    "hanzi": {
+      "zh-CN": "盂兰盆节",
+      "zh-TW": "盂蘭盆節",
+      "en": "盂蘭盆節",
+      "ja": "盂蘭盆節",
+      "ko": "盂蘭盆節",
+      "vi": "禮盂蘭盆"
+    },
+    "introductions": {
+      "zh-CN": "盂兰盆节在七月十五，又称佛欢喜日，僧团结夏安居圆满自恣之日。据《盂兰盆经》，目连救母，设盆供佛僧以报父母恩。寺院斋僧、放焰口，把孝思写成夏末的灯火。",
+      "zh-TW": "盂蘭盆節在七月十五，又稱佛歡喜日，僧團結夏安居圓滿自恣之日。據《盂蘭盆經》，目連救母，設盆供佛僧以報父母恩。寺院齋僧、放焰口，把孝思寫成夏末的燈火。",
+      "en": "Ullambana falls on the fifteenth of the seventh traditional month, also called the Buddha’s Joyful Day, when the Sangha ends the rains retreat with mutual confession. Following the Ullambana Sutra, Maudgalyayana saved his mother by offering a basin to the Buddha and Sangha in repayment of parental kindness. Temples feed monastics and hold liberation rites, writing filial thought into late-summer lamps.",
+      "ja": "盂蘭盆の節は七月十五日で、仏歓喜日とも呼ばれ、僧団の安居が円満し自恣する日です。『盂蘭盆経』によれば目連が母を救い、盆を設けて仏僧に供養し父母の恩に報いました。寺院は斎僧し施食を行い、孝の思いを夏の終わりの灯にします。",
+      "ko": "우란분절은 칠월 보름으로, 불환희일이라고도 하며 승단이 안거를 마치고 자자를 올리는 날입니다. 『우란분경』에 목련이 어머니를 구하고 분을 차려 불승께 공양하여 부모 은혜에 보답했습니다. 사찰은 재승과 시식을 올려 효심을 늦여름의 등으로 적습니다.",
+      "vi": "Lễ Vu Lan Bồn nhằm rằm tháng Bảy, còn gọi ngày Phật hoan hỷ, ngày tăng đoàn kết hạ an cư viên mãn tự tứ. Theo kinh Vu Lan, Mục-kiền-liên cứu mẹ, bày bồn cúng Phật tăng để báo ân cha mẹ. Chùa trai tăng, thí thực, hóa lòng hiếu thành đèn cuối hạ."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Anandajoti · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "bd-longshu",
+    "traditionalMonth": 7,
+    "traditionalDay": 24,
+    "color": "#5E5CE6",
+    "image": "/festivals/bd-longshu.webp",
+    "titles": {
+      "zh-CN": "龙树菩萨圣诞",
+      "zh-TW": "龍樹菩薩聖誕",
+      "en": "Nagarjuna Bodhisattva's Birthday",
+      "ja": "龍樹菩薩の誕生日",
+      "ko": "용수보살 성탄",
+      "vi": "Đản sinh Bồ-tát Long Thọ"
+    },
+    "hanzi": {
+      "zh-CN": "龙树菩萨圣诞",
+      "zh-TW": "龍樹菩薩聖誕",
+      "en": "龍樹菩薩聖誕",
+      "ja": "龍樹菩薩誕生日",
+      "ko": "龍樹菩薩聖誕",
+      "vi": "誕生菩薩龍樹"
+    },
+    "introductions": {
+      "zh-CN": "龙树菩萨圣诞在七月廿四。龙树被尊为「八宗共祖」，以中观阐明空性，为大乘思想奠基。寺院是日礼祖诵论，思惟缘起性空，把论义化为行持。",
+      "zh-TW": "龍樹菩薩聖誕在七月廿四。龍樹被尊為「八宗共祖」，以中觀闡明空性，為大乘思想奠基。寺院是日禮祖誦論，思惟緣起性空，把論義化為行持。",
+      "en": "Nagarjuna Bodhisattva’s Birthday falls on the twenty-fourth of the seventh traditional month. Honored as the shared patriarch of eight schools, he clarified emptiness through the Middle Way and laid foundations for Mahayana thought. Temples honor him and recite treatises, reflecting on dependent arising and emptiness so theory becomes practice.",
+      "ja": "龍樹菩薩の誕生日は七月二十四日です。龍樹は「八宗共祖」と尊ばれ、中観で空性を明らかにし大乗思想の礎を築きました。寺院はこの日に祖を礼し論を誦し、縁起性空を思惟して論義を行持にします。",
+      "ko": "용수보살 성탄은 칠월 스무나흘입니다. 용수는 「팔종공조」로 받들어지며 중관으로 공성을 밝혀 대승 사상의 터를 놓았습니다. 사찰은 이날 조를 예하고 논을 읽어 연기상공을 생각하고 논의를 행지로 삼습니다.",
+      "vi": "Đản sinh Bồ-tát Long Thọ nhằm hai mươi bốn tháng Bảy. Long Thọ được tôn «bát tông cộng tổ», lấy Trung quán làm sáng không tính, đặt nền tư tưởng Đại thừa. Chùa lễ tổ tụng luận, quán duyên khởi tính không, hóa nghĩa luận thành hành trì."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Anandajoti · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "bd-dizang",
+    "traditionalMonth": 7,
+    "traditionalDay": 30,
+    "color": "#8E8E93",
+    "image": "/festivals/bd-dizang.webp",
+    "titles": {
+      "zh-CN": "地藏王菩萨圣诞",
+      "zh-TW": "地藏王菩薩聖誕",
+      "en": "Ksitigarbha Bodhisattva's Birthday",
+      "ja": "地蔵王菩薩の誕生日",
+      "ko": "지장왕보살 성탄",
+      "vi": "Đản sinh Bồ-tát Địa Tạng Vương"
+    },
+    "hanzi": {
+      "zh-CN": "地藏王菩萨圣诞",
+      "zh-TW": "地藏王菩薩聖誕",
+      "en": "地藏王菩薩聖誕",
+      "ja": "地蔵王菩薩誕生日",
+      "ko": "地藏王菩薩聖誕",
+      "vi": "誕生菩薩地藏王"
+    },
+    "introductions": {
+      "zh-CN": "地藏王菩萨圣诞在七月最后一天：小月廿九、大月三十。地藏为四大菩萨之一，以大愿著称，道场在九华山。「地狱不空，誓不成佛」的愿力，在七月末香火中尤为殷切。",
+      "zh-TW": "地藏王菩薩聖誕在七月最後一天：小月廿九、大月三十。地藏為四大菩薩之一，以大願著稱，道場在九華山。「地獄不空，誓不成佛」的願力，在七月末香火中尤為殷切。",
+      "en": "Ksitigarbha Bodhisattva’s Birthday falls on the last day of the seventh traditional month — the twenty-ninth in a short month, the thirtieth in a long one. One of the Four Great Bodhisattvas, famed for great vows, his seat is Mount Jiuhua. The vow “until hells are empty, I shall not become Buddha” burns especially keen in month-end incense.",
+      "ja": "地蔵王菩薩の誕生日は七月の末日で、小の月は二十九日、大の月は三十日です。地蔵は四大菩薩の一人で大願に優れ、道場は九華山にあります。「地獄空しからずば成仏せず」の願力が、七月末の香の中でことに切実です。",
+      "ko": "지장왕보살 성탄은 칠월 마지막 날로, 작은달이면 스무아흐레·큰달이면 서른입니다. 지장은 사대보살 중 하나로 대원으로 이름 높고, 도량은 구화산에 있습니다. 「지옥이 비지 않으면 성불하지 않겠다」는 원력이 칠월 말 향불 속에 더욱 간절합니다.",
+      "vi": "Đản sinh Bồ-tát Địa Tạng Vương nhằm ngày cuối tháng Bảy: tháng thiếu hai mươi chín, tháng đủ ba mươi. Địa Tạng là một trong Tứ đại Bồ-tát, nổi tiếng đại nguyện, đạo tràng ở núi Cửu Hoa. Nguyện lực «địa ngục chẳng không, thề chẳng thành Phật» càng tha thiết trong hương cuối tháng Bảy."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {
+      "lastDayOfMonth": 7
+    },
+    "imageCredit": "Rmestae · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "bd-yueguang",
+    "traditionalMonth": 8,
+    "traditionalDay": 15,
+    "color": "#64D2FF",
+    "image": "/festivals/bd-yueguang.webp",
+    "titles": {
+      "zh-CN": "月光菩萨圣诞",
+      "zh-TW": "月光菩薩聖誕",
+      "en": "Candraprabha Bodhisattva's Birthday",
+      "ja": "月光菩薩の誕生日",
+      "ko": "월광보살 성탄",
+      "vi": "Đản sinh Bồ-tát Nguyệt Quang"
+    },
+    "hanzi": {
+      "zh-CN": "月光菩萨圣诞",
+      "zh-TW": "月光菩薩聖誕",
+      "en": "月光菩薩聖誕",
+      "ja": "月光菩薩誕生日",
+      "ko": "月光菩薩聖誕",
+      "vi": "誕生菩薩月光"
+    },
+    "introductions": {
+      "zh-CN": "月光菩萨圣诞在八月十五。月光遍照菩萨为药师佛右胁侍，与日光菩萨同辅东方净琉璃世界。中秋月圆之夜礼月光，愿清凉智慧如月遍照身心。",
+      "zh-TW": "月光菩薩聖誕在八月十五。月光遍照菩薩為藥師佛右脅侍，與日光菩薩同輔東方淨琉璃世界。中秋月圓之夜禮月光，願清涼智慧如月遍照身心。",
+      "en": "Candraprabha Bodhisattva’s Birthday falls on the fifteenth of the eighth traditional month. Moonlight-Pervading Bodhisattva stands as Medicine Buddha’s right attendant, with Sunlight Bodhisattva aiding the Eastern Pure Lapis Lazuli World. On the full Mid-Autumn night, devotees honor Moonlight, wishing cool wisdom shine through body and mind like the moon.",
+      "ja": "月光菩薩の誕生日は八月十五日です。月光遍照菩薩は薬師仏の右の脇侍で、日光菩薩とともに東方浄瑠璃世界を輔けます。中秋の満月の夜に月光を礼し、清涼の智慧が月のごとく身心を遍く照らすことを願います。",
+      "ko": "월광보살 성탄은 팔월 보름입니다. 월광편조보살은 약사불의 오른쪽 협시로, 일광보살과 함께 동방 정유리세계를 돕습니다. 중추 보름밤 월광을 예하며, 청량한 지혜가 달처럼 몸과 마음을 두루 비추기를 빕니다.",
+      "vi": "Đản sinh Bồ-tát Nguyệt Quang nhằm rằm tháng Tám. Bồ-tát Nguyệt Quang Biến Chiếu là thị giả bên phải Dược Sư Phật, cùng Nhật Quang phụ trợ thế giới Tịnh Lưu Ly phương Đông. Đêm trăng tròn Trung thu lễ Nguyệt Quang, nguyện trí tuệ mát dịu như trăng chiếu khắp thân tâm."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Anandajoti Bhikkhu from Sadao, Thailand · CC BY 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "bd-randeng",
+    "traditionalMonth": 8,
+    "traditionalDay": 22,
+    "color": "#FFD60A",
+    "image": "/festivals/bd-randeng.webp",
+    "titles": {
+      "zh-CN": "燃灯古佛圣诞",
+      "zh-TW": "燃燈古佛聖誕",
+      "en": "Dipankara Buddha's Birthday",
+      "ja": "燃燈古仏の誕生日",
+      "ko": "연등고불 성탄",
+      "vi": "Đản sinh Nhiên Đăng Cổ Phật"
+    },
+    "hanzi": {
+      "zh-CN": "燃灯古佛圣诞",
+      "zh-TW": "燃燈古佛聖誕",
+      "en": "燃燈古佛聖誕",
+      "ja": "燃燈古仏誕生日",
+      "ko": "燃燈古佛聖誕",
+      "vi": "誕生燃燈古佛"
+    },
+    "introductions": {
+      "zh-CN": "燃灯古佛圣诞在八月廿二。燃灯佛为过去世佛，曾为释迦牟尼授记当来成佛。寺院是日礼古佛、诵本生因缘，思惟「灯灯相续」的法脉。秋夜一灯，照见因果相承。",
+      "zh-TW": "燃燈古佛聖誕在八月廿二。燃燈佛為過去世佛，曾為釋迦牟尼授記當來成佛。寺院是日禮古佛、誦本生因緣，思惟「燈燈相續」的法脈。秋夜一燈，照見因果相承。",
+      "en": "Dipankara Buddha’s Birthday falls on the twenty-second of the eighth traditional month. A Buddha of the past who prophesied Shakyamuni’s future Buddhahood, he is honored as temples recite birth-story causes and reflect on the Dharma lineage of “lamp after lamp.” One autumn-night lamp reveals cause and effect continuing.",
+      "ja": "燃燈古仏の誕生日は八月二十二日です。燃燈仏は過去世の仏で、釈迦牟尼に当来成仏の記別を授けました。寺院はこの日に古仏を礼し本生の因縁を誦し、「灯々相續」の法脈を思います。秋の夜の一灯が因果の相承を照らします。",
+      "ko": "연등고불 성탄은 팔월 스무이틀입니다. 연등불은 과거세 부처님으로 석가모니께 장차 성불하리라는 수기를 주셨습니다. 사찰은 이날 고불을 예하고 본생 인연을 읽으며 「등등상속」의 법맥을 생각합니다. 가을밤 한 등이 인과가 이어짐을 비춥니다.",
+      "vi": "Đản sinh Nhiên Đăng Cổ Phật nhằm hai mươi hai tháng Tám. Nhiên Đăng là vị Phật đời quá khứ, từng thọ ký Thích-ca sẽ thành Phật. Chùa lễ cổ Phật, tụng nhân duyên bản sinh, quán mạch pháp «đèn nối đèn». Một ngọn đèn đêm thu soi thấy nhân quả tương thừa."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Urluvlyfren · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "bd-guanyin-chujia",
+    "traditionalMonth": 9,
+    "traditionalDay": 19,
+    "color": "#BF5AF2",
+    "image": "/festivals/bd-guanyin-chujia.webp",
+    "titles": {
+      "zh-CN": "观世音菩萨出家日",
+      "zh-TW": "觀世音菩薩出家日",
+      "en": "Avalokitesvara's Renunciation Day",
+      "ja": "観世音菩薩の出家の日",
+      "ko": "관세음보살 출가일",
+      "vi": "Ngày Bồ-tát Quán Thế Âm xuất gia"
+    },
+    "hanzi": {
+      "zh-CN": "观世音菩萨出家日",
+      "zh-TW": "觀世音菩薩出家日",
+      "en": "觀世音菩薩出家日",
+      "ja": "観世音菩薩出家日",
+      "ko": "觀世音菩薩出家日",
+      "vi": "𣈜菩薩觀世音出家"
+    },
+    "introductions": {
+      "zh-CN": "观世音菩萨出家日在九月十九，为观音三大香会之三。寺院礼忏、持大悲咒，纪念菩萨舍俗求道的初心。秋深香火，把出离心与慈悲愿一并提起。",
+      "zh-TW": "觀世音菩薩出家日在九月十九，為觀音三大香會之三。寺院禮懺、持大悲咒，紀念菩薩捨俗求道的初心。秋深香火，把出離心與慈悲願一併提起。",
+      "en": "Avalokitesvara’s Renunciation Day falls on the nineteenth of the ninth traditional month, the third of Guanyin’s three great incense festivals. Temples repent and recite the Great Compassion mantra, recalling the Bodhisattva’s first resolve to leave worldly life for the Way. Deep-autumn incense lifts both renunciation and the vow of compassion together.",
+      "ja": "観世音菩薩の出家の日は九月十九日で、観音三大香会の第三です。寺院は礼懺し大悲咒を持して、菩薩が俗を捨て求道した初心を記念します。深い秋の香が、出離の心と慈悲の願をともに掲げます。",
+      "ko": "관세음보살 출가일은 구월 열아흐렛날로, 관음 삼대 향회의 셋째입니다. 사찰은 예참하고 대비주를 지니며, 보살이 세속을 버리고 도를 구한 초심을 기립니다. 깊은 가을 향불이 출리심과 자비원을 함께 들어 올립니다.",
+      "vi": "Ngày Bồ-tát Quán Thế Âm xuất gia nhằm mười chín tháng Chín, hội hương Quán Âm thứ ba. Chùa lễ sám, trì chú Đại Bi, tưởng niệm sơ tâm Bồ-tát bỏ tục cầu đạo. Hương sâu thu nâng cùng tâm xuất ly và nguyện từ bi."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Photo Dharma from Sadao, Thailand · CC BY 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "bd-yaoshi",
+    "traditionalMonth": 9,
+    "traditionalDay": 30,
+    "color": "#30D158",
+    "image": "/festivals/bd-yaoshi.webp",
+    "titles": {
+      "zh-CN": "药师佛圣诞",
+      "zh-TW": "藥師佛聖誕",
+      "en": "Medicine Buddha's Birthday",
+      "ja": "薬師仏の誕生日",
+      "ko": "약사불 성탄",
+      "vi": "Đản sinh Dược Sư Phật"
+    },
+    "hanzi": {
+      "zh-CN": "药师佛圣诞",
+      "zh-TW": "藥師佛聖誕",
+      "en": "藥師佛聖誕",
+      "ja": "薬師仏誕生日",
+      "ko": "藥師佛聖誕",
+      "vi": "誕生藥師佛"
+    },
+    "introductions": {
+      "zh-CN": "药师佛圣诞在九月最后一天：小月廿九、大月三十。药师琉璃光如来为东方净琉璃世界教主，十二大愿消灾延寿。寺院诵《药师经》、放生祈福，愿身心无病、寿命安稳。",
+      "zh-TW": "藥師佛聖誕在九月最後一天：小月廿九、大月三十。藥師琉璃光如來為東方淨琉璃世界教主，十二大願消災延壽。寺院誦《藥師經》、放生祈福，願身心無病、壽命安穩。",
+      "en": "Medicine Buddha’s Birthday falls on the last day of the ninth traditional month — the twenty-ninth in a short month, the thirtieth in a long one. Bhaisajyaguru, lord of the Eastern Pure Lapis Lazuli World, made twelve great vows to dispel calamity and lengthen life. Temples recite the Medicine Buddha Sutra and free animals, wishing body and mind free of illness and a stable lifespan.",
+      "ja": "薬師仏の誕生日は九月の末日で、小の月は二十九日、大の月は三十日です。薬師瑠璃光如来は東方浄瑠璃世界の教主で、十二の大願により災を消し寿を延ばします。寺院は『薬師経』を誦し放生して祈り、身心の無病と寿命の安穏を願います。",
+      "ko": "약사불 성탄은 구월 마지막 날로, 작은달이면 스무아흐레·큰달이면 서른입니다. 약사유리광여래는 동방 정유리세계의 교주로, 십이대원으로 재앙을 없애고 수명을 늘립니다. 사찰은 『약사경』을 읽고 방생하며, 몸과 마음에 병 없고 수명이 편안하기를 빕니다.",
+      "vi": "Đản sinh Dược Sư Phật nhằm ngày cuối tháng Chín: tháng thiếu hai mươi chín, tháng đủ ba mươi. Dược Sư Lưu Ly Quang Như Lai là giáo chủ thế giới Tịnh Lưu Ly phương Đông, mười hai đại nguyện tiêu tai kéo dài thọ. Chùa tụng kinh Dược Sư, phóng sinh cầu phúc, nguyện thân tâm không bệnh, thọ mạng an ổn."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {
+      "lastDayOfMonth": 9
+    },
+    "imageCredit": "Huangdan2060 · CC BY 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "bd-damo",
+    "traditionalMonth": 10,
+    "traditionalDay": 5,
+    "color": "#FF9F0A",
+    "image": "/festivals/bd-damo.webp",
+    "titles": {
+      "zh-CN": "达摩祖师圣诞",
+      "zh-TW": "達摩祖師聖誕",
+      "en": "Bodhidharma's Birthday",
+      "ja": "達磨祖師の誕生日",
+      "ko": "달마조사 성탄",
+      "vi": "Đản sinh Tổ sư Đạt-ma"
+    },
+    "hanzi": {
+      "zh-CN": "达摩祖师圣诞",
+      "zh-TW": "達摩祖師聖誕",
+      "en": "達摩祖師聖誕",
+      "ja": "達磨祖師誕生日",
+      "ko": "達摩祖師聖誕",
+      "vi": "誕生祖師達摩"
+    },
+    "introductions": {
+      "zh-CN": "达摩祖师圣诞在十月初五。菩提达摩为东土禅宗初祖，一苇渡江、面壁九年的传说深入人心。少林等道场是日礼祖，缅怀「不立文字、直指人心」的宗风。",
+      "zh-TW": "達摩祖師聖誕在十月初五。菩提達摩為東土禪宗初祖，一葦渡江、面壁九年的傳說深入人心。少林等道場是日禮祖，緬懷「不立文字、直指人心」的宗風。",
+      "en": "Bodhidharma’s Birthday falls on the fifth of the tenth traditional month. First patriarch of Chan in the East, his crossing the river on a reed and nine years facing a wall remain beloved lore. At Shaolin and other seats, devotees honor the patriarch and recall “not relying on words, pointing directly at the mind.”",
+      "ja": "達磨祖師の誕生日は十月五日です。菩提達磨は東土禅宗の初祖で、一葦渡江や面壁九年の伝えが人々の心に残ります。少林などの道場はこの日に祖を礼し、「文字を立てず、心を直指する」宗風を偲びます。",
+      "ko": "달마조사 성탄은 시월 초닷새입니다. 보티달마는 동토 선종 초조로, 갈대 하나로 강을 건너고 면벽 구년의 전설이 깊이 전해집니다. 소림 등 도량은 이날 조를 예하며 「문자에 의지하지 않고 마음을 곧장 가리킨다」는 종풍을 기립니다.",
+      "vi": "Đản sinh Tổ sư Đạt-ma nhằm mùng năm tháng Mười. Bồ-đề Đạt-ma là sơ tổ Thiền Đông độ; chuyện một cọng lau qua sông, chín năm diện bích sâu trong lòng người. Thiếu Lâm và các đạo tràng lễ tổ, ôn lại tông phong «bất lập văn tự, trực chỉ nhân tâm»."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Jiulongtang · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "bd-amituo",
+    "traditionalMonth": 11,
+    "traditionalDay": 17,
+    "color": "#FFD60A",
+    "image": "/festivals/bd-amituo.webp",
+    "titles": {
+      "zh-CN": "阿弥陀佛圣诞",
+      "zh-TW": "阿彌陀佛聖誕",
+      "en": "Amitabha Buddha's Birthday",
+      "ja": "阿弥陀仏の誕生日",
+      "ko": "아미타불 성탄",
+      "vi": "Đản sinh A-di-đà Phật"
+    },
+    "hanzi": {
+      "zh-CN": "阿弥陀佛圣诞",
+      "zh-TW": "阿彌陀佛聖誕",
+      "en": "阿彌陀佛聖誕",
+      "ja": "阿弥陀仏誕生日",
+      "ko": "阿彌陀佛聖誕",
+      "vi": "誕生阿彌陀佛"
+    },
+    "introductions": {
+      "zh-CN": "阿弥陀佛圣诞在十一月十七。阿弥陀为西方极乐世界教主，净土宗于此日启建佛七等盛大法会，专持名号求往生。冬日佛号声中，把「南无阿弥陀佛」诵成回家的路。",
+      "zh-TW": "阿彌陀佛聖誕在十一月十七。阿彌陀為西方極樂世界教主，淨土宗於此日啟建佛七等盛大法會，專持名號求往生。冬日佛號聲中，把「南無阿彌陀佛」誦成回家的路。",
+      "en": "Amitabha Buddha’s Birthday falls on the seventeenth of the eleventh traditional month. Lord of the Western Land of Bliss, Pure Land temples open seven-day Buddha-recitation assemblies and hold the Name for rebirth. In winter’s chanting of the Buddha’s name, “Homage to Amitabha Buddha” becomes the road home.",
+      "ja": "阿弥陀仏の誕生日は十一月十七日です。阿弥陀は西方極楽世界の教主で、浄土の寺はこの日に仏七などの盛大な法会を開き、名号を専ら持して往生を求めます。冬の仏号の声の中で、「南無阿弥陀仏」を帰る道に誦します。",
+      "ko": "아미타불 성탄은 십일월 열이렛날입니다. 아미타는 서방극락세계 교주로, 정토 사찰은 이날 불칠 등 성대한 법회를 열어 명호를 오로지 지니며 왕생을 구합니다. 겨울 불호 소리 속에 「나무아미타불」을 집으로 가는 길로 외웁니다.",
+      "vi": "Đản sinh A-di-đà Phật nhằm mười bảy tháng Mười Một. A-di-đà là giáo chủ thế giới Cực Lạc phương Tây; tông Tịnh độ mở Phật thất và pháp hội lớn, chuyên trì danh hiệu cầu vãng sinh. Trong tiếng hồng danh mùa đông, «Nam-mô A-di-đà Phật» thành đường về nhà."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Daderot · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "bd-riguang",
+    "traditionalMonth": 11,
+    "traditionalDay": 19,
+    "color": "#FF9F0A",
+    "image": "/festivals/bd-riguang.webp",
+    "titles": {
+      "zh-CN": "日光菩萨圣诞",
+      "zh-TW": "日光菩薩聖誕",
+      "en": "Suryaprabha Bodhisattva's Birthday",
+      "ja": "日光菩薩の誕生日",
+      "ko": "일광보살 성탄",
+      "vi": "Đản sinh Bồ-tát Nhật Quang"
+    },
+    "hanzi": {
+      "zh-CN": "日光菩萨圣诞",
+      "zh-TW": "日光菩薩聖誕",
+      "en": "日光菩薩聖誕",
+      "ja": "日光菩薩誕生日",
+      "ko": "日光菩薩聖誕",
+      "vi": "誕生菩薩日光"
+    },
+    "introductions": {
+      "zh-CN": "日光菩萨圣诞在十一月十九。日光遍照菩萨为药师佛左胁侍，与月光菩萨同辅药师净土。冬阳初升时礼日光，愿智慧光明驱散身心暗翳。",
+      "zh-TW": "日光菩薩聖誕在十一月十九。日光遍照菩薩為藥師佛左脅侍，與月光菩薩同輔藥師淨土。冬陽初升時禮日光，願智慧光明驅散身心暗翳。",
+      "en": "Suryaprabha Bodhisattva’s Birthday falls on the nineteenth of the eleventh traditional month. Sunlight-Pervading Bodhisattva stands as Medicine Buddha’s left attendant, with Moonlight Bodhisattva aiding the Medicine Buddha’s pure land. At winter sunrise, devotees honor Sunlight, wishing wisdom’s radiance clear the shadows of body and mind.",
+      "ja": "日光菩薩の誕生日は十一月十九日です。日光遍照菩薩は薬師仏の左の脇侍で、月光菩薩とともに薬師の浄土を輔けます。冬の陽が昇るころに日光を礼し、智慧の光明が身心の闇を払うことを願います。",
+      "ko": "일광보살 성탄은 십일월 열아흐렛날입니다. 일광편조보살은 약사불의 왼쪽 협시로, 월광보살과 함께 약사 정토를 돕습니다. 겨울 해가 뜰 때 일광을 예하며, 지혜의 광명이 몸과 마음의 어둠을 걷기를 빕니다.",
+      "vi": "Đản sinh Bồ-tát Nhật Quang nhằm mười chín tháng Mười Một. Bồ-tát Nhật Quang Biến Chiếu là thị giả bên trái Dược Sư Phật, cùng Nguyệt Quang phụ trợ Tịnh độ Dược Sư. Lúc nắng đông vừa lên lễ Nhật Quang, nguyện ánh sáng trí tuệ xua bóng tối thân tâm."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Anonymous · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "bd-chengdao",
+    "traditionalMonth": 12,
+    "traditionalDay": 8,
+    "color": "#AF52DE",
+    "image": "/festivals/bd-chengdao.webp",
+    "titles": {
+      "zh-CN": "释迦牟尼佛成道日",
+      "zh-TW": "釋迦牟尼佛成道日",
+      "en": "Shakyamuni Buddha's Enlightenment Day",
+      "ja": "釈迦牟尼仏の成道の日",
+      "ko": "석가모니불 성도일",
+      "vi": "Ngày Đức Phật Thích-ca thành đạo"
+    },
+    "hanzi": {
+      "zh-CN": "释迦牟尼佛成道日",
+      "zh-TW": "釋迦牟尼佛成道日",
+      "en": "釋迦牟尼佛成道日",
+      "ja": "釈迦牟尼仏成道日",
+      "ko": "釋迦牟尼佛成道日",
+      "vi": "𣈜釋迦牟尼佛成道"
+    },
+    "introductions": {
+      "zh-CN": "释迦牟尼佛成道日在腊月初八，又称法宝节。佛陀夜睹明星悟道，寺院熬施腊八粥，纪念苦行后受乳糜、证得正觉。寒冬一碗热粥，把成道的喜悦分给邻里。",
+      "zh-TW": "釋迦牟尼佛成道日在臘月初八，又稱法寶節。佛陀夜睹明星悟道，寺院熬施臘八粥，紀念苦行後受乳糜、證得正覺。寒冬一碗熱粥，把成道的喜悅分給鄰里。",
+      "en": "Shakyamuni Buddha’s Enlightenment Day falls on the eighth of the twelfth traditional month, also called Dharma Treasure Day. The Buddha awakened on seeing the morning star; temples cook and share Laba porridge, recalling milk-rice after austerities and the attainment of right awakening. One hot bowl in deep winter shares the joy of enlightenment with neighbors.",
+      "ja": "釈迦牟尼仏の成道の日は十二月八日で、法宝節とも呼ばれます。仏陀は夜に明星を見て悟り、寺院は臘八粥を煮て施し、苦行ののち乳糜を受け正覚を証したことを記念します。寒冬の一碗の熱い粥が、成道の喜びを隣りに分けます。",
+      "ko": "석가모니불 성도일은 섣달 초파일로, 법보절이라고도 합니다. 부처님께서 밤에 밝은 별을 보고 깨달으셨고, 사찰은 납팔죽을 쑤어 나누며 고행 뒤 유미를 받고 정각을 증득한 일을 기립니다. 한겨울 한 그릇 뜨거운 죽이 성도의 기쁨을 이웃과 나눕니다.",
+      "vi": "Ngày Đức Phật Thích-ca thành đạo nhằm mùng tám tháng Chạp, còn gọi Pháp bảo tiết. Đức Phật đêm thấy sao mai ngộ đạo; chùa nấu cháo Lạp bát bố thí, tưởng niệm sau khổ hạnh nhận sữa đặc, chứng chính giác. Một bát cháo nóng giữa đông chia vui thành đạo với xóm giềng."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Chun Xia · CC BY 2.0 · Wikimedia Commons"
+  }
+]
