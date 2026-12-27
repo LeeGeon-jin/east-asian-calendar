@@ -1,0 +1,832 @@
+[
+  {
+    "id": "mt-jieshen",
+    "traditionalMonth": 1,
+    "traditionalDay": 4,
+    "color": "#FF453A",
+    "image": "/festivals/mt-jieshen.webp",
+    "titles": {
+      "zh-CN": "接神日",
+      "zh-TW": "接神日",
+      "en": "Welcoming the Gods",
+      "ja": "接神日",
+      "ko": "접신일",
+      "vi": "Ngày đón thần"
+    },
+    "hanzi": {
+      "zh-CN": "接神日",
+      "zh-TW": "接神日",
+      "en": "接神日",
+      "ja": "接神日",
+      "ko": "接神日",
+      "vi": "𣈜接神"
+    },
+    "introductions": {
+      "zh-CN": "接神日在正月初四。闽台俗语「送神早，接神迟」：腊月廿四送灶君与诸神上天后，初四迎神重返人间。家家开庙门、上香安座，把年节的敬意接到家宅与店肆。",
+      "zh-TW": "接神日在正月初四。閩台俗語「送神早，接神遲」：臘月廿四送灶君與眾神上天後，初四迎神重返人間。家家開廟門、上香安座，把年節的敬意接到家宅與店肆。",
+      "en": "Welcoming the Gods falls on the fourth of the first traditional month. Minnan–Taiwan custom says “send the gods early, welcome them late”: after the twelfth-month send-off, deities return on this day. Homes and shops open shrines, offer incense, and reseat the gods so New Year reverence comes home.",
+      "ja": "接神日は正月四日。閩台では「送神は早く、迎神は遅く」といい、十二月二十四日に竈君と諸神を送ったあと、この日に神を再び迎えます。家々は廟を開き香を上げ神座を整え、歳首の敬意を家と店に戻します。",
+      "ko": "접신일은 정월 초나흘입니다. 민대에서는 「송신은 일찍, 접신은 늦게」라 하여, 섣달 스무나흘 송신 뒤 이 날 신을 다시 맞이합니다. 집집마다 사당을 열고 향을 올려 신위를 안치하며 세수의 공경을 집과 점포로 돌립니다.",
+      "vi": "Ngày đón thần nhằm mùng bốn tháng Giêng. Tục Mân–Đài nói «tiễn thần sớm, đón thần muộn»: sau tiễn Táo Quân và chư thần tháng Chạp, hôm này đón thần trở lại. Nhà nhà mở cửa miếu, dâng hương an tọa, đưa lòng kính năm mới về nhà và cửa hàng."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "storyvillegirl · CC BY-SA 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "mt-qingshui",
+    "traditionalMonth": 1,
+    "traditionalDay": 6,
+    "color": "#0A84FF",
+    "image": "/festivals/mt-qingshui.webp",
+    "titles": {
+      "zh-CN": "清水祖师诞",
+      "zh-TW": "清水祖師誕",
+      "en": "Birthday of Qingshui Zushi",
+      "ja": "清水祖師誕",
+      "ko": "청수조사탄",
+      "vi": "Đản Tổ Sư Thanh Thủy"
+    },
+    "hanzi": {
+      "zh-CN": "清水祖师诞",
+      "zh-TW": "清水祖師誕",
+      "en": "清水祖師誕",
+      "ja": "清水祖師誕",
+      "ko": "清水祖師誕",
+      "vi": "誕清水祖師"
+    },
+    "introductions": {
+      "zh-CN": "正月初六恭祝清水祖师诞辰。信仰源于泉州安溪清水岩，盛行台湾三峡祖师庙等地；漳州同日亦多庆三平祖师诞。原乡守护神出巡、演戏酬神，把安溪香火接到闽台两岸。",
+      "zh-TW": "正月初六恭祝清水祖師誕辰。信仰源於泉州安溪清水岩，盛行臺灣三峽祖師廟等地；漳州同日亦多慶三平祖師誕。原鄉守護神出巡、演戲酬神，把安溪香火接到閩台兩岸。",
+      "en": "The sixth of the first traditional month honors Qingshui Zushi, whose cult rose from Anxi’s Qingshuiyan in Quanzhou and thrives at Sanxia Zushi Temple in Taiwan; Zhangzhou often marks Sanping Zushi the same day. Processions and opera thank the ancestral guardian, linking Anxi incense across the strait.",
+      "ja": "正月六日は清水祖師の誕辰です。信仰は泉州安渓の清水岩に発し、台湾三峡の祖師廟などで盛んで、漳州では同日に三平祖師を祝うことも多いです。原郷の守護神が出巡し芝居で報い、安渓の香火を閩台につなぎます。",
+      "ko": "정월 초엿새는 청수조사 탄신입니다. 신앙은 천주 안계 청수암에서 일어나 대만 삼협 조사묘 등에서 성하며, 장주에서는 같은 날 삼평조사를 경하하기도 합니다. 고향 수호신이 순행하고 연희로 보답하여 안계의 향화를 민대 양안에 잇습니다.",
+      "vi": "Mùng sáu tháng Giêng kính đản Tổ Sư Thanh Thủy. Tín ngưỡng khởi từ Thanh Thủy Nham An Khê (Tuyền Châu), thịnh ở Tổ Sư miếu Tam Hiệp (Đài Loan); Chương Châu cùng ngày cũng thường mừng Tổ Sư Tam Bình. Thần hộ nguyên hương xuất tuần, diễn tuồng đáp thần, nối hương hỏa An Khê sang hai bờ Mân–Đài."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Sanxia Qingshui Zushi Temple.jpg · Wikimedia Commons"
+  },
+  {
+    "id": "mt-tiangong",
+    "traditionalMonth": 1,
+    "traditionalDay": 9,
+    "color": "#FFD60A",
+    "image": "/festivals/mt-tiangong.webp",
+    "titles": {
+      "zh-CN": "天公生",
+      "zh-TW": "天公生",
+      "en": "Birthday of the Jade Emperor",
+      "ja": "天公生",
+      "ko": "천공생",
+      "vi": "Sinh nhật Ngọc Hoàng"
+    },
+    "hanzi": {
+      "zh-CN": "天公生",
+      "zh-TW": "天公生",
+      "en": "天公生",
+      "ja": "天公生",
+      "ko": "天公生",
+      "vi": "生天公"
+    },
+    "introductions": {
+      "zh-CN": "天公生在正月初九，是闽台全年最隆重的祭天大典。初八夜子时前后设上下两桌，摆甘蔗、斋果，拜玉皇上帝，放鞭炮。一年之计，把对苍天的敬意写进开门的日子。",
+      "zh-TW": "天公生在正月初九，是閩台全年最隆重的祭天大典。初八夜子時前後設上下兩桌，擺甘蔗、齋果，拜玉皇上帝，放鞭炮。一年之計，把對蒼天的敬意寫進開門的日子。",
+      "en": "The Jade Emperor’s birthday on the ninth of the first traditional month is Minnan–Taiwan’s grandest Heaven rite. Around midnight after the eighth, families set upper and lower offering tables with sugarcane and fruit, bow to the Jade Emperor, and set off firecrackers. Plans for the year open with reverence for Heaven.",
+      "ja": "天公生は正月九日で、閩台一年で最も荘厳な祭天です。初八の夜、子の刻前後に上下二卓を設け、甘蔗と斎果を供えて玉皇上帝を拝み、爆竹を鳴らします。一年の計は、天への敬意とともに歳始めに記されます。",
+      "ko": "천공생은 정월 초아흐레로, 민대에서 한 해 가장 장엄한 제천입니다. 초여드렛날 밤 자시 전후로 상하 두 상을 차리고 사탕수수·재과를 올려 옥황상제를 배알하며 폭죽을 터뜨립니다. 한 해의 계획이 하늘에 대한 공경과 함께 세수에 적힙니다.",
+      "vi": "Sinh nhật Ngọc Hoàng nhằm mùng chín tháng Giêng — đại lễ tế trời trang trọng nhất năm ở Mân–Đài. Đêm mùng tám khoảng giờ Tý bày hai bàn trên dưới, cúng mía và trái chay, bái Ngọc Hoàng Thượng Đế, đốt pháo. Kế cả năm ghi lòng kính trời vào ngày mở cửa."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Anonymous · Public domain · Wikimedia Commons"
+  },
+  {
+    "id": "mt-yuanxiao",
+    "traditionalMonth": 1,
+    "traditionalDay": 15,
+    "color": "#FF9F0A",
+    "image": "/festivals/mt-yuanxiao.webp",
+    "titles": {
+      "zh-CN": "闽台元宵",
+      "zh-TW": "閩台元宵",
+      "en": "Minnan–Taiwan Lantern Festival",
+      "ja": "閩台元宵",
+      "ko": "민대원소",
+      "vi": "Nguyên tiêu Mân–Đài"
+    },
+    "hanzi": {
+      "zh-CN": "闽台元宵",
+      "zh-TW": "閩台元宵",
+      "en": "閩台元宵",
+      "ja": "閩台元宵",
+      "ko": "閩臺元宵",
+      "vi": "元宵閩臺"
+    },
+    "introductions": {
+      "zh-CN": "正月十五闽台元宵，上元祭天官。平溪放天灯、台南盐水蜂炮、台东炮轰寒单爷、澎湖乞龟等盛景并起，灯火与炮声把上元夜写成两岸共赏的热闹。",
+      "zh-TW": "正月十五閩台元宵，上元祭天官。平溪放天燈、臺南鹽水蜂炮、臺東炮轟寒單爺、澎湖乞龜等盛景並起，燈火與炮聲把上元夜寫成兩岸共賞的熱鬧。",
+      "en": "On the fifteenth of the first traditional month, Minnan–Taiwan marks Shangyuan with offerings to the Heaven Official. Pingxi sky lanterns, Yanshui beehive fireworks in Tainan, Handan Yeh rites in Taitung, and Penghu turtle-begging rise together — lamps and firecrackers fill the night across both shores.",
+      "ja": "正月十五日の閩台元宵は上元に天官を祭ります。平渓の天灯、台南塩水の蜂炮、台東の寒単爺、澎湖の乞亀などが並び立ち、灯火と爆竹が上元の夜を両岸の賑わいにします。",
+      "ko": "정월 보름 민대원소는 상원에 천관을 제사합니다. 평계 천등, 대남 염수 봉포, 대동 한단야, 팽호 걸귀 등 성경이 함께 일어나, 등불과 포성이 상원밤을 양안의 흥성함으로 만듭니다.",
+      "vi": "Rằm tháng Giêng Nguyên tiêu Mân–Đài tế Thiên Quan. Thả đèn trời Bình Khê, pháo ong Diêm Thủy (Đài Nam), lễ Hàn Đơn Gia (Đài Đông), khất quy Bành Hồ… đèn lửa và tiếng pháo viết đêm Thượng Nguyên thành hội vui hai bờ."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Wei-Te Wong · CC BY 2.0 · Wikimedia Commons"
+  },
+  {
+    "id": "mt-touya",
+    "traditionalMonth": 2,
+    "traditionalDay": 2,
+    "color": "#AC8E68",
+    "image": "/festivals/mt-touya.webp",
+    "titles": {
+      "zh-CN": "头牙·土地公生",
+      "zh-TW": "頭牙·土地公生",
+      "en": "First Ya · Earth God Birthday",
+      "ja": "頭牙・土地公生",
+      "ko": "두아·토지공생",
+      "vi": "Đầu Nha · Sinh nhật Thổ Địa"
+    },
+    "hanzi": {
+      "zh-CN": "头牙·土地公生",
+      "zh-TW": "頭牙·土地公生",
+      "en": "頭牙·土地公生",
+      "ja": "頭牙・土地公生",
+      "ko": "頭牙·土地公生",
+      "vi": "頭牙·生土地公"
+    },
+    "introductions": {
+      "zh-CN": "二月初二头牙，亦是土地公生，闽台「做牙」之始。祭拜福德正神，供麻糬粘土地公胡子，商家多摆春酒。牙祭开年，把对土地与生意的祈愿放上案桌。",
+      "zh-TW": "二月初二頭牙，亦是土地公生，閩台「做牙」之始。祭拜福德正神，供麻糬粘土地公鬍子，商家多擺春酒。牙祭開年，把對土地與生意的祈願放上案桌。",
+      "en": "The second of the second traditional month is First Ya and the Earth God’s birthday, opening Minnan–Taiwan’s “doing ya” cycle. Families honor Fude Zhengshen with sticky rice cakes that “glue” his beard; shops often host spring banquets. The year’s first ya sets hopes for land and trade on the altar.",
+      "ja": "二月二日の頭牙は土地公生でもあり、閩台の「做牙」の始まりです。福徳正神を祀り、麻糬で土地公の鬚を粘らせ、商家は春酒を催すことが多いです。年初めの牙祭が、土地と商売の願いを案に載せます。",
+      "ko": "이월 초이틀 두아는 토지공생이기도 하며, 민대 「작아」의 시작입니다. 복덕정신을 제사하고 찰떡으로 토지공 수염을 붙이며, 상가는 흔히 춘주를 베풉니다. 한 해 첫 아제가 토지와 생업의 바람을 상 위에 올립니다.",
+      "vi": "Mùng hai tháng Hai Đầu Nha cũng là sinh nhật Thổ Địa — mở đầu «làm Nha» ở Mân–Đài. Tế Phúc Đức Chính Thần, cúng bánh nếp dính râu Thổ Địa; thương gia thường đãi rượu xuân. Nha tế đầu năm đặt nguyện thổ địa và làm ăn lên án."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Outlookxp · CC BY 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "mt-kaizhang",
+    "traditionalMonth": 2,
+    "traditionalDay": 15,
+    "color": "#BF5AF2",
+    "image": "/festivals/mt-kaizhang.webp",
+    "titles": {
+      "zh-CN": "开漳圣王诞",
+      "zh-TW": "開漳聖王誕",
+      "en": "Birthday of the Zhangzhou Pioneer King",
+      "ja": "開漳聖王誕",
+      "ko": "개장성왕탄",
+      "vi": "Đản Thánh Vương Khai Chương"
+    },
+    "hanzi": {
+      "zh-CN": "开漳圣王诞",
+      "zh-TW": "開漳聖王誕",
+      "en": "開漳聖王誕",
+      "ja": "開漳聖王誕",
+      "ko": "開漳聖王誕",
+      "vi": "誕開漳聖王"
+    },
+    "introductions": {
+      "zh-CN": "二月十五恭祝唐代开漳首任刺史陈元光诞辰。漳州及台湾漳籍聚落盛大迎神赛会，部分庙宇于二月十六并庆。开漳圣王护境，把原乡开拓的记忆写成春日香火。",
+      "zh-TW": "二月十五恭祝唐代開漳首任刺史陳元光誕辰。漳州及臺灣漳籍聚落盛大迎神賽會，部分廟宇於二月十六並慶。開漳聖王護境，把原鄉開拓的記憶寫成春日香火。",
+      "en": "The fifteenth of the second traditional month honors Chen Yuanguang, Tang-era first prefect who opened Zhangzhou. Zhangzhou and Taiwan’s Zhangzhou-lineage villages hold grand processions; some temples also celebrate on the sixteenth. The Pioneer King guards the land and turns ancestral pioneering into spring incense.",
+      "ja": "二月十五日は唐の開漳初代刺史・陳元光の誕辰です。漳州と台湾の漳州系集落で盛大な迎神賽会があり、一部の廟は十六日も祝います。開漳聖王が境を護り、原郷開拓の記憶を春の香火にします。",
+      "ko": "이월 보름은 당대 개장 초대 자사 진원광의 탄신입니다. 장주와 대만 장주계 취락에서 성대한 영신 사회가 열리며, 일부 묘는 십육일도 함께 경하합니다. 개장성왕이 경계를 지켜, 고향 개척의 기억을 봄 향화로 적습니다.",
+      "vi": "Rằm tháng Hai kính đản Trần Nguyên Quang — thứ sử khai Chương đầu đời Đường. Chương Châu và tụ lạc gốc Chương ở Đài Loan tổ chức nghênh thần đại hội; một số miếu cũng mừng ngày mười sáu. Thánh Vương Khai Chương hộ cảnh, ghi ký ức khai phá nguyên hương thành hương hỏa mùa xuân."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "四張犁開漳聖王廟 11.jpg · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "mt-guangze-spring",
+    "traditionalMonth": 2,
+    "traditionalDay": 22,
+    "color": "#AF52DE",
+    "image": "/festivals/mt-guangze-spring.webp",
+    "titles": {
+      "zh-CN": "广泽尊王诞",
+      "zh-TW": "廣澤尊王誕",
+      "en": "Birthday of Guangze Zunwang",
+      "ja": "廣澤尊王誕",
+      "ko": "광택존왕탄",
+      "vi": "Đản Quảng Trạch Tôn Vương"
+    },
+    "hanzi": {
+      "zh-CN": "广泽尊王诞",
+      "zh-TW": "廣澤尊王誕",
+      "en": "廣澤尊王誕",
+      "ja": "廣澤尊王誕",
+      "ko": "廣澤尊王誕",
+      "vi": "誕廣澤尊王"
+    },
+    "introductions": {
+      "zh-CN": "二月廿二恭祝广泽尊王诞辰。泉州郭圣王信仰遍布闽台，台南西罗殿等香火极盛。春祀酬神，把忠孝护民的传说接到乡庙戏台。",
+      "zh-TW": "二月廿二恭祝廣澤尊王誕辰。泉州郭聖王信仰遍布閩台，臺南西羅殿等香火極盛。春祀酬神，把忠孝護民的傳說接到鄉廟戲臺。",
+      "en": "The twenty-second of the second traditional month honors Guangze Zunwang. The Quanzhou Guo Shengwang cult spans Minnan–Taiwan; Tainan’s Xiluo Hall and kindred temples burn bright with incense. Spring rites thank the god and bring loyalty-and-filial legends onto the village stage.",
+      "ja": "二月二十二日は廣澤尊王の誕辰です。泉州の郭聖王信仰は閩台に広がり、台南の西羅殿など香火が極めて盛んです。春祀で報い、忠孝護民の伝承を郷廟の舞台に下ろします。",
+      "ko": "이월 스무사이틀은 광택존왕 탄신입니다. 천주 곽성왕 신앙이 민대에 퍼져 대남 서로전 등 향화가 극성합니다. 춘사로 보답하여 충효 호민의 전설을 마을 사당 무대에 올립니다.",
+      "vi": "Hai mươi hai tháng Hai kính đản Quảng Trạch Tôn Vương. Tín ngưỡng Quách Thánh Vương Tuyền Châu phủ Mân–Đài; Tây La Điện (Đài Nam) hương hỏa cực thịnh. Xuân tự đáp thần, đưa truyền thuyết trung hiếu hộ dân lên sân khấu miếu làng."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "全臺永華宮奉祀開基廣澤尊王.jpg · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "mt-baosheng",
+    "traditionalMonth": 3,
+    "traditionalDay": 15,
+    "color": "#30D158",
+    "image": "/festivals/mt-baosheng.webp",
+    "titles": {
+      "zh-CN": "保生大帝诞",
+      "zh-TW": "保生大帝誕",
+      "en": "Birthday of Baosheng Dadi",
+      "ja": "保生大帝誕",
+      "ko": "보생대제탄",
+      "vi": "Đản Bảo Sinh Đại Đế"
+    },
+    "hanzi": {
+      "zh-CN": "保生大帝诞",
+      "zh-TW": "保生大帝誕",
+      "en": "保生大帝誕",
+      "ja": "保生大帝誕",
+      "ko": "保生大帝誕",
+      "vi": "誕保生大帝"
+    },
+    "introductions": {
+      "zh-CN": "三月十五大道公生，恭祝医神吴夲诞辰。信仰发源于漳泉白礁、青礁慈济宫，是闽台最核心的地方主神之一。乡庙请香求药签，把济世护生的心意写进春深。",
+      "zh-TW": "三月十五大道公生，恭祝醫神吳夲誕辰。信仰發源於漳泉白礁、青礁慈濟宮，是閩台最核心的地方主神之一。鄉廟請香求藥籤，把濟世護生的心意寫進春深。",
+      "en": "The fifteenth of the third traditional month is the Great Dao Lord’s birthday, honoring physician-deity Wu Tao. The cult rose from Baijiao and Qingjiao Ciji temples in Zhang–Quan and remains a core local lord across Minnan–Taiwan. Villages seek incense and medicine lots, writing healing compassion into late spring.",
+      "ja": "三月十五日は大道公生で、医神・呉夲の誕辰です。信仰は漳泉の白礁・青礁慈済宮に発し、閩台で最も中核の地方主神の一つです。郷廟で香を請い薬籤を求め、済世護生の心を深い春に記します。",
+      "ko": "삼월 보름은 대도공생으로, 의신 오본의 탄신입니다. 신앙은 장·천 백초·청초 자제공에서 일어나 민대의 핵심 지방 주신 중 하나입니다. 마을 사당에서 향을 청하고 약괘를 구하며, 제세호생의 마음을 깊은 봄에 적습니다.",
+      "vi": "Rằm tháng Ba Đại Đạo Công sinh — kính đản y thần Ngô Bổn. Tín ngưỡng khởi từ Từ Tế cung Bạch Tiều, Thanh Tiều (Chương–Tuyền), là một trong những chủ thần địa phương cốt lõi Mân–Đài. Miếu làng thỉnh hương xin thẻ thuốc, ghi lòng tế thế hộ sinh vào cuối xuân."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "學甲慈濟宮.jpg · Wikimedia Commons"
+  },
+  {
+    "id": "mt-zhusheng",
+    "traditionalMonth": 3,
+    "traditionalDay": 20,
+    "color": "#FF375F",
+    "image": "/festivals/mt-zhusheng.webp",
+    "titles": {
+      "zh-CN": "注生娘娘诞",
+      "zh-TW": "注生娘娘誕",
+      "en": "Birthday of the Birth Goddess",
+      "ja": "注生娘娘誕",
+      "ko": "주생낭낭탄",
+      "vi": "Đản Chúa Sinh"
+    },
+    "hanzi": {
+      "zh-CN": "注生娘娘诞",
+      "zh-TW": "注生娘娘誕",
+      "en": "注生娘娘誕",
+      "ja": "注生娘娘誕",
+      "ko": "注生娘娘誕",
+      "vi": "誕注生娘娘"
+    },
+    "introductions": {
+      "zh-CN": "注生娘娘诞在三月二十，闽台传统祈子护童神诞（有别于潮汕四月十八）。信众备花果红蛋，求嗣安胎、护佑孩童。春末，把对生命的珍重放在娘娘案前。",
+      "zh-TW": "注生娘娘誕在三月二十，閩台傳統祈子護童神誕（有別於潮汕四月十八）。信眾備花果紅蛋，求嗣安胎、護佑孩童。春末，把對生命的珍重放在娘娘案前。",
+      "en": "The Birth Goddess’s birthday on the twentieth of the third traditional month is Minnan–Taiwan’s rite for seeking children and guarding the young (distinct from Chaoshan’s eighteenth of the fourth month). Devotees offer flowers, fruit and red eggs for heirs, safe pregnancy and children’s health. Late spring sets care for life before her altar.",
+      "ja": "注生娘娘誕は三月二十日で、閩台の祈子護童の神誕です（潮汕の四月十八日とは異なります）。信者は花果と赤玉子を備え、継嗣・安胎・子どもの健やかさを祈ります。春の終わり、命を大切にする心を娘娘の案前に置きます。",
+      "ko": "주생낭낭탄은 삼월 스무날로, 민대의 기자호동 신탄입니다(조산의 사월 열여드레와 다름). 신도는 꽃·과일·붉은 달을 올려 후사·안태·어린이 건강을 빕니다. 늦봄, 생명에 대한 소중함을 낭낭 상 앞에 둡니다.",
+      "vi": "Đản Chúa Sinh nhằm hai mươi tháng Ba — thần đản cầu tự hộ nhi truyền thống Mân–Đài (khác Triều Sán ngày mười tám tháng Tư). Tín chúng bày hoa quả trứng đỏ, cầu nối dõi an thai và trẻ khỏe. Cuối xuân, lòng trân trọng sự sống đặt trước án nương nương."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Auongkinghe · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "mt-mazu",
+    "traditionalMonth": 3,
+    "traditionalDay": 23,
+    "color": "#64D2FF",
+    "image": "/festivals/mt-mazu.webp",
+    "titles": {
+      "zh-CN": "妈祖诞",
+      "zh-TW": "媽祖誕",
+      "en": "Mazu’s Birthday",
+      "ja": "媽祖誕",
+      "ko": "마조탄",
+      "vi": "Đản Thiên Hậu"
+    },
+    "hanzi": {
+      "zh-CN": "妈祖诞",
+      "zh-TW": "媽祖誕",
+      "en": "媽祖誕",
+      "ja": "媽祖誕",
+      "ko": "媽祖誕",
+      "vi": "誕媽祖"
+    },
+    "introductions": {
+      "zh-CN": "三月廿三妈祖诞，俗称「三月疯妈祖」。泉州天后宫、湄洲祖庙祭典与台湾大甲妈、白沙屯妈绕境进香同入高潮。沿海香火，把对海神的信赖写进春潮。",
+      "zh-TW": "三月廿三媽祖誕，俗稱「三月瘋媽祖」。泉州天后宮、湄洲祖廟祭典與臺灣大甲媽、白沙屯媽繞境進香同入高潮。沿海香火，把對海神的信賴寫進春潮。",
+      "en": "Mazu’s birthday on the twenty-third of the third traditional month is called “March Mazu fever.” Quanzhou Tianhou rites, Meizhou ancestral temple ceremonies, and Taiwan’s Dajia and Baishatun pilgrimages peak together. Coastal incense writes trust in the sea goddess into the spring tide.",
+      "ja": "三月二十三日の媽祖誕は「三月の媽祖熱」とも呼ばれます。泉州天后宮・湄洲祖廟の祭典と、台湾大甲媽・白沙屯媽の繞境進香が同時に高潮します。沿海の香火が、海神への信頼を春の潮に記します。",
+      "ko": "삼월 스무사흗날 마조탄은 「삼월 마조 열기」라 불립니다. 천주 천후궁·매주 조묘 제전과 대만 대갑마·백사둔마 요경 진향이 함께 절정에 달합니다. 연해 향화가 해신에 대한 신뢰를 봄 조수에 적습니다.",
+      "vi": "Hai mươi ba tháng Ba đản Thiên Hậu — tục gọi «tháng Ba điên Mẫu». Tế điển Thiên Hậu cung Tuyền Châu, tổ miếu My Châu cùng đại giáp Mẫu, Bạch Sa Đồn Mẫu nhiễu cảnh tiến hương ở Đài Loan cùng lên cao trào. Hương hỏa ven biển ghi lòng tin thần biển vào triều xuân."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Dajia Mazu Temple 1.jpg · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "mt-chenghuang",
+    "traditionalMonth": 5,
+    "traditionalDay": 13,
+    "color": "#FF9F0A",
+    "image": "/festivals/mt-chenghuang.webp",
+    "titles": {
+      "zh-CN": "霞海城隍祭",
+      "zh-TW": "霞海城隍祭",
+      "en": "Xiahai City God Festival",
+      "ja": "霞海城隍祭",
+      "ko": "하해성황제",
+      "vi": "Tế Thành Hoàng Hà Hải"
+    },
+    "hanzi": {
+      "zh-CN": "霞海城隍祭",
+      "zh-TW": "霞海城隍祭",
+      "en": "霞海城隍祭",
+      "ja": "霞海城隍祭",
+      "ko": "霞海城隍祭",
+      "vi": "祭霞海城隍"
+    },
+    "introductions": {
+      "zh-CN": "五月十三霞海城隍祭。台北俗谚「五月十三，人看人」：大稻埕霞海城隍庙人潮如潮，泉州府城隍信仰亦同日兴盛。盛夏城隍出巡，护境安民。",
+      "zh-TW": "五月十三霞海城隍祭。臺北俗諺「五月十三，人看人」：大稻埕霞海城隍廟人潮如潮，泉州府城隍信仰亦同日興盛。盛夏城隍出巡，護境安民。",
+      "en": "The thirteenth of the fifth traditional month is the Xiahai City God Festival. Taipei says “on 5/13 people watch people”: crowds fill Dihua Street’s Xiahai temple, and Quanzhou prefectural City God rites thrive the same day. Midsummer processions guard the wards and calm the people.",
+      "ja": "五月十三日は霞海城隍祭。台北の俗諺に「五月十三、人看人」とあり、大稻埕の霞海城隍廟に人が溢れ、泉州府城隍の信仰も同日盛んです。盛夏に城隍が出巡し、境を護り民を安んじます。",
+      "ko": "오월 열사흘은 하해성황제입니다. 대북 속담 「오월 십삼, 인간인」처럼 대도정 하해성황묘에 인파가 넘치고, 천주부 성황 신앙도 같은 날 성합니다. 한여름 성황이 순행하여 경계를 지키고 백성을 안도시킵니다.",
+      "vi": "Mười ba tháng Năm tế Thành Hoàng Hà Hải. Tục ngữ Đài Bắc «tháng Năm mười ba, người xem người»: miếu Thành Hoàng Hà Hải Đại Đạo Trình đông nghịt; tín ngưỡng Thành Hoàng phủ Tuyền Châu cũng thịnh cùng ngày. Giữa hè Thành Hoàng xuất tuần, hộ cảnh an dân."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Xiahai City God Temple offerings · Wikimedia Commons"
+  },
+  {
+    "id": "mt-bannian",
+    "traditionalMonth": 6,
+    "traditionalDay": 15,
+    "color": "#5AC8FA",
+    "image": "/festivals/mt-bannian.webp",
+    "titles": {
+      "zh-CN": "半年节",
+      "zh-TW": "半年節",
+      "en": "Mid-Year Festival",
+      "ja": "半年節",
+      "ko": "반년절",
+      "vi": "Tết nửa năm"
+    },
+    "hanzi": {
+      "zh-CN": "半年节",
+      "zh-TW": "半年節",
+      "en": "半年節",
+      "ja": "半年節",
+      "ko": "半年節",
+      "vi": "節半年"
+    },
+    "introductions": {
+      "zh-CN": "六月十五半年节，闽台独有的岁中节令。全家搓吃「半年圆」甜汤圆，酬神谢天，祈下半年平安。岁半一碗圆，把团圆与感恩放在盛夏桌上。",
+      "zh-TW": "六月十五半年節，閩台獨有的歲中節令。全家搓吃「半年圓」甜湯圓，酬神謝天，祈下半年平安。歲半一碗圓，把團圓與感恩放在盛夏桌上。",
+      "en": "The fifteenth of the sixth traditional month is the Mid-Year Festival, unique to Minnan–Taiwan. Families roll and eat sweet “half-year balls,” thank Heaven and the gods, and pray for a peaceful second half. One bowl at mid-year sets reunion and gratitude on the high-summer table.",
+      "ja": "六月十五日の半年節は閩台独有の歳中の節です。一家で「半年圓」の甘い湯圓を搓って食べ、神と天に報い、下半期の平安を祈ります。歳の半ばの一椀が、団らんと感謝を盛夏の卓に載せます。",
+      "ko": "유월 보름 반년절은 민대 특유의 세중 명절입니다. 온 가족이 「반년원」 단탕원을 비벼 먹고 신과 하늘에 보답하며 하반기 평안을 빕니다. 한 해 중간의 한 그릇이 단란과 감사를 한여름 상에 올립니다.",
+      "vi": "Rằm tháng Sáu Tết nửa năm — tiết lệnh giữa năm riêng của Mân–Đài. Cả nhà vo viên «bán niên viên» ngọt, đáp thần tạ trời, cầu nửa năm sau bình an. Một chén giữa năm đặt đoàn viên và cảm tạ lên bàn giữa hè."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "GT#4 · CC0 · Wikimedia Commons"
+  },
+  {
+    "id": "mt-kaiguimen",
+    "traditionalMonth": 7,
+    "traditionalDay": 1,
+    "color": "#8E8E93",
+    "image": "/festivals/mt-kaiguimen.webp",
+    "titles": {
+      "zh-CN": "开鬼门",
+      "zh-TW": "開鬼門",
+      "en": "Opening the Ghost Gate",
+      "ja": "開鬼門",
+      "ko": "개귀문",
+      "vi": "Mở cửa quỷ"
+    },
+    "hanzi": {
+      "zh-CN": "开鬼门",
+      "zh-TW": "開鬼門",
+      "en": "開鬼門",
+      "ja": "開鬼門",
+      "ko": "開鬼門",
+      "vi": "開鬼門"
+    },
+    "introductions": {
+      "zh-CN": "开鬼门在七月初一，亦称开巷口。闽台「鬼月」轮普开启：挂普度公灯，迎「好兄弟」。七月开始，以灯火与谨慎开启整月的普度。",
+      "zh-TW": "開鬼門在七月初一，亦稱開巷口。閩台「鬼月」輪普開啟：掛普度公燈，迎「好兄弟」。七月開始，以燈火與謹慎開啟整月的普度。",
+      "en": "Opening the Ghost Gate on the first of the seventh traditional month — also “opening the alley mouth” — starts Minnan–Taiwan’s ghost-month rotating Pudu: hang Pudu lanterns and welcome the “good brothers.” The seventh month opens with lamps and care for a full month of offerings.",
+      "ja": "開鬼門は七月一日で、開巷口ともいいます。閩台の「鬼月」の輪普が始まり、普度公灯を掛け「好兄弟」を迎えます。七月は灯火と慎みをもって一月の普度を開きます。",
+      "ko": "개귀문은 칠월 초하루로, 개항구라고도 합니다. 민대 「귀월」 윤보가 열려 보도공등을 달고 「호형제」를 맞이합니다. 칠월은 등불과 삼가로 한 달의 보도를 엽니다.",
+      "vi": "Mở cửa quỷ nhằm mùng một tháng Bảy — còn gọi mở miệng hẻm. «Tháng quỷ» Mân–Đài mở luân phổ: treo đèn Phổ Độ Công, đón «huynh đệ tốt». Tháng Bảy bắt đầu bằng đèn lửa và thận trọng cho cả tháng phổ độ."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Paul Louis · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "mt-qiniang",
+    "traditionalMonth": 7,
+    "traditionalDay": 7,
+    "color": "#FF2D55",
+    "image": "/festivals/mt-qiniang.webp",
+    "titles": {
+      "zh-CN": "七娘妈生·做十六岁",
+      "zh-TW": "七娘媽生·做十六歲",
+      "en": "Seven Maidens’ Day · Coming of Age Sixteen",
+      "ja": "七娘媽生・做十六歳",
+      "ko": "칠낭마생·작십육세",
+      "vi": "Sinh nhật Thất Nương · Làm mười sáu tuổi"
+    },
+    "hanzi": {
+      "zh-CN": "七娘妈生·做十六岁",
+      "zh-TW": "七娘媽生·做十六歲",
+      "en": "七娘媽生·做十六歲",
+      "ja": "七娘媽生・做十六歳",
+      "ko": "七娘媽生·做十六歲",
+      "vi": "生七娘媽·做十六歲"
+    },
+    "introductions": {
+      "zh-CN": "七月初七七娘妈生，儿童保护神诞辰；台南标志性「做十六岁」成年礼多同日举行，钻七娘妈亭谢恩。花亭与红衣，把童年托付给七娘妈后步入成人。",
+      "zh-TW": "七月初七七娘媽生，兒童保護神誕辰；臺南標誌性「做十六歲」成年禮多同日舉行，鑽七娘媽亭謝恩。花亭與紅衣，把童年託付給七娘媽後步入成人。",
+      "en": "The seventh of the seventh traditional month is the Seven Maidens’ birthday — protectors of children — and often Tainan’s signature “doing sixteen” coming-of-age, passing under the Seven Maidens’ pavilion in thanks. Flower pavilions and red clothes hand childhood to the goddesses as adulthood begins.",
+      "ja": "七月七日は七娘媽生で、児童守護神の誕辰です。台南を象徴する「做十六歳」の成人礼も多く同日に行われ、七娘媽亭をくぐって謝恩します。花の亭と赤い衣が、童年を七娘媽に託して成人への一歩とします。",
+      "ko": "칠월 칠석은 칠낭마생으로, 아동 수호신 탄신입니다. 대남의 상징 「작십육세」 성인례도 흔히 같은 날 올려 칠낭마정을 지나며 사례합니다. 꽃 정자와 붉은 옷이 동년을 칠낭마께 맡기고 성인으로 들어서게 합니다.",
+      "vi": "Mùng bảy tháng Bảy sinh nhật Thất Nương — thần hộ nhi; lễ thành niên «làm mười sáu tuổi» đặc trưng Đài Nam thường cùng ngày, chui qua đình Thất Nương tạ ơn. Đình hoa và áo đỏ trao tuổi thơ cho Thất Nương rồi bước vào tuổi trưởng thành."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Qingshuiyan Temple in Anxi County.jpg · Wikimedia Commons"
+  },
+  {
+    "id": "mt-shuifeng",
+    "traditionalMonth": 7,
+    "traditionalDay": 14,
+    "color": "#64D2FF",
+    "image": "/festivals/mt-shuifeng.webp",
+    "titles": {
+      "zh-CN": "放水灯",
+      "zh-TW": "放水燈",
+      "en": "Releasing Water Lanterns",
+      "ja": "放水燈",
+      "ko": "방수등",
+      "vi": "Thả đèn nước"
+    },
+    "hanzi": {
+      "zh-CN": "放水灯",
+      "zh-TW": "放水燈",
+      "en": "放水燈",
+      "ja": "放水燈",
+      "ko": "放水燈",
+      "vi": "放水燈"
+    },
+    "introductions": {
+      "zh-CN": "七月十四放水灯，中元祭前夜。鸡笼（基隆）中元祭、宜兰水灯节等水域施放纸糊水灯，招引水中孤魂受度。灯火浮波，把追荐写在潮声里。",
+      "zh-TW": "七月十四放水燈，中元祭前夜。雞籠（基隆）中元祭、宜蘭水燈節等水域施放紙糊水燈，招引水中孤魂受度。燈火浮波，把追薦寫在潮聲裡。",
+      "en": "The fourteenth of the seventh traditional month releases water lanterns on the eve of Zhongyuan. Keelung’s Mid-Summer Festival and Yilan’s water-lantern rites set paper lanterns afloat to invite water spirits to receive merit. Lights on the waves write remembrance into the tide.",
+      "ja": "七月十四日の放水燈は中元祭の前夜です。鶏籠（基隆）中元祭や宜蘭の水燈節などで紙糊の水燈を流し、水中の孤魂を招いて済度します。波に浮かぶ灯火が、追薦を潮騒に記します。",
+      "ko": "칠월 열나흘 방수등은 중원제 전야입니다. 계롱(기륭) 중원제·의란 수등절 등에서 종이 수등을 띄워 물속 고혼을 불러 제도합니다. 파도에 뜬 등불이 추선을 조수 소리에 적습니다.",
+      "vi": "Mười bốn tháng Bảy thả đèn nước — đêm trước tế Trung nguyên. Tế Trung nguyên Kê Lung (Cơ Long), hội đèn nước Nghi Lan… thả đèn giấy trên mặt nước chiêu cô hồn dưới nước thụ độ. Đèn lửa trên sóng ghi truy tiến vào tiếng triều."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "2019 Keelung water-lantern parade · Wikimedia Commons"
+  },
+  {
+    "id": "mt-pudu",
+    "traditionalMonth": 7,
+    "traditionalDay": 15,
+    "color": "#636366",
+    "image": "/festivals/mt-pudu.webp",
+    "titles": {
+      "zh-CN": "中元普度",
+      "zh-TW": "中元普度",
+      "en": "Zhongyuan Pudu",
+      "ja": "中元普度",
+      "ko": "중원보도",
+      "vi": "Trung nguyên phổ độ"
+    },
+    "hanzi": {
+      "zh-CN": "中元普度",
+      "zh-TW": "中元普度",
+      "en": "中元普度",
+      "ja": "中元普度",
+      "ko": "中元普度",
+      "vi": "中元普度"
+    },
+    "introductions": {
+      "zh-CN": "七月十五中元普度。闽台家普、公普、庙普与角头轮普并行，供桌插普度旗，宴请「好兄弟」。慎终追远，在夏夜写成乡里的慈悲与热闹。",
+      "zh-TW": "七月十五中元普度。閩台家普、公普、廟普與角頭輪普並行，供桌插普度旗，宴請「好兄弟」。慎終追遠，在夏夜寫成鄉里的慈悲與熱鬧。",
+      "en": "Zhongyuan Pudu on the fifteenth of the seventh traditional month. Minnan–Taiwan holds household, communal, temple and neighborhood rotating Pudu; tables fly Pudu flags and feast the “good brothers.” Remembrance becomes village compassion and lively gathering on a summer night.",
+      "ja": "七月十五日の中元普度。閩台では家普・公普・廟普・角頭の輪普が並び、供卓に普度旗を立て「好兄弟」を宴します。追遠の心が夏の夜の慈悲と賑わいになります。",
+      "ko": "칠월 보름 중원보도입니다. 민대에서는 가보·공보·묘보·각두 윤보가 함께 이뤄지고, 제상에 보도기를 꽂아 「호형제」를 잔치합니다. 추원의 마음이 여름밤의 자비와 흥성함이 됩니다.",
+      "vi": "Rằm tháng Bảy Trung nguyên phổ độ. Mân–Đài có gia phổ, công phổ, miếu phổ và luân phổ góc phố; bàn cúng cắm cờ phổ độ, đãi «huynh đệ tốt». Lòng thận chung truy viễn thành từ bi và hội vui làng trong đêm hè."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Keelung Mid-Summer Festival 2007 001.jpg · Wikimedia Commons"
+  },
+  {
+    "id": "mt-yimin",
+    "traditionalMonth": 7,
+    "traditionalDay": 20,
+    "color": "#FF453A",
+    "image": "/festivals/mt-yimin.webp",
+    "titles": {
+      "zh-CN": "义民节",
+      "zh-TW": "義民節",
+      "en": "Yimin Festival",
+      "ja": "義民節",
+      "ko": "의민절",
+      "vi": "Tiết Nghĩa Dân"
+    },
+    "hanzi": {
+      "zh-CN": "义民节",
+      "zh-TW": "義民節",
+      "en": "義民節",
+      "ja": "義民節",
+      "ko": "義民節",
+      "vi": "節義民"
+    },
+    "introductions": {
+      "zh-CN": "七月二十义民节，以台湾新竹新埔褒忠亭义民庙为核心。盛大本土义民祭典，缅怀卫乡先烈，演戏酬神。夏夜旌旗，把忠义写进客家与闽台共同的记忆。",
+      "zh-TW": "七月二十義民節，以臺灣新竹新埔褒忠亭義民廟為核心。盛大本土義民祭典，緬懷衛鄉先烈，演戲酬神。夏夜旌旗，把忠義寫進客家與閩台共同的記憶。",
+      "en": "The twentieth of the seventh traditional month is Yimin Festival, centered on Xinpu’s Baozhong Pavilion Yimin Temple in Hsinchu. Grand local rites honor village defenders and thank them with opera. Summer-night banners write loyalty into shared Hakka and Minnan–Taiwan memory.",
+      "ja": "七月二十日の義民節は、台湾新竹新埔の褒忠亭義民廟を核とします。盛大な本土の義民祭典で郷を護った先烈を偲び、芝居で報います。夏の夜の旌旗が、忠義を客家と閩台の共同の記憶に記します。",
+      "ko": "칠월 스무날 의민절은 대만 신죽 신포 포충정 의민묘를 핵심으로 합니다. 성대한 토착 의민 제전으로 고향을 지킨 선열을 기리고 연희로 보답합니다. 여름밤 정기가 충의를 객가와 민대의 공동 기억에 적습니다.",
+      "vi": "Hai mươi tháng Bảy Tiết Nghĩa Dân — lấy miếu Nghĩa Dân Bao Trung Đình Tân Phố (Tân Trúc) làm trung tâm. Đại tế nghĩa dân bản thổ tưởng niệm liệt sĩ hộ hương, diễn tuồng đáp thần. Cờ xí đêm hè ghi trung nghĩa vào ký ức chung Khách Gia và Mân–Đài."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "新埔褒忠亭.jpg · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "mt-guanguimen",
+    "traditionalMonth": 7,
+    "traditionalDay": 30,
+    "color": "#8E8E93",
+    "image": "/festivals/mt-guanguimen.webp",
+    "titles": {
+      "zh-CN": "关鬼门",
+      "zh-TW": "關鬼門",
+      "en": "Closing the Ghost Gate",
+      "ja": "関鬼門",
+      "ko": "관귀문",
+      "vi": "Đóng cửa quỷ"
+    },
+    "hanzi": {
+      "zh-CN": "关鬼门",
+      "zh-TW": "關鬼門",
+      "en": "關鬼門",
+      "ja": "関鬼門",
+      "ko": "關鬼門",
+      "vi": "關鬼門"
+    },
+    "introductions": {
+      "zh-CN": "关鬼门在七月最后一天：小月廿九、大月三十。谢灯篙、送「好兄弟」，漳州与台湾宜兰头城、屏东恒春等地举行抢孤。鬼月收束，灯火与勇气合上整月的普度。",
+      "zh-TW": "關鬼門在七月最後一天：小月廿九、大月三十。謝燈篙、送「好兄弟」，漳州與臺灣宜蘭頭城、屏東恆春等地舉行搶孤。鬼月收束，燈火與勇氣合上整月的普度。",
+      "en": "Closing the Ghost Gate falls on the last day of the seventh traditional month — the twenty-ninth in a short month, the thirtieth in a long one. Villages thank the lamp poles, farewell the “good brothers,” and stages such as Toucheng and Hengchun hold Qianggu climbs. Ghost month ends as lamps and courage close a month of Pudu.",
+      "ja": "関鬼門は七月の末日で、小の月は二十九日、大の月は三十日です。灯篙に謝し「好兄弟」を送り、漳州や台湾宜蘭頭城・屏東恒春などで搶孤が行われます。鬼月が収まり、灯火と勇気が一月の普度を閉じます。",
+      "ko": "관귀문은 칠월 마지막 날로, 작은달이면 스무아흐레·큰달이면 서른입니다. 등고에 사례하고 「호형제」를 보내며, 장주와 대만 의란 두성·병동 항춘 등에서 창고가 열립니다. 귀월이 거두고, 등불과 용기가 한 달의 보도를 닫습니다.",
+      "vi": "Đóng cửa quỷ nhằm ngày cuối tháng Bảy: tháng thiếu hai mươi chín, tháng đủ ba mươi. Tạ đèn sào, tiễn «huynh đệ tốt»; Chương Châu và Đầu Thành (Nghi Lan), Hằng Xuân (Bình Đông) tổ chức đoạt cô. Tháng quỷ kết thúc; đèn lửa và dũng khí khép cả tháng phổ độ."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {
+      "lastDayOfMonth": 7
+    },
+    "imageCredit": "2022壬寅雞籠中元祭開燈放彩活動.jpg · Wikimedia Commons"
+  },
+  {
+    "id": "mt-bobing",
+    "traditionalMonth": 8,
+    "traditionalDay": 15,
+    "color": "#FFD60A",
+    "image": "/festivals/mt-bobing.webp",
+    "titles": {
+      "zh-CN": "中秋博饼",
+      "zh-TW": "中秋博餅",
+      "en": "Mid-Autumn Dice Cakes",
+      "ja": "中秋博餅",
+      "ko": "중추박병",
+      "vi": "Bác bánh Trung thu"
+    },
+    "hanzi": {
+      "zh-CN": "中秋博饼",
+      "zh-TW": "中秋博餅",
+      "en": "中秋博餅",
+      "ja": "中秋博餅",
+      "ko": "中秋博餅",
+      "vi": "博餅中秋"
+    },
+    "introductions": {
+      "zh-CN": "八月十五中秋，厦漳泉与金门独有「博饼」：掷骰博状元饼。台湾同日亦隆重祭拜土地公得道日与地基主。秋月之下，博戏与祭神把团圆写成笑声。",
+      "zh-TW": "八月十五中秋，廈漳泉與金門獨有「博餅」：擲骰博狀元餅。臺灣同日亦隆重祭拜土地公得道日與地基主。秋月之下，博戲與祭神把團圓寫成笑聲。",
+      "en": "On the fifteenth of the eighth traditional month, Xiamen–Zhangzhou–Quanzhou and Kinmen play Bobing — dice games for champion mooncakes. Taiwan also solemnly honors the Earth God’s attainment day and foundation spirits. Under the autumn moon, play and offerings turn reunion into laughter.",
+      "ja": "八月十五日の中秋、廈漳泉と金門には「博餅」があり、骰子で状元餅を博します。台湾では同日、土地公得道日と地基主も厚く祀ります。秋の月の下、博戲と祭祀が団らんを笑い声にします。",
+      "ko": "팔월 보름 중추, 하·장·천과 금문에는 「박병」이 있어 주사위로 장원병을 겨룹니다. 대만에서는 같은 날 토지공 득도일과 지기주도 정중히 제사합니다. 가을 달 아래 내기와 제신이 단란을 웃음소리로 적습니다.",
+      "vi": "Rằm tháng Tám Trung thu, Hạ–Chương–Tuyền và Kim Môn có «bác bánh»: gieo xúc xắc tranh bánh trạng nguyên. Đài Loan cùng ngày cũng trang trọng tế ngày đắc đạo Thổ Địa và địa cơ chủ. Dưới trăng thu, trò chơi và tế thần viết đoàn viên thành tiếng cười."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "2023年和美鎮博餅活動 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "mt-guangze-autumn",
+    "traditionalMonth": 8,
+    "traditionalDay": 22,
+    "color": "#AF52DE",
+    "image": "/festivals/mt-guangze-autumn.webp",
+    "titles": {
+      "zh-CN": "广泽尊王秋祭",
+      "zh-TW": "廣澤尊王秋祭",
+      "en": "Autumn Rite of Guangze Zunwang",
+      "ja": "廣澤尊王秋祭",
+      "ko": "광택존왕 추제",
+      "vi": "Thu tế Quảng Trạch Tôn Vương"
+    },
+    "hanzi": {
+      "zh-CN": "广泽尊王秋祭",
+      "zh-TW": "廣澤尊王秋祭",
+      "en": "廣澤尊王秋祭",
+      "ja": "廣澤尊王秋祭",
+      "ko": "廣澤尊王秋祭",
+      "vi": "秋祭廣澤尊王"
+    },
+    "introductions": {
+      "zh-CN": "八月廿二广泽尊王秋祭，成道例祭。全台湾及泉州各地广泽尊王庙宇举行秋季大典，演戏酬神。秋深香火，把春诞之后的再敬写进金风。",
+      "zh-TW": "八月廿二廣澤尊王秋祭，成道例祭。全臺灣及泉州各地廣澤尊王廟宇舉行秋季大典，演戲酬神。秋深香火，把春誕之後的再敬寫進金風。",
+      "en": "The twenty-second of the eighth traditional month is Guangze Zunwang’s autumn attainment rite. Temples across Taiwan and Quanzhou hold autumn ceremonies and opera. Deep-autumn incense writes a second reverence after the spring birthday into the golden wind.",
+      "ja": "八月二十二日は廣澤尊王の秋祭・成道の例祭です。台湾と泉州各地の廟で秋季大典と芝居が行われます。秋深い香火が、春の誕辰のあとの再敬を金風に記します。",
+      "ko": "팔월 스무사이틀은 광택존왕 추제·성도 예제입니다. 대만과 천주 각지 묘에서 추계 대전·연희가 열립니다. 깊은 가을 향화가 봄 탄신 뒤의 재경을 금풍에 적습니다.",
+      "vi": "Hai mươi hai tháng Tám thu tế Quảng Trạch Tôn Vương — lệ tế thành đạo. Miếu khắp Đài Loan và Tuyền Châu cử hành đại điển mùa thu, diễn tuồng đáp thần. Hương hỏa sâu thu ghi lòng kính lại sau đản xuân vào gió vàng."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "板橋江子翠鳳山寺廣澤尊王 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+    "id": "mt-mazu-feisheng",
+    "traditionalMonth": 9,
+    "traditionalDay": 9,
+    "color": "#FF9F0A",
+    "image": "/festivals/mt-mazu-feisheng.webp",
+    "titles": {
+      "zh-CN": "妈祖飞升日",
+      "zh-TW": "媽祖飛昇日",
+      "en": "Mazu’s Ascension Day",
+      "ja": "媽祖飛昇日",
+      "ko": "마조비승일",
+      "vi": "Ngày Thiên Hậu phi thăng"
+    },
+    "hanzi": {
+      "zh-CN": "妈祖飞升日",
+      "zh-TW": "媽祖飛昇日",
+      "en": "媽祖飛昇日",
+      "ja": "媽祖飛昇日",
+      "ko": "媽祖飛昇日",
+      "vi": "𣈜媽祖飛昇"
+    },
+    "introductions": {
+      "zh-CN": "九月初九妈祖飞升纪念日，同日亦为台湾民间极重的三太子（中坛元帅）诞辰。重阳香火叠两神，庙会与绕境把海神与哪吒信仰写进秋深。",
+      "zh-TW": "九月初九媽祖飛昇紀念日，同日亦為臺灣民間極重的三太子（中壇元帥）誕辰。重陽香火疊兩神，廟會與繞境把海神與哪吒信仰寫進秋深。",
+      "en": "The ninth of the ninth traditional month marks Mazu’s ascension and, in Taiwan, the highly honored birthday of the Third Prince (Central Altar Marshal). Double Ninth incense stacks both cults; temple fairs and circuits write sea-goddess and Nezha faith into deep autumn.",
+      "ja": "九月九日は媽祖飛昇の記念日で、台湾では三太子（中壇元帥）の誕辰でもあり極めて重んじられます。重陽の香火が二神に重なり、廟会と繞境が海神と哪吒の信仰を深い秋に記します。",
+      "ko": "구월 초아흐레는 마조 비승 기념일이며, 대만에서는 삼태자(중단원수) 탄신이기도 하여 매우 중히 여깁니다. 중양 향화가 두 신에 겹치고, 묘회와 요경이 해신과 나타 신앙을 깊은 가을에 적습니다.",
+      "vi": "Mùng chín tháng Chín kỷ niệm Thiên Hậu phi thăng, cũng là đản Tam Thái Tử (Trung Đàn Nguyên Soái) được dân gian Đài Loan hết sức coi trọng. Hương hỏa Trùng dương chồng hai thần; hội miếu và nhiễu cảnh ghi tín ngưỡng thần biển và Na Tra vào sâu thu."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "中壇元帥.jpg · Wikimedia Commons"
+  },
+  {
+    "id": "mt-weiya",
+    "traditionalMonth": 12,
+    "traditionalDay": 16,
+    "color": "#FF453A",
+    "image": "/festivals/mt-weiya.webp",
+    "titles": {
+      "zh-CN": "尾牙",
+      "zh-TW": "尾牙",
+      "en": "Final Ya Banquet",
+      "ja": "尾牙",
+      "ko": "미아",
+      "vi": "Vĩ Nha"
+    },
+    "hanzi": {
+      "zh-CN": "尾牙",
+      "zh-TW": "尾牙",
+      "en": "尾牙",
+      "ja": "尾牙",
+      "ko": "尾牙",
+      "vi": "尾牙"
+    },
+    "introductions": {
+      "zh-CN": "腊月十六尾牙，全年最后且最隆重的「做牙」。祭土地公，吃割包、润饼；商家公司办尾牙宴犒赏员工。岁末一席，把辛劳与感恩收在圆桌上。",
+      "zh-TW": "臘月十六尾牙，全年最後且最隆重的「做牙」。祭土地公，吃割包、潤餅；商家公司辦尾牙宴犒賞員工。歲末一席，把辛勞與感恩收在圓桌上。",
+      "en": "The sixteenth of the twelfth traditional month is Final Ya, the year’s last and grandest “doing ya.” Families honor the Earth God with gua bao and spring rolls; shops and firms host employee banquets. One year-end table gathers labor and gratitude.",
+      "ja": "十二月十六日の尾牙は、一年で最後かつ最も盛大な「做牙」です。土地公を祀り、割包や潤餅を食べ、商家や会社は尾牙の宴で働き手を犒います。歳末の一席が、労と感謝を円卓に集めます。",
+      "ko": "섣달 열엿새 미아는 한 해 마지막이자 가장 성대한 「작아」입니다. 토지공을 제사하고 할포·윤병을 먹으며, 상점과 회사는 미아연으로 일꾼을 위로합니다. 세말 한 자리가 수고와 감사를 원탁에 모읍니다.",
+      "vi": "Mười sáu tháng Chạp Vĩ Nha — «làm Nha» cuối cùng và long trọng nhất năm. Tế Thổ Địa, ăn bánh kẹp thịt, bánh mỏng; thương gia công ty đãi tiệc Vĩ Nha thưởng người làm. Một bàn cuối năm gom lao nhọc và cảm tạ."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Taiwanese burger .jpg · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+    "id": "mt-songshen",
+    "traditionalMonth": 12,
+    "traditionalDay": 24,
+    "color": "#FF453A",
+    "image": "/festivals/mt-songshen.webp",
+    "titles": {
+      "zh-CN": "送神日",
+      "zh-TW": "送神日",
+      "en": "Sending Off the Gods",
+      "ja": "送神日",
+      "ko": "송신일",
+      "vi": "Ngày tiễn thần"
+    },
+    "hanzi": {
+      "zh-CN": "送神日",
+      "zh-TW": "送神日",
+      "en": "送神日",
+      "ja": "送神日",
+      "ko": "送神日",
+      "vi": "𣈜送神"
+    },
+    "introductions": {
+      "zh-CN": "送神日在腊月廿四，送灶君与诸神上天述职，随后「清囤」大扫除。门庭洗净，迎正月接神。岁末送驾，把一年的烟火收成清净。",
+      "zh-TW": "送神日在臘月廿四，送灶君與眾神上天述職，隨後「清囤」大掃除。門庭洗淨，迎正月接神。歲末送駕，把一年的煙火收成清淨。",
+      "en": "Sending Off the Gods on the twenty-fourth of the twelfth traditional month sends the Kitchen God and other deities to report in Heaven, then follows with a thorough “clearing the storehouse” cleaning. Gates are washed for the first-month welcome. Year-end farewells turn a year’s hearth smoke into clarity.",
+      "ja": "送神日は十二月二十四日で、竈君と諸神を天上へ送り述職させ、のちに「清囤」の大掃除をします。門庭を清めて正月の接神を迎えます。歳末の送駕が、一年の煙火を清浄に収めます。",
+      "ko": "송신일은 섣달 스무나흘로, 조왕과 여러 신을 하늘에 보내 직무를 아뢰게 한 뒤 「청둔」 대청소를 합니다. 문뜰을 씻어 정월 접신을 맞습니다. 세말 송가가 한 해의 연화를 청정으로 거둡니다.",
+      "vi": "Ngày tiễn thần nhằm hai mươi bốn tháng Chạp — tiễn Táo Quân và chư thần lên trời báo chức, rồi «thanh đốn» đại tảo trừ. Rửa sạch cửa sân đón tiếp thần tháng Giêng. Tiễn giá cuối năm thu khói lửa cả năm thành thanh tịnh."
+    },
+    "system": "cn",
+    "type": "festival",
+    "isLeapMonth": false,
+    "flags": {},
+    "imageCredit": "Slabain258 · CC BY-SA 4.0 · Wikimedia Commons"
+  }
+]

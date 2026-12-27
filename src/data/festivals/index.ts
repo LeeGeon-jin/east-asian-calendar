@@ -6,6 +6,7 @@ import korean from "./korean.json";
 import vietnamese from "./vietnamese.json";
 import japanese from "./japanese.json";
 import chaoshan from "./chaoshan.json";
+import minnanTaiwan from "./minnan-taiwan.json";
 import solarTerms from "./solar-terms.json";
 import sanfuShujiu from "./sanfu-shujiu.json";
 import type { AppSettings } from "@/lib/db/schema";
@@ -19,6 +20,7 @@ export const KOREAN_FESTIVALS = parseAll(korean as unknown[]);
 export const VIETNAMESE_FESTIVALS = parseAll(vietnamese as unknown[]);
 export const JAPANESE_FESTIVALS = parseAll(japanese as unknown[]);
 export const CHAOSHAN_FESTIVALS = parseAll(chaoshan as unknown[]);
+export const MINNAN_TAIWAN_FESTIVALS = parseAll(minnanTaiwan as unknown[]);
 export const SOLAR_TERM_FESTIVALS = parseAll(solarTerms as unknown[]);
 export const SANFU_SHUJIU_MARKERS = parseAll(sanfuShujiu as unknown[]);
 
@@ -38,10 +40,11 @@ export function getBaseFestivals(system: CalendarSystem): FestivalEntry[] {
 /** Base pack plus optional regional folk packs enabled in settings. */
 export function getActiveFestivals(
   system: CalendarSystem,
-  settings: Pick<AppSettings, "packChaoshan">,
+  settings: Pick<AppSettings, "packChaoshan" | "packMinnanTaiwan">,
 ): FestivalEntry[] {
   const out = [...getBaseFestivals(system)];
   if (settings.packChaoshan) out.push(...CHAOSHAN_FESTIVALS);
+  if (settings.packMinnanTaiwan) out.push(...MINNAN_TAIWAN_FESTIVALS);
   return out;
 }
 
