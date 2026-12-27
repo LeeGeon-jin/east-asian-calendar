@@ -40,7 +40,7 @@ const en = {
   "settings.weekStart": "First Day of Week",
   "settings.weekStart.monday": "Monday",
   "settings.weekStart.sunday": "Sunday",
-  "settings.festivals": "Festivals & culture",
+  "settings.festivals": "Calendar Display",
   "settings.festivals.solarTerms": "Twenty-Four Solar Terms",
   "settings.festivals.ganZhi": "Day Stem-Branch",
   "settings.festivals.hanziSideBySide": "Show traditional Hanzi / Han-Nom side-by-side",

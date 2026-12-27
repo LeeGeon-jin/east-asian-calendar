@@ -40,7 +40,7 @@ const ja: Record<MessageKey, string> = {
   "settings.weekStart": "週の始まり",
   "settings.weekStart.monday": "月曜日",
   "settings.weekStart.sunday": "日曜日",
-  "settings.festivals": "祭日と文化",
+  "settings.festivals": "暦の表示",
   "settings.festivals.solarTerms": "二十四節気",
   "settings.festivals.ganZhi": "日干支",
   "settings.festivals.hanziSideBySide": "伝統漢字を併記",
