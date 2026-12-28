@@ -74,7 +74,7 @@ export function EventFormSheet() {
   const [leapMonthEvent, setLeapMonthEvent] =
     useState<UserEvent["leapMonthEvent"]>("preferLeap");
   const [showSpecial, setShowSpecial] = useState(false);
-  const [syncToSystemCalendar, setSyncToSystemCalendar] = useState(false);
+  const [syncToSystemCalendar, setSyncToSystemCalendar] = useState(true);
 
   useEffect(() => {
     if (!open) return;
@@ -115,7 +115,7 @@ export function EventFormSheet() {
       setMissingDay30("advance29");
       setLeapMonthRegular("regularOnly");
       setLeapMonthEvent("preferLeap");
-      setSyncToSystemCalendar(false);
+      setSyncToSystemCalendar(true);
     }
   }, [open, editingEvent, selectedYmd, system, locale]);
 
