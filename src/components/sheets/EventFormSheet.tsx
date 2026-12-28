@@ -189,6 +189,11 @@ export function EventFormSheet() {
   }
 
   const yearOptions = useMemo(() => listYearOptions(locale), [locale]);
+  /** End-date years cannot precede the event start year; start picker stays full range. */
+  const untilYearOptions = useMemo(
+    () => yearOptions.filter((opt) => opt.year >= year),
+    [yearOptions, year],
+  );
   const monthOptions = useMemo(
     () => listMonthOptions(year, system, locale),
     [year, system, locale],
@@ -750,7 +755,7 @@ export function EventFormSheet() {
                       aria-label="until-year"
                       onChange={(e) => onUntilYearChange(Number(e.target.value))}
                     >
-                      {yearOptions.map((opt) => (
+                      {untilYearOptions.map((opt) => (
                         <option key={opt.year} value={opt.year}>
                           {opt.label}
                         </option>
@@ -765,7 +770,7 @@ export function EventFormSheet() {
                       aria-label="until-year"
                       onChange={(e) => onUntilYearChange(Number(e.target.value))}
                     >
-                      {yearOptions.map((opt) => (
+                      {untilYearOptions.map((opt) => (
                         <option key={opt.year} value={opt.year}>
                           {opt.label}
                         </option>
