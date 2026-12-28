@@ -198,6 +198,20 @@ body {
   }
 }
 
+/* The Android app fills the screen; the framed phone preview is for browsers. */
+[data-platform="android"] .phone-frame-host {
+  background: var(--surface);
+}
+
+[data-platform="android"] .phone-frame {
+  max-width: 40rem;
+  height: 100dvh;
+  max-height: 100dvh;
+  margin: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
 .glass-pill {
   background: var(--glass-bg);
   backdrop-filter: saturate(180%) blur(20px);

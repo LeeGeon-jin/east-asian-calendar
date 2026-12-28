@@ -171,6 +171,10 @@ export function AppProvider({ children }: { children: ReactNode }) {
   });
 
   useEffect(() => {
+    if (isAndroidNative()) document.documentElement.dataset.platform = "android";
+  }, []);
+
+  useEffect(() => {
     if (!hydrated || !isAndroidNative()) return;
     let disposed = false;
     let removeShell: (() => void) | undefined;
