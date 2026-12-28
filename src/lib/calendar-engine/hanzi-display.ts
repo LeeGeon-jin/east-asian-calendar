@@ -1003,6 +1003,16 @@ export function weekdayShortParts(
   return { primary, hanzi: WEEKDAY_HANJA_KO[index] };
 }
 
+/** Calendar-system radios keep `(UTC±N)` after the Hanzi side text. */
+const CALENDAR_SYSTEM_UTC_SUFFIX = /^(.*?)\s*(\(UTC[+-]\d+\))$/;
+
+function joinCalendarSystemWithHanzi(primary: string, hanzi: string): string {
+  const match = CALENDAR_SYSTEM_UTC_SUFFIX.exec(primary);
+  if (!match) return joinWithHanzi(primary, hanzi);
+  const [, base, utc] = match;
+  return `${base} · ${hanzi} ${utc}`;
+}
+
 function formatUiSideBySideLabel(
   key: string,
   primary: string,
@@ -1012,6 +1022,9 @@ function formatUiSideBySideLabel(
   if (!sideBySide || !localeShowsHanziSideBySide(locale)) return primary;
   const hanzi = UI_LABEL_SIDE[locale]?.[key];
   if (!hanzi || hanzi === primary) return primary;
+  if (key.startsWith("settings.system.")) {
+    return joinCalendarSystemWithHanzi(primary, hanzi);
+  }
   return joinWithHanzi(primary, hanzi);
 }
 
