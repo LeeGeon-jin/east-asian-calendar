@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useApp } from "@/app/providers";
+import { AboutPanel } from "@/components/settings/AboutPanel";
 import { BottomSheet } from "@/components/sheets/BottomSheet";
 import {
   BACKGROUND_PRESETS,
@@ -26,6 +27,7 @@ import {
 import type { MessageKey } from "@/i18n/messages/en";
 
 type SettingsTab = "general" | "festivals" | "appearance";
+type SettingsView = "tabs" | "about";
 
 const SETTINGS_TABS: readonly SettingsTab[] = [
   "general",
@@ -47,11 +49,15 @@ export function SettingsSheet() {
   const [uploadPreview, setUploadPreview] = useState<string | null>(null);
   const [uploadTick, setUploadTick] = useState(0);
   const [tab, setTab] = useState<SettingsTab>("general");
+  const [view, setView] = useState<SettingsView>("tabs");
   const [wasOpen, setWasOpen] = useState(open);
 
   if (open !== wasOpen) {
     setWasOpen(open);
-    if (open) setTab("general");
+    if (open) {
+      setTab("general");
+      setView("tabs");
+    }
   }
 
   useEffect(() => {
@@ -78,6 +84,13 @@ export function SettingsSheet() {
       if (objectUrl) URL.revokeObjectURL(objectUrl);
     };
   }, [open, settings.backgroundMode, uploadTick]);
+
+  useEffect(() => {
+    if (!open || view !== "about") return;
+    const panel = document.getElementById("settings-about-panel");
+    const scroller = panel?.closest(".scroll-touch");
+    if (scroller) scroller.scrollTop = 0;
+  }, [open, view]);
 
   async function setLocaleManual(loc: Locale) {
     await updateSettings({ localeMode: "manual", locale: loc });
@@ -143,6 +156,12 @@ export function SettingsSheet() {
           isLeapMonth: e.isLeapMonth,
         },
         repeat: e.repeat,
+        repeatEnd: e.repeatEnd,
+        repeatCount: e.repeatCount,
+        repeatUntilYear: e.repeatUntilYear,
+        repeatUntilMonth: e.repeatUntilMonth,
+        repeatUntilDay: e.repeatUntilDay,
+        repeatUntilIsLeapMonth: e.repeatUntilIsLeapMonth,
         reminderMinutes: e.reminderMinutes,
         missingDay30: e.missingDay30,
         leapMonthRegular: e.leapMonthRegular,
@@ -176,82 +195,99 @@ export function SettingsSheet() {
     if (scroller) scroller.scrollTop = 0;
   }
 
+  function openAbout(element: HTMLElement) {
+    setView("about");
+    const sheet = element.closest(".scroll-touch")?.parentElement;
+    const scroller =
+      sheet?.querySelector(":scope > .scroll-touch") ??
+      element.closest(".scroll-touch");
+    if (scroller) scroller.scrollTop = 0;
+  }
+
+  const showAbout = view === "about";
+
   return (
     <BottomSheet
       open={open}
       onClose={closeSheet}
       translucent={
-        tab === "appearance" && (settings.backgroundMode ?? "none") !== "none"
+        !showAbout &&
+        tab === "appearance" &&
+        (settings.backgroundMode ?? "none") !== "none"
       }
       header={
-        <>
-          <h2
-            className={`mb-3 text-[22px] font-bold${locale === "vi" && sideBySide ? " font-nom" : ""}`}
-          >
-            {label("settings")}
-          </h2>
-          <div
-            role="tablist"
-            aria-label={label("settings")}
-            className="settings-segmented"
-            onKeyDown={(e) => {
-              const index = SETTINGS_TABS.indexOf(tab);
-              let next: SettingsTab;
-              if (e.key === "ArrowLeft") {
-                next =
-                  SETTINGS_TABS[
-                    (index - 1 + SETTINGS_TABS.length) % SETTINGS_TABS.length
-                  ]!;
-              } else if (e.key === "ArrowRight") {
-                next = SETTINGS_TABS[(index + 1) % SETTINGS_TABS.length]!;
-              } else if (e.key === "Home") {
-                next = "general";
-              } else if (e.key === "End") {
-                next = "appearance";
-              } else {
-                return;
-              }
-              e.preventDefault();
-              selectTab(e.currentTarget, next);
-              document.getElementById(`settings-tab-${next}`)?.focus();
-            }}
-          >
-            <span
-              aria-hidden="true"
-              className="settings-segmented-thumb"
-              style={{
-                transform: `translateX(${SETTINGS_TABS.indexOf(tab) * 100}%)`,
+        showAbout ? undefined : (
+          <>
+            <h2
+              className={`mb-3 text-[22px] font-bold${locale === "vi" && sideBySide ? " font-nom" : ""}`}
+            >
+              {label("settings")}
+            </h2>
+            <div
+              role="tablist"
+              aria-label={label("settings")}
+              className="settings-segmented"
+              onKeyDown={(e) => {
+                const index = SETTINGS_TABS.indexOf(tab);
+                let next: SettingsTab;
+                if (e.key === "ArrowLeft") {
+                  next =
+                    SETTINGS_TABS[
+                      (index - 1 + SETTINGS_TABS.length) % SETTINGS_TABS.length
+                    ]!;
+                } else if (e.key === "ArrowRight") {
+                  next = SETTINGS_TABS[(index + 1) % SETTINGS_TABS.length]!;
+                } else if (e.key === "Home") {
+                  next = "general";
+                } else if (e.key === "End") {
+                  next = "appearance";
+                } else {
+                  return;
+                }
+                e.preventDefault();
+                selectTab(e.currentTarget, next);
+                document.getElementById(`settings-tab-${next}`)?.focus();
               }}
-            />
-            {(
-              [
-                ["general", "settings.tab.general"],
-                ["festivals", "settings.tab.festivals"],
-                ["appearance", "settings.tab.appearance"],
-              ] as const
-            ).map(([id, labelKey]) => {
-              const selected = tab === id;
-              return (
-                <button
-                  key={id}
-                  type="button"
-                  role="tab"
-                  id={`settings-tab-${id}`}
-                  aria-selected={selected}
-                  aria-controls={`settings-panel-${id}`}
-                  tabIndex={selected ? 0 : -1}
-                  className={`settings-segmented-tab${nomClass}`}
-                  onClick={(e) => selectTab(e.currentTarget, id)}
-                >
-                  {label(labelKey)}
-                </button>
-              );
-            })}
-          </div>
-        </>
+            >
+              <span
+                aria-hidden="true"
+                className="settings-segmented-thumb"
+                style={{
+                  transform: `translateX(${SETTINGS_TABS.indexOf(tab) * 100}%)`,
+                }}
+              />
+              {(
+                [
+                  ["general", "settings.tab.general"],
+                  ["festivals", "settings.tab.festivals"],
+                  ["appearance", "settings.tab.appearance"],
+                ] as const
+              ).map(([id, labelKey]) => {
+                const selected = tab === id;
+                return (
+                  <button
+                    key={id}
+                    type="button"
+                    role="tab"
+                    id={`settings-tab-${id}`}
+                    aria-selected={selected}
+                    aria-controls={`settings-panel-${id}`}
+                    tabIndex={selected ? 0 : -1}
+                    className={`settings-segmented-tab${nomClass}`}
+                    onClick={(e) => selectTab(e.currentTarget, id)}
+                  >
+                    {label(labelKey)}
+                  </button>
+                );
+              })}
+            </div>
+          </>
+        )
       }
     >
-      {tab === "general" ? (
+      {showAbout ? (
+        <AboutPanel onBack={() => setView("tabs")} />
+      ) : tab === "general" ? (
         <div
           role="tabpanel"
           id="settings-panel-general"
@@ -373,6 +409,28 @@ export function SettingsSheet() {
               {label("settings.icsExport")}
             </button>
           </Section>
+
+          <section
+            id="settings-about-entry"
+            className="mb-5 overflow-hidden rounded-2xl bg-[color:var(--surface-elevated)] px-4"
+          >
+            <button
+              type="button"
+              className={`flex w-full items-center justify-between gap-3 py-3 text-left text-[15px]${nomClass}`}
+              aria-label={label("settings.about")}
+              onClick={(e) => openAbout(e.currentTarget)}
+            >
+              <span className="min-w-0 flex-1 leading-snug break-words">
+                {label("settings.about")}
+              </span>
+              <span
+                aria-hidden="true"
+                className="shrink-0 text-[color:var(--foreground-secondary)]"
+              >
+                ›
+              </span>
+            </button>
+          </section>
         </div>
       ) : tab === "festivals" ? (
         <div

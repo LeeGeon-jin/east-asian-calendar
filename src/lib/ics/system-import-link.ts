@@ -30,6 +30,13 @@ export const SystemImportLinkSchema = z.object({
   day: z.number().int().min(1).max(30),
   isLeapMonth: z.boolean(),
   repeat: z.enum(["none", "yearlyTraditional", "monthlyTraditional"]),
+  /** Missing → never (old links). Compact keys keep the URL small. */
+  repeatEnd: z.enum(["never", "count", "untilDate"]).optional(),
+  repeatCount: z.number().int().min(1).max(999).optional(),
+  untilYear: z.number().int().min(1900).max(2100).optional(),
+  untilMonth: z.number().int().min(1).max(12).optional(),
+  untilDay: z.number().int().min(1).max(30).optional(),
+  untilLeap: z.boolean().optional(),
   reminderMinutes: z.number().int().nullable().optional(),
   missingDay30: z.enum(["advance29", "defer1", "skip"]).optional(),
   leapMonthRegular: z.enum(["regularOnly", "leapOnly", "both"]).optional(),
@@ -116,6 +123,12 @@ export function payloadToIcsEventInput(
         isLeapMonth: payload.isLeapMonth,
       },
       repeat: payload.repeat,
+      repeatEnd: payload.repeatEnd ?? "never",
+      repeatCount: payload.repeatCount,
+      repeatUntilYear: payload.untilYear,
+      repeatUntilMonth: payload.untilMonth,
+      repeatUntilDay: payload.untilDay,
+      repeatUntilIsLeapMonth: payload.untilLeap,
       reminderMinutes: payload.reminderMinutes,
       missingDay30: payload.missingDay30,
       leapMonthRegular: payload.leapMonthRegular,
@@ -137,6 +150,12 @@ export interface BuildSystemImportUrlInput {
   traditionalDay: number;
   isLeapMonth: boolean;
   repeat: "none" | "yearlyTraditional" | "monthlyTraditional";
+  repeatEnd?: "never" | "count" | "untilDate";
+  repeatCount?: number;
+  repeatUntilYear?: number;
+  repeatUntilMonth?: number;
+  repeatUntilDay?: number;
+  repeatUntilIsLeapMonth?: boolean;
   reminderMinutes?: number | null;
   missingDay30?: "advance29" | "defer1" | "skip";
   leapMonthRegular?: "regularOnly" | "leapOnly" | "both";
@@ -165,6 +184,22 @@ export function buildSystemImportUrl(input: BuildSystemImportUrlInput): string {
     day: input.traditionalDay,
     isLeapMonth: input.isLeapMonth,
     repeat: input.repeat,
+    repeatEnd:
+      input.repeatEnd && input.repeatEnd !== "never"
+        ? input.repeatEnd
+        : undefined,
+    repeatCount:
+      input.repeatEnd === "count" ? input.repeatCount : undefined,
+    untilYear:
+      input.repeatEnd === "untilDate" ? input.repeatUntilYear : undefined,
+    untilMonth:
+      input.repeatEnd === "untilDate" ? input.repeatUntilMonth : undefined,
+    untilDay:
+      input.repeatEnd === "untilDate" ? input.repeatUntilDay : undefined,
+    untilLeap:
+      input.repeatEnd === "untilDate"
+        ? Boolean(input.repeatUntilIsLeapMonth)
+        : undefined,
     reminderMinutes: input.reminderMinutes,
     missingDay30: input.missingDay30,
     leapMonthRegular: input.leapMonthRegular,

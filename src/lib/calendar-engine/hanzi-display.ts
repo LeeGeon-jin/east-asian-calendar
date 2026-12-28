@@ -531,6 +531,11 @@ const UI_LABEL_SIDE: Partial<
     "event.date": "𣈜陰曆", // Ngày âm lịch
     allDay: "哿𣈜", // Cả ngày
     "event.repeat": "立吏", // Lặp lại
+    // kết thúc = 結束 (Wiktionary Sino-Vietnamese from 結束); lặp lại = 立吏
+    "event.repeatEnd": "結束立吏",
+    // tại = 在 (SV); ngày = 𣈜 (existing)
+    "event.repeatEnd.endsAt": "結束在",
+    "event.repeatEnd.endDate": "𣈜結束",
     "event.reminder": "𢩮𠲤", // Nhắc nhở
     "event.notes": "記註", // Ghi chú
     // Wiktionary Nôm: đưa=迻, vào=𠓨, lịch=曆, máy=𣛠, mười=𨒒, năm=𢆥, tới=細
@@ -562,8 +567,13 @@ const UI_LABEL_SIDE: Partial<
     "settings.tab.festivals": "禮會", // Lễ hội
     "settings.tab.appearance": "色態", // Sắc thái
     "settings.language": "言語顯示", // Ngôn ngữ hiển thị
+    "settings.language.system": "默定設備", // Mặc định thiết bị
     "settings.theme": "色態交面", // Sắc thái giao diện
     "settings.calendarSystem": "系曆", // Hệ lịch
+    "settings.system.cn": "中華", // Trung Hoa — no UTC in side text
+    "settings.system.vi": "越南", // Việt Nam
+    "settings.system.kr": "韓國", // Hàn Quốc
+    "settings.system.jp": "日本曆舊", // Nhật Bản lịch cũ
     "settings.weekStart": "𣈜頭旬", // Ngày đầu tuần
     "settings.weekStart.monday": "次𠄩", // Thứ Hai
     "settings.weekStart.sunday": "主日", // Chủ Nhật
@@ -575,7 +585,7 @@ const UI_LABEL_SIDE: Partial<
     search: "尋劍", // Tìm kiếm — tìm=尋, kiếm=劍 (Nôm phonetic “seek”)
     "settings.festivals": "曆注傳統", // Lịch chú truyền thống
     "settings.festivals.solarTerms": "𠄩𨒒四節氣",
-    "settings.festivals.ganZhi": "日干支",
+    "settings.festivals.ganZhi": "干支𣈜", // Can Chi ngày — ngày=𣈜
     "settings.festivals.hanziSideBySide": "顯示𡨸漢 / 喃雙雙",
     "settings.festivals.sanfuShujiu": "數伏與數九",
     "settings.festivals.rokuyo": "六曜日本",
@@ -595,6 +605,9 @@ const UI_LABEL_SIDE: Partial<
     "settings.packs.beifang": "北方", // Bắc Phương
     "category.sanfuShujiu": "數伏與數九",
     "settings.data": "抄留與料",
+    "settings.backup": "抄留與料 (.json)",
+    "settings.restore": "恢復與料 (.json)",
+    "settings.icsExport": "出 .ics (𨒒𢆥)",
     "settings.background": "形𡋂", // Hình nền — nền=𡋂
     // Preview is a section heading (not a background image name).
     "settings.background.preview": "䀡𠓀", // Xem trước
@@ -602,6 +615,16 @@ const UI_LABEL_SIDE: Partial<
     "settings.background.overlay": "度鋪",
     "settings.background.blur": "朦𡋂",
     // Background image preset names intentionally have NO side-by-side mapping.
+    // About — giới thiệu=介紹 (Wiktionary); giấy=紙, phép=法; cảm ơn=感恩
+    "settings.about": "介紹",
+    // tác giả=作者 (Wiktionary Sino-Vietnamese)
+    "about.author": "作者",
+    // thư=書, điện tử=電子
+    "about.author.email": "書電子",
+    "about.license": "紙法",
+    // mã=碼, nguồn=源 (Wiktionary)
+    "about.source": "碼源",
+    "about.credits": "感恩",
     "archive.title": "出貯藏",
     "archive.hint": "出名冊諸事件𥪝範圍",
     "archive.from": "自",
@@ -698,6 +721,14 @@ const UI_LABEL_SIDE: Partial<
     "settings.background.overlay": "遮罩",
     "settings.background.blur": "模糊",
     // Background image preset names intentionally have NO side-by-side mapping.
+    "settings.about": "關於",
+    "about.author": "作者",
+    "about.author.email": "電子郵件",
+    "about.license": "授權",
+    "about.source": "原始碼",
+    "about.credits": "鳴謝",
+    // Nôm font credit — matches ko about.credits.font coverage (zh-TW 字型).
+    "about.credits.font": "喃字字型",
     "archive.title": "檔案匯出",
     "archive.hint": "匯出範圍內所有事件的列表",
     "archive.from": "起始",
@@ -709,6 +740,9 @@ const UI_LABEL_SIDE: Partial<
     "archive.printPdf": "列印 / 存為 PDF",
     "event.syncToSystemCalendar": "加入系統日曆",
     "event.syncToSystemCalendar.decade": "加入系統日曆（未來十年）",
+    "event.repeatEnd": "結束重複",
+    "event.repeatEnd.endsAt": "結束於",
+    "event.repeatEnd.endDate": "結束日期",
   },
   ko: {
     "event.new": "새 日程",
@@ -719,6 +753,9 @@ const UI_LABEL_SIDE: Partial<
     "event.repeat": "反復",
     "event.repeat.yearly": "陰曆 每年",
     "event.repeat.monthly": "陰曆 每月",
+    "event.repeatEnd": "反復 終了",
+    "event.repeatEnd.endsAt": "終了",
+    "event.repeatEnd.endDate": "終了 날짜",
     "event.notes": "記錄",
     "event.syncToSystemCalendar": "機器 달曆에 넣기",
     "event.syncToSystemCalendar.decade": "機器 달曆에 넣기 (앞으로 十年)",
@@ -753,8 +790,13 @@ const UI_LABEL_SIDE: Partial<
     "settings.tab.festivals": "名節",
     "settings.tab.appearance": "畫面",
     "settings.language": "表示 言語",
+    "settings.language.system": "機器 基本값",
     "settings.theme": "畫面 色調",
     "settings.calendarSystem": "曆法 體系",
+    "settings.system.cn": "中國",
+    "settings.system.vi": "越南",
+    "settings.system.kr": "韓國",
+    "settings.system.jp": "日本 舊曆",
     "settings.weekStart": "週 始作 曜日",
     "settings.weekStart.monday": "月曜日",
     "settings.weekStart.sunday": "日曜日",
@@ -782,12 +824,27 @@ const UI_LABEL_SIDE: Partial<
     "settings.packs.beifang": "北方",
     "category.sanfuShujiu": "三伏·數九",
     "settings.data": "資料 保管",
+    "settings.backup": "資料 保管 (.json)",
+    "settings.restore": "資料 되돌리기 (.json)",
+    // Nested inside the primary parentheses: `.ics 내보내기 (십 년 · 十年)`.
+    "settings.icsExport": "十年",
     "settings.background": "背景",
     // 미리보기 is pure native Korean — no Hanja mapping (heading stays Hangul-only).
     "settings.background.presets": "基本 그림",
     "settings.background.overlay": "가림막 濃度",
     "settings.background.blur": "흐림",
     // Background image preset names intentionally have NO side-by-side mapping.
+    "settings.about": "情報",
+    // 저자=著者 (Wiktionary Sino-Korean)
+    "about.author": "著者",
+    // 전자 우편=電子郵便
+    "about.author.email": "電子郵便",
+    "about.license": "利用 許諾",
+    "about.source": "原本",
+    // 감사 is Sino-Korean 感謝; keep native 의 글.
+    "about.credits": "感謝의 글",
+    // 남자 alone is ambiguous; pair with 喃字 so the Nôm font label is clear.
+    "about.credits.font": "喃字 글꼴",
     "archive.title": "記錄 保管 내보내기",
     "archive.from": "始作",
     "archive.to": "終了",
@@ -1056,6 +1113,7 @@ function joinJsonSuffixWithHanzi(primary: string, hanzi: string): string {
   const primaryMatch = JSON_SUFFIX.exec(primary);
   if (!primaryMatch) return joinWithHanzi(primary, hanzi);
   const [, base] = primaryMatch;
+  // Prefer the Hanzi side's own `(.json)` when present; otherwise reuse primary's.
   const hanziMatch = JSON_SUFFIX.exec(hanzi);
   if (hanziMatch) {
     return `${base} · ${hanzi}`;
@@ -1065,7 +1123,8 @@ function joinJsonSuffixWithHanzi(primary: string, hanzi: string): string {
 
 /**
  * Nest Hanzi inside trailing parentheses for decade-style ICS export labels:
- * `Export .ics (10 years)` + `十年` → `Export .ics (10 years · 十年)`.
+ * `Export .ics (10 years)` + `十年` → `Export .ics (10 years · 十年)`;
+ * `.ics 내보내기 (십 년)` + `十年` → `.ics 내보내기 (십 년 · 十年)`.
  */
 const PAREN_SUFFIX = /^(.*?)\((.+)\)\s*$/;
 
