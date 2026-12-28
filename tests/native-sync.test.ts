@@ -1,3 +1,4 @@
+import { rgbToHex } from "@/lib/native/system-bars";
 import { describe, expect, it } from "vitest";
 import { exportEventForSystemImport, type IcsEventInput } from "@/lib/ics/export";
 import { buildDeviceCalendarEvent } from "@/lib/native/device-calendar";
@@ -101,5 +102,13 @@ describe("isShareDismissal", () => {
   it("treats a closed share sheet as normal, not as an error", () => {
     expect(isShareDismissal(new Error("Share canceled"))).toBe(true);
     expect(isShareDismissal(new Error("Unsupported url"))).toBe(false);
+  });
+});
+
+describe("window background colour", () => {
+  it("is always written as #rrggbb", () => {
+    expect(rgbToHex("rgb(0, 0, 0)")).toBe("#000000");
+    expect(rgbToHex("rgb(242, 242, 247)")).toBe("#f2f2f7");
+    expect(rgbToHex("rgba(0, 0, 0, 0)")).toBeNull();
   });
 });

@@ -109,7 +109,14 @@ public class EastAsianCalendarPlugin extends Plugin {
     /** Colour behind the page, visible under the system bars on WebViews without safe-area insets. */
     @PluginMethod
     public void setWindowBackground(PluginCall call) {
-        int color = Color.parseColor(call.getString("color", "#F2F2F7"));
+        int color;
+        try {
+            color = Color.parseColor(call.getString("color", ""));
+        } catch (IllegalArgumentException e) {
+            // An exception that escapes a plugin method kills the app.
+            call.reject("color must be #rrggbb", e);
+            return;
+        }
         getActivity().runOnUiThread(() -> {
             getActivity().getWindow().getDecorView().setBackgroundColor(color);
             call.resolve();

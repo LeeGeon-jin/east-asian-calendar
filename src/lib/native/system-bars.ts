@@ -11,9 +11,15 @@ export async function syncSystemBars(): Promise<void> {
   await SystemBars.setStyle({
     style: dark ? SystemBarsStyle.Dark : SystemBarsStyle.Light,
   });
-  await EastAsianCalendar.setWindowBackground({
-    color: getComputedStyle(root).getPropertyValue("--surface").trim(),
-  });
+  const color = rgbToHex(getComputedStyle(document.body).backgroundColor);
+  if (color) await EastAsianCalendar.setWindowBackground({ color });
+}
+
+/** Android only parses #rrggbb, while the built stylesheet may shorten colours to #rgb. */
+export function rgbToHex(rgb: string): string | null {
+  const channels = /^rgb\((\d+), (\d+), (\d+)\)$/.exec(rgb)?.slice(1);
+  if (!channels) return null;
+  return `#${channels.map((c) => Number(c).toString(16).padStart(2, "0")).join("")}`;
 }
 
 /** Follow the phone switching between light and dark while the app is open. */
