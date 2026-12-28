@@ -2,6 +2,7 @@
 <resources>
     <string name="app_name">農曆寶</string>
     <string name="title_activity_main">農曆寶</string>
+    <string name="webview_outdated">手機上的「%1$s」版本過舊，日曆無法正常顯示。請更新後重新開啟。</string>
     <string name="widget_description">今日農曆月日</string>
     <string name="widget_preview_month">正月</string>
     <string name="widget_preview_day">初一</string>

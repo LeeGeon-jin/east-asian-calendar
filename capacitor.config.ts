@@ -10,6 +10,8 @@ const config: CapacitorConfig = {
   android: {
     allowMixedContent: false,
     backgroundColor: "#f2f2f7",
+    // The stylesheet needs cascade layers, dvh and color-mix().
+    minWebViewVersion: 111,
   },
   plugins: {
     LocalNotifications: {

@@ -2,6 +2,7 @@
 <resources>
     <string name="app_name">农历宝</string>
     <string name="title_activity_main">农历宝</string>
+    <string name="webview_outdated">手机上的“%1$s”版本过旧，日历无法正常显示。请更新后重新打开。</string>
     <string name="widget_description">今日农历月日</string>
     <string name="widget_preview_month">正月</string>
     <string name="widget_preview_day">初一</string>
