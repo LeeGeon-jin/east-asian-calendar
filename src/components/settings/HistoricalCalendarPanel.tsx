@@ -1,7 +1,10 @@
 "use client";
 
 import { useApp } from "@/app/providers";
-import { formatSettingsLabel } from "@/lib/calendar-engine";
+import {
+  formatSettingsLabel,
+  settingsLabelParts,
+} from "@/lib/calendar-engine";
 import type { MessageKey } from "@/i18n/messages/en";
 
 const SECTIONS = [
@@ -29,6 +32,17 @@ export function HistoricalCalendarPanel({ onBack }: { onBack: () => void }) {
   const nomClass = locale === "vi" && sideBySide ? " font-nom" : "";
   const label = (key: MessageKey) =>
     formatSettingsLabel(key, t(key), locale, sideBySide);
+  // Vietnamese page title stacks Hán-Nôm under quốc ngữ (like archive.hint);
+  // the Settings entry row and other locales keep `primary · hanzi`.
+  const pageTitle =
+    locale === "vi"
+      ? settingsLabelParts(
+          "settings.historicalCalendar",
+          t("settings.historicalCalendar"),
+          locale,
+          sideBySide,
+        )
+      : null;
 
   return (
     <div id="settings-historical-calendar-panel">
@@ -46,10 +60,19 @@ export function HistoricalCalendarPanel({ onBack }: { onBack: () => void }) {
         </button>
       </div>
 
-      <h2
-        className={`mb-4 px-1 text-[22px] font-bold leading-snug${nomClass}`}
-      >
-        {label("settings.historicalCalendar")}
+      <h2 className="mb-4 px-1 text-[22px] font-bold leading-snug">
+        {pageTitle ? (
+          <>
+            <span className="block">{pageTitle.primary}</span>
+            {pageTitle.hanzi ? (
+              <span className="block font-nom">{pageTitle.hanzi}</span>
+            ) : null}
+          </>
+        ) : (
+          <span className={nomClass || undefined}>
+            {label("settings.historicalCalendar")}
+          </span>
+        )}
       </h2>
 
       <section className="mb-5 overflow-hidden rounded-2xl bg-[color:var(--surface-elevated)] px-4 py-3">

@@ -1,7 +1,10 @@
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
-import { formatSettingsLabel } from "@/lib/calendar-engine";
+import {
+  formatSettingsLabel,
+  settingsLabelParts,
+} from "@/lib/calendar-engine";
 import { LOCALES, t } from "@/i18n";
 
 function settingsSheetSource(): string {
@@ -45,6 +48,9 @@ describe("Historical calendar settings entry", () => {
     expect(panel).toContain("historical.vi.title");
     expect(panel).toContain("historical.kr.title");
     expect(panel).toContain("historical.jp.title");
+    // Vietnamese page title stacks via settingsLabelParts; entry row keeps ·.
+    expect(panel).toContain("settingsLabelParts");
+    expect(panel).toContain('locale === "vi"');
   });
 
   it("does not put the historical entry on Festivals or Appearance", () => {
@@ -85,6 +91,26 @@ describe("Historical calendar settings entry", () => {
     expect(entry("vi")).toBe("Giải thích lịch pháp lịch sử · 解釋曆法歷史");
     expect(entry("ko")).toBe("역사 역법 설명 · 歷史 曆法 說明");
     expect(entry("en")).toBe("Historical calendar rules · 歷史曆法說明");
+    // Page title (vi only): stack without ·; side-by-side off → primary only.
+    expect(
+      settingsLabelParts(
+        "settings.historicalCalendar",
+        t("vi", "settings.historicalCalendar"),
+        "vi",
+        true,
+      ),
+    ).toEqual({
+      primary: "Giải thích lịch pháp lịch sử",
+      hanzi: "解釋曆法歷史",
+    });
+    expect(
+      settingsLabelParts(
+        "settings.historicalCalendar",
+        t("vi", "settings.historicalCalendar"),
+        "vi",
+        false,
+      ),
+    ).toEqual({ primary: "Giải thích lịch pháp lịch sử" });
     expect(
       formatSettingsLabel(
         "historical.vi.title",
