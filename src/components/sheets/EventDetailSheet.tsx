@@ -212,8 +212,7 @@ export function EventDetailSheet() {
               alt=""
               loading="lazy"
               referrerPolicy="no-referrer"
-              className="h-auto w-full object-cover"
-              style={{ maxHeight: 220 }}
+              className="h-auto w-full"
               onError={() => setImageFailed(true)}
             />
             {festival?.imageCredit && (
