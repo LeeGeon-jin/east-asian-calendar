@@ -533,8 +533,9 @@ const UI_LABEL_SIDE: Partial<
     "event.repeat": "立吏", // Lặp lại
     "event.reminder": "𢩮𠲤", // Nhắc nhở
     "event.notes": "記註", // Ghi chú
-    "event.syncToSystemCalendar": "投入曆機", // Đưa=投, vào=入, lịch=曆, máy=機
-    "event.syncToSystemCalendar.decade": "投入曆機（𨒒𢆥至）", // … (mười=𨒒, năm=𢆥, tới=至)
+    // Wiktionary Nôm: đưa=迻, vào=𠓨, lịch=曆, máy=𣛠, mười=𨒒, năm=𢆥, tới=細
+    "event.syncToSystemCalendar": "迻𠓨曆𣛠",
+    "event.syncToSystemCalendar.decade": "迻𠓨曆𣛠 (𨒒𢆥細)",
     save: "留", // Lưu
     "event.category": "曆", // Lịch
     "event.details": "細節", // Chi tiết

@@ -30,6 +30,16 @@ npm test
 npm run build
 ```
 
+### Static export (Capacitor / offline)
+
+Default `npm run build` keeps the server runtime so `/api/calendar-import` can hand one-shot `.ics` files to iOS Safari. For a pure static export (e.g. future Capacitor Android packaging):
+
+```bash
+npm run build:static
+```
+
+That sets `STATIC_EXPORT=1` (`output: "export"`) and temporarily excludes the API route. Offline Android uses the local blob calendar handoff and does not need the GET route.
+
 ## License
 
 Apache 2.0

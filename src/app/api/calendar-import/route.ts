@@ -1,13 +1,16 @@
 /**
- * Stateless calendar handoff: echo a client-built .ics with headers that let
- * iOS Safari / installed PWAs open the system Calendar import sheet.
- * Stores nothing — body is not written to disk or a database.
+ * Stateless one-time calendar import for iOS Safari / home-screen PWA.
+ * Decodes compact event fields from `?p=`, regenerates the .ics with
+ * `exportEventForSystemImport`, and returns it inline. Stores nothing.
  */
 
-export const dynamic = "force-dynamic";
+import { exportEventForSystemImport } from "@/lib/ics/export";
+import {
+  decodeSystemImportPayload,
+  payloadToIcsEventInput,
+} from "@/lib/ics/system-import-link";
 
-/** ~2 MiB — enough for ten years of monthly VEVENTs with VALARMs. */
-const MAX_ICS_BYTES = 2 * 1024 * 1024;
+export const dynamic = "force-dynamic";
 
 function calendarResponse(ics: string): Response {
   return new Response(ics, {
@@ -20,44 +23,22 @@ function calendarResponse(ics: string): Response {
   });
 }
 
-function looksLikeIcs(text: string): boolean {
-  return (
-    text.includes("BEGIN:VCALENDAR") &&
-    text.includes("BEGIN:VEVENT") &&
-    text.includes("END:VCALENDAR")
-  );
-}
-
-function utf8ByteLength(text: string): number {
-  return new TextEncoder().encode(text).length;
-}
-
-export async function POST(request: Request): Promise<Response> {
-  const contentLength = Number(request.headers.get("content-length") ?? "0");
-  if (contentLength > MAX_ICS_BYTES) {
-    return new Response("Calendar payload too large", { status: 413 });
+export async function GET(request: Request): Promise<Response> {
+  const { searchParams } = new URL(request.url);
+  const encoded = searchParams.get("p");
+  if (!encoded) {
+    return new Response("Missing calendar import payload", { status: 400 });
   }
 
-  const contentType = request.headers.get("content-type") ?? "";
-  let ics = "";
-
-  if (
-    contentType.includes("application/x-www-form-urlencoded") ||
-    contentType.includes("multipart/form-data")
-  ) {
-    const form = await request.formData();
-    ics = String(form.get("ics") ?? "");
-  } else {
-    ics = await request.text();
+  try {
+    const payload = decodeSystemImportPayload(encoded);
+    const { event, system, reminderText } = payloadToIcsEventInput(payload);
+    const ics = exportEventForSystemImport(event, system, {
+      years: 10,
+      reminderText,
+    });
+    return calendarResponse(ics);
+  } catch {
+    return new Response("Invalid calendar import payload", { status: 400 });
   }
-
-  ics = ics.trim();
-  if (utf8ByteLength(ics) > MAX_ICS_BYTES) {
-    return new Response("Calendar payload too large", { status: 413 });
-  }
-  if (!looksLikeIcs(ics)) {
-    return new Response("Invalid calendar payload", { status: 400 });
-  }
-
-  return calendarResponse(ics);
 }
