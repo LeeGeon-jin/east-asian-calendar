@@ -325,9 +325,10 @@ def s15_release():
     w = widget(); check("release: widget survives the upgrade", w and w[:2] == ("冬月", "廿三"), w and w[:2])
     set_time(2027, 1, 1, 8, 50); sh("logcat -c"); launch(); time.sleep(4); shot("26-release"); tap(r"^(确定|OK)$", 1) if SDK < 34 else None
     check("release: app runs", PKG in focus(), focus()); check("release: tap add", tap(r"^添加$"))
-    sh("ime disable com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME")
     if SDK == 31: return
-    ns = [n for n in ui() if n.get("class") == "android.widget.EditText"]; x, y = center(ns[0]); sh(f"input tap {x} {y}"); time.sleep(2); shot("27-release-keyboard"); sh("input text 88888"); sh("input keyevent 111"); time.sleep(1.5)
+    ns = [n for n in ui() if n.get("class") == "android.widget.EditText"]; x, y = center(ns[0]); sh(f"input tap {x} {y}"); time.sleep(2); shot("27-release-keyboard"); sh("input text 88888"); time.sleep(1)
+    if "mInputShown=true" in sh("dumpsys input_method"): sh("input keyevent BACK")
+    time.sleep(1.5)
     W, H = map(int, re.findall(r"(\d+)x(\d+)", sh("wm size"))[-1])
     for _ in range(3): sh(f"input swipe {W//2} {int(H*.8)} {W//2} {int(H*.3)} 300"); time.sleep(.8)
     shot("28-release-form"); check("release: tick system calendar", tap(r"^加入系统日历")); allow()
