@@ -134,36 +134,30 @@ export function YearView({ onOpenMonth, focusYear, scrollToken }: YearViewProps)
     }
   }, [years]);
 
-  // Scroll to the focused year on intentional navigation — never on expand.
-  useEffect(() => {
+  // Scroll to the focused year before paint — never on infinite-scroll expand.
+  // useLayoutEffect avoids a one-frame flash of the window's earlier neighbor
+  // (e.g. 2027) when opening on a non-today focus year (e.g. 2028).
+  useLayoutEffect(() => {
     if (!pendingFocusScrollRef.current) return;
 
-    let cancelled = false;
-    let timeoutId: ReturnType<typeof setTimeout> | undefined;
+    pendingFocusScrollRef.current = false;
     programmaticScrollRef.current = true;
     const token = scrollTokenRef.current;
     const targetYear = focusYearScrollRef.current;
-    const frame = requestAnimationFrame(() => {
-      if (cancelled) return;
-      pendingFocusScrollRef.current = false;
-      const preferToday =
-        yearViewScrollTarget(targetYear, todayTrad.year) === "today";
-      const target = preferToday
-        ? todayRef.current
-        : focusYearRef.current;
-      target?.scrollIntoView({
-        block: preferToday ? "center" : "start",
-        behavior: token ? "smooth" : "auto",
-      });
-      const holdMs = token ? 650 : 120;
-      timeoutId = setTimeout(() => {
-        if (!cancelled) programmaticScrollRef.current = false;
-      }, holdMs);
+    const preferToday =
+      yearViewScrollTarget(targetYear, todayTrad.year) === "today";
+    const target = preferToday ? todayRef.current : focusYearRef.current;
+    // Opening from month back must land immediately; smooth only for Today token.
+    target?.scrollIntoView({
+      block: preferToday ? "center" : "start",
+      behavior: preferToday && token ? "smooth" : "auto",
     });
+    const holdMs = preferToday && token ? 650 : 120;
+    const timeoutId = setTimeout(() => {
+      programmaticScrollRef.current = false;
+    }, holdMs);
     return () => {
-      cancelled = true;
-      cancelAnimationFrame(frame);
-      if (timeoutId) clearTimeout(timeoutId);
+      clearTimeout(timeoutId);
       programmaticScrollRef.current = false;
     };
   }, [years, todayTrad.year]);
