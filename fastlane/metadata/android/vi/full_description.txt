@@ -1,10 +1,18 @@
-Lịch Âm Bảo hiện ngày truyền thống Đông Á (Trung · Hàn · Việt · Nhật cũ) ngay trên máy, không cần mạng.
+Lịch Âm Bảo cho bạn xem ngày âm và ngày dương cạnh nhau. Chọn lịch Trung Hoa, Việt Nam, Hàn Quốc hoặc Nhật Bản, rồi xem theo tháng, tuần hay năm.
 
-• Xem tháng / tuần / năm kèm chú thích truyền thống
-• Sự kiện riêng, lặp lại và kết thúc lặp lại
-• Nhắc trong máy (cả ngày mặc định 9:00 ngày sự kiện)
-• Sao lưu JSON, xuất .ics, lưu trữ Markdown / in
-• Tuỳ chọn đưa một lần vào lịch hệ thống
-• Ô màn hình chính với tháng ngày âm hôm nay
+Nhớ những ngày quan trọng
+• Sinh nhật, ngày giỗ, ngày kỷ niệm lặp lại theo ngày âm, hằng năm hoặc hằng tháng
+• Có thể đặt số lần lặp lại hoặc ngày kết thúc
+• Điện thoại nhắc đúng giờ; sự kiện cả ngày mặc định nhắc lúc 9:00 sáng hôm đó
 
-Miễn phí, không quảng cáo, không theo dõi. Sự kiện ở lại trên máy. Hướng F-Droid: không Google Play Services, Firebase hay quảng cáo.
+Nhìn là biết hôm nay
+• Ô nhỏ trên màn hình chính hiện ngày tháng âm lịch hôm nay
+• Lễ tết truyền thống và tiết khí có sẵn trong lịch
+
+Dữ liệu ở trong tay bạn
+• Không cần mạng, không cần tài khoản
+• Sao lưu và khôi phục toàn bộ bằng một tệp
+• Xuất sự kiện ra tệp .ics, lưu một khoảng ngày thành Markdown, in hoặc lưu thành PDF
+• Khi thêm sự kiện mới, có thể đưa luôn vào lịch của máy
+
+Có tiếng Việt, tiếng Trung giản thể và phồn thể, tiếng Anh, tiếng Nhật và tiếng Hàn. Miễn phí, mã nguồn mở, không quảng cáo, không theo dõi.
