@@ -99,6 +99,7 @@ const ja: Record<MessageKey, string> = {
   "about.statement":
     "無料で広告はありません。予定は端末にのみ保存されます。一部の端末で「端末の暦に入れる」を使うと、いまの予定は一時的に中継されるだけで、先方には残りません。",
   "about.license": "利用許諾",
+  "about.source": "公開元",
   "about.credits": "謝辞",
   "about.credits.images": "祭日の画像",
   "about.credits.font": "喃字書体",

@@ -212,12 +212,21 @@ describe("About i18n labels", () => {
     expect(t("ko", "about.credits.font")).toBe("남자 글꼴");
     expect(t("vi", "about.credits.font")).toBe("Kiểu chữ Nôm");
 
+    expect(t("zh-CN", "about.source")).toBe("源代码");
+    expect(t("zh-TW", "about.source")).toBe("原始碼");
+    expect(t("en", "about.source")).toBe("Source code");
+    expect(t("ja", "about.source")).toBe("公開元");
+    expect(t("ko", "about.source")).toBe("원본");
+    expect(t("vi", "about.source")).toBe("Mã nguồn");
+
     expect(t("en", "about.statement")).not.toMatch(/\bLunar\b/);
     expect(t("en", "about.statement")).not.toMatch(/stateless/i);
     expect(t("ja", "about.statement")).not.toMatch(/サーバー|無状態/);
     expect(t("ko", "about.statement")).not.toMatch(/서버|상태/);
     expect(t("ja", "about.license")).not.toMatch(/ライセンス|License/i);
+    expect(t("ja", "about.source")).not.toMatch(/[ァ-ヺー]|ソース|コード/);
     expect(t("ko", "about.license")).not.toMatch(/라이선스|License/i);
+    expect(t("ko", "about.source")).not.toMatch(/[A-Za-z]|소스|코드/);
     expect(t("vi", "about.credits.libraries")).not.toMatch(/library|Library/i);
   });
 
@@ -228,6 +237,9 @@ describe("About i18n labels", () => {
     expect(formatSettingsLabel("about.license", "License", "en", true)).toBe(
       "License · 授權",
     );
+    expect(
+      formatSettingsLabel("about.source", "Source code", "en", true),
+    ).toBe("Source code · 原始碼");
     expect(formatSettingsLabel("about.credits", "Credits", "en", true)).toBe(
       "Credits · 鳴謝",
     );
@@ -237,6 +249,9 @@ describe("About i18n labels", () => {
     );
     expect(formatSettingsLabel("about.license", "이용 허락", "ko", true)).toBe(
       "이용 허락 · 利用 許諾",
+    );
+    expect(formatSettingsLabel("about.source", "원본", "ko", true)).toBe(
+      "원본 · 原本",
     );
     expect(
       formatSettingsLabel("about.credits", "감사의 글", "ko", true),
@@ -251,8 +266,25 @@ describe("About i18n labels", () => {
     expect(formatSettingsLabel("about.license", "Giấy phép", "vi", true)).toBe(
       "Giấy phép · 紙法",
     );
+    expect(formatSettingsLabel("about.source", "Mã nguồn", "vi", true)).toBe(
+      "Mã nguồn · 碼源",
+    );
     expect(formatSettingsLabel("about.credits", "Cảm ơn", "vi", true)).toBe(
       "Cảm ơn · 感恩",
     );
+  });
+
+  it("links the GitHub source from the license section only", () => {
+    const aboutPanel = readFileSync(
+      resolve(__dirname, "../src/components/settings/AboutPanel.tsx"),
+      "utf8",
+    );
+    expect(aboutPanel).toContain(
+      "https://github.com/LeeGeon-jin/east-asian-calendar",
+    );
+    expect(aboutPanel).toContain('target="_blank"');
+    expect(aboutPanel).toContain('rel="noopener noreferrer"');
+    expect(aboutPanel).toContain('label("about.source")');
+    expect(aboutPanel).not.toMatch(/copyright|作者|著作|©/i);
   });
 });

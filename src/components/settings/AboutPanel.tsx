@@ -12,6 +12,7 @@ import { formatSettingsLabel } from "@/lib/calendar-engine";
 import type { MessageKey } from "@/i18n/messages/en";
 
 const DEPENDENCY_CREDITS = collectDependencyCredits();
+const SOURCE_REPO_URL = "https://github.com/LeeGeon-jin/east-asian-calendar";
 
 export function AboutPanel({ onBack }: { onBack: () => void }) {
   const { t, locale, settings, appName } = useApp();
@@ -67,6 +68,23 @@ export function AboutPanel({ onBack }: { onBack: () => void }) {
         <div className="border-t border-[color:var(--separator)] py-3 text-[15px]">
           {APP_LICENSE_ID}
         </div>
+        <a
+          href={SOURCE_REPO_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={`flex w-full items-center justify-between gap-3 border-t border-[color:var(--separator)] py-3 text-left text-[15px] text-[color:var(--accent)]${nomClass}`}
+          aria-label={label("about.source")}
+        >
+          <span className="min-w-0 flex-1 leading-snug break-words">
+            {label("about.source")}
+          </span>
+          <span
+            aria-hidden="true"
+            className="shrink-0 text-[color:var(--foreground-secondary)]"
+          >
+            ›
+          </span>
+        </a>
       </section>
 
       <section className="mb-5 overflow-hidden rounded-2xl bg-[color:var(--surface-elevated)] px-4 py-2">

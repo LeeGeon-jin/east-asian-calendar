@@ -605,6 +605,8 @@ const UI_LABEL_SIDE: Partial<
     // About — giới thiệu=介紹 (Wiktionary); giấy=紙, phép=法; cảm ơn=感恩
     "settings.about": "介紹",
     "about.license": "紙法",
+    // mã=碼, nguồn=源 (Wiktionary)
+    "about.source": "碼源",
     "about.credits": "感恩",
     "archive.title": "出貯藏",
     "archive.hint": "出名冊諸事件𥪝範圍",
@@ -666,6 +668,7 @@ const UI_LABEL_SIDE: Partial<
     // Background image preset names intentionally have NO side-by-side mapping.
     "settings.about": "關於",
     "about.license": "授權",
+    "about.source": "原始碼",
     "about.credits": "鳴謝",
     "archive.range.traditional": "農曆",
     "archive.range.gregorian": "新曆",
@@ -752,6 +755,7 @@ const UI_LABEL_SIDE: Partial<
     // Background image preset names intentionally have NO side-by-side mapping.
     "settings.about": "情報",
     "about.license": "利用 許諾",
+    "about.source": "原本",
     // 감사 is Sino-Korean 感謝; keep native 의 글.
     "about.credits": "感謝의 글",
     // 남자 alone is ambiguous; pair with 喃字 so the Nôm font label is clear.

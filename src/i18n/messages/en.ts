@@ -100,6 +100,7 @@ const en = {
   "about.statement":
     "Free and ad-free. Your events stay on this device. On some phones, Add to System Calendar only briefly forwards the current event through a server that does not keep it.",
   "about.license": "License",
+  "about.source": "Source code",
   "about.credits": "Credits",
   "about.credits.images": "Festival images",
   "about.credits.font": "Nôm font",
