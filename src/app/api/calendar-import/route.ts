@@ -6,6 +6,9 @@
 
 export const dynamic = "force-dynamic";
 
+/** ~2 MiB — enough for ten years of monthly VEVENTs with VALARMs. */
+const MAX_ICS_BYTES = 2 * 1024 * 1024;
+
 function calendarResponse(ics: string): Response {
   return new Response(ics, {
     status: 200,
@@ -25,14 +28,23 @@ function looksLikeIcs(text: string): boolean {
   );
 }
 
+function utf8ByteLength(text: string): number {
+  return new TextEncoder().encode(text).length;
+}
+
 export async function POST(request: Request): Promise<Response> {
+  const contentLength = Number(request.headers.get("content-length") ?? "0");
+  if (contentLength > MAX_ICS_BYTES) {
+    return new Response("Calendar payload too large", { status: 413 });
+  }
+
   const contentType = request.headers.get("content-type") ?? "";
   let ics = "";
 
-  if (contentType.includes("application/x-www-form-urlencoded")) {
-    const form = await request.formData();
-    ics = String(form.get("ics") ?? "");
-  } else if (contentType.includes("multipart/form-data")) {
+  if (
+    contentType.includes("application/x-www-form-urlencoded") ||
+    contentType.includes("multipart/form-data")
+  ) {
     const form = await request.formData();
     ics = String(form.get("ics") ?? "");
   } else {
@@ -40,6 +52,9 @@ export async function POST(request: Request): Promise<Response> {
   }
 
   ics = ics.trim();
+  if (utf8ByteLength(ics) > MAX_ICS_BYTES) {
+    return new Response("Calendar payload too large", { status: 413 });
+  }
   if (!looksLikeIcs(ics)) {
     return new Response("Invalid calendar payload", { status: 400 });
   }

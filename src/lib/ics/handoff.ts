@@ -10,17 +10,22 @@
  * then offers the installed calendar app. Blob fallback uses a download link.
  *
  * Nothing is stored server-side — the route only echoes the request body.
+ *
+ * Popup note: Safari blocks `target=_blank` after an `await`. Callers must
+ * build the ICS and call `reserveCalendarImportWindow()` in the same turn as
+ * the tap, then pass that window into `handOffIcsToSystemCalendar`.
  */
 
 export const CALENDAR_IMPORT_PATH = "/api/calendar-import/";
+export const CALENDAR_IMPORT_WINDOW_NAME = "eac-calendar-import";
 
 function isIosLike(): boolean {
   if (typeof navigator === "undefined") return false;
   const ua = navigator.userAgent || "";
-  const iOS =
+  return (
     /iPad|iPhone|iPod/.test(ua) ||
-    (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-  return iOS;
+    (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)
+  );
 }
 
 function isStandalonePwa(): boolean {
@@ -32,16 +37,37 @@ function isStandalonePwa(): boolean {
   );
 }
 
+/**
+ * Open a blank named window during the user-gesture turn so a later form POST
+ * (after `await upsertEvent`) is not treated as a blocked popup on Safari.
+ * Returns null in standalone PWA (uses `_self`) or when the popup is blocked.
+ */
+export function reserveCalendarImportWindow(): Window | null {
+  if (typeof window === "undefined") return null;
+  if (isStandalonePwa()) return null;
+  try {
+    return window.open("about:blank", CALENDAR_IMPORT_WINDOW_NAME);
+  } catch {
+    return null;
+  }
+}
+
 /** Open via form POST so WebKit treats the response as a calendar document. */
-function handOffViaFormPost(ics: string): void {
+function handOffViaFormPost(ics: string, reserved: Window | null): boolean {
   const form = document.createElement("form");
   form.method = "POST";
   form.action = CALENDAR_IMPORT_PATH;
-  // Standalone PWA: stay in-place so WebKit can show the calendar sheet.
-  // Safari tab: new tab keeps the app visible while Calendar opens.
-  form.target = isStandalonePwa() ? "_self" : "_blank";
   form.acceptCharset = "UTF-8";
   form.style.display = "none";
+
+  if (isStandalonePwa()) {
+    // Same-document navigation keeps the installed PWA able to show Calendar.
+    form.target = "_self";
+  } else if (reserved && !reserved.closed) {
+    form.target = CALENDAR_IMPORT_WINDOW_NAME;
+  } else {
+    return false;
+  }
 
   const field = document.createElement("input");
   field.type = "hidden";
@@ -52,6 +78,7 @@ function handOffViaFormPost(ics: string): void {
   document.body.appendChild(form);
   form.submit();
   form.remove();
+  return true;
 }
 
 /** Fallback: object-URL without `download` so mobile browsers can open Calendar. */
@@ -71,18 +98,26 @@ function handOffViaBlob(ics: string, filename: string): void {
   window.setTimeout(() => URL.revokeObjectURL(url), 60_000);
 }
 
+export interface SystemCalendarHandoffOptions {
+  /** Window opened during the user gesture via `reserveCalendarImportWindow`. */
+  reservedWindow?: Window | null;
+  filename?: string;
+}
+
 /**
  * Deliver `ics` to the system calendar import UI.
- * Prefers the stateless POST route; falls back to a blob URL if form POST
- * cannot run (e.g. non-DOM test environment).
+ * Prefers the reserved-window / `_self` form POST; falls back to a blob URL
+ * when the popup was blocked or form POST cannot run.
  */
 export function handOffIcsToSystemCalendar(
   ics: string,
-  filename = "event.ics",
+  options: SystemCalendarHandoffOptions = {},
 ): void {
   if (typeof document === "undefined") return;
+  const filename = options.filename ?? "event.ics";
   try {
-    handOffViaFormPost(ics);
+    const ok = handOffViaFormPost(ics, options.reservedWindow ?? null);
+    if (!ok) handOffViaBlob(ics, filename);
   } catch {
     handOffViaBlob(ics, filename);
   }

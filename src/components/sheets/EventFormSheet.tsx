@@ -30,7 +30,10 @@ import {
   reminderOptionsForMode,
 } from "@/lib/events/reminders";
 import { exportEventForSystemImport } from "@/lib/ics/export";
-import { handOffIcsToSystemCalendar } from "@/lib/ics/handoff";
+import {
+  handOffIcsToSystemCalendar,
+  reserveCalendarImportWindow,
+} from "@/lib/ics/handoff";
 
 export function EventFormSheet() {
   const {
@@ -222,41 +225,48 @@ export function EventFormSheet() {
       createdAt: editingEvent?.createdAt ?? now,
       updatedAt: now,
     };
+    // One-shot import of this new event only — never on edit (would duplicate).
+    // Build ICS + reserve the popup in this tap turn so Safari does not block
+    // the later form POST after `await upsertEvent`.
+    const shouldSync = !editingEvent && syncToSystemCalendar;
+    const ics = shouldSync
+      ? exportEventForSystemImport(
+          {
+            id: event.id,
+            title: event.title,
+            notes: event.notes,
+            allDay: event.allDay,
+            startTime: event.startTime,
+            endTime: event.endTime,
+            traditional: {
+              year: event.traditionalYear,
+              month: event.traditionalMonth,
+              day: event.traditionalDay,
+              isLeapMonth: event.isLeapMonth,
+            },
+            repeat: event.repeat,
+            reminderMinutes: event.reminderMinutes,
+            missingDay30: event.missingDay30,
+            leapMonthRegular: event.leapMonthRegular,
+            leapMonthEvent: event.leapMonthEvent,
+            gregorianDate: event.gregorianDate,
+          },
+          system,
+          {
+            years: 10,
+            reminderText:
+              locale === "ja" || locale === "ko" || locale === "vi"
+                ? t("event.reminder")
+                : undefined,
+          },
+        )
+      : "";
+    const reservedWindow = shouldSync ? reserveCalendarImportWindow() : null;
+
     await upsertEvent(event);
 
-    // One-shot import of this new event only — never on edit (would duplicate).
-    if (!editingEvent && syncToSystemCalendar) {
-      const ics = exportEventForSystemImport(
-        {
-          id: event.id,
-          title: event.title,
-          notes: event.notes,
-          allDay: event.allDay,
-          startTime: event.startTime,
-          endTime: event.endTime,
-          traditional: {
-            year: event.traditionalYear,
-            month: event.traditionalMonth,
-            day: event.traditionalDay,
-            isLeapMonth: event.isLeapMonth,
-          },
-          repeat: event.repeat,
-          reminderMinutes: event.reminderMinutes,
-          missingDay30: event.missingDay30,
-          leapMonthRegular: event.leapMonthRegular,
-          leapMonthEvent: event.leapMonthEvent,
-          gregorianDate: event.gregorianDate,
-        },
-        system,
-        {
-          years: 10,
-          reminderText:
-            locale === "ja" || locale === "ko" || locale === "vi"
-              ? t("event.reminder")
-              : undefined,
-        },
-      );
-      handOffIcsToSystemCalendar(ics);
+    if (shouldSync && ics) {
+      handOffIcsToSystemCalendar(ics, { reservedWindow });
     }
 
     setEditingEvent(null);
