@@ -2,6 +2,8 @@
 
 import { useApp } from "@/app/providers";
 import {
+  APP_AUTHOR,
+  APP_COPYRIGHT,
   APP_LICENSE_ID,
   APP_VERSION,
   NOM_FONT_CREDIT,
@@ -57,6 +59,17 @@ export function AboutPanel({ onBack }: { onBack: () => void }) {
         <p className="text-[15px] leading-relaxed text-[color:var(--foreground)]">
           {t("about.statement")}
         </p>
+      </section>
+
+      <section className="mb-5 overflow-hidden rounded-2xl bg-[color:var(--surface-elevated)] px-4 py-2">
+        <div
+          className={`py-2 text-[13px] font-semibold leading-snug text-[color:var(--foreground-secondary)]${nomClass}`}
+        >
+          {label("about.author")}
+        </div>
+        <div className="border-t border-[color:var(--separator)] py-3 text-[15px]">
+          {APP_AUTHOR}
+        </div>
       </section>
 
       <section className="mb-5 overflow-hidden rounded-2xl bg-[color:var(--surface-elevated)] px-4 py-2">
@@ -151,6 +164,10 @@ export function AboutPanel({ onBack }: { onBack: () => void }) {
           </ul>
         </details>
       </section>
+
+      <p className="mb-2 px-2 pb-1 text-center text-[12px] leading-snug text-[color:var(--foreground-secondary)]">
+        {APP_COPYRIGHT}
+      </p>
     </div>
   );
 }

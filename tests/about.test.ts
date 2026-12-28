@@ -219,20 +219,33 @@ describe("About i18n labels", () => {
     expect(t("ko", "about.source")).toBe("원본");
     expect(t("vi", "about.source")).toBe("Mã nguồn");
 
+    expect(t("zh-CN", "about.author")).toBe("作者");
+    expect(t("zh-TW", "about.author")).toBe("作者");
+    expect(t("en", "about.author")).toBe("Author");
+    expect(t("ja", "about.author")).toBe("作者");
+    expect(t("ko", "about.author")).toBe("저자");
+    expect(t("vi", "about.author")).toBe("Tác giả");
+
     expect(t("en", "about.statement")).not.toMatch(/\bLunar\b/);
     expect(t("en", "about.statement")).not.toMatch(/stateless/i);
     expect(t("ja", "about.statement")).not.toMatch(/サーバー|無状態/);
     expect(t("ko", "about.statement")).not.toMatch(/서버|상태/);
     expect(t("ja", "about.license")).not.toMatch(/ライセンス|License/i);
     expect(t("ja", "about.source")).not.toMatch(/[ァ-ヺー]|ソース|コード/);
+    expect(t("ja", "about.author")).not.toMatch(/[ァ-ヺー]|オーサー|Author/i);
     expect(t("ko", "about.license")).not.toMatch(/라이선스|License/i);
     expect(t("ko", "about.source")).not.toMatch(/[A-Za-z]|소스|코드/);
+    expect(t("ko", "about.author")).not.toMatch(/[A-Za-z]|오서|어써|Author/i);
+    expect(t("vi", "about.author")).not.toMatch(/author|Author/i);
     expect(t("vi", "about.credits.libraries")).not.toMatch(/library|Library/i);
   });
 
   it("pairs About headings for en / ko / vi side-by-side", () => {
     expect(formatSettingsLabel("settings.about", "About", "en", true)).toBe(
       "About · 關於",
+    );
+    expect(formatSettingsLabel("about.author", "Author", "en", true)).toBe(
+      "Author · 作者",
     );
     expect(formatSettingsLabel("about.license", "License", "en", true)).toBe(
       "License · 授權",
@@ -246,6 +259,9 @@ describe("About i18n labels", () => {
 
     expect(formatSettingsLabel("settings.about", "정보", "ko", true)).toBe(
       "정보 · 情報",
+    );
+    expect(formatSettingsLabel("about.author", "저자", "ko", true)).toBe(
+      "저자 · 著者",
     );
     expect(formatSettingsLabel("about.license", "이용 허락", "ko", true)).toBe(
       "이용 허락 · 利用 許諾",
@@ -263,6 +279,9 @@ describe("About i18n labels", () => {
     expect(
       formatSettingsLabel("settings.about", "Giới thiệu", "vi", true),
     ).toBe("Giới thiệu · 介紹");
+    expect(formatSettingsLabel("about.author", "Tác giả", "vi", true)).toBe(
+      "Tác giả · 作者",
+    );
     expect(formatSettingsLabel("about.license", "Giấy phép", "vi", true)).toBe(
       "Giấy phép · 紙法",
     );
@@ -285,6 +304,32 @@ describe("About i18n labels", () => {
     expect(aboutPanel).toContain('target="_blank"');
     expect(aboutPanel).toContain('rel="noopener noreferrer"');
     expect(aboutPanel).toContain('label("about.source")');
-    expect(aboutPanel).not.toMatch(/copyright|作者|著作|©/i);
+  });
+
+  it("shows a fixed author value and copyright line without all-rights wording", () => {
+    const aboutPanel = readFileSync(
+      resolve(__dirname, "../src/components/settings/AboutPanel.tsx"),
+      "utf8",
+    );
+    const credits = readFileSync(
+      resolve(__dirname, "../src/lib/about/credits.ts"),
+      "utf8",
+    );
+    expect(credits).toMatch(/APP_AUTHOR\s*=\s*"LeeGeon-jin"/);
+    expect(credits).toMatch(/APP_COPYRIGHT\s*=\s*`© 2026 \$\{APP_AUTHOR\}`/);
+    expect(aboutPanel).toContain("APP_AUTHOR");
+    expect(aboutPanel).toContain("APP_COPYRIGHT");
+    expect(aboutPanel).toContain('label("about.author")');
+    expect(aboutPanel).not.toMatch(/All rights reserved/i);
+    expect(aboutPanel).not.toMatch(/保留所有权利|版權所有|無断転載|판권|bản quyền/i);
+
+    const statementIdx = aboutPanel.indexOf('t("about.statement")');
+    const authorIdx = aboutPanel.indexOf('label("about.author")');
+    const licenseIdx = aboutPanel.indexOf('label("about.license")');
+    const copyrightIdx = aboutPanel.indexOf("{APP_COPYRIGHT}");
+    expect(statementIdx).toBeGreaterThan(-1);
+    expect(authorIdx).toBeGreaterThan(statementIdx);
+    expect(licenseIdx).toBeGreaterThan(authorIdx);
+    expect(copyrightIdx).toBeGreaterThan(licenseIdx);
   });
 });

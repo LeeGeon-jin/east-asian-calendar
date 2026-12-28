@@ -99,6 +99,7 @@ const zhCN: Record<MessageKey, string> = {
   "about.version": "版本 {n}",
   "about.statement":
     "本应用免费、无广告。您的事件保存在本机。在部分设备上使用「加入系统日历」时，服务器只临时转发，不会保存。",
+  "about.author": "作者",
   "about.license": "许可证",
   "about.source": "源代码",
   "about.credits": "致谢",

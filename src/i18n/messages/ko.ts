@@ -98,6 +98,7 @@ const ko: Record<MessageKey, string> = {
   "about.version": "판 {n}",
   "about.statement":
     "무료이며 광고가 없습니다. 일정은 기기에만 보관됩니다. 일부 기기에서 「기기 달력에 넣기」를 쓰면 중계하는 쪽은 잠깐만 넘기고 저장하지 않습니다.",
+  "about.author": "저자",
   "about.license": "이용 허락",
   "about.source": "원본",
   "about.credits": "감사의 글",

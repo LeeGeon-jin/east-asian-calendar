@@ -27,6 +27,12 @@ export const APP_VERSION: string = packageJson.version;
 /** App license identifier from package.json. */
 export const APP_LICENSE_ID: string = packageJson.license;
 
+/** Display name for the About author row (all locales). */
+export const APP_AUTHOR = "LeeGeon-jin";
+
+/** Copyright line shown at the bottom of About (no “all rights reserved”). */
+export const APP_COPYRIGHT = `© 2026 ${APP_AUTHOR}`;
+
 /**
  * Known SPDX license ids for runtime dependencies listed in package.json.
  * Kept in sync with installed package.json `license` fields; tests assert coverage.

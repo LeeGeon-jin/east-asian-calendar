@@ -98,6 +98,7 @@ const zhTW: Record<MessageKey, string> = {
   "about.version": "版本 {n}",
   "about.statement":
     "本應用免費、無廣告。您的事件保存在本機。在部分裝置上使用「加入系統日曆」時，伺服器只暫時轉發，不會保存。",
+  "about.author": "作者",
   "about.license": "授權條款",
   "about.source": "原始碼",
   "about.credits": "致謝",
