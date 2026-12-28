@@ -78,32 +78,45 @@ describe("Hakka regional folk pack", () => {
   });
 
   it("every entry has non-empty 6-locale titles, intros, hanzi, and unique local webp + credit", () => {
+    const textOnlyIds = new Set(["hk-guazhi", "hk-qiyueban"]);
     const images = new Set<string>();
     for (const f of HAKKA_FESTIVALS) {
       expect(f.system).toBe("cn");
       expect(f.pack).toBe("hakka");
       expect(f.color).toBe(HAKKA_VIOLET);
       expect(f.type).toBe("festival");
-      expect(f.image).toBe(`/festivals/${f.id}.webp`);
-      expect(f.imageCredit?.length ?? 0).toBeGreaterThan(0);
-      expect(f.imageCredit, f.id).toMatch(
-        /^.+ · .+ · (?:CC BY(?:-SA)? \d\.\d|CC0|Public domain) · Wikimedia Commons$/,
-      );
-      const content = readFileSync(path.join(PUBLIC, "festivals", `${f.id}.webp`));
-      expect(content.subarray(0, 4).toString()).toBe("RIFF");
-      expect(content.subarray(8, 12).toString()).toBe("WEBP");
-      for (const other of readdirSync(path.join(PUBLIC, "festivals"))) {
-        if (!other.endsWith(".webp") || other === `${f.id}.webp`) continue;
-        expect(
-          content.equals(readFileSync(path.join(PUBLIC, "festivals", other))),
-          `${f.id} duplicates ${other}`,
-        ).toBe(false);
+      if (textOnlyIds.has(f.id)) {
+        expect(f.image).toBe("");
+        expect(f.imageCredit ?? "").toBe("");
+        expect(existsSync(path.join(PUBLIC, "festivals", `${f.id}.webp`))).toBe(
+          false,
+        );
+      } else {
+        expect(f.image).toBe(`/festivals/${f.id}.webp`);
+        expect(f.imageCredit?.length ?? 0).toBeGreaterThan(0);
+        if (f.imageCredit?.includes("Wikimedia Commons")) {
+          expect(f.imageCredit, f.id).toMatch(
+            /^.+ · .+ · (?:CC BY(?:-SA)? \d\.\d|CC0|Public domain) · Wikimedia Commons$/,
+          );
+        }
+        const content = readFileSync(
+          path.join(PUBLIC, "festivals", `${f.id}.webp`),
+        );
+        expect(content.subarray(0, 4).toString()).toBe("RIFF");
+        expect(content.subarray(8, 12).toString()).toBe("WEBP");
+        for (const other of readdirSync(path.join(PUBLIC, "festivals"))) {
+          if (!other.endsWith(".webp") || other === `${f.id}.webp`) continue;
+          expect(
+            content.equals(readFileSync(path.join(PUBLIC, "festivals", other))),
+            `${f.id} duplicates ${other}`,
+          ).toBe(false);
+        }
+        const file = path.join(PUBLIC, "festivals", `${f.id}.webp`);
+        expect(existsSync(file), f.id).toBe(true);
+        expect(statSync(file).size, f.id).toBeGreaterThan(1000);
+        expect(images.has(f.image), `duplicate image ${f.image}`).toBe(false);
+        images.add(f.image);
       }
-      const file = path.join(PUBLIC, "festivals", `${f.id}.webp`);
-      expect(existsSync(file), f.id).toBe(true);
-      expect(statSync(file).size, f.id).toBeGreaterThan(1000);
-      expect(images.has(f.image), `duplicate image ${f.image}`).toBe(false);
-      images.add(f.image);
       for (const loc of LOCALE_KEYS) {
         expect(f.titles[loc].trim().length, `${f.id} title ${loc}`).toBeGreaterThan(
           0,
@@ -127,7 +140,7 @@ describe("Hakka regional folk pack", () => {
         expect(BASE_CATEGORY_KEYS).not.toContain(key);
       }
     }
-    expect(images.size).toBe(15);
+    expect(images.size).toBe(13);
   });
 
   it("pins all 15 fixed traditional dates", () => {

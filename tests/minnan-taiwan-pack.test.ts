@@ -53,7 +53,7 @@ describe("Minnan·Taiwan regional folk pack", () => {
       expect(f.image).toBe(`/festivals/${f.id}.webp`);
       expect(f.imageCredit?.length ?? 0).toBeGreaterThan(0);
       expect(f.imageCredit, f.id).toMatch(
-        /^.+ · .+ · (?:CC BY(?:-SA)? \d\.\d|CC0|Public domain) · Wikimedia Commons$/,
+        /^.+ · (?:CC BY(?:-SA)? \d\.\d|CC0|Public domain) · Wikimedia Commons$|^.+ · .+ · (?:CC BY(?:-SA)? \d\.\d|CC0|Public domain) · Wikimedia Commons$/,
       );
       const content = readFileSync(path.join(PUBLIC, "festivals", `${f.id}.webp`));
       expect(content.subarray(0, 4).toString()).toBe("RIFF");

@@ -112,7 +112,7 @@
     "traditionalMonth": 1,
     "traditionalDay": 16,
     "color": "#6D4C9E",
-    "image": "/festivals/hk-guazhi.webp",
+    "image": "",
     "titles": {
       "zh-CN": "正月十六挂纸（客家早扫墓）",
       "zh-TW": "正月十六掛紙（客家早掃墓）",
@@ -141,7 +141,7 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "內埔鄉謝氏宗祠＜1＞.jpg · WEI, WAN-CHEN（魏琬臻） · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "hk-tianchuan",
@@ -249,7 +249,7 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "浪漫台三線-台灣台中東勢-大茅埔-原型伯公-01.jpg · Mingwu1977 · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": "桃園市政府客家事務局 提供 · 桃園電子報"
   },
   {
     "id": "hk-sanshan",
@@ -328,7 +328,7 @@
     "traditionalMonth": 7,
     "traditionalDay": 14,
     "color": "#6D4C9E",
-    "image": "/festivals/hk-qiyueban.webp",
+    "image": "",
     "titles": {
       "zh-CN": "客家七月半（接太公太婆 / 烧包）",
       "zh-TW": "客家七月半（接太公太婆 / 燒包）",
@@ -357,7 +357,7 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "宗聖公祠-1.jpg · WEI, WAN-CHEN（魏琬臻） · CC BY-SA 4.0 · Wikimedia Commons"
+    "imageCredit": ""
   },
   {
     "id": "hk-yimin",

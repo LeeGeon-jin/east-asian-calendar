@@ -323,7 +323,7 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "Hanshan Temple.jpg · Gisling · CC BY-SA 3.0 · Wikimedia Commons"
+    "imageCredit": "苏州发布 · 澎湃新闻"
   },
   {
     "id": "zn-tiantai-nanjie",
@@ -359,7 +359,7 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "RanunculZ · CC0 · Wikimedia Commons"
+    "imageCredit": "潮新闻 · 浙江在线台州频道"
   },
   {
     "id": "zn-meiyuan-kaili",
@@ -621,7 +621,7 @@
     "traditionalDay": 16,
     "color": "#5B7B3A",
     "image": "/festivals/wy-zhongqiu-shiliuye.webp",
-    "imageCredit": "Lybil BER · CC BY-SA 3.0 · Wikimedia Commons",
+    "imageCredit": "Tomruen · CC BY-SA 4.0 · Wikimedia Commons",
     "system": "cn",
     "type": "festival",
     "isLeapMonth": false,

@@ -66,18 +66,27 @@ describe("Daoist festival & fasting-period pack", () => {
   });
 
   it("every entry has non-empty 6-locale titles, intros, hanzi, and local webp + credit", () => {
+    const textOnlyIds = new Set(["dj-juqian", "dj-qingsheng"]);
     for (const f of DAOIST_FESTIVALS) {
       expect(f.system).toBe("cn");
       expect(f.type).toBe("festival");
       expect(f.pack).toBe("daoist");
       expect(f.color).toBe(PACK_COLORS.daoist);
       expect(festivalAccentColor(f)).toBe("#0F8A6B");
-      expect(f.image).toBe(`/festivals/${f.id}.webp`);
-      expect(f.imageCredit?.length ?? 0).toBeGreaterThan(0);
-      expect(f.imageCredit).toMatch(/Wikimedia Commons/);
-      const imgPath = path.join(PUBLIC, "festivals", `${f.id}.webp`);
-      expect(existsSync(imgPath), f.id).toBe(true);
-      expect(statSync(imgPath).size, f.id).toBeGreaterThan(3000);
+      if (textOnlyIds.has(f.id)) {
+        expect(f.image).toBe("");
+        expect(f.imageCredit ?? "").toBe("");
+        expect(existsSync(path.join(PUBLIC, "festivals", `${f.id}.webp`))).toBe(
+          false,
+        );
+      } else {
+        expect(f.image).toBe(`/festivals/${f.id}.webp`);
+        expect(f.imageCredit?.length ?? 0).toBeGreaterThan(0);
+        expect(f.imageCredit).toMatch(/Wikimedia Commons/);
+        const imgPath = path.join(PUBLIC, "festivals", `${f.id}.webp`);
+        expect(existsSync(imgPath), f.id).toBe(true);
+        expect(statSync(imgPath).size, f.id).toBeGreaterThan(3000);
+      }
       for (const loc of LOCALES) {
         expect(f.titles[loc].trim().length, `${f.id} title ${loc}`).toBeGreaterThan(
           0,
@@ -97,9 +106,16 @@ describe("Daoist festival & fasting-period pack", () => {
     }
   });
 
-  it("uses 34 distinct local webp images", () => {
-    const images = DAOIST_FESTIVALS.map((f) => f.image);
-    expect(new Set(images).size).toBe(34);
+  it("uses distinct local webp images (except two intentional text-only entries)", () => {
+    const textOnlyIds = new Set(["dj-juqian", "dj-qingsheng"]);
+    const withImage = DAOIST_FESTIVALS.filter((f) => !textOnlyIds.has(f.id));
+    expect(withImage).toHaveLength(32);
+    expect(new Set(withImage.map((f) => f.image)).size).toBe(32);
+    for (const id of textOnlyIds) {
+      const f = DAOIST_FESTIVALS.find((x) => x.id === id)!;
+      expect(f.image).toBe("");
+      expect(f.imageCredit ?? "").toBe("");
+    }
   });
 
   it("pins fixed traditional dates and solar-term / stem-branch rules", () => {

@@ -148,6 +148,19 @@ describe("About credits derived from festival data", () => {
     }
   });
 
+  it("omits intentional text-only festivals from image credits", () => {
+    const rows = collectFestivalImageCredits("zh-CN");
+    for (const id of [
+      "cn-hanyi",
+      "hk-guazhi",
+      "hk-qiyueban",
+      "dj-juqian",
+      "dj-qingsheng",
+    ]) {
+      expect(rows.find((r) => r.id === id)).toBeUndefined();
+    }
+  });
+
   it("localizes festival names for the active locale", () => {
     const zh = collectFestivalImageCredits("zh-CN");
     const en = collectFestivalImageCredits("en");
