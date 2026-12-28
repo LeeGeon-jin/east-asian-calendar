@@ -110,6 +110,21 @@ const zhCN: Record<MessageKey, string> = {
   "about.credits.font": "喃字字体",
   "about.credits.libraries": "开源依赖",
 
+  "settings.historicalCalendar": "历史历法说明",
+  "historical.intro":
+    "本应用在 1900–2100 年间默认按各国现行标准时区推算传统历日。但若合朔或节气落在当地午夜前后，用今天的固定时区回推，会与当年实颁历书相差一天。因此对若干历史年份改按当时官颁历法处理。",
+  "historical.cn.title": "中华",
+  "historical.cn.body":
+    "1929 年起按东经 120° 标准时（UTC+8）。1914–1928 年按北京地方平时（约 UT+7:46）；1913 年及以前按清朝时宪历（北京地方视时）。例如 1916 年春节为 1916-02-03（而非按 UTC+8 回推的 02-04）。另据当年历书，1979 年大寒为 1979-01-21。",
+  "historical.vi.title": "越南",
+  "historical.vi.body":
+    "1967 年及以前与中华历法相同（含上述 1929 年前修正）。1968 年起按北越 UTC+7，故 1968 年春节为 1968-01-29。南方在 1975 年统一前曾用 UTC+8。",
+  "historical.kr.title": "韩国",
+  "historical.kr.body":
+    "1911 年及以前月首依韩国天文研究院（KASI）资料，与同期中华历一致。1912 年起按 UTC+9。1954–1961 年民用时区曾为 UTC+8:30，但未改动任何月首。",
+  "historical.jp.title": "日本",
+  "historical.jp.body": "全程按 UTC+9，不做历史时区修正。",
+
   "event.title": "标题",
   "event.titlePlaceholder": "事件标题",
   "event.date": "农历日期",

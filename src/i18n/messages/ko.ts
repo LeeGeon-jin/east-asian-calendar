@@ -109,6 +109,22 @@ const ko: Record<MessageKey, string> = {
   "about.credits.font": "남자 글꼴",
   "about.credits.libraries": "공개 부품",
 
+  "settings.historicalCalendar": "역사 역법 설명",
+  "historical.intro":
+    "1900년부터 2100년까지 본 달력은 기본적으로 각 지역의 오늘날 표준 시각으로 전통 날짜를 바꿉니다. 그러나 합삭이나 절기가 그곳 자정 무렵이면, 지금의 고정 시차로 되짚을 때 당시 반포 역서와 하루가 어긋날 수 있습니다. 그래서 몇몇 역사 해는 당시 관보 역법을 따릅니다.",
+  "historical.cn.title": "중국",
+  "historical.cn.body":
+    "1929년 이후: 동경 120° 표준시(UTC+8). 1914–1928년: 베이징 지방 평균태양시(세계시보다 약 7시간 46분 빠름). 1913년까지: 청 시헌력(베이징 진태양시). 예로 1916년 설날은 1916-02-03이며, UTC+8만으로 되짚으면 02-04가 됩니다. 또한 1979년 대한은 그해 관보에 맞춰 1979-01-21로 둡니다.",
+  "historical.vi.title": "월남",
+  "historical.vi.body":
+    "1967년까지 월남은 중국 역법과 같습니다(위의 1929년 이전 교정도 포함). 1968년부터 북월은 UTC+7을 쓰므로 1968년 설날은 1968-01-29입니다. 남쪽은 1975년 통일 전까지 민용력에 UTC+8을 썼습니다.",
+  "historical.kr.title": "한국",
+  "historical.kr.body":
+    "1911년까지 월 초하루는 한국천문연구원 자료에 따르며, 그 시기 중국 역과 같습니다. 1912년부터는 UTC+9입니다. 1954–1961년 민용 시각이 UTC+8:30이던 때도 월 초하루는 바뀌지 않았습니다.",
+  "historical.jp.title": "일본",
+  "historical.jp.body":
+    "일본 구력은 전 구간 UTC+9를 유지하며, 역사 시차 교정을 하지 않습니다.",
+
   "event.title": "제목",
   "event.titlePlaceholder": "일정 제목",
   "event.date": "음력 날짜",
