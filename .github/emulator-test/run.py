@@ -106,7 +106,7 @@ class Page:
           Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype,'value').set.call(e,v); e.dispatchEvent(new Event('change',{bubbles:true}));""" % json.dumps(value))
     def settings(s, **kw):
         s.js("""const p=%s; await new Promise((ok,no)=>{const r=indexedDB.open('east-asian-calendar'); r.onsuccess=()=>{const t=r.result.transaction('settings','readwrite'),st=t.objectStore('settings');
-          const g=st.getAll(); g.onsuccess=()=>{for(const v of g.result) st.put({...v,...p})}; t.oncomplete=()=>{r.result.close();ok()}; t.onerror=no}});""" % json.dumps(kw))
+          const g=st.getAll(); g.onsuccess=()=>{st.put({id:'app',...(g.result[0]||{}),...p})}; t.oncomplete=()=>{r.result.close();ok()}; t.onerror=no}});""" % json.dumps(kw))
         s.js("setTimeout(()=>location.reload(),50)"); time.sleep(6)
     def events(s):
         return s.js("""return await new Promise(ok=>{const r=indexedDB.open('east-asian-calendar'); r.onsuccess=()=>{const g=r.result.transaction('events').objectStore('events').getAll(); g.onsuccess=()=>{r.result.close();ok(g.result.map(e=>e.title))}}});""")
@@ -303,6 +303,7 @@ def s13_dark():
 
 def s14_launcher_icon():
     home(); w, h = map(int, re.findall(r"(\d+)x(\d+)", sh("wm size"))[-1]); sh(f"input swipe {w//2} {int(h*.6)} {w//2} {int(h*.1)} 150"); time.sleep(3)
+    if find(r"^(时钟|Clock)$") is None: sh("am start -a android.intent.action.ALL_APPS"); time.sleep(3)
     for _ in range(6):
         ns = ui(); n = find(r"^农历宝$", ns)
         if n is not None: break
@@ -318,24 +319,26 @@ def s15_release():
     w = widget(); check("release: widget survives the upgrade", w and w[:2] == ("冬月", "廿三"), w and w[:2])
     set_time(2027, 1, 1, 8, 50); sh("logcat -c"); launch(); time.sleep(4); shot("26-release"); tap(r"^(确定|OK)$", 1) if SDK < 34 else None
     check("release: app runs", PKG in focus(), focus()); check("release: tap add", tap(r"^添加$"))
-    ns = [n for n in ui() if n.get("class") == "android.widget.EditText"]; x, y = center(ns[0]); sh(f"input tap {x} {y}"); time.sleep(2); shot("27-release-keyboard"); sh("input text smoke"); sh("input keyevent 111"); time.sleep(1.5)
+    ns = [n for n in ui() if n.get("class") == "android.widget.EditText"]; x, y = center(ns[0]); sh(f"input tap {x} {y}"); time.sleep(2); shot("27-release-keyboard"); sh("input text 88888"); sh("input keyevent 111"); time.sleep(1.5)
     W, H = map(int, re.findall(r"(\d+)x(\d+)", sh("wm size"))[-1])
     for _ in range(3): sh(f"input swipe {W//2} {int(H*.8)} {W//2} {int(H*.3)} 300"); time.sleep(.8)
     shot("28-release-form"); check("release: tick system calendar", tap(r"^加入系统日历")); allow()
     check("release: save", tap(r"^存储$")); time.sleep(4)
-    ev = sh("content query --uri content://com.android.calendar/events --projection title"); check("release: event in device calendar", "smoke" in ev, ev[-200:])
+    ev = sh("content query --uri content://com.android.calendar/events --projection title"); check("release: event in device calendar", "88888" in ev, ev[-200:])
     n = len(alarms()); check("release: reminders scheduled", n >= 14, n); home(); sh(f"am kill {PKG}")
-    set_time(2027, 1, 1, 8, 59, 55); time.sleep(20); check("release: reminder fires", notif("smoke")); sh("cmd statusbar expand-notifications"); time.sleep(2); shot("29-release-reminder"); sh("cmd statusbar collapse")
+    set_time(2027, 1, 1, 8, 59, 55); time.sleep(20); check("release: reminder fires", notif("88888")); sh("cmd statusbar expand-notifications"); time.sleep(2); shot("29-release-reminder"); sh("cmd statusbar collapse")
     launch(); tap(r"^设置$"); 
-    for _ in range(4):
-        if find(r"^备份 JSON") is not None: break
+    for _ in range(6):
+        n = find(r"^备份 JSON")
+        if n is not None and center(n)[1] < H * .9: break
         sh(f"input swipe {W//2} {int(H*.8)} {W//2} {int(H*.4)} 400"); time.sleep(1)
     tap(r"^备份 JSON", 2, 4); shot("30-release-share"); check("release: share sheet", re.search("hooser|esolver", focus()), focus()); sh("input keyevent BACK"); time.sleep(1.5); sh("input keyevent BACK"); time.sleep(1.5)
     launch()
     if find(r"^档案导出$") is None: sh("input keyevent BACK"); time.sleep(1.5)
     tap(r"^档案导出$"); 
     for _ in range(3): 
-        if find(r"^打印") is not None: break
+        n = find(r"^打印")
+        if n is not None and center(n)[1] < H * .9: break
         sh(f"input swipe {W//2} {int(H*.8)} {W//2} {int(H*.4)} 400"); time.sleep(1)
     tap(r"^打印", 2, 7); shot("31-release-print"); check("release: print dialog", "print" in focus().lower(), focus()); sh("input keyevent BACK")
     bad = [l for l in sh("logcat -d").splitlines() if re.search(r"FATAL EXCEPTION|Android sync failed|Unable to|not implemented on android", l) and ("AndroidRuntime" in l or "Capacitor" in l)]
