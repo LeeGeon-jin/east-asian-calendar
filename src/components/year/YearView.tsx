@@ -80,9 +80,7 @@ export function YearView({ onOpenMonth, focusYear, scrollToken }: YearViewProps)
   );
 
   useEffect(() => {
-    // Re-arm focus whenever navigation identity changes. Always replace the
-    // window array so layout re-applies scrollTop (scrollToken alone used to
-    // drive smooth scrollIntoView — that path is gone; scrollTop is instant).
+    // Always a new array, so the layout effect re-applies the focus position.
     pendingFocusScrollRef.current = true;
     setYears(buildYearWindow(focusYear, 1, 1));
   }, [scrollToken, focusYear]);
@@ -145,8 +143,8 @@ export function YearView({ onOpenMonth, focusYear, scrollToken }: YearViewProps)
   }, [todayTrad.year]);
 
   // Prepend restore + focus scrollTop in one layout pass (before paint).
-  // Direct scrollTop — never scrollIntoView / smooth — so WebKit cannot leave
-  // the scroller at 0 (which pinned the earlier neighbor year, e.g. 2025).
+  // Direct scrollTop, never scrollIntoView or smooth: if the scroll has not
+  // landed when the guard clears, expandIfNeeded prepends and pins the earlier year.
   useLayoutEffect(() => {
     const pending = pendingPrependRef.current;
     if (pending) {

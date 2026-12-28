@@ -186,7 +186,7 @@ describe("bidirectional month / year windows", () => {
     expect(yearViewScrollTarget(2026, 2026)).toBe("today");
   });
 
-  it("computes scrollTop deltas without scrollIntoView (WebKit-safe)", () => {
+  it("computes scrollTop deltas for start and center alignment", () => {
     // scroller at y=100, height 600; target at y=100 → start delta 0
     expect(scrollDeltaToChild(100, 600, 100, 800, "start")).toBe(0);
     // target 916px below scroller top → start delta 916
