@@ -93,6 +93,22 @@ const zhTW: Record<MessageKey, string> = {
   "settings.background.preset.vnPhuquy": "東湖富貴",
   "settings.background.preset.vnVinhhoa": "東湖榮華",
   "settings.background.preview": "預覽",
+
+  "settings.about": "關於",
+  "about.version": "版本 {n}",
+  "about.statement":
+    "本應用免費、無廣告。您的事件保存在本機。在部分裝置上使用「加入系統日曆」時，伺服器只暫時轉發，不會保存。",
+  "about.author": "作者",
+  "about.author.bio":
+    "東亞傳統文化愛好者，IT獨立開發者，來自澳洲雪梨",
+  "about.author.email": "電子郵件",
+  "about.license": "授權條款",
+  "about.source": "原始碼",
+  "about.credits": "致謝",
+  "about.credits.images": "節日圖片",
+  "about.credits.font": "喃字字型",
+  "about.credits.libraries": "開放原始碼依賴",
+
   "event.title": "標題",
   "event.titlePlaceholder": "事件標題",
   "event.date": "農曆日期",

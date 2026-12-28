@@ -93,6 +93,22 @@ const ja: Record<MessageKey, string> = {
   "settings.background.preset.vnPhuquy": "東湖の富貴",
   "settings.background.preset.vnVinhhoa": "東湖の栄華",
   "settings.background.preview": "試し見",
+
+  "settings.about": "情報",
+  "about.version": "版 {n}",
+  "about.statement":
+    "無料で広告はありません。予定は端末にのみ保存されます。一部の端末で「端末の暦に入れる」を使うと、いまの予定は一時的に中継されるだけで、先方には残りません。",
+  "about.author": "作者",
+  "about.author.bio":
+    "東アジアの伝統文化を愛する個人開発者。豪州シドニー在住。",
+  "about.author.email": "電子郵便",
+  "about.license": "利用許諾",
+  "about.source": "公開元",
+  "about.credits": "謝辞",
+  "about.credits.images": "祭日の画像",
+  "about.credits.font": "喃字書体",
+  "about.credits.libraries": "公開の部品",
+
   "event.title": "件名",
   "event.titlePlaceholder": "予定の件名",
   "event.date": "旧暦の日付",

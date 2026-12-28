@@ -93,6 +93,22 @@ const ko: Record<MessageKey, string> = {
   "settings.background.preset.vnPhuquy": "동호부귀",
   "settings.background.preset.vnVinhhoa": "동호영화",
   "settings.background.preview": "미리보기",
+
+  "settings.about": "정보",
+  "about.version": "판 {n}",
+  "about.statement":
+    "무료이며 광고가 없습니다. 일정은 기기에만 보관됩니다. 일부 기기에서 「기기 달력에 넣기」를 쓰면 중계하는 쪽은 잠깐만 넘기고 저장하지 않습니다.",
+  "about.author": "저자",
+  "about.author.bio":
+    "동아시아 전통문화 애호가, 독립 정보기술 개발자, 호주 시드니 거주",
+  "about.author.email": "전자 우편",
+  "about.license": "이용 허락",
+  "about.source": "원본",
+  "about.credits": "감사의 글",
+  "about.credits.images": "명절 그림",
+  "about.credits.font": "남자 글꼴",
+  "about.credits.libraries": "공개 부품",
+
   "event.title": "제목",
   "event.titlePlaceholder": "일정 제목",
   "event.date": "음력 날짜",

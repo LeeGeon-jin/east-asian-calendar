@@ -93,6 +93,22 @@ const vi: Record<MessageKey, string> = {
   "settings.background.preset.vnPhuquy": "Phú quý Đông Hồ",
   "settings.background.preset.vnVinhhoa": "Vinh hoa Đông Hồ",
   "settings.background.preview": "Xem trước",
+
+  "settings.about": "Giới thiệu",
+  "about.version": "Phiên bản {n}",
+  "about.statement":
+    "Miễn phí, không quảng cáo. Sự kiện của bạn chỉ lưu trên máy. Trên một số máy, 「Đưa vào lịch máy」 chỉ chuyển tạm thời qua máy chủ, không lưu lại.",
+  "about.author": "Tác giả",
+  "about.author.bio":
+    "Người yêu văn hóa truyền thống Đông Á, lập trình viên độc lập, đến từ Sydney, Úc",
+  "about.author.email": "Thư điện tử",
+  "about.license": "Giấy phép",
+  "about.source": "Mã nguồn",
+  "about.credits": "Cảm ơn",
+  "about.credits.images": "Ảnh lễ hội",
+  "about.credits.font": "Kiểu chữ Nôm",
+  "about.credits.libraries": "Gói nguồn mở",
+
   "event.title": "Tiêu đề",
   "event.titlePlaceholder": "Tiêu đề sự kiện",
   "event.date": "Ngày âm lịch",

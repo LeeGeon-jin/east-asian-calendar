@@ -607,6 +607,16 @@ const UI_LABEL_SIDE: Partial<
     "settings.background.overlay": "度鋪",
     "settings.background.blur": "朦𡋂",
     // Background image preset names intentionally have NO side-by-side mapping.
+    // About — giới thiệu=介紹 (Wiktionary); giấy=紙, phép=法; cảm ơn=感恩
+    "settings.about": "介紹",
+    // tác giả=作者 (Wiktionary Sino-Vietnamese)
+    "about.author": "作者",
+    // thư=書, điện tử=電子
+    "about.author.email": "書電子",
+    "about.license": "紙法",
+    // mã=碼, nguồn=源 (Wiktionary)
+    "about.source": "碼源",
+    "about.credits": "感恩",
     "archive.title": "出貯藏",
     "archive.hint": "出名冊諸事件𥪝範圍",
     "archive.from": "自",
@@ -665,6 +675,12 @@ const UI_LABEL_SIDE: Partial<
     "settings.background": "背景",
     "settings.background.preview": "預覽",
     // Background image preset names intentionally have NO side-by-side mapping.
+    "settings.about": "關於",
+    "about.author": "作者",
+    "about.author.email": "電子郵件",
+    "about.license": "授權",
+    "about.source": "原始碼",
+    "about.credits": "鳴謝",
     "archive.range.traditional": "農曆",
     "archive.range.gregorian": "新曆",
     "event.syncToSystemCalendar": "加入系統日曆",
@@ -754,6 +770,17 @@ const UI_LABEL_SIDE: Partial<
     "settings.background.overlay": "가림막 濃度",
     "settings.background.blur": "흐림",
     // Background image preset names intentionally have NO side-by-side mapping.
+    "settings.about": "情報",
+    // 저자=著者 (Wiktionary Sino-Korean)
+    "about.author": "著者",
+    // 전자 우편=電子郵便
+    "about.author.email": "電子郵便",
+    "about.license": "利用 許諾",
+    "about.source": "原本",
+    // 감사 is Sino-Korean 感謝; keep native 의 글.
+    "about.credits": "感謝의 글",
+    // 남자 alone is ambiguous; pair with 喃字 so the Nôm font label is clear.
+    "about.credits.font": "喃字 글꼴",
     "archive.title": "記錄 保管 내보내기",
     "archive.from": "始作",
     "archive.to": "終了",
