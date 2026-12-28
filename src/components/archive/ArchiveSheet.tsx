@@ -132,6 +132,18 @@ export function ArchiveSheet() {
     locale,
     sideBySide,
   );
+  const exportMdLabel = settingsLabelParts(
+    "archive.exportMd",
+    t("archive.exportMd"),
+    locale,
+    sideBySide,
+  );
+  const printPdfLabel = settingsLabelParts(
+    "archive.printPdf",
+    t("archive.printPdf"),
+    locale,
+    sideBySide,
+  );
 
   const yearOptions = useMemo(() => listYearOptions(locale), [locale]);
   const gYearOptions = useMemo(
@@ -309,16 +321,32 @@ export function ArchiveSheet() {
         <button
           type="button"
           onClick={downloadMd}
-          className="mb-2 w-full rounded-xl bg-[color:var(--surface-elevated)] py-3 font-semibold"
+          className="mb-2 w-full rounded-xl bg-[color:var(--surface-elevated)] px-3 py-3 text-center text-[15px] font-semibold leading-snug"
         >
-          {t("archive.exportMd")}
+          <span className="block">{exportMdLabel.primary}</span>
+          {exportMdLabel.hanzi ? (
+            <span
+              className={`block${locale === "vi" ? " font-nom" : ""}`}
+              data-testid="archive-export-md-hanzi"
+            >
+              {exportMdLabel.hanzi}
+            </span>
+          ) : null}
         </button>
         <button
           type="button"
           onClick={printPdf}
-          className="mb-4 w-full rounded-xl bg-[color:var(--accent)] py-3 font-semibold text-white"
+          className="mb-4 w-full rounded-xl bg-[color:var(--accent)] px-3 py-3 text-center text-[15px] font-semibold leading-snug text-white"
         >
-          {t("archive.printPdf")}
+          <span className="block">{printPdfLabel.primary}</span>
+          {printPdfLabel.hanzi ? (
+            <span
+              className={`block${locale === "vi" ? " font-nom" : ""}`}
+              data-testid="archive-print-pdf-hanzi"
+            >
+              {printPdfLabel.hanzi}
+            </span>
+          ) : null}
         </button>
       </BottomSheet>
 

@@ -1117,6 +1117,71 @@ describe("Settings sheet side-by-side labels", () => {
         false,
       ),
     ).toEqual({ primary: "범위 안 모든 일정의 목록을 내보냅니다" });
+    // Archive export / print buttons stack Hanzi under the primary (no ·).
+    expect(
+      settingsLabelParts(
+        "archive.exportMd",
+        "색채 문서 내보내기 (.md)",
+        "ko",
+        true,
+      ),
+    ).toEqual({
+      primary: "색채 문서 내보내기 (.md)",
+      hanzi: "色彩 文書 내보내기",
+    });
+    expect(
+      settingsLabelParts("archive.printPdf", "인쇄 / PDF 저장", "ko", true),
+    ).toEqual({
+      primary: "인쇄 / PDF 저장",
+      hanzi: "印刷 / PDF 貯藏",
+    });
+    expect(
+      settingsLabelParts(
+        "archive.exportMd",
+        "Xuất văn bản có màu (.md)",
+        "vi",
+        true,
+      ),
+    ).toEqual({
+      primary: "Xuất văn bản có màu (.md)",
+      hanzi: "出文本𣎏牟",
+    });
+    expect(
+      settingsLabelParts("archive.printPdf", "In / Lưu PDF", "vi", true),
+    ).toEqual({
+      primary: "In / Lưu PDF",
+      hanzi: "印 / 留 PDF",
+    });
+    expect(
+      settingsLabelParts(
+        "archive.exportMd",
+        "Export colored Markdown",
+        "en",
+        true,
+      ),
+    ).toEqual({
+      primary: "Export colored Markdown",
+      hanzi: "匯出彩色 Markdown",
+    });
+    expect(
+      settingsLabelParts(
+        "archive.printPdf",
+        "Print / Save as PDF",
+        "en",
+        true,
+      ),
+    ).toEqual({
+      primary: "Print / Save as PDF",
+      hanzi: "列印 / 存為 PDF",
+    });
+    expect(
+      settingsLabelParts(
+        "archive.exportMd",
+        "Export colored Markdown",
+        "en",
+        false,
+      ),
+    ).toEqual({ primary: "Export colored Markdown" });
     expect(formatSettingsLabel("settings", "설정", "ko", true)).not.toMatch(
       /[（）()]/,
     );

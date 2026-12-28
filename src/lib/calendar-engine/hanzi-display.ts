@@ -608,6 +608,9 @@ const UI_LABEL_SIDE: Partial<
     "archive.to": "至",
     "archive.range.traditional": "陰曆",
     "archive.range.gregorian": "陽曆",
+    // Stacked under the button label (no ·); keep PDF, omit (.md).
+    "archive.exportMd": "出文本𣎏牟",
+    "archive.printPdf": "印 / 留 PDF",
   },
   en: {
     "event.new": "新建事件",
@@ -701,6 +704,9 @@ const UI_LABEL_SIDE: Partial<
     "archive.to": "結束",
     "archive.range.traditional": "農曆",
     "archive.range.gregorian": "新曆",
+    // zh-TW wording; no (.md); keep Markdown / PDF.
+    "archive.exportMd": "匯出彩色 Markdown",
+    "archive.printPdf": "列印 / 存為 PDF",
     "event.syncToSystemCalendar": "加入系統日曆",
     "event.syncToSystemCalendar.decade": "加入系統日曆（未來十年）",
   },
@@ -787,6 +793,9 @@ const UI_LABEL_SIDE: Partial<
     "archive.to": "終了",
     "archive.range.traditional": "陰曆",
     "archive.range.gregorian": "陽曆",
+    // Stacked under the button label (no ·); omit (.md); keep PDF.
+    "archive.exportMd": "色彩 文書 내보내기",
+    "archive.printPdf": "印刷 / PDF 貯藏",
   },
 };
 
