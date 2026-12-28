@@ -2,70 +2,82 @@
 
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [Tiếng Việt](README.vi.md) | [한국어](README.ko.md) | [日本語](README.ja.md) | **English**
 
-**The traditional East Asian calendar, front and center — Gregorian dates stay quietly underneath.**
+**Traditional and Gregorian dates side by side, so festivals, birthdays and anniversaries never need converting again.**
 
-👉 **Try it now: https://east-asian-calendar.vercel.app** — free, open source, no sign-up, no ads. Works in mobile and desktop browsers. Prefer offline on Android? Download the APK from the [latest GitHub release](https://github.com/LeeGeon-jin/east-asian-calendar/releases/latest).
+👉 **Try it now: <https://east-asian-calendar.vercel.app>** — free, open source, no ads, no sign-up. Opens right in your phone or computer browser. On Android, you can also download the APK from the [latest GitHub release](https://github.com/LeeGeon-jin/east-asian-calendar/releases/latest) and use it without a connection.
 
-Chinese Calendar is a mobile-first web app for the Chinese Traditional Calendar and its East Asian cousins. Browse by traditional month, keep solar terms and festivals in view, open a festival sheet with a photo and short introduction, and add events that repeat on traditional dates. Your data stays on the device — no account, no cloud login.
+Chinese Calendar puts the traditional date first. Each day shows the Gregorian date underneath, along with solar terms and traditional festivals. Tap a festival to see a photo and read where it comes from. Add a family birthday by its traditional date once, and it turns up on the right day every year. Everything you add stays on your device.
 
 <p align="center">
   <table>
     <tr>
       <td align="center" width="33%">
-        <img src="docs/screenshots/01-month-chinese-new-year.png" width="240" alt="Month view in Simplified Chinese around Chinese New Year, with festivals and solar terms">
+        <img src="docs/screenshots/01-month-chinese-new-year.png" width="240" alt="Month view in Simplified Chinese: the first month of the 2027 traditional year, with Chinese New Year, the Lantern Festival and solar terms">
       </td>
       <td align="center" width="33%">
-        <img src="docs/screenshots/02-festival-detail-chinese-new-year.png" width="240" alt="Chinese New Year festival detail sheet with photo and introduction">
+        <img src="docs/screenshots/02-festival-detail-chinese-new-year.png" width="240" alt="Chinese New Year details with a lion dance photo and introduction">
       </td>
       <td align="center" width="33%">
-        <img src="docs/screenshots/03-year-view-vietnamese.png" width="240" alt="Vietnamese year view with Hán-Nôm characters side by side">
+        <img src="docs/screenshots/03-year-view-vietnamese.png" width="240" alt="Year view in Vietnamese: the months of 2027 with Hán-Nôm characters alongside">
       </td>
     </tr>
   </table>
 </p>
 
-<sub>Festival photo in the Chinese New Year detail sheet: [Lion dance in Foshan](https://commons.wikimedia.org/wiki/File:Lion_dance_in_Foshang.jpg) by David Chen ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)) · Wikimedia Commons.</sub>
+<sub>Photo in the Chinese New Year details: [Lion dance in Foshan](https://commons.wikimedia.org/wiki/File:Lion_dance_in_Foshang.jpg) by David Chen, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), via Wikimedia Commons.</sub>
 
 ## Highlights
 
-- 📅 **Traditional month first** — large traditional days, Gregorian dates underneath; week and year views follow the same idea.
-- 🌏 **Four calendar systems** — Chinese (UTC+8), Vietnamese (UTC+7), Korean (UTC+9), Japanese old calendar (UTC+9), with historical calendar rules where they matter.
-- 🌿 **Twenty-Four Solar Terms + Sanfu & Shujiu** — seasonal markers on the grid, with detail sheets for festivals and solar terms.
-- 🏮 **Festivals with photos & intros** — built-in traditional festivals; optional expansion packs for Mahayana Buddhism, Taoist, six Chinese regional folk packs, and three Chinese ethnic-minority packs.
-- 🔁 **Events on traditional dates** — yearly or monthly traditional repeat, with end-repeat options; add to the system calendar or export `.ics`.
-- 💾 **Local-first** — Dexie on-device storage; JSON backup/restore; archive Markdown / PDF export.
-- 🎨 **Backgrounds & themes** — light / dark / system, plus preset and uploaded calendar backdrops.
-- ㊙ **Side-by-side traditional characters / Hán-Nôm** — when the UI language is English, Korean, or Vietnamese.
-- 📱 **Offline Android app** — Capacitor APK with local reminders and a home-screen widget for today’s traditional date.
-- 🆓 **Free and open source** (Apache-2.0).
+- 📅 **Traditional date first** — shown large, with the Gregorian date right below.
+- 🌏 **Four calendars to choose from** — Chinese, Vietnamese, Korean and Japanese old calendar, each calculated in its own local time.
+- 🌿 **Follow the seasons** — the Twenty-Four Solar Terms, Sanfu and Shujiu are marked on the calendar.
+- 🏮 **The story behind each festival** — tap to read its origins and customs, most with a photo.
+- 🔁 **Add it once, see it every year** — birthdays and anniversaries repeat on their traditional date, yearly or monthly.
+- 🔤 **Characters side by side** — show traditional Chinese characters or Hán-Nôm in the Vietnamese, Korean and English interfaces.
+- 💾 **Your data stays yours** — no sign-up; everything is kept on your device and can be backed up at any time.
+- 📱 **Works offline on Android** — timely reminders and a home-screen widget with today’s traditional date.
+- 🆓 **Free and open source** — no ads, no tracking.
 
 ## Features
 
-- Traditional calendar as the main view (month by default), with Gregorian day labels below each traditional day; week (timeline / list) and year views
-- Four systems, in this order: **Chinese (UTC+8)**, **Vietnamese (UTC+7)**, **Korean (UTC+9)**, **Japanese old calendar (UTC+9)**
-- Historical calendar rules for Chinese, Vietnamese, and Korean systems (Settings → Historical calendar rules)
-- Twenty-Four Solar Terms; Sanfu & Shujiu seasonal markers (on by default for Chinese / Vietnamese / Korean; off for Japanese)
-- Optional Japanese Rokuyo day labels (on by default for the Japanese old calendar)
-- Traditional festivals with photos and multilingual introductions for each system’s base pack
-- Optional expansion packs (off by default): Mahayana Buddhism, Taoist; Chinese Regional Folk — Chaoshan, Minnan · Taiwan, Hakka, Guangfu, Min Dong, Wu-Yue; Chinese Ethnic Minorities — Central-South China, Southwest China, North China
-- User events stored as traditional year / month / day (including leap months); repeat never / every traditional year / every traditional month; end repeat never / after N / on a traditional date
-- Add a new event to the system calendar (one-shot `.ics` handoff on the web; device calendar write on Android) — not a calendar subscription; no web push
-- Bulk **Export .ics (10 years)** from Settings; JSON **Backup** / **Restore**; archive sheet for colored Markdown and Print / Save as PDF
-- Themes: system / light / dark; calendar backgrounds: none, presets, or upload, with overlay and blur
-- Side-by-side traditional Hanzi / Hán-Nôm for English, Korean, and Vietnamese UIs (Vietnamese uses a NomNaTong subset font)
-- Local-first Dexie (IndexedDB) — events, settings, and uploaded backgrounds stay on this device
-- Offline Android app (`io.github.leegeonjin.eastasiancalendar`): local notification reminders, home-screen widget for today’s traditional month and day, share/print helpers
+### Browse
+
+- Month, week and year views; month and week views show Gregorian dates, and the year view lays out all the traditional months at once
+- Four calendars: Chinese (UTC+8), Vietnamese (UTC+7), Korean (UTC+9) and Japanese old calendar (UTC+9)
+- For some past years, Chinese, Vietnamese and Korean dates are corrected to match the almanac issued at the time; Settings explains how
+- Solar terms, Sanfu & Shujiu and Japanese Rokuyo can each be turned on or off
+
+### Festivals
+
+- Every calendar comes with its traditional festivals, introduced in six languages
+- Turn on more when you want them: Mahayana Buddhism and Taoist; regional folk festivals from Chaoshan, Minnan · Taiwan, Hakka, Guangfu, Min Dong and Wu-Yue; ethnic-minority festivals from Central-South, Southwest and North China
+
+### Events
+
+- Add events by traditional date, leap months included; repeat yearly or monthly, and end after a number of times or on a chosen day
+- Copy a new event into your device’s own calendar as you create it
+- Reminders on Android, by default at 9:00 on the day for all-day events
+
+### Your data
+
+- Back up and restore everything as one file
+- Export the next ten years of events as an `.ics` file
+- Save any period as colored Markdown, print it, or save it as PDF
+
+### Appearance
+
+- Light, dark or system theme; use a built-in calendar background or your own photo
 
 ## Languages
 
-| Locale | Name |
-|--------|------|
-| zh-CN | 农历宝 |
-| zh-TW | 農曆寶 |
-| vi | Lịch Âm Bảo |
-| ko | 음력달력 |
-| ja | 旧暦こよみ |
-| en | Chinese Calendar |
+| Language | App name |
+| --- | --- |
+| Simplified Chinese | 农历宝 |
+| Traditional Chinese | 農曆寶 |
+| Vietnamese | Lịch Âm Bảo |
+| Korean | 음력달력 |
+| Japanese | 旧暦こよみ |
+| English | Chinese Calendar |
 
 ## Quick start
 
@@ -76,55 +88,54 @@ npm test
 npm run build
 ```
 
-### Static export (Capacitor / offline)
+### Static export
 
-Default `npm run build` keeps the server runtime so `/api/calendar-import` can hand one-shot `.ics` files to iOS Safari. For a pure static export used by the Capacitor Android shell:
+The Android app uses a fully static build. This command writes it to `out/`:
 
 ```bash
 npm run build:static
 ```
 
-That sets `STATIC_EXPORT=1` (`output: "export"`) and temporarily excludes the API route. The Android app packages `out/` into the APK and works offline. On Android, reminders are local notifications, and adding an event to the system calendar writes to a local calendar on the phone (no server). Festival images and festival JSON stay under `public/festivals` / `src/data/festivals` and are read from those paths only.
+The build moves `/api/calendar-import` aside and restores it afterwards. iOS Safari uses that route to pass events to the system calendar, so it is only included in the default `npm run build`.
 
-### Android (Capacitor)
+### Android build
+
+Requires Node.js 24 or later, JDK 21 and the Android SDK (API 37).
 
 ```bash
-# Capacitor CLI 9 needs Node.js 24+. Also: Android SDK (API 37) + JDK 21.
 npm run build:static
 npx cap sync android
 cd android && ./gradlew assembleDebug
 ```
 
-Application id: `io.github.leegeonjin.eastasiancalendar`. Store listing copy lives under `fastlane/metadata/android/`. Signed release APKs on version tags: see `docs/android-release-secrets.md`.
+The application ID is `io.github.leegeonjin.eastasiancalendar`. Pushing a version tag builds a signed APK automatically; see `docs/android-release-secrets.md` for setup.
 
 ## Project layout
 
-- `src/app/` — App Router page, providers, and `/api/calendar-import` (one-shot `.ics` handoff)
-- `src/components/` — month / week / year views, settings, sheets, archive, search, chrome
-- `src/data/festivals/` — festival JSON packs (base systems + expansion packs) and pack metadata
-- `src/data/backgrounds.ts` — calendar backdrop presets
-- `src/i18n/` — locales and message packs (`zh-CN`, `zh-TW`, `vi`, `ko`, `ja`, `en`)
-- `src/lib/calendar-engine/` — systems, historical rules, solar terms / Sanfu·Shujiu, Hán-Nôm display
-- `src/lib/db/` — Dexie schema, settings, JSON backup/restore
-- `src/lib/ics/` — `.ics` export and system-calendar handoff
-- `src/lib/events/` — traditional repeat and reminder helpers
-- `src/lib/native/` — Capacitor Android (notifications, widget, device calendar, files)
+- `src/app/` — page entry, app-wide providers and `/api/calendar-import`
+- `src/components/` — month, week and year views, settings, search and event forms
+- `src/data/festivals/` — festivals for each calendar, plus the optional packs
+- `src/data/backgrounds.ts` — built-in calendar backgrounds
+- `src/i18n/` — interface text in six languages
+- `src/lib/calendar-engine/` — date conversion, historical corrections, solar terms, Sanfu & Shujiu, Hán-Nôm
+- `src/lib/db/` — on-device database (Dexie), settings, backup and restore
+- `src/lib/events/` — traditional repeat rules and reminder times
+- `src/lib/ics/` — `.ics` export and adding events to the system calendar
+- `src/lib/export/` — Markdown export
+- `src/lib/native/` — Android features (Capacitor): notifications, widget, device calendar, files
 - `public/festivals/` — festival and solar-term photos
-- `public/backgrounds/` — local backdrop images
-- `public/fonts/` — NomNaTong Hán-Nôm subset
-- `android/` — Capacitor Android project
-- `tests/` — Vitest suite
-- `scripts/` — static build and font helpers
-- `docs/screenshots/` — README product shots
-- `fastlane/metadata/android/` — store listing copy
+- `public/backgrounds/` — background images
+- `public/fonts/` — Hán-Nôm font
+- `android/` — Android project
+- `tests/` — automated tests
+- `scripts/` — static build and font scripts
+- `fastlane/metadata/android/` — store listing text
 
-Stack: Next.js 15 · React 19 · TypeScript 5 · Tailwind CSS v4 · Dexie · Zod · Vitest · `@nhatnguyet/am-lich`
+Built with Next.js 15 · React 19 · TypeScript 5 · Tailwind CSS v4 · Dexie · Zod · Vitest · `@nhatnguyet/am-lich`
 
 ## Deployment (Vercel)
 
-Deploy the default Next.js build (not `build:static`) so `/api/calendar-import` remains available for iOS Safari’s one-shot calendar import. No required environment variables — the web app is local-first in the browser.
-
-Point the Vercel project at this repository and use the framework defaults (`npm run build`). The live demo: https://east-asian-calendar.vercel.app
+Import this repository into Vercel and keep the defaults (`npm run build`); no environment variables are needed. Do not switch to `build:static`, or iOS Safari will no longer be able to add events to the system calendar.
 
 ## License
 
