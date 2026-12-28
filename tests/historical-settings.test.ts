@@ -75,14 +75,16 @@ describe("Historical calendar settings entry", () => {
     expect(t("en", "settings.historicalCalendar")).not.toMatch(/Lunar/i);
     expect(t("en", "historical.intro")).not.toMatch(/Lunar/i);
 
-    expect(
+    const entry = (locale: "vi" | "ko" | "en") =>
       formatSettingsLabel(
         "settings.historicalCalendar",
-        t("en", "settings.historicalCalendar"),
-        "en",
+        t(locale, "settings.historicalCalendar"),
+        locale,
         true,
-      ),
-    ).toContain(" · ");
+      );
+    expect(entry("vi")).toBe("Giải thích lịch pháp lịch sử · 解釋曆法歷史");
+    expect(entry("ko")).toBe("역사 역법 설명 · 歷史 曆法 說明");
+    expect(entry("en")).toBe("Historical calendar rules · 歷史曆法說明");
     expect(
       formatSettingsLabel(
         "historical.vi.title",
@@ -99,5 +101,33 @@ describe("Historical calendar settings entry", () => {
         true,
       ),
     ).toContain(" · ");
+  });
+
+  it("states that Korean solar terms stay on UTC+9 through 1911", () => {
+    const noTermData: Record<(typeof LOCALES)[number], RegExp> = {
+      "zh-CN": /只有月首.*节气仍按 UTC\+9/,
+      "zh-TW": /只有月首.*節氣仍依 UTC\+9/,
+      en: /only month starts.*solar terms remain on UTC\+9/,
+      ja: /朔日だけ.*節気はUTC\+9のまま/,
+      ko: /초하루만.*절기는 그대로 UTC\+9/,
+      vi: /chỉ ngày đầu tháng.*tiết khí vẫn tính theo UTC\+9/,
+    };
+    for (const locale of LOCALES) {
+      expect(t(locale, "historical.kr.body")).toMatch(noTermData[locale]);
+    }
+  });
+
+  it("gives full dates and period-appropriate names", () => {
+    for (const locale of LOCALES) {
+      // A month-day pair must belong to a full date.
+      expect(t(locale, "historical.cn.body")).not.toMatch(/(?<![\d-])\d{2}-\d{2}(?![\d-])/);
+    }
+    expect(t("en", "historical.vi.body")).toContain("Vietnamese New Year 1968");
+    expect(t("zh-CN", "historical.vi.body")).toContain("越南北部");
+    expect(t("zh-TW", "historical.vi.body")).toContain("越南北部");
+    expect(t("ja", "settings.historicalCalendar")).toBe("過去の暦法の説明");
+    const ko = t("ko", "historical.intro") + t("ko", "historical.cn.body");
+    expect(ko).toContain("북경");
+    expect(ko).not.toMatch(/베이징|관보/);
   });
 });

@@ -617,8 +617,8 @@ const UI_LABEL_SIDE: Partial<
     // Background image preset names intentionally have NO side-by-side mapping.
     // About — giới thiệu=介紹 (Wiktionary); giấy=紙, phép=法; cảm ơn=感恩
     "settings.about": "介紹",
-    // lịch sử=歷史, giải thích≈說明 — same order as zh-TW 歷史曆法說明
-    "settings.historicalCalendar": "歷史曆法說明",
+    // giải thích=解釋, lịch pháp=曆法, lịch sử=歷史 — Vietnamese word order
+    "settings.historicalCalendar": "解釋曆法歷史",
     "historical.cn.title": "中華",
     "historical.vi.title": "越南",
     "historical.kr.title": "韓國",
@@ -846,8 +846,8 @@ const UI_LABEL_SIDE: Partial<
     "settings.background.blur": "흐림",
     // Background image preset names intentionally have NO side-by-side mapping.
     "settings.about": "情報",
-    // 역사 역법 설명 — 歷史曆法說明
-    "settings.historicalCalendar": "歷史曆法說明",
+    // 역사 역법 설명 — spaced like 曆法 體系
+    "settings.historicalCalendar": "歷史 曆法 說明",
     "historical.cn.title": "中國",
     // 월남 = 越南 (not 越南南); matches settings.system.vi
     "historical.vi.title": "越南",
