@@ -4,24 +4,24 @@ import type { SheetKind } from "@/app/providers";
 export interface AndroidBackHandlers {
   sheet: SheetKind;
   closeSheet: () => void;
-  /** True when Settings is showing the nested About panel. */
-  aboutOpen?: boolean;
-  closeAbout?: () => void;
+  /** True when Settings is showing a subpage such as About. */
+  subpageOpen?: boolean;
+  closeSubpage?: () => void;
   view?: "month" | "year" | "week";
   setView?: (v: "month" | "year" | "week") => void;
 }
 
 /**
  * Android hardware / gesture back:
- * About → Settings tabs → close sheet → week→month → month→year → leave app.
+ * Settings subpage → Settings tabs → close sheet → week→month → month→year → leave app.
  */
 export function installAndroidBackButton(
   getHandlers: () => AndroidBackHandlers,
 ): () => void {
   const sub = App.addListener("backButton", ({ canGoBack }) => {
     const h = getHandlers();
-    if (h.aboutOpen && h.closeAbout) {
-      h.closeAbout();
+    if (h.subpageOpen && h.closeSubpage) {
+      h.closeSubpage();
       return;
     }
     if (h.sheet) {

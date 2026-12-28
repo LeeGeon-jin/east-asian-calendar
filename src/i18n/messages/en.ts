@@ -116,6 +116,22 @@ const en = {
   "native.calendar.added": "Added to the system calendar",
   "native.calendar.denied": "Calendar access is off, so the event was not added to the system calendar",
   "native.calendar.failed": "Could not add the event to the system calendar",
+  // Historical calendar rules
+  "settings.historicalCalendar": "Historical calendar rules",
+  "historical.intro":
+    "From 1900 to 2100 this app normally converts traditional dates with each region's modern standard time. When a new-moon or solar-term moment falls near local midnight, that fixed modern zone can disagree by one day with the almanac issued at the time. For selected historical years the engine therefore follows the calendar that was actually promulgated.",
+  "historical.cn.title": "Chinese",
+  "historical.cn.body":
+    "From 1929 onward: 120°E standard time (UTC+8). 1914–1928: Beijing local mean time (about UTC+7:46). Through 1913: the Qing Shixian method on Beijing apparent solar time. Example: Chinese New Year 1916 falls on 1916-02-03 (not 1916-02-04 under a pure UTC+8 back-calculation). Also, Major Cold 1979 is set to 1979-01-21, matching that year's official almanac.",
+  "historical.vi.title": "Vietnamese",
+  "historical.vi.body":
+    "Through 1967 Vietnam follows the Chinese calendar (including the pre-1929 corrections above). From 1968 onward Northern Vietnam uses UTC+7, so Vietnamese New Year 1968 is 1968-01-29. Until reunification in 1975 the South kept UTC+8 for its own civil calendar.",
+  "historical.kr.title": "Korean",
+  "historical.kr.body":
+    "Through 1911 only month starts follow Korea Astronomy and Space Science Institute (KASI) data, which match the Chinese calendar for that period. KASI publishes no solar-term data for those years, so solar terms remain on UTC+9. From 1912 onward month starts use UTC+9 as well. The 1954–1961 UTC+8:30 civil-time episode did not change any month start.",
+  "historical.jp.title": "Japanese",
+  "historical.jp.body":
+    "The Japanese old calendar keeps UTC+9 throughout; no historical time-zone correction is applied.",
 
   // Event form
   "event.title": "Title",

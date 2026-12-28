@@ -1,27 +1,27 @@
-/** Lightweight bridge so the Android back button can leave the About panel. */
+/** Lightweight bridge so the Android back button can leave a Settings subpage. */
 
-let aboutOpen = false;
-let closeAbout: (() => void) | null = null;
+let subpageOpen = false;
+let closeSubpage: (() => void) | null = null;
 
-export function registerSettingsAboutNav(options: {
-  aboutOpen: boolean;
-  closeAbout: () => void;
+export function registerSettingsSubpageNav(options: {
+  subpageOpen: boolean;
+  closeSubpage: () => void;
 }): void {
-  aboutOpen = options.aboutOpen;
-  closeAbout = options.closeAbout;
+  subpageOpen = options.subpageOpen;
+  closeSubpage = options.closeSubpage;
 }
 
-export function clearSettingsAboutNav(): void {
-  aboutOpen = false;
-  closeAbout = null;
+export function clearSettingsSubpageNav(): void {
+  subpageOpen = false;
+  closeSubpage = null;
 }
 
-export function getSettingsAboutNav(): {
-  aboutOpen: boolean;
-  closeAbout?: () => void;
+export function getSettingsSubpageNav(): {
+  subpageOpen: boolean;
+  closeSubpage?: () => void;
 } {
   return {
-    aboutOpen,
-    closeAbout: closeAbout ?? undefined,
+    subpageOpen,
+    closeSubpage: closeSubpage ?? undefined,
   };
 }

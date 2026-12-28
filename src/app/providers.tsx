@@ -33,7 +33,7 @@ import {
   defaultSystemForLocale,
 } from "@/lib/calendar-engine";
 import { isAndroidNative } from "@/lib/native/platform";
-import { getSettingsAboutNav } from "@/lib/native/settings-nav";
+import { getSettingsSubpageNav } from "@/lib/native/settings-nav";
 import { withLinkedSanfuShujiu } from "@/lib/sanfu-shujiu-setting";
 import { withLinkedRokuyo } from "@/lib/rokuyo-setting";
 import { defaultWeekStartForLocale } from "@/lib/week-start";
@@ -185,7 +185,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
       if (disposed) return;
       removeShell = installAndroidShell({
         getBackHandlers: () => ({
-          ...getSettingsAboutNav(),
+          ...getSettingsSubpageNav(),
           sheet: nativeRef.current.sheet,
           closeSheet: () => {
             setEditingEvent(null);

@@ -20,7 +20,7 @@ describe("Korean Dongji (kr-dongji) follows UTC+9 Winter Solstice", () => {
     const solstice = terms.find((t) => t.index === 18);
     expect(solstice?.date).toBe("2026-12-22");
     expect(solstice?.timeZone).toBe(9);
-    expect(solstice?.time.startsWith("05:50")).toBe(true);
+    expect(solstice?.time?.startsWith("05:50")).toBe(true);
 
     const on = itemsForGregorianDate(
       "2026-12-22",

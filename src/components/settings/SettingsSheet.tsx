@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useApp } from "@/app/providers";
 import { AboutPanel } from "@/components/settings/AboutPanel";
+import { HistoricalCalendarPanel } from "@/components/settings/HistoricalCalendarPanel";
 import { BottomSheet } from "@/components/sheets/BottomSheet";
 import {
   BACKGROUND_PRESETS,
@@ -22,8 +23,8 @@ import { exportToIcs } from "@/lib/ics/export";
 import { appendHakkaFestivalsToIcs } from "@/lib/ics/hakka";
 import { isAndroidNative } from "@/lib/native/platform";
 import {
-  clearSettingsAboutNav,
-  registerSettingsAboutNav,
+  clearSettingsSubpageNav,
+  registerSettingsSubpageNav,
 } from "@/lib/native/settings-nav";
 import {
   formatSettingsLabel,
@@ -32,7 +33,7 @@ import {
 import type { MessageKey } from "@/i18n/messages/en";
 
 type SettingsTab = "general" | "festivals" | "appearance";
-type SettingsView = "tabs" | "about";
+type SettingsView = "tabs" | "about" | "historical";
 
 const SETTINGS_TABS: readonly SettingsTab[] = [
   "general",
@@ -67,11 +68,11 @@ export function SettingsSheet() {
 
   useEffect(() => {
     if (!open) return;
-    registerSettingsAboutNav({
-      aboutOpen: view === "about",
-      closeAbout: () => setView("tabs"),
+    registerSettingsSubpageNav({
+      subpageOpen: view !== "tabs",
+      closeSubpage: () => setView("tabs"),
     });
-    return clearSettingsAboutNav;
+    return clearSettingsSubpageNav;
   }, [open, view]);
 
   useEffect(() => {
@@ -100,8 +101,12 @@ export function SettingsSheet() {
   }, [open, settings.backgroundMode, uploadTick]);
 
   useEffect(() => {
-    if (!open || view !== "about") return;
-    const panel = document.getElementById("settings-about-panel");
+    if (!open || (view !== "about" && view !== "historical")) return;
+    const panelId =
+      view === "about"
+        ? "settings-about-panel"
+        : "settings-historical-calendar-panel";
+    const panel = document.getElementById(panelId);
     const scroller = panel?.closest(".scroll-touch");
     if (scroller) scroller.scrollTop = 0;
   }, [open, view]);
@@ -218,8 +223,8 @@ export function SettingsSheet() {
     if (scroller) scroller.scrollTop = 0;
   }
 
-  function openAbout(element: HTMLElement) {
-    setView("about");
+  function openSubpage(element: HTMLElement, next: Exclude<SettingsView, "tabs">) {
+    setView(next);
     const sheet = element.closest(".scroll-touch")?.parentElement;
     const scroller =
       sheet?.querySelector(":scope > .scroll-touch") ??
@@ -227,19 +232,29 @@ export function SettingsSheet() {
     if (scroller) scroller.scrollTop = 0;
   }
 
+  function openAbout(element: HTMLElement) {
+    openSubpage(element, "about");
+  }
+
+  function openHistorical(element: HTMLElement) {
+    openSubpage(element, "historical");
+  }
+
   const showAbout = view === "about";
+  const showHistorical = view === "historical";
+  const showSubpage = showAbout || showHistorical;
 
   return (
     <BottomSheet
       open={open}
       onClose={closeSheet}
       translucent={
-        !showAbout &&
+        !showSubpage &&
         tab === "appearance" &&
         (settings.backgroundMode ?? "none") !== "none"
       }
       header={
-        showAbout ? undefined : (
+        showSubpage ? undefined : (
           <>
             <h2
               className={`mb-3 text-[22px] font-bold${locale === "vi" && sideBySide ? " font-nom" : ""}`}
@@ -310,6 +325,8 @@ export function SettingsSheet() {
     >
       {showAbout ? (
         <AboutPanel onBack={() => setView("tabs")} />
+      ) : showHistorical ? (
+        <HistoricalCalendarPanel onBack={() => setView("tabs")} />
       ) : tab === "general" ? (
         <div
           role="tabpanel"
@@ -359,6 +376,28 @@ export function SettingsSheet() {
               />
             ))}
           </Section>
+
+          <section
+            id="settings-historical-calendar-entry"
+            className="mb-5 overflow-hidden rounded-2xl bg-[color:var(--surface-elevated)] px-4"
+          >
+            <button
+              type="button"
+              className={`flex w-full items-center justify-between gap-3 py-3 text-left text-[15px]${nomClass}`}
+              aria-label={label("settings.historicalCalendar")}
+              onClick={(e) => openHistorical(e.currentTarget)}
+            >
+              <span className="min-w-0 flex-1 leading-snug break-words">
+                {label("settings.historicalCalendar")}
+              </span>
+              <span
+                aria-hidden="true"
+                className="shrink-0 text-[color:var(--foreground-secondary)]"
+              >
+                ›
+              </span>
+            </button>
+          </section>
 
           <Section title={label("settings.festivals")} titleClassName={nomClass}>
             <Toggle
