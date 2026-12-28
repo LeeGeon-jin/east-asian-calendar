@@ -100,7 +100,7 @@ const ja: Record<MessageKey, string> = {
     "無料で広告はありません。予定は端末にのみ保存されます。一部の端末で「端末の暦に入れる」を使うと、いまの予定は一時的に中継されるだけで、先方には残りません。",
   "about.author": "作者",
   "about.author.bio":
-    "東亜伝統文化の愛好者、独力の情報技術開発者、豪州の悉尼出身",
+    "東アジアの伝統文化を愛する個人開発者。豪州シドニー在住。",
   "about.author.email": "電子郵便",
   "about.license": "利用許諾",
   "about.source": "公開元",

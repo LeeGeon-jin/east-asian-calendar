@@ -233,16 +233,16 @@ describe("About i18n labels", () => {
       "東亞傳統文化愛好者，IT獨立開發者，來自澳洲雪梨",
     );
     expect(t("en", "about.author.bio")).toBe(
-      "Enthusiast of East Asian traditional culture, independent IT developer, from Sydney, Australia",
+      "Lover of East Asian traditional culture and independent IT developer from Sydney, Australia",
     );
     expect(t("ja", "about.author.bio")).toBe(
-      "東亜伝統文化の愛好者、独力の情報技術開発者、豪州の悉尼出身",
+      "東アジアの伝統文化を愛する個人開発者。豪州シドニー在住。",
     );
     expect(t("ko", "about.author.bio")).toBe(
-      "동아시아 전통문화 애호가, 홀로 하는 정보기술 개발자, 호주 시드니 출신",
+      "동아시아 전통문화 애호가, 독립 정보기술 개발자, 호주 시드니 거주",
     );
     expect(t("vi", "about.author.bio")).toBe(
-      "Người yêu văn hóa truyền thống Đông Á, người tự làm phần mềm tin học, từ Xít Ni, Úc",
+      "Người yêu văn hóa truyền thống Đông Á, lập trình viên độc lập, đến từ Sydney, Úc",
     );
 
     expect(t("zh-CN", "about.author.email")).toBe("电子邮件");
@@ -259,7 +259,10 @@ describe("About i18n labels", () => {
     expect(t("ja", "about.license")).not.toMatch(/ライセンス|License/i);
     expect(t("ja", "about.source")).not.toMatch(/[ァ-ヺー]|ソース|コード/);
     expect(t("ja", "about.author")).not.toMatch(/[ァ-ヺー]|オーサー|Author/i);
-    expect(t("ja", "about.author.bio")).not.toMatch(/[ァ-ヺーA-Za-z]/);
+    // Place-name katakana (アジア / シドニー) is intentional in the Japanese bio.
+    expect(t("ja", "about.author.bio")).not.toMatch(/[A-Za-z]|アイティー|IT/);
+    expect(t("ja", "about.author.bio")).toMatch(/アジア/);
+    expect(t("ja", "about.author.bio")).toMatch(/シドニー/);
     expect(t("ja", "about.author.email")).not.toMatch(/[ァ-ヺー]|メール|Email/i);
     expect(t("ko", "about.license")).not.toMatch(/라이선스|License/i);
     expect(t("ko", "about.source")).not.toMatch(/[A-Za-z]|소스|코드/);
@@ -267,7 +270,8 @@ describe("About i18n labels", () => {
     expect(t("ko", "about.author.bio")).not.toMatch(/[A-Za-z]|아이티|IT/);
     expect(t("ko", "about.author.email")).not.toMatch(/[A-Za-z]|이메일|메일/);
     expect(t("vi", "about.author")).not.toMatch(/author|Author/i);
-    expect(t("vi", "about.author.bio")).not.toMatch(/\b(IT|Sydney|Australia|developer)\b/i);
+    expect(t("vi", "about.author.bio")).not.toMatch(/\b(IT|Australia|developer)\b/i);
+    expect(t("vi", "about.author.bio")).toContain("Sydney");
     expect(t("vi", "about.author.email")).not.toMatch(/\bemail\b/i);
     expect(t("vi", "about.credits.libraries")).not.toMatch(/library|Library/i);
   });

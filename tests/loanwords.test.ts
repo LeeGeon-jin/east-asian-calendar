@@ -206,9 +206,16 @@ describe("ja / ko / vi strict traditional vocabulary", () => {
         [`${f.id}.introduction`, f.introductions.ja],
       ])],
   ] as const)("Japanese %s contains no Western loanwords", (_name, getEntries) => {
+    // Established place-name katakana allowed in About author bio only.
+    const PLACE_NAME_KATAKANA = ["アジア", "シドニー"] as const;
     const violations: string[] = [];
     for (const [key, value] of getEntries()) {
-      const normalized = value.normalize("NFKC");
+      let normalized = value.normalize("NFKC");
+      if (key === "about.author.bio") {
+        for (const place of PLACE_NAME_KATAKANA) {
+          normalized = normalized.replaceAll(place, "");
+        }
+      }
       const hits = [
         ...collectHits(normalized, JA_LOANWORDS),
         ...japaneseKatakana(normalized),
@@ -237,11 +244,15 @@ describe("ja / ko / vi strict traditional vocabulary", () => {
       ) {
         continue;
       }
-      const remaining = value
+      let remaining = value
         .normalize("NFC")
         .replace(/\{n\}/g, " ")
         .replace(/UTC[+-]\d{1,2}/g, " ")
         .replace(/(?<![\p{L}\p{N}])(?:\.(?:ics|json|md|pdf)|JSON|ICS|PDF|Markdown)(?![\p{L}\p{N}])/gu, " ");
+      // Usual Latin place name in About author bio only.
+      if (key === "about.author.bio") {
+        remaining = remaining.replace(/\bSydney\b/g, " ");
+      }
       for (const word of remaining.match(/[\p{L}\p{M}]+/gu) ?? []) {
         // Vietnamese syllables use only the Vietnamese alphabet and have
         // restricted initial and final consonants.
