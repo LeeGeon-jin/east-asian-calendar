@@ -174,13 +174,16 @@ export function YearView({ onOpenMonth, focusYear, scrollToken }: YearViewProps)
     });
     const timeoutId = setTimeout(() => {
       programmaticScrollRef.current = false;
+      // A fast flick can hit the window edge while the guard ignores scroll
+      // events; no further event would fire there, so check once on release.
+      expandIfNeeded();
     }, FOCUS_HOLD_MS);
     return () => {
       cancelAnimationFrame(raf);
       clearTimeout(timeoutId);
       programmaticScrollRef.current = false;
     };
-  }, [years, applyFocusScrollTop]);
+  }, [years, applyFocusScrollTop, expandIfNeeded]);
 
   useEffect(() => {
     const root = scrollRef.current;
