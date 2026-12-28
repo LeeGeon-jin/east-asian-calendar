@@ -562,6 +562,7 @@ const UI_LABEL_SIDE: Partial<
     "settings.tab.festivals": "禮會", // Lễ hội
     "settings.tab.appearance": "色態", // Sắc thái
     "settings.language": "言語顯示", // Ngôn ngữ hiển thị
+    "settings.language.system": "默定設備", // Mặc định thiết bị
     "settings.theme": "色態交面", // Sắc thái giao diện
     "settings.calendarSystem": "系曆", // Hệ lịch
     "settings.weekStart": "𣈜頭旬", // Ngày đầu tuần
@@ -595,6 +596,9 @@ const UI_LABEL_SIDE: Partial<
     "settings.packs.beifang": "北方", // Bắc Phương
     "category.sanfuShujiu": "數伏與數九",
     "settings.data": "抄留與料",
+    "settings.backup": "抄留與料 (.json)",
+    "settings.restore": "恢復與料 (.json)",
+    "settings.icsExport": "出 .ics (𨒒𢆥)",
     "settings.background": "形𡋂", // Hình nền — nền=𡋂
     // Preview is a section heading (not a background image name).
     "settings.background.preview": "䀡𠓀", // Xem trước
@@ -708,6 +712,7 @@ const UI_LABEL_SIDE: Partial<
     "settings.tab.festivals": "名節",
     "settings.tab.appearance": "畫面",
     "settings.language": "表示 言語",
+    "settings.language.system": "機器 基本값",
     "settings.theme": "畫面 色調",
     "settings.calendarSystem": "曆法 體系",
     "settings.weekStart": "週 始作 曜日",
@@ -737,6 +742,9 @@ const UI_LABEL_SIDE: Partial<
     "settings.packs.beifang": "北方",
     "category.sanfuShujiu": "三伏·數九",
     "settings.data": "資料 保管",
+    "settings.backup": "資料 保管 (.json)",
+    "settings.restore": "資料 되돌리기 (.json)",
+    "settings.icsExport": ".ics 내보내기 (十年)",
     "settings.background": "背景",
     // 미리보기 is pure native Korean — no Hanja mapping (heading stays Hangul-only).
     "settings.background.presets": "基本 그림",

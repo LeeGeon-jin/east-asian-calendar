@@ -260,7 +260,7 @@ export function SettingsSheet() {
           <Section title={label("settings.language")} titleClassName={nomClass}>
             <Radio
               checked={settings.localeMode === "system"}
-              label={t("settings.language.system")}
+              label={label("settings.language.system")}
               onChange={() => updateSettings({ localeMode: "system" })}
             />
             {LOCALES.map((loc) => (
@@ -343,17 +343,17 @@ export function SettingsSheet() {
           <Section title={label("settings.data")} titleClassName={nomClass}>
             <button
               type="button"
-              className="block w-full border-b border-[color:var(--separator)] py-3 text-left text-[15px]"
+              className={`block w-full border-b border-[color:var(--separator)] py-3 text-left text-[15px] leading-snug break-words${nomClass}`}
               onClick={backup}
             >
-              {t("settings.backup")}
+              {label("settings.backup")}
             </button>
             <button
               type="button"
-              className="block w-full border-b border-[color:var(--separator)] py-3 text-left text-[15px]"
+              className={`block w-full border-b border-[color:var(--separator)] py-3 text-left text-[15px] leading-snug break-words${nomClass}`}
               onClick={() => fileRef.current?.click()}
             >
-              {t("settings.restore")}
+              {label("settings.restore")}
             </button>
             <input
               ref={fileRef}
@@ -367,10 +367,10 @@ export function SettingsSheet() {
             />
             <button
               type="button"
-              className="block w-full py-3 text-left text-[15px]"
+              className={`block w-full py-3 text-left text-[15px] leading-snug break-words${nomClass}`}
               onClick={icsExport}
             >
-              {t("settings.icsExport")}
+              {label("settings.icsExport")}
             </button>
           </Section>
         </div>

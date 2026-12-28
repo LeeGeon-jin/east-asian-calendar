@@ -63,7 +63,7 @@ const ko: Record<MessageKey, string> = {
   "settings.data": "자료 보관",
   "settings.backup": "자료 보관 (.json)",
   "settings.restore": "자료 되돌리기 (.json)",
-  "settings.icsExport": ".ics 내보내기 (10년)",
+  "settings.icsExport": ".ics 내보내기 (십 년)",
   "settings.restoreSuccess": "되돌리기 완료",
   "settings.restoreFail": "잘못된 자료",
   "settings.background": "배경",
