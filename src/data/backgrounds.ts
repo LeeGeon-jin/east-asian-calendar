@@ -49,69 +49,66 @@ export interface BackgroundPreset {
   style: "photo" | "illustration";
 }
 
-/** Curated Wikimedia Commons traditional backgrounds (photos + illustrations). */
+/**
+ * Curated traditional backgrounds (photos + illustrations).
+ * All preset images are served locally from `/backgrounds/` (sourced from
+ * Wikimedia Commons where noted historically; low-res originals were
+ * Real-ESRGAN upscaled before save).
+ */
 export const BACKGROUND_PRESETS: BackgroundPreset[] = [
   {
     id: "mountains",
     labelKey: "settings.background.preset.mountains",
     style: "photo",
-    image:
-      "https://upload.wikimedia.org/wikipedia/commons/d/d5/Baiyun_mountain%2Cfuan.jpg",
+    image: "/backgrounds/mountains.jpg",
   },
   {
     id: "courtyard",
     labelKey: "settings.background.preset.courtyard",
     style: "photo",
-    image:
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Lingering_Garden.jpg/960px-Lingering_Garden.jpg",
+    image: "/backgrounds/courtyard.jpg",
   },
   {
     id: "plum",
     labelKey: "settings.background.preset.plum",
     style: "photo",
-    image:
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Pink_Prunus_mume_flowers.jpg/960px-Pink_Prunus_mume_flowers.jpg",
+    image: "/backgrounds/plum.jpg",
   },
   {
     id: "maple",
     labelKey: "settings.background.preset.maple",
     style: "photo",
-    image:
-      "https://upload.wikimedia.org/wikipedia/commons/d/d6/Acer_palmatum0.jpg",
+    image: "/backgrounds/maple.jpg",
   },
   {
     id: "bamboo",
     labelKey: "settings.background.preset.bamboo",
     style: "photo",
-    image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Bamboo_forest.jpg",
+    image: "/backgrounds/bamboo.jpg",
   },
   {
     id: "pavilion",
     labelKey: "settings.background.preset.pavilion",
     style: "photo",
-    image:
-      "https://upload.wikimedia.org/wikipedia/commons/a/a0/%E7%BE%8E%E6%99%AF%E5%A6%82%E7%94%BB_-_panoramio_%282%29.jpg",
+    image: "/backgrounds/pavilion.jpg",
   },
   {
     id: "luckygods",
     labelKey: "settings.background.preset.luckygods",
     style: "illustration",
-    image:
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Yoshitoshi_The_Seven_Lucky_Gods.jpg/960px-Yoshitoshi_The_Seven_Lucky_Gods.jpg",
+    image: "/backgrounds/luckygods.jpg",
   },
   {
     id: "papercut",
     labelKey: "settings.background.preset.papercut",
     style: "illustration",
-    image:
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/DogYearPaperCutting.jpg/960px-DogYearPaperCutting.jpg",
+    image: "/backgrounds/papercut.jpg",
   },
   {
     id: "cranes",
     labelKey: "settings.background.preset.cranes",
     style: "illustration",
-    image:
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Bian_Jingzhao-Snow_Plum_and_Twin_Cranes.jpg/960px-Bian_Jingzhao-Snow_Plum_and_Twin_Cranes.jpg",
+    image: "/backgrounds/cranes.jpg",
   },
   {
     id: "gongbi",
@@ -171,8 +168,7 @@ export const BACKGROUND_PRESETS: BackgroundPreset[] = [
     id: "wave",
     labelKey: "settings.background.preset.wave",
     style: "illustration",
-    image:
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/The_Great_Wave_off_Kanagawa.jpg/960px-The_Great_Wave_off_Kanagawa.jpg",
+    image: "/backgrounds/wave.jpg",
   },
 ];
 
