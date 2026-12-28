@@ -19,7 +19,10 @@ import {
   todayInSystem,
   toTraditional,
 } from "@/lib/calendar-engine";
-import type { TraditionalMonthKey } from "@/lib/month-scroll";
+import {
+  resolveYearViewFocusYear,
+  type TraditionalMonthKey,
+} from "@/lib/month-scroll";
 
 export default function HomePage() {
   const {
@@ -97,8 +100,11 @@ export default function HomePage() {
   }
 
   const sideBySide = settings.hanziSideBySide;
-  const monthChromeYear =
-    visibleMonth?.year ?? focusTraditional?.year ?? todayTrad.year;
+  const monthChromeYear = resolveYearViewFocusYear(
+    visibleMonth?.year,
+    focusTraditional?.year,
+    todayTrad.year,
+  );
   const backLabel =
     view === "week"
       ? formatMonthTitle(
@@ -145,6 +151,7 @@ export default function HomePage() {
       )}
       {view === "year" && (
         <YearView
+          focusYear={monthChromeYear}
           scrollToken={scrollToken}
           onOpenMonth={(year, month, isLeapMonth) => {
             setFocusTraditional({ year, month, isLeapMonth });

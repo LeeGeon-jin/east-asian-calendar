@@ -229,18 +229,70 @@ export function appendTraditionalMonths(
   return added.length ? [...blocks, ...added] : blocks;
 }
 
-/** Year window around `center` within 1900–2100. */
+/**
+ * Year YearView should open on when leaving month view via the back chrome.
+ * Matches the stem-branch year shown on that button (visible month first).
+ */
+export function resolveYearViewFocusYear(
+  visibleMonthYear: number | undefined,
+  focusYear: number | undefined,
+  todayYear: number,
+): number {
+  return visibleMonthYear ?? focusYear ?? todayYear;
+}
+
+/**
+ * Initial scroll target inside YearView for a focus year.
+ * Same traditional year as today → today's month chip; otherwise the year block.
+ */
+export function yearViewScrollTarget(
+  focusYear: number,
+  todayYear: number,
+): "today" | "year" {
+  return focusYear === todayYear ? "today" : "year";
+}
+
+/**
+ * Delta to add to a scroller's scrollTop so `target` lands at block start/center.
+ * Used instead of scrollIntoView so landing does not depend on browser support:
+ * if that scroll never lands, scrollTop stays 0 and the earlier year is shown.
+ */
+export function scrollDeltaToChild(
+  scrollerTop: number,
+  scrollerClientHeight: number,
+  targetTop: number,
+  targetHeight: number,
+  block: "start" | "center",
+): number {
+  if (block === "center") {
+    return (
+      targetTop -
+      scrollerTop -
+      scrollerClientHeight / 2 +
+      targetHeight / 2
+    );
+  }
+  return targetTop - scrollerTop;
+}
+
+/**
+ * Last year YearView can render. Traditional year 2100 runs into Gregorian 2101,
+ * which the engine rejects, so listing it would crash the view.
+ */
+export const YEAR_VIEW_MAX = TRADITIONAL_YEAR_MAX - 1;
+
+/** Year window around `center` within 1900–2099. */
 export function buildYearWindow(
   centerYear: number,
   before = 1,
   after = 1,
 ): number[] {
   const y = Math.min(
-    TRADITIONAL_YEAR_MAX,
+    YEAR_VIEW_MAX,
     Math.max(TRADITIONAL_YEAR_MIN, centerYear),
   );
   const start = Math.max(TRADITIONAL_YEAR_MIN, y - before);
-  const end = Math.min(TRADITIONAL_YEAR_MAX, y + after);
+  const end = Math.min(YEAR_VIEW_MAX, y + after);
   const out: number[] = [];
   for (let i = start; i <= end; i++) out.push(i);
   return out;
@@ -264,7 +316,7 @@ export function appendYears(years: number[], count: number): number[] {
   const added: number[] = [];
   for (let i = 1; i <= count; i++) {
     const y = last + i;
-    if (y > TRADITIONAL_YEAR_MAX) break;
+    if (y > YEAR_VIEW_MAX) break;
     added.push(y);
   }
   return added.length ? [...years, ...added] : years;

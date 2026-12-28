@@ -11,11 +11,20 @@ import {
   prependYears,
   previousTraditionalMonth,
   reconcileTraditionalMonthWindow,
+  resolveYearViewFocusYear,
   sameTraditionalMonth,
   sameTraditionalMonthWindow,
+  scrollDeltaToChild,
   traditionalMonthKey,
+  yearViewScrollTarget,
+  YEAR_VIEW_MAX,
 } from "@/lib/month-scroll";
-import { TRADITIONAL_YEAR_MAX, TRADITIONAL_YEAR_MIN } from "@/lib/calendar-engine";
+import {
+  daysInTraditionalMonth,
+  monthsInTraditionalYear,
+  TRADITIONAL_YEAR_MAX,
+  TRADITIONAL_YEAR_MIN,
+} from "@/lib/calendar-engine";
 
 describe("month-scroll helpers", () => {
   it("round-trips traditional month keys", () => {
@@ -170,6 +179,29 @@ describe("bidirectional month / year windows", () => {
     });
   });
 
+  it("opens year view on the visible month year from month back chrome", () => {
+    // Scrolling month view into 丁未 must not fall back to "today" (丙午 / 2026).
+    expect(resolveYearViewFocusYear(2027, 2026, 2026)).toBe(2027);
+    expect(resolveYearViewFocusYear(undefined, 2028, 2026)).toBe(2028);
+    expect(resolveYearViewFocusYear(undefined, undefined, 2026)).toBe(2026);
+    // Window for the chrome year must include that year (not only today's neighbors).
+    expect(buildYearWindow(resolveYearViewFocusYear(2027, 2026, 2026))).toEqual([
+      2026, 2027, 2028,
+    ]);
+    expect(yearViewScrollTarget(2027, 2026)).toBe("year");
+    expect(yearViewScrollTarget(2026, 2026)).toBe("today");
+  });
+
+  it("computes scrollTop deltas for start and center alignment", () => {
+    // scroller at y=100, height 600; target at y=100 → start delta 0
+    expect(scrollDeltaToChild(100, 600, 100, 800, "start")).toBe(0);
+    // target 916px below scroller top → start delta 916
+    expect(scrollDeltaToChild(100, 600, 1016, 800, "start")).toBe(916);
+    // center: target mid should align with scroller mid
+    // scroller mid = 100+300=400; target mid = 500+50=550 → delta 150
+    expect(scrollDeltaToChild(100, 600, 500, 100, "center")).toBe(150);
+  });
+
   it("clamps traditional months and years to 1900–2100", () => {
     expect(
       previousTraditionalMonth(
@@ -192,6 +224,23 @@ describe("bidirectional month / year windows", () => {
     expect(appendYears([TRADITIONAL_YEAR_MAX], 3)).toEqual([
       TRADITIONAL_YEAR_MAX,
     ]);
+  });
+
+  it("year view never lists 2100, which the engine cannot render in full", () => {
+    // Back from a 2099 month must not pull 2100 into the window.
+    expect(buildYearWindow(2099, 1, 1)).toEqual([2098, 2099]);
+    expect(appendYears([2097, 2098], 2)).toEqual([2097, 2098, 2099]);
+    const last = [2098, 2099];
+    expect(appendYears(last, 2)).toBe(last);
+    for (const system of ["cn", "jp", "kr", "vi"] as const) {
+      for (const year of [TRADITIONAL_YEAR_MIN, YEAR_VIEW_MAX]) {
+        for (const m of monthsInTraditionalYear(year, system)) {
+          expect(
+            daysInTraditionalMonth(year, m.month, m.isLeapMonth, system).length,
+          ).toBeGreaterThanOrEqual(29);
+        }
+      }
+    }
   });
 
   it("prepends and appends traditional months without duplicates", () => {

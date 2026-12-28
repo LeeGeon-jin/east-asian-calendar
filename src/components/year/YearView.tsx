@@ -24,6 +24,8 @@ import {
   appendYears,
   buildYearWindow,
   prependYears,
+  scrollDeltaToChild,
+  yearViewScrollTarget,
 } from "@/lib/month-scroll";
 import {
   isWeekendMondayIndex,
@@ -33,13 +35,17 @@ import {
 
 interface YearViewProps {
   onOpenMonth: (year: number, month: number, isLeapMonth: boolean) => void;
+  /** Traditional year shown on month-view back chrome; centers YearView. */
+  focusYear: number;
   scrollToken?: number;
 }
 
 const EXPAND_CHUNK = 2;
 const EDGE_PX = 280;
+/** Hold expand/scroll guards after focus positioning (always instant, never smooth). */
+const FOCUS_HOLD_MS = 180;
 
-export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
+export function YearView({ onOpenMonth, focusYear, scrollToken }: YearViewProps) {
   const { settings, locale, t } = useApp();
   const system = settings.calendarSystem;
   const sideBySide = settings.hanziSideBySide;
@@ -56,26 +62,28 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
   const today = todayInSystem(system);
   const todayTrad = toTraditional(today, system, locale);
   const todayRef = useRef<HTMLButtonElement>(null);
+  const focusYearRef = useRef<HTMLElement | null>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
   const expandingRef = useRef(false);
   const programmaticScrollRef = useRef(false);
-  // True after mount / Today navigation; cleared only after scrollIntoView runs
+  // True after mount / intentional nav; cleared after focus scrollTop is applied
   // (survives Strict Mode effect re-mount).
   const pendingFocusScrollRef = useRef(true);
   const pendingPrependRef = useRef<{ prevHeight: number; prevTop: number } | null>(
     null,
   );
-  const scrollTokenRef = useRef(scrollToken);
-  scrollTokenRef.current = scrollToken;
+  const focusYearScrollRef = useRef(focusYear);
+  focusYearScrollRef.current = focusYear;
 
   const [years, setYears] = useState<number[]>(() =>
-    buildYearWindow(todayTrad.year, 1, 1),
+    buildYearWindow(focusYear, 1, 1),
   );
 
   useEffect(() => {
+    // Always a new array, so the layout effect re-applies the focus position.
     pendingFocusScrollRef.current = true;
-    setYears(buildYearWindow(todayTrad.year, 1, 1));
-  }, [scrollToken, todayTrad.year]);
+    setYears(buildYearWindow(focusYear, 1, 1));
+  }, [scrollToken, focusYear]);
 
   const expandIfNeeded = useCallback(() => {
     if (programmaticScrollRef.current || expandingRef.current) return;
@@ -113,7 +121,30 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
     }
   }, []);
 
-  // Preserve scroll position after prepending years (before paint).
+  const applyFocusScrollTop = useCallback(() => {
+    const root = scrollRef.current;
+    if (!root) return false;
+    const targetYear = focusYearScrollRef.current;
+    const preferToday =
+      yearViewScrollTarget(targetYear, todayTrad.year) === "today";
+    const target = preferToday ? todayRef.current : focusYearRef.current;
+    if (!target) return false;
+    const rootRect = root.getBoundingClientRect();
+    const targetRect = target.getBoundingClientRect();
+    const delta = scrollDeltaToChild(
+      rootRect.top,
+      root.clientHeight,
+      targetRect.top,
+      targetRect.height,
+      preferToday ? "center" : "start",
+    );
+    if (delta !== 0) root.scrollTop += delta;
+    return true;
+  }, [todayTrad.year]);
+
+  // Prepend restore + focus scrollTop in one layout pass (before paint).
+  // Direct scrollTop, never scrollIntoView or smooth: if the scroll has not
+  // landed when the guard clears, expandIfNeeded prepends and pins the earlier year.
   useLayoutEffect(() => {
     const pending = pendingPrependRef.current;
     if (pending) {
@@ -122,39 +153,37 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
         el.scrollTop = pending.prevTop + (el.scrollHeight - pending.prevHeight);
       }
       pendingPrependRef.current = null;
+      if (expandingRef.current) expandingRef.current = false;
+      return;
     }
     if (expandingRef.current) {
       expandingRef.current = false;
     }
-  }, [years]);
 
-  // Scroll to today only on intentional navigation — never on infinite-scroll expand.
-  useEffect(() => {
     if (!pendingFocusScrollRef.current) return;
 
-    let cancelled = false;
-    let timeoutId: ReturnType<typeof setTimeout> | undefined;
     programmaticScrollRef.current = true;
-    const token = scrollTokenRef.current;
-    const frame = requestAnimationFrame(() => {
-      if (cancelled) return;
+    const applied = applyFocusScrollTop();
+    if (applied) {
       pendingFocusScrollRef.current = false;
-      todayRef.current?.scrollIntoView({
-        block: "center",
-        behavior: token ? "smooth" : "auto",
-      });
-      const holdMs = token ? 650 : 120;
-      timeoutId = setTimeout(() => {
-        if (!cancelled) programmaticScrollRef.current = false;
-      }, holdMs);
+    }
+    // Re-apply once after paint in case a late layout shifted geometry; still
+    // instant (no smooth) so month→year back stays pinned on the focus year.
+    const raf = requestAnimationFrame(() => {
+      applyFocusScrollTop();
     });
+    const timeoutId = setTimeout(() => {
+      programmaticScrollRef.current = false;
+      // A fast flick can hit the window edge while the guard ignores scroll
+      // events; no further event would fire there, so check once on release.
+      expandIfNeeded();
+    }, FOCUS_HOLD_MS);
     return () => {
-      cancelled = true;
-      cancelAnimationFrame(frame);
-      if (timeoutId) clearTimeout(timeoutId);
+      cancelAnimationFrame(raf);
+      clearTimeout(timeoutId);
       programmaticScrollRef.current = false;
     };
-  }, [years]);
+  }, [years, applyFocusScrollTop, expandIfNeeded]);
 
   useEffect(() => {
     const root = scrollRef.current;
@@ -183,8 +212,14 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
     >
       {years.map((year) => {
         const months = monthsInTraditionalYear(year, system);
+        const isFocusYear = year === focusYear;
         return (
-          <section key={year} data-year={year} className="mb-8">
+          <section
+            key={year}
+            ref={isFocusYear ? focusYearRef : undefined}
+            data-year={year}
+            className="mb-8"
+          >
             <div className="mb-1 text-center">
               <h2 className="text-[28px] font-bold leading-tight tracking-tight text-[color:var(--accent)] sm:text-[32px]">
                 {formatYearViewTitle(year, locale, sideBySide)}
