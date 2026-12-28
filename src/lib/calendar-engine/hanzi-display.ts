@@ -752,7 +752,8 @@ const UI_LABEL_SIDE: Partial<
     "settings.data": "資料 保管",
     "settings.backup": "資料 保管 (.json)",
     "settings.restore": "資料 되돌리기 (.json)",
-    "settings.icsExport": ".ics 내보내기 (十年)",
+    // Nested inside the primary parentheses: `.ics 내보내기 (십 년 · 十年)`.
+    "settings.icsExport": "十年",
     "settings.background": "背景",
     // 미리보기 is pure native Korean — no Hanja mapping (heading stays Hangul-only).
     "settings.background.presets": "基本 그림",
@@ -1028,6 +1029,20 @@ function joinJsonSuffixWithHanzi(primary: string, hanzi: string): string {
   return `${base} · ${hanzi} ${primaryMatch[2]}`;
 }
 
+/**
+ * Korean ICS export nests Hanja inside the decade parentheses:
+ * `.ics 내보내기 (십 년)` + `十年` → `.ics 내보내기 (십 년 · 十年)`.
+ */
+const PAREN_SUFFIX = /^(.*?)\((.+)\)\s*$/;
+
+function joinNestedParenWithHanzi(primary: string, hanzi: string): string {
+  const match = PAREN_SUFFIX.exec(primary);
+  if (!match) return joinWithHanzi(primary, hanzi);
+  const [, prefix, inner] = match;
+  const hanziInner = PAREN_SUFFIX.exec(hanzi)?.[2] ?? hanzi;
+  return `${prefix}(${inner} · ${hanziInner})`;
+}
+
 function formatUiSideBySideLabel(
   key: string,
   primary: string,
@@ -1042,6 +1057,9 @@ function formatUiSideBySideLabel(
   }
   if (key === "settings.backup" || key === "settings.restore") {
     return joinJsonSuffixWithHanzi(primary, hanzi);
+  }
+  if (key === "settings.icsExport" && locale === "ko") {
+    return joinNestedParenWithHanzi(primary, hanzi);
   }
   return joinWithHanzi(primary, hanzi);
 }

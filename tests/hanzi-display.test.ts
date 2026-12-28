@@ -967,7 +967,7 @@ describe("Settings sheet side-by-side labels", () => {
         "ko",
         true,
       ),
-    ).toBe(".ics 내보내기 (십 년) · .ics 내보내기 (十年)");
+    ).toBe(".ics 내보내기 (십 년 · 十年)");
     expect(
       formatSettingsLabel("settings.calendarSystem", "역법 체계", "ko", true),
     ).toBe("역법 체계 · 曆法 體系");
