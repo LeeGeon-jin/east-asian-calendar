@@ -229,6 +229,29 @@ export function appendTraditionalMonths(
   return added.length ? [...blocks, ...added] : blocks;
 }
 
+/**
+ * Year YearView should open on when leaving month view via the back chrome.
+ * Matches the stem-branch year shown on that button (visible month first).
+ */
+export function resolveYearViewFocusYear(
+  visibleMonthYear: number | undefined,
+  focusYear: number | undefined,
+  todayYear: number,
+): number {
+  return visibleMonthYear ?? focusYear ?? todayYear;
+}
+
+/**
+ * Initial scroll target inside YearView for a focus year.
+ * Same traditional year as today → today's month chip; otherwise the year block.
+ */
+export function yearViewScrollTarget(
+  focusYear: number,
+  todayYear: number,
+): "today" | "year" {
+  return focusYear === todayYear ? "today" : "year";
+}
+
 /** Year window around `center` within 1900–2100. */
 export function buildYearWindow(
   centerYear: number,

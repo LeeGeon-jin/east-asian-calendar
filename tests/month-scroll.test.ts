@@ -11,9 +11,11 @@ import {
   prependYears,
   previousTraditionalMonth,
   reconcileTraditionalMonthWindow,
+  resolveYearViewFocusYear,
   sameTraditionalMonth,
   sameTraditionalMonthWindow,
   traditionalMonthKey,
+  yearViewScrollTarget,
 } from "@/lib/month-scroll";
 import { TRADITIONAL_YEAR_MAX, TRADITIONAL_YEAR_MIN } from "@/lib/calendar-engine";
 
@@ -168,6 +170,19 @@ describe("bidirectional month / year windows", () => {
       month: 11,
       isLeapMonth: false,
     });
+  });
+
+  it("opens year view on the visible month year from month back chrome", () => {
+    // Scrolling month view into 丁未 must not fall back to "today" (丙午 / 2026).
+    expect(resolveYearViewFocusYear(2027, 2026, 2026)).toBe(2027);
+    expect(resolveYearViewFocusYear(undefined, 2028, 2026)).toBe(2028);
+    expect(resolveYearViewFocusYear(undefined, undefined, 2026)).toBe(2026);
+    // Window for the chrome year must include that year (not only today's neighbors).
+    expect(buildYearWindow(resolveYearViewFocusYear(2027, 2026, 2026))).toEqual([
+      2026, 2027, 2028,
+    ]);
+    expect(yearViewScrollTarget(2027, 2026)).toBe("year");
+    expect(yearViewScrollTarget(2026, 2026)).toBe("today");
   });
 
   it("clamps traditional months and years to 1900–2100", () => {

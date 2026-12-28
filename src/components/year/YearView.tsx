@@ -24,6 +24,7 @@ import {
   appendYears,
   buildYearWindow,
   prependYears,
+  yearViewScrollTarget,
 } from "@/lib/month-scroll";
 import {
   isWeekendMondayIndex,
@@ -33,13 +34,15 @@ import {
 
 interface YearViewProps {
   onOpenMonth: (year: number, month: number, isLeapMonth: boolean) => void;
+  /** Traditional year shown on month-view back chrome; centers YearView. */
+  focusYear: number;
   scrollToken?: number;
 }
 
 const EXPAND_CHUNK = 2;
 const EDGE_PX = 280;
 
-export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
+export function YearView({ onOpenMonth, focusYear, scrollToken }: YearViewProps) {
   const { settings, locale, t } = useApp();
   const system = settings.calendarSystem;
   const sideBySide = settings.hanziSideBySide;
@@ -56,6 +59,7 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
   const today = todayInSystem(system);
   const todayTrad = toTraditional(today, system, locale);
   const todayRef = useRef<HTMLButtonElement>(null);
+  const focusYearRef = useRef<HTMLElement | null>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
   const expandingRef = useRef(false);
   const programmaticScrollRef = useRef(false);
@@ -67,15 +71,17 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
   );
   const scrollTokenRef = useRef(scrollToken);
   scrollTokenRef.current = scrollToken;
+  const focusYearScrollRef = useRef(focusYear);
+  focusYearScrollRef.current = focusYear;
 
   const [years, setYears] = useState<number[]>(() =>
-    buildYearWindow(todayTrad.year, 1, 1),
+    buildYearWindow(focusYear, 1, 1),
   );
 
   useEffect(() => {
     pendingFocusScrollRef.current = true;
-    setYears(buildYearWindow(todayTrad.year, 1, 1));
-  }, [scrollToken, todayTrad.year]);
+    setYears(buildYearWindow(focusYear, 1, 1));
+  }, [scrollToken, focusYear]);
 
   const expandIfNeeded = useCallback(() => {
     if (programmaticScrollRef.current || expandingRef.current) return;
@@ -128,7 +134,7 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
     }
   }, [years]);
 
-  // Scroll to today only on intentional navigation — never on infinite-scroll expand.
+  // Scroll to the focused year on intentional navigation — never on expand.
   useEffect(() => {
     if (!pendingFocusScrollRef.current) return;
 
@@ -136,11 +142,17 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
     let timeoutId: ReturnType<typeof setTimeout> | undefined;
     programmaticScrollRef.current = true;
     const token = scrollTokenRef.current;
+    const targetYear = focusYearScrollRef.current;
     const frame = requestAnimationFrame(() => {
       if (cancelled) return;
       pendingFocusScrollRef.current = false;
-      todayRef.current?.scrollIntoView({
-        block: "center",
+      const preferToday =
+        yearViewScrollTarget(targetYear, todayTrad.year) === "today";
+      const target = preferToday
+        ? todayRef.current
+        : focusYearRef.current;
+      target?.scrollIntoView({
+        block: preferToday ? "center" : "start",
         behavior: token ? "smooth" : "auto",
       });
       const holdMs = token ? 650 : 120;
@@ -154,7 +166,7 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
       if (timeoutId) clearTimeout(timeoutId);
       programmaticScrollRef.current = false;
     };
-  }, [years]);
+  }, [years, todayTrad.year]);
 
   useEffect(() => {
     const root = scrollRef.current;
@@ -183,8 +195,14 @@ export function YearView({ onOpenMonth, scrollToken }: YearViewProps) {
     >
       {years.map((year) => {
         const months = monthsInTraditionalYear(year, system);
+        const isFocusYear = year === focusYear;
         return (
-          <section key={year} data-year={year} className="mb-8">
+          <section
+            key={year}
+            ref={isFocusYear ? focusYearRef : undefined}
+            data-year={year}
+            className="mb-8"
+          >
             <div className="mb-1 text-center">
               <h2 className="text-[28px] font-bold leading-tight tracking-tight text-[color:var(--accent)] sm:text-[32px]">
                 {formatYearViewTitle(year, locale, sideBySide)}
