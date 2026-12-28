@@ -679,19 +679,21 @@ export function EventFormSheet() {
                 <button
                   type="button"
                   className="min-w-[40px] px-3 py-2 text-[17px] leading-none disabled:opacity-40"
-                  aria-label="minus"
+                  aria-label={t("event.repeatEnd.minus")}
                   disabled={repeatCount <= 1}
                   onClick={() => setRepeatCount((c) => Math.max(1, c - 1))}
                 >
                   −
                 </button>
                 <div className="flex min-w-[4.5rem] items-center justify-center border-x border-[color:var(--separator)] px-2 text-[15px]">
-                  {t("event.repeatEnd.times", { n: repeatCount })}
+                  {repeatCount === 1
+                    ? t("event.repeatEnd.timesOne")
+                    : t("event.repeatEnd.times", { n: repeatCount })}
                 </div>
                 <button
                   type="button"
                   className="min-w-[40px] px-3 py-2 text-[17px] leading-none"
-                  aria-label="plus"
+                  aria-label={t("event.repeatEnd.plus")}
                   onClick={() => setRepeatCount((c) => c + 1)}
                 >
                   +
