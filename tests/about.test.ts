@@ -56,7 +56,7 @@ describe("About entry placement", () => {
     expect(generalPanel).toContain('id="settings-about-entry"');
     expect(generalPanel).toContain('label("settings.about")');
     expect(generalPanel).toContain("openAbout(");
-    expect(source).toContain('setView("about")');
+    expect(source).toContain('openSubpage(element, "about")');
 
     const aboutPanel = readFileSync(
       resolve(__dirname, "../src/components/settings/AboutPanel.tsx"),

@@ -109,6 +109,22 @@ const vi: Record<MessageKey, string> = {
   "about.credits.font": "Kiểu chữ Nôm",
   "about.credits.libraries": "Gói nguồn mở",
 
+  "settings.historicalCalendar": "Giải thích lịch pháp lịch sử",
+  "historical.intro":
+    "Trong khoảng từ năm 1900 đến 2100, lịch này thường tính ngày âm lịch theo múi giờ chuẩn hiện hành của từng nước. Tuy nhiên, khi thời điểm sóc hoặc tiết khí rơi vào gần nửa đêm, cách tính theo múi giờ cố định ngày nay có thể lệch một ngày so với lịch được ban hành thời đó. Vì vậy, một số năm trong quá khứ được tính theo lịch chính thức đương thời.",
+  "historical.cn.title": "Trung Hoa",
+  "historical.cn.body":
+    "Từ 1929: giờ chuẩn kinh độ 120° Đông (UTC+8). 1914–1928: giờ bình quân địa phương Bắc Kinh (nhanh hơn giờ thế giới khoảng 7 giờ 46 phút). Đến hết 1913: phép lịch Thời Hiến nhà Thanh theo giờ mặt trời thật ở Bắc Kinh. Ví dụ Tết 1916 là 03-02-1916 (không phải 04-02-1916 nếu chỉ hồi tố bằng UTC+8). Đại Hàn 1979 cũng đặt là 21-01-1979 theo lịch quan phương năm ấy.",
+  "historical.vi.title": "Việt Nam",
+  "historical.vi.body":
+    "Đến hết 1967, lịch Việt Nam theo lịch Trung Hoa (kể cả các chỉnh sửa trước 1929 nêu trên). Từ 1968, miền Bắc dùng UTC+7, nên Tết 1968 là 29-01-1968. Miền Nam đến trước thống nhất 1975 vẫn dùng UTC+8 cho lịch dân sự của mình.",
+  "historical.kr.title": "Hàn Quốc",
+  "historical.kr.body":
+    "Đến hết 1911, chỉ ngày đầu tháng theo số liệu của Viện Thiên văn và Khoa học Không gian Hàn Quốc, trùng với lịch Trung Hoa cùng kỳ; tiết khí vẫn tính theo UTC+9 vì viện này không công bố số liệu tiết khí cho những năm đó. Từ 1912, ngày đầu tháng cũng theo UTC+9. Giai đoạn 1954–1961, giờ dân sự từng là UTC+8:30 nhưng không làm đổi ngày đầu tháng nào.",
+  "historical.jp.title": "Nhật Bản",
+  "historical.jp.body":
+    "Lịch cũ Nhật Bản giữ UTC+9 suốt thời kỳ; không chỉnh múi giờ lịch sử.",
+
   "event.title": "Tiêu đề",
   "event.titlePlaceholder": "Tiêu đề sự kiện",
   "event.date": "Ngày âm lịch",
