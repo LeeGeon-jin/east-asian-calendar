@@ -46,7 +46,7 @@ describe("background settings schema", () => {
 });
 
 describe("background presets and compress helper", () => {
-  it("exports presets with local illustrations after cranes and wave last", () => {
+  it("exports presets with all local /backgrounds/ images and wave last", () => {
     expect(BACKGROUND_PRESETS.map((p) => p.id)).toEqual([
       "mountains",
       "courtyard",
@@ -75,21 +75,9 @@ describe("background presets and compress helper", () => {
       BACKGROUND_PRESETS.filter((p) => p.style === "illustration"),
     ).toHaveLength(13);
     expect(BACKGROUND_PRESETS.at(-1)?.id).toBe("wave");
-    const localIds = [
-      "gongbi",
-      "nianhua",
-      "nianhuaMeiren",
-      "nianhuaLiannian",
-      "nianhuaOffspring",
-      "krPainting",
-      "vnPainting",
-      "vnPhuquy",
-      "vnVinhhoa",
-    ];
-    for (const id of localIds) {
-      const preset = BACKGROUND_PRESETS.find((p) => p.id === id)!;
+    for (const preset of BACKGROUND_PRESETS) {
       expect(preset.image.startsWith("/backgrounds/")).toBe(true);
-      expect(preset.style).toBe("illustration");
+      expect(preset.image).not.toMatch(/wikimedia\.org/);
     }
   });
 
