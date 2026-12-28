@@ -3,6 +3,7 @@ import { t } from "@/i18n";
 import {
   clampDayForMonth,
   formatGregorianConversionHint,
+  formatGregorianConversionHintHanzi,
   formatTraditionalDay,
   formatTraditionalMonth,
   formatYearOptionLabel,
@@ -174,5 +175,35 @@ describe("live Gregorian conversion subtitle", () => {
     const hint = formatGregorianConversionHint("2026-12-26", "en", "Sat");
     expect(hint).not.toMatch(/Lunar/i);
     expect(hint).toBe("Gregorian 2026-12-26 · Sat");
+  });
+
+  it("Korean / English / Vietnamese Gregorian hint Hanzi line when side-by-side is on", () => {
+    // 2026-12-28 is Monday (weekday.0).
+    expect(mondayBasedWeekday("2026-12-28")).toBe(0);
+    expect(
+      formatGregorianConversionHintHanzi("2026-12-28", "ko", true),
+    ).toBe("陽曆 2026年 12月 28日 · 月曜日");
+    expect(
+      formatGregorianConversionHintHanzi("2026-12-28", "en", true),
+    ).toBe("新曆 2026年12月28日 · 周一");
+    expect(
+      formatGregorianConversionHintHanzi("2026-12-26", "en", true),
+    ).toBe("新曆 2026年12月26日 · 周六");
+    // Mirrors `Dương lịch 28-12-2026 · Thứ Hai` with 陽曆 + WEEKDAY_NOM_VI.
+    expect(
+      formatGregorianConversionHintHanzi("2026-12-28", "vi", true),
+    ).toBe("陽曆 28-12-2026 · 次𠄩");
+    expect(
+      formatGregorianConversionHintHanzi("2026-12-26", "vi", true),
+    ).toBe("陽曆 26-12-2026 · 次𦉱");
+    expect(
+      formatGregorianConversionHintHanzi("2026-12-28", "ko", false),
+    ).toBeNull();
+    expect(
+      formatGregorianConversionHintHanzi("2026-12-28", "vi", false),
+    ).toBeNull();
+    expect(
+      formatGregorianConversionHintHanzi("2026-12-28", "zh-TW", true),
+    ).toBeNull();
   });
 });

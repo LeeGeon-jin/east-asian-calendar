@@ -885,11 +885,12 @@ function Toggle({
 }) {
   return (
     <label className="flex cursor-pointer items-center justify-between gap-3 border-t border-[color:var(--separator)] py-3 text-[15px]">
-      <span>{label}</span>
+      <span className="min-w-0 flex-1 leading-snug break-words">{label}</span>
       <input
         type="checkbox"
         checked={checked}
         onChange={(e) => onChange(e.target.checked)}
+        className="shrink-0"
       />
     </label>
   );

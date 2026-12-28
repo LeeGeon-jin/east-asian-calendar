@@ -631,20 +631,48 @@ const UI_LABEL_SIDE: Partial<
     "archive.to": "至",
     "archive.range.traditional": "陰曆",
     "archive.range.gregorian": "陽曆",
+    // Stacked under the button label (no ·); keep PDF, omit (.md).
+    "archive.exportMd": "出文本𣎏牟",
+    "archive.printPdf": "印 / 留 PDF",
   },
   en: {
     "event.new": "新建事件",
     "event.edit": "編輯事件",
+    "event.title": "標題",
+    "event.date": "農曆日期",
+    allDay: "全天",
+    "event.repeat": "重複",
+    "event.repeat.yearly": "每年按農曆重複",
+    "event.repeat.monthly": "每月按農曆重複",
+    "event.reminder": "提醒",
+    "event.notes": "備註",
+    "event.specialRules": "農曆特殊日期規則",
+    "event.leapRegular": "普通日期遇閏月年",
+    "event.leapEvent": "閏月事件",
+    "event.leapMonth": "閏月",
     "event.category": "日曆",
     "event.details": "詳細",
+    save: "儲存",
     "category.solarTerm": "二十四節氣",
+    "category.festival": "傳統節日",
+    "category.user": "我的事件",
+    "category.cn": "中華傳統",
+    "category.kr": "韓國傳統",
+    "category.vi": "越南傳統",
+    "category.jp": "日本舊曆",
     settings: "設定",
     "settings.tab.general": "一般",
     "settings.tab.festivals": "節慶",
     "settings.tab.appearance": "外觀",
     "settings.language": "顯示語言",
+    "settings.language.system": "跟隨系統",
     "settings.theme": "主題",
     "settings.calendarSystem": "曆法體系",
+    // UTC offset stays after the Hanzi side (same join as ko/vi in PR #48).
+    "settings.system.cn": "中華",
+    "settings.system.vi": "越南",
+    "settings.system.kr": "韓國",
+    "settings.system.jp": "日本舊曆",
     "settings.weekStart": "一週起始日",
     "settings.weekStart.monday": "周一",
     "settings.weekStart.sunday": "周日",
@@ -652,7 +680,9 @@ const UI_LABEL_SIDE: Partial<
     "settings.festivals": "傳統曆注",
     "settings.festivals.solarTerms": "二十四節氣",
     "settings.festivals.ganZhi": "日干支",
+    "settings.festivals.hanziSideBySide": "並列顯示傳統漢字 / 漢喃字",
     "settings.festivals.sanfuShujiu": "數伏與數九",
+    "settings.festivals.rokuyo": "日本六曜",
     "settings.packs.religions": "傳統宗教",
     "settings.packs.buddhist": "大乘佛教",
     "settings.packs.daoist": "道教",
@@ -680,8 +710,16 @@ const UI_LABEL_SIDE: Partial<
     "category.beifang": "北方",
     "category.sanfuShujiu": "數伏與數九",
     "settings.data": "資料",
+    // Do not repeat "JSON" in the Hanzi side (`Backup JSON · 備份`).
+    "settings.backup": "備份",
+    "settings.restore": "還原",
+    // Nested inside the primary parentheses: `Export .ics (10 years · 十年)`.
+    "settings.icsExport": "十年",
     "settings.background": "背景",
     "settings.background.preview": "預覽",
+    "settings.background.presets": "預設",
+    "settings.background.overlay": "遮罩",
+    "settings.background.blur": "模糊",
     // Background image preset names intentionally have NO side-by-side mapping.
     "settings.about": "關於",
     "about.author": "作者",
@@ -689,8 +727,17 @@ const UI_LABEL_SIDE: Partial<
     "about.license": "授權",
     "about.source": "原始碼",
     "about.credits": "鳴謝",
+    // Nôm font credit — matches ko about.credits.font coverage (zh-TW 字型).
+    "about.credits.font": "喃字字型",
+    "archive.title": "檔案匯出",
+    "archive.hint": "匯出範圍內所有事件的列表",
+    "archive.from": "起始",
+    "archive.to": "結束",
     "archive.range.traditional": "農曆",
     "archive.range.gregorian": "新曆",
+    // zh-TW wording; no (.md); keep Markdown / PDF.
+    "archive.exportMd": "匯出彩色 Markdown",
+    "archive.printPdf": "列印 / 存為 PDF",
     "event.syncToSystemCalendar": "加入系統日曆",
     "event.syncToSystemCalendar.decade": "加入系統日曆（未來十年）",
     "event.repeatEnd": "結束重複",
@@ -803,6 +850,9 @@ const UI_LABEL_SIDE: Partial<
     "archive.to": "終了",
     "archive.range.traditional": "陰曆",
     "archive.range.gregorian": "陽曆",
+    // Stacked under the button label (no ·); omit (.md); keep PDF.
+    "archive.exportMd": "色彩 文書 내보내기",
+    "archive.printPdf": "印刷 / PDF 貯藏",
   },
 };
 
@@ -1052,7 +1102,11 @@ function joinCalendarSystemWithHanzi(primary: string, hanzi: string): string {
   return `${base} · ${hanzi} ${utc}`;
 }
 
-/** Backup/restore buttons keep a single `(.json)` after the Hanzi side. */
+/**
+ * Backup/restore with a `(.json)` primary suffix keep a single `(.json)` after
+ * the Hanzi side. English primaries use a bare trailing `JSON` word instead
+ * (`Backup JSON · 備份`) so the Hanzi map omits the extension.
+ */
 const JSON_SUFFIX = /^(.*?)\s*(\(\.json\))$/i;
 
 function joinJsonSuffixWithHanzi(primary: string, hanzi: string): string {
@@ -1068,7 +1122,8 @@ function joinJsonSuffixWithHanzi(primary: string, hanzi: string): string {
 }
 
 /**
- * Korean ICS export nests Hanja inside the decade parentheses:
+ * Nest Hanzi inside trailing parentheses for decade-style ICS export labels:
+ * `Export .ics (10 years)` + `十年` → `Export .ics (10 years · 十年)`;
  * `.ics 내보내기 (십 년)` + `十年` → `.ics 내보내기 (십 년 · 十年)`.
  */
 const PAREN_SUFFIX = /^(.*?)\((.+)\)\s*$/;
@@ -1096,10 +1151,15 @@ function formatUiSideBySideLabel(
   if (key === "settings.backup" || key === "settings.restore") {
     return joinJsonSuffixWithHanzi(primary, hanzi);
   }
-  if (key === "settings.icsExport" && locale === "ko") {
+  if (key === "settings.icsExport" && (locale === "en" || locale === "ko")) {
     return joinNestedParenWithHanzi(primary, hanzi);
   }
   return joinWithHanzi(primary, hanzi);
+}
+
+/** Keys with chrome side-by-side mappings for a locale (tests / audits). */
+export function uiLabelSideKeys(locale: AppLocale): string[] {
+  return Object.keys(UI_LABEL_SIDE[locale] ?? {});
 }
 
 /** New/Edit Event sheet label with optional traditional side-by-side. */
@@ -1120,6 +1180,22 @@ export function formatSettingsLabel(
   sideBySide: boolean,
 ): string {
   return formatUiSideBySideLabel(key, primary, locale, sideBySide);
+}
+
+/**
+ * Chrome label parts without joining — used when primary and Hanzi must stack
+ * on separate lines (e.g. archive.hint) instead of `primary · hanzi`.
+ */
+export function settingsLabelParts(
+  key: string,
+  primary: string,
+  locale: AppLocale,
+  sideBySide: boolean,
+): { primary: string; hanzi?: string } {
+  if (!sideBySide || !localeShowsHanziSideBySide(locale)) return { primary };
+  const hanzi = UI_LABEL_SIDE[locale]?.[key];
+  if (!hanzi || hanzi === primary) return { primary };
+  return { primary, hanzi };
 }
 
 /**

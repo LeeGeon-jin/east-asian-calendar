@@ -9,6 +9,7 @@ import {
   encodeMonthValue,
   formatEventFormLabel,
   formatGregorianConversionHint,
+  formatGregorianConversionHintHanzi,
   listDayOptions,
   listMonthOptions,
   listYearOptions,
@@ -296,6 +297,15 @@ export function EventFormSheet() {
       t(`weekday.${dow}` as "weekday.0"),
     );
   }, [gregorianYmd, locale, t]);
+
+  const gregorianHintHanzi = useMemo(() => {
+    if (!gregorianYmd) return null;
+    return formatGregorianConversionHintHanzi(
+      gregorianYmd,
+      locale,
+      sideBySide,
+    );
+  }, [gregorianYmd, locale, sideBySide]);
 
   const untilGregorianYmd = useMemo(
     () =>
@@ -620,7 +630,15 @@ export function EventFormSheet() {
             className="mt-2 text-[12px] leading-snug text-[color:var(--foreground-secondary)]"
             data-testid="gregorian-hint"
           >
-            {gregorianHint}
+            <div>{gregorianHint}</div>
+            {gregorianHintHanzi ? (
+              <div
+                className={locale === "vi" ? "font-nom" : undefined}
+                data-testid="gregorian-hint-hanzi"
+              >
+                {gregorianHintHanzi}
+              </div>
+            ) : null}
           </div>
         ) : null}
       </div>
