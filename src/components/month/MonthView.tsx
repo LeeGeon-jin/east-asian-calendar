@@ -31,6 +31,7 @@ import {
   parseTraditionalMonthKey,
   pickVisibleMonthKey,
   prependTraditionalMonths,
+  reconcileTraditionalMonthWindow,
   sameTraditionalMonth,
   sameTraditionalMonthWindow,
   traditionalMonthKey,
@@ -71,9 +72,18 @@ export function MonthView({
   // True after mount / Today / center / system navigation; cleared only after
   // scrollIntoView actually runs (survives Strict Mode effect re-mount).
   const pendingFocusScrollRef = useRef(true);
-  const pendingPrependRef = useRef<{ prevHeight: number; prevTop: number } | null>(
-    null,
-  );
+  const pendingPrependRef = useRef<{
+    anchorKey: string;
+    /** Viewport Y of the anchor section before DOM prepend. */
+    prevAnchorTop: number;
+  } | null>(null);
+  // After collapsing an expanded infinite-scroll window back to the nav
+  // window, zero scrollTop before paint so a stale large offset does not land
+  // on the last month (e.g. 二月) or trigger a bottom append.
+  const pendingNavResetRef = useRef(false);
+  // First nav reconcile keeps array identity (PR #40); later ones may remount.
+  const didMountNavRef = useRef(false);
+  const focusBehaviorRef = useRef<"auto" | "smooth">("auto");
   const scrollTokenRef = useRef(scrollToken);
   scrollTokenRef.current = scrollToken;
   const visibleRef = useRef<TraditionalMonthKey | null>(null);
@@ -93,7 +103,8 @@ export function MonthView({
 
   // Rebuild the window when intentional navigation changes the focus month.
   useEffect(() => {
-    pendingFocusScrollRef.current = true;
+    const forceRemount = didMountNavRef.current;
+    didMountNavRef.current = true;
     setBlocks((prev) => {
       const next = buildTraditionalMonthWindow(
         {
@@ -105,11 +116,27 @@ export function MonthView({
         2,
         3,
       );
-      // Keep the same array when the window is unchanged so the focus-scroll
-      // effect is not cleaned up mid-scroll (cleanup would drop the
-      // programmatic guard and let a near-top prepend cancel smooth
-      // scrollIntoView, leaving the view two months before the target).
-      return sameTraditionalMonthWindow(prev, next) ? prev : next;
+      const reconciled = reconcileTraditionalMonthWindow(prev, next, {
+        forceRemount,
+      });
+      // Only re-arm focus when the blocks array identity actually changes.
+      // Re-arming after a same-identity mount reconcile left pending=true, so
+      // the next infinite-scroll prepend ran focus-scroll and jumped from the
+      // top month (九月) back to the focus month (冬月) — or, with a stale
+      // scrollTop after a later reset, to the window bottom (二月).
+      if (reconciled !== prev) {
+        pendingFocusScrollRef.current = true;
+        if (!sameTraditionalMonthWindow(prev, next)) {
+          // Collapsing/replacing the live list — jump, don't animate from a
+          // stale scrollTop that still points near the old bottom (二月).
+          pendingNavResetRef.current = true;
+          focusBehaviorRef.current = "auto";
+        } else {
+          // Same months, new identity (Today while already on that window).
+          focusBehaviorRef.current = scrollTokenRef.current ? "smooth" : "auto";
+        }
+      }
+      return reconciled;
     });
   }, [scrollToken, center.year, center.month, center.isLeapMonth, system]);
 
@@ -164,9 +191,13 @@ export function MonthView({
 
     expandingRef.current = true;
     if (nearTop) {
+      const anchor = root.querySelector<HTMLElement>("[data-month-key]");
+      const anchorKey = anchor?.dataset.monthKey ?? "";
       pendingPrependRef.current = {
-        prevHeight: root.scrollHeight,
-        prevTop: root.scrollTop,
+        anchorKey,
+        // Compare viewport positions before/after prepend — more reliable than
+        // scrollHeight or offsetTop when sticky month labels reflow.
+        prevAnchorTop: anchor?.getBoundingClientRect().top ?? 0,
       };
       setBlocks((prev) => {
         const next = prependTraditionalMonths(prev, system, EXPAND_CHUNK);
@@ -189,78 +220,96 @@ export function MonthView({
     }
   }, [system]);
 
-  // Preserve scroll position after prepending months (before paint).
+  // Prepend restore, nav scrollTop reset, and focus positioning all run in
+  // one layout pass so infinite-scroll expand cannot observe a near-top
+  // scrollTop between reset and focus (that race left Today on 九月 and
+  // made a stale offset look like a jump to 二月).
   useLayoutEffect(() => {
+    const el = scrollRef.current;
     const pending = pendingPrependRef.current;
     if (pending) {
-      const el = scrollRef.current;
-      if (el) {
-        el.scrollTop = pending.prevTop + (el.scrollHeight - pending.prevHeight);
+      if (el && pending.anchorKey) {
+        const anchor = el.querySelector<HTMLElement>(
+          `[data-month-key="${pending.anchorKey}"]`,
+        );
+        if (anchor) {
+          const delta =
+            anchor.getBoundingClientRect().top - pending.prevAnchorTop;
+          if (delta !== 0) el.scrollTop += delta;
+        }
       }
       pendingPrependRef.current = null;
+    } else if (pendingNavResetRef.current) {
+      if (el) el.scrollTop = 0;
+      pendingNavResetRef.current = false;
     }
+
+    if (pendingFocusScrollRef.current && el) {
+      programmaticScrollRef.current = true;
+      // Consume only once positioning runs so Strict Mode remount can retry.
+      pendingFocusScrollRef.current = false;
+      publishVisible(center);
+
+      const focusKey = traditionalMonthKey(center);
+      const section = el.querySelector<HTMLElement>(
+        `[data-month-key="${focusKey}"]`,
+      );
+      const preferToday = sameTraditionalMonth(center, {
+        year: todayTrad.year,
+        month: todayTrad.month,
+        isLeapMonth: todayTrad.isLeapMonth,
+      });
+      const todayBtn = preferToday
+        ? el.querySelector<HTMLElement>("[data-today-cell]")
+        : null;
+
+      if (todayBtn) {
+        const rootRect = el.getBoundingClientRect();
+        const btnRect = todayBtn.getBoundingClientRect();
+        el.scrollTop +=
+          btnRect.top -
+          rootRect.top -
+          el.clientHeight / 2 +
+          btnRect.height / 2;
+      } else if (section) {
+        el.scrollTop +=
+          section.getBoundingClientRect().top - el.getBoundingClientRect().top;
+      }
+      focusSectionRef.current = section;
+    }
+
     if (expandingRef.current) {
       expandingRef.current = false;
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [blocks]);
 
-  // Scroll to focus only on intentional navigation — never on infinite-scroll expand.
+  // Release the programmatic guard after focus positioning (layout above).
+  // Not keyed on scrollToken — nav forces a blocks identity change when needed.
   useEffect(() => {
-    if (!pendingFocusScrollRef.current) return;
+    if (!programmaticScrollRef.current) return;
 
     let cancelled = false;
-    let timeoutId: ReturnType<typeof setTimeout> | undefined;
     let releaseId: ReturnType<typeof setTimeout> | undefined;
-    programmaticScrollRef.current = true;
-    publishVisible(center);
-    const token = scrollTokenRef.current;
-
-    const frame = requestAnimationFrame(() => {
+    const behavior = focusBehaviorRef.current;
+    const holdMs = behavior === "smooth" ? 650 : 120;
+    const timeoutId = setTimeout(() => {
       if (cancelled) return;
-      // Consume the pending flag only once scroll actually runs so Strict Mode
-      // effect cleanup/remount can retry without getting stuck.
-      pendingFocusScrollRef.current = false;
-
-      const preferToday =
-        sameTraditionalMonth(center, {
-          year: todayTrad.year,
-          month: todayTrad.month,
-          isLeapMonth: todayTrad.isLeapMonth,
-        }) && todayEl.current;
-      if (preferToday) {
-        todayEl.current?.scrollIntoView({
-          block: "center",
-          behavior: token ? "smooth" : "auto",
-        });
-      } else {
-        focusSectionRef.current?.scrollIntoView({
-          block: "start",
-          behavior: token ? "smooth" : "auto",
-        });
-      }
-      const holdMs = token ? 650 : 120;
-      timeoutId = setTimeout(() => {
-        if (cancelled) return;
-        publishVisible(center);
-        programmaticScrollRef.current = false;
-        releaseId = setTimeout(() => {
-          if (!cancelled) syncVisibleFromScroll();
-        }, 50);
-      }, holdMs);
-    });
+      publishVisible(center);
+      programmaticScrollRef.current = false;
+      releaseId = setTimeout(() => {
+        if (!cancelled) syncVisibleFromScroll();
+      }, 50);
+    }, holdMs);
 
     return () => {
       cancelled = true;
-      cancelAnimationFrame(frame);
-      if (timeoutId) clearTimeout(timeoutId);
+      clearTimeout(timeoutId);
       if (releaseId) clearTimeout(releaseId);
       programmaticScrollRef.current = false;
     };
-    // Gated by pendingFocusScrollRef; re-run after blocks rebuild from
-    // navigation, or when scrollToken changes with an unchanged window
-    // (e.g. Today while already centered on that month).
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [blocks, scrollToken]);
+  }, [blocks]);
 
   useEffect(() => {
     const root = scrollRef.current;
@@ -421,6 +470,7 @@ export function MonthView({
                       key={ymd}
                       ref={isToday ? todayEl : undefined}
                       type="button"
+                      data-today-cell={isToday ? "1" : undefined}
                       onClick={() => {
                         setFocusTraditional({
                           year: traditional.year,

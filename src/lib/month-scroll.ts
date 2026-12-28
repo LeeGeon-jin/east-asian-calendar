@@ -32,6 +32,26 @@ export function sameTraditionalMonthWindow(
   );
 }
 
+/**
+ * Reconcile the live month-view window with a freshly built navigation window.
+ *
+ * - Different content (including an infinite-scroll-expanded list) → `next`.
+ * - Same content on the initial mount reconcile → keep `prev` identity so an
+ *   in-flight focus scroll is not cleaned up mid-flight (year→month, PR #40).
+ * - Same content on a later intentional navigation (Today / re-tap) → return
+ *   `next` (new identity) so focus-scroll runs after this commit. Do not also
+ *   key focus-scroll on `scrollToken`, or it races the blocks reset and
+ *   consumes the pending flag against the old DOM.
+ */
+export function reconcileTraditionalMonthWindow(
+  prev: TraditionalMonthKey[],
+  next: TraditionalMonthKey[],
+  options: { forceRemount: boolean },
+): TraditionalMonthKey[] {
+  if (!sameTraditionalMonthWindow(prev, next)) return next;
+  return options.forceRemount ? next : prev;
+}
+
 export function traditionalMonthKey(m: TraditionalMonthKey): string {
   return `${m.year}-${m.month}-${m.isLeapMonth ? 1 : 0}`;
 }
