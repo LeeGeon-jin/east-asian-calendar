@@ -143,14 +143,21 @@ export function SettingsSheet() {
     });
   }
 
+  async function notify(text: string) {
+    if (!isAndroidNative()) return alert(text);
+    // Capacitor's alert() dialog has an English "OK" button in every language.
+    const { EastAsianCalendar } = await import("@/lib/native/plugin");
+    await EastAsianCalendar.showToast({ text });
+  }
+
   async function restoreFile(file: File) {
     try {
       const text = await file.text();
       await importBackupJson(text);
-      alert(t("settings.restoreSuccess"));
+      await notify(t("settings.restoreSuccess"));
       location.reload();
     } catch {
-      alert(t("settings.restoreFail"));
+      await notify(t("settings.restoreFail"));
     }
   }
 
