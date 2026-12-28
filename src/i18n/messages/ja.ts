@@ -97,11 +97,11 @@ const ja: Record<MessageKey, string> = {
   "settings.about": "情報",
   "about.version": "版 {n}",
   "about.statement":
-    "無料で広告はありません。予定は端末にのみ保存されます。一部の端末で「端末の暦に入れる」を使うと、いまの予定が無状態の中継路を通りますが、先方には残りません。",
+    "無料で広告はありません。予定は端末にのみ保存されます。一部の端末で「端末の暦に入れる」を使うと、いまの予定は一時的に中継されるだけで、先方には残りません。",
   "about.license": "利用許諾",
   "about.credits": "謝辞",
   "about.credits.images": "祭日の画像",
-  "about.credits.font": "同梱の喃字部分集合書体",
+  "about.credits.font": "喃字書体",
   "about.credits.libraries": "公開の部品",
 
   "event.title": "件名",

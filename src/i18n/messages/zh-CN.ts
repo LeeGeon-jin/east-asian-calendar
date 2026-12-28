@@ -98,11 +98,11 @@ const zhCN: Record<MessageKey, string> = {
   "settings.about": "关于",
   "about.version": "版本 {n}",
   "about.statement":
-    "本应用免费、无广告。您的事件保存在本机。在部分设备上使用「加入系统日历」时，当前事件会经无状态服务转发，服务端不保存。",
+    "本应用免费、无广告。您的事件保存在本机。在部分设备上使用「加入系统日历」时，服务器只临时转发，不会保存。",
   "about.license": "许可证",
   "about.credits": "致谢",
   "about.credits.images": "节日图片",
-  "about.credits.font": "内置喃字子集字体",
+  "about.credits.font": "喃字字体",
   "about.credits.libraries": "开源依赖",
 
   "event.title": "标题",

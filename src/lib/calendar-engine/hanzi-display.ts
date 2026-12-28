@@ -752,7 +752,8 @@ const UI_LABEL_SIDE: Partial<
     // Background image preset names intentionally have NO side-by-side mapping.
     "settings.about": "情報",
     "about.license": "利用 許諾",
-    // 감사의 글 is pure native Korean — no Hanja mapping.
+    // 감사 is Sino-Korean 感謝; keep native 의 글.
+    "about.credits": "感謝의 글",
     "archive.title": "記錄 保管 내보내기",
     "archive.from": "始作",
     "archive.to": "終了",

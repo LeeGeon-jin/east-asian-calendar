@@ -11,9 +11,22 @@ import {
   collectFestivalImageCredits,
 } from "@/lib/about/credits";
 import {
+  BEIFANG_FESTIVALS,
+  BUDDHIST_FESTIVALS,
+  CHAOSHAN_FESTIVALS,
   CHINESE_FESTIVALS,
+  DAOIST_FESTIVALS,
+  GUANGFU_FESTIVALS,
+  HAKKA_FESTIVALS,
+  JAPANESE_FESTIVALS,
+  KOREAN_FESTIVALS,
+  MINDONG_FESTIVALS,
+  MINNAN_TAIWAN_FESTIVALS,
   SOLAR_TERM_FESTIVALS,
+  VIETNAMESE_FESTIVALS,
   WUYUE_FESTIVALS,
+  XINAN_FESTIVALS,
+  ZHONGNAN_FESTIVALS,
 } from "@/data/festivals";
 import { formatSettingsLabel } from "@/lib/calendar-engine";
 import { LOCALES, t } from "@/i18n";
@@ -71,27 +84,79 @@ describe("About entry placement", () => {
 });
 
 describe("About credits derived from festival data", () => {
-  it("collects unique imageCredit values from packs including solar terms", () => {
-    const credits = collectFestivalImageCredits();
-    expect(credits.length).toBeGreaterThan(50);
+  it("pairs localized festival names with original credits in pack order", () => {
+    const rows = collectFestivalImageCredits("zh-CN");
+    expect(rows.length).toBeGreaterThan(50);
 
-    const fromChinese = CHINESE_FESTIVALS.map((f) => f.imageCredit?.trim()).filter(
-      Boolean,
-    ) as string[];
-    const fromSolar = SOLAR_TERM_FESTIVALS.map((f) =>
+    const firstChinese = CHINESE_FESTIVALS.find((f) => f.imageCredit?.trim());
+    const firstVietnamese = VIETNAMESE_FESTIVALS.find((f) =>
       f.imageCredit?.trim(),
-    ).filter(Boolean) as string[];
-    const fromWuyue = WUYUE_FESTIVALS.map((f) => f.imageCredit?.trim()).filter(
-      Boolean,
-    ) as string[];
+    );
+    const firstKorean = KOREAN_FESTIVALS.find((f) => f.imageCredit?.trim());
+    const firstJapanese = JAPANESE_FESTIVALS.find((f) => f.imageCredit?.trim());
+    const firstSolar = SOLAR_TERM_FESTIVALS.find((f) => f.imageCredit?.trim());
+    const firstBuddhist = BUDDHIST_FESTIVALS.find((f) => f.imageCredit?.trim());
+    expect(firstChinese).toBeTruthy();
+    expect(firstVietnamese).toBeTruthy();
+    expect(firstKorean).toBeTruthy();
+    expect(firstJapanese).toBeTruthy();
+    expect(firstSolar).toBeTruthy();
+    expect(firstBuddhist).toBeTruthy();
 
-    for (const credit of [...fromChinese, ...fromSolar, ...fromWuyue]) {
-      expect(credits).toContain(credit);
+    const idx = (id: string) => rows.findIndex((r) => r.id === id);
+    expect(idx(firstChinese!.id)).toBeGreaterThanOrEqual(0);
+    expect(idx(firstChinese!.id)).toBeLessThan(idx(firstVietnamese!.id));
+    expect(idx(firstVietnamese!.id)).toBeLessThan(idx(firstKorean!.id));
+    expect(idx(firstKorean!.id)).toBeLessThan(idx(firstJapanese!.id));
+    expect(idx(firstJapanese!.id)).toBeLessThan(idx(firstSolar!.id));
+    expect(idx(firstSolar!.id)).toBeLessThan(idx(firstBuddhist!.id));
+
+    // Expansion packs follow Settings order: religions → regional → ethnic
+    const firstChaoshan = CHAOSHAN_FESTIVALS.find((f) => f.imageCredit?.trim())!;
+    const firstDaoist = DAOIST_FESTIVALS.find((f) => f.imageCredit?.trim())!;
+    const firstBeifang = BEIFANG_FESTIVALS.find((f) => f.imageCredit?.trim())!;
+    expect(idx(firstBuddhist!.id)).toBeLessThan(idx(firstDaoist.id));
+    expect(idx(firstDaoist.id)).toBeLessThan(idx(firstChaoshan.id));
+    expect(idx(firstChaoshan.id)).toBeLessThan(idx(firstBeifang.id));
+
+    for (const pack of [
+      CHINESE_FESTIVALS,
+      VIETNAMESE_FESTIVALS,
+      KOREAN_FESTIVALS,
+      JAPANESE_FESTIVALS,
+      SOLAR_TERM_FESTIVALS,
+      BUDDHIST_FESTIVALS,
+      DAOIST_FESTIVALS,
+      CHAOSHAN_FESTIVALS,
+      MINNAN_TAIWAN_FESTIVALS,
+      HAKKA_FESTIVALS,
+      GUANGFU_FESTIVALS,
+      MINDONG_FESTIVALS,
+      WUYUE_FESTIVALS,
+      ZHONGNAN_FESTIVALS,
+      XINAN_FESTIVALS,
+      BEIFANG_FESTIVALS,
+    ]) {
+      for (const entry of pack) {
+        const credit = entry.imageCredit?.trim();
+        if (!credit) continue;
+        const row = rows.find((r) => r.id === entry.id);
+        expect(row).toBeTruthy();
+        expect(row!.name).toBe(entry.titles["zh-CN"]);
+        expect(row!.credit).toBe(credit);
+      }
     }
+  });
 
-    // Sorted + unique
-    expect(credits).toEqual([...new Set(credits)].sort((a, b) => a.localeCompare(b, "en")));
-    expect(credits.every((c) => c.length > 0)).toBe(true);
+  it("localizes festival names for the active locale", () => {
+    const zh = collectFestivalImageCredits("zh-CN");
+    const en = collectFestivalImageCredits("en");
+    const sample = CHINESE_FESTIVALS.find((f) => f.imageCredit?.trim())!;
+    expect(zh.find((r) => r.id === sample.id)?.name).toBe(sample.titles["zh-CN"]);
+    expect(en.find((r) => r.id === sample.id)?.name).toBe(sample.titles.en);
+    expect(zh.find((r) => r.id === sample.id)?.credit).toBe(
+      en.find((r) => r.id === sample.id)?.credit,
+    );
   });
 
   it("does not hand-copy credits into AboutPanel", () => {
@@ -139,7 +204,21 @@ describe("About i18n labels", () => {
     expect(t("ko", "settings.about")).toBe("정보");
     expect(t("vi", "settings.about")).toBe("Giới thiệu");
 
+    expect(t("zh-CN", "about.statement")).toContain("服务器只临时转发，不会保存");
+    expect(t("zh-CN", "about.credits.font")).toBe("喃字字体");
+    expect(t("zh-TW", "about.credits.font")).toBe("喃字字型");
+    expect(t("en", "about.credits.font")).toBe("Nôm font");
+    expect(t("ja", "about.credits.font")).toBe("喃字書体");
+    // Owner still deciding ko/vi font labels — leave unchanged for now.
+    expect(t("ko", "about.credits.font")).toBe("함께 실은 남자 부분집합 글꼴");
+    expect(t("vi", "about.credits.font")).toBe(
+      "Phông chữ tập con chữ Nôm kèm theo",
+    );
+
     expect(t("en", "about.statement")).not.toMatch(/\bLunar\b/);
+    expect(t("en", "about.statement")).not.toMatch(/stateless/i);
+    expect(t("ja", "about.statement")).not.toMatch(/サーバー|無状態/);
+    expect(t("ko", "about.statement")).not.toMatch(/서버|상태/);
     expect(t("ja", "about.license")).not.toMatch(/ライセンス|License/i);
     expect(t("ko", "about.license")).not.toMatch(/라이선스|License/i);
     expect(t("vi", "about.credits.libraries")).not.toMatch(/library|Library/i);
@@ -162,10 +241,9 @@ describe("About i18n labels", () => {
     expect(formatSettingsLabel("about.license", "이용 허락", "ko", true)).toBe(
       "이용 허락 · 利用 許諾",
     );
-    // Pure native — no Hanja forced onto 감사의 글
     expect(
       formatSettingsLabel("about.credits", "감사의 글", "ko", true),
-    ).toBe("감사의 글");
+    ).toBe("감사의 글 · 感謝의 글");
 
     expect(
       formatSettingsLabel("settings.about", "Giới thiệu", "vi", true),

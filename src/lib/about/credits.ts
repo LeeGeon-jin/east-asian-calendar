@@ -1,4 +1,5 @@
 import packageJson from "../../../package.json";
+import type { Locale } from "@/i18n";
 import {
   BEIFANG_FESTIVALS,
   BUDDHIST_FESTIVALS,
@@ -44,41 +45,61 @@ export const DEPENDENCY_LICENSE_BY_NAME: Record<string, string> = {
 export const NOM_FONT_CREDIT =
   "NomNaTong subset · Vietnamese Nôm Preservation Foundation · MIT";
 
-/** Every festival / solar-term / marker pack that may carry imageCredit. */
-const ALL_FESTIVAL_PACKS: FestivalEntry[][] = [
+/**
+ * Pack order for About image credits:
+ * base calendars 中华 → 越南 → 韩国 → 日本, then solar terms,
+ * then expansion packs in Settings 节日 tab order
+ * (religions → regional → ethnic).
+ * sanfu/shujiu currently have no images; included for completeness.
+ */
+const FESTIVAL_CREDIT_PACKS: FestivalEntry[][] = [
   CHINESE_FESTIVALS,
-  KOREAN_FESTIVALS,
   VIETNAMESE_FESTIVALS,
+  KOREAN_FESTIVALS,
   JAPANESE_FESTIVALS,
+  SOLAR_TERM_FESTIVALS,
+  BUDDHIST_FESTIVALS,
+  DAOIST_FESTIVALS,
   CHAOSHAN_FESTIVALS,
   MINNAN_TAIWAN_FESTIVALS,
   HAKKA_FESTIVALS,
   GUANGFU_FESTIVALS,
   MINDONG_FESTIVALS,
   WUYUE_FESTIVALS,
-  BUDDHIST_FESTIVALS,
-  DAOIST_FESTIVALS,
   ZHONGNAN_FESTIVALS,
   XINAN_FESTIVALS,
   BEIFANG_FESTIVALS,
-  SOLAR_TERM_FESTIVALS,
   SANFU_SHUJIU_MARKERS,
 ];
 
+export type FestivalImageCredit = {
+  /** Festival / solar-term id (stable React key). */
+  id: string;
+  /** Localized festival or solar-term title. */
+  name: string;
+  /** Original imageCredit string from festival data. */
+  credit: string;
+};
+
 /**
- * Unique non-empty `imageCredit` strings across all base calendars,
- * expansion packs, and solar-term entries. Sorted for stable UI order.
- * Background presets currently have no credit field and are omitted.
+ * Festival / solar-term image credits with localized names, in app pack order.
+ * One row per credited entry (not unique-by-credit). Background presets have
+ * no credit field and are omitted.
  */
-export function collectFestivalImageCredits(): string[] {
-  const credits = new Set<string>();
-  for (const pack of ALL_FESTIVAL_PACKS) {
+export function collectFestivalImageCredits(
+  locale: Locale,
+): FestivalImageCredit[] {
+  const out: FestivalImageCredit[] = [];
+  for (const pack of FESTIVAL_CREDIT_PACKS) {
     for (const entry of pack) {
       const credit = entry.imageCredit?.trim();
-      if (credit) credits.add(credit);
+      if (!credit) continue;
+      const name = entry.titles[locale]?.trim();
+      if (!name) continue;
+      out.push({ id: entry.id, name, credit });
     }
   }
-  return [...credits].sort((a, b) => a.localeCompare(b, "en"));
+  return out;
 }
 
 export type DependencyCredit = {

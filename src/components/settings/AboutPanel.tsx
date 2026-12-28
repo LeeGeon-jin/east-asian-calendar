@@ -11,7 +11,6 @@ import {
 import { formatSettingsLabel } from "@/lib/calendar-engine";
 import type { MessageKey } from "@/i18n/messages/en";
 
-const IMAGE_CREDITS = collectFestivalImageCredits();
 const DEPENDENCY_CREDITS = collectDependencyCredits();
 
 export function AboutPanel({ onBack }: { onBack: () => void }) {
@@ -20,6 +19,7 @@ export function AboutPanel({ onBack }: { onBack: () => void }) {
   const nomClass = locale === "vi" && sideBySide ? " font-nom" : "";
   const label = (key: MessageKey) =>
     formatSettingsLabel(key, t(key), locale, sideBySide);
+  const imageCredits = collectFestivalImageCredits(locale);
 
   return (
     <div id="settings-about-panel">
@@ -92,8 +92,12 @@ export function AboutPanel({ onBack }: { onBack: () => void }) {
             </span>
           </summary>
           <ul className="space-y-2 pb-3 text-[12px] leading-snug text-[color:var(--foreground-secondary)]">
-            {IMAGE_CREDITS.map((credit) => (
-              <li key={credit}>{credit}</li>
+            {imageCredits.map((row) => (
+              <li key={row.id}>
+                <span className="text-[color:var(--foreground)]">{row.name}</span>
+                {" · "}
+                {row.credit}
+              </li>
             ))}
           </ul>
         </details>
