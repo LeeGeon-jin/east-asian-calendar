@@ -1,18 +1,15 @@
 import { Directory, Encoding, Filesystem } from "@capacitor/filesystem";
 import { Share } from "@capacitor/share";
-import { registerPlugin } from "@capacitor/core";
 import { isAndroidNative } from "./platform";
+import { EastAsianCalendar } from "./plugin";
 
-interface EastAsianCalendarPlugin {
-  openIcs(options: { path: string; mimeType?: string }): Promise<void>;
-  printHtml(options: { html: string; jobName: string }): Promise<void>;
+/** The share plugin reports a dismissed or already open sheet as an error. */
+export function isShareDismissal(error: unknown): boolean {
+  const message = error instanceof Error ? error.message : String(error);
+  return /cancel|while sharing is in progress/i.test(message);
 }
 
-const EastAsianCalendar = registerPlugin<EastAsianCalendarPlugin>(
-  "EastAsianCalendar",
-);
-
-/** Write UTF-8 text into cache and open the system share sheet. */
+/** Download on the web; write to the cache and open the share sheet on Android. */
 export async function saveAndShareText(options: {
   filename: string;
   text: string;
@@ -30,50 +27,24 @@ export async function saveAndShareText(options: {
     return;
   }
 
-  const path = options.filename.replace(/^\/+/, "");
-  const written = await Filesystem.writeFile({
-    path,
+  const { uri } = await Filesystem.writeFile({
+    path: options.filename,
     data: options.text,
     directory: Directory.Cache,
     encoding: Encoding.UTF8,
   });
-
-  await Share.share({
-    title: options.filename,
-    url: written.uri,
-    dialogTitle: options.dialogTitle ?? options.filename,
-  });
-}
-
-/** Hand an ICS file to a calendar app via a content:// VIEW intent. */
-export async function openIcsWithSystemCalendar(
-  ics: string,
-  filename = "event.ics",
-): Promise<void> {
-  if (!isAndroidNative()) {
-    const blob = new Blob([ics], { type: "text/calendar;charset=utf-8" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.click();
-    URL.revokeObjectURL(url);
-    return;
+  try {
+    await Share.share({
+      title: options.filename,
+      files: [uri],
+      dialogTitle: options.dialogTitle ?? options.filename,
+    });
+  } catch (error) {
+    if (!isShareDismissal(error)) throw error;
   }
-
-  const path = filename.replace(/^\/+/, "");
-  const written = await Filesystem.writeFile({
-    path,
-    data: ics,
-    directory: Directory.Cache,
-    encoding: Encoding.UTF8,
-  });
-  await EastAsianCalendar.openIcs({
-    path: written.uri,
-    mimeType: "text/calendar",
-  });
 }
 
-/** Print HTML through Android PrintManager (PDF destination available). */
+/** Print HTML through Android's print dialog, which can also save a PDF. */
 export async function printHtmlDocument(
   html: string,
   jobName: string,
@@ -84,5 +55,3 @@ export async function printHtmlDocument(
   }
   await EastAsianCalendar.printHtml({ html, jobName });
 }
-
-export { EastAsianCalendar };

@@ -1,52 +1,54 @@
 import { LocalNotifications } from "@capacitor/local-notifications";
 import type { CalendarSystem } from "@/lib/calendar-engine";
-import type { Locale } from "@/i18n";
-import { t } from "@/i18n";
+import { t, type Locale } from "@/i18n";
 import type { UserEvent } from "@/lib/db/schema";
-import { isAndroidNative } from "./platform";
 import { buildReminderTriggers } from "./reminder-triggers";
 
 const CHANNEL_ID = "event_reminders";
-
-async function ensureChannel(): Promise<void> {
-  await LocalNotifications.createChannel({
-    id: CHANNEL_ID,
-    name: t("en", "event.reminder"),
-    description: t("en", "event.reminder"),
-    importance: 5,
-    visibility: 1,
-    sound: "default",
-    vibration: true,
-  });
-}
+/** Created in English by the plugin on every launch; this app never uses it. */
+const PLUGIN_DEFAULT_CHANNEL_ID = "default";
 
 /**
- * Request notification permission when the OS requires it (Android 13+).
- * Safe to call repeatedly; no-op off Android.
+ * Ask only while the user has not answered yet, so a refusal is not met with
+ * another dialog on every launch.
  */
-export async function ensureNotificationPermission(): Promise<boolean> {
-  if (!isAndroidNative()) return false;
-  const current = await LocalNotifications.checkPermissions();
-  if (current.display === "granted") return true;
-  const next = await LocalNotifications.requestPermissions();
-  return next.display === "granted";
+async function ensureNotificationPermission(): Promise<boolean> {
+  let { display } = await LocalNotifications.checkPermissions();
+  if (display === "prompt") {
+    ({ display } = await LocalNotifications.requestPermissions());
+  }
+  return display === "granted";
 }
 
+async function canUseExactAlarms(): Promise<boolean> {
+  const { exact_alarm } = await LocalNotifications.checkExactNotificationSetting();
+  return exact_alarm === "granted";
+}
+
+let scheduledKey: string | null = null;
+
 /**
- * Cancel pending alarms and schedule a rolling window of upcoming reminders.
- * Survives reboot via the Capacitor Local Notifications boot receiver.
+ * Replace all pending reminders with the upcoming ones. Alarms survive a reboot
+ * through the plugin's boot receiver. Calls must not overlap (see bootstrap).
  */
 export async function refreshAndroidReminders(
   events: UserEvent[],
   system: CalendarSystem,
   locale: Locale,
 ): Promise<void> {
-  if (!isAndroidNative()) return;
+  await LocalNotifications.deleteChannel({ id: PLUGIN_DEFAULT_CHANNEL_ID });
 
-  const permitted = await ensureNotificationPermission();
-  if (!permitted) return;
-
-  await ensureChannel();
+  const triggers = buildReminderTriggers(events, system);
+  const permitted = triggers.length > 0 && (await ensureNotificationPermission());
+  const exact = permitted && (await canUseExactAlarms());
+  const key = JSON.stringify([
+    locale,
+    permitted,
+    exact,
+    triggers.map((tr) => [tr.id, tr.title, tr.at.getTime()]),
+  ]);
+  if (key === scheduledKey) return;
+  scheduledKey = null;
 
   const pending = await LocalNotifications.getPending();
   if (pending.notifications.length > 0) {
@@ -55,33 +57,26 @@ export async function refreshAndroidReminders(
     });
   }
 
-  const triggers = buildReminderTriggers(events, system, {
-    bodyForEvent: () => t(locale, "native.reminder.body"),
-  });
-  if (triggers.length === 0) return;
-
-  // Channel name follows the active app language when possible.
-  await LocalNotifications.createChannel({
-    id: CHANNEL_ID,
-    name: t(locale, "event.reminder"),
-    description: t(locale, "native.reminder.channel"),
-    importance: 5,
-    visibility: 1,
-    sound: "default",
-    vibration: true,
-  });
-
-  await LocalNotifications.schedule({
-    notifications: triggers.map((tr) => ({
-      id: tr.id,
-      title: tr.title,
-      body: tr.body || t(locale, "native.reminder.body"),
-      schedule: { at: tr.at, allowWhileIdle: true },
-      channelId: CHANNEL_ID,
-      extra: {
-        eventId: tr.eventId,
-        gregorianDate: tr.gregorianDate,
-      },
-    })),
-  });
+  if (permitted) {
+    await LocalNotifications.createChannel({
+      id: CHANNEL_ID,
+      name: t(locale, "native.reminder.channel"),
+      importance: 4,
+      visibility: 1,
+      vibration: true,
+    });
+    const body = t(locale, "native.reminder.body");
+    await LocalNotifications.schedule({
+      notifications: triggers.map((tr) => ({
+        id: tr.id,
+        title: tr.title,
+        body,
+        schedule: { at: tr.at, allowWhileIdle: true },
+        channelId: CHANNEL_ID,
+        // Asking for exactness without the permission would open system settings.
+        isExactNotification: exact,
+      })),
+    });
+  }
+  scheduledKey = key;
 }

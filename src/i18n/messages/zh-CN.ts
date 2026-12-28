@@ -112,6 +112,9 @@ const zhCN: Record<MessageKey, string> = {
 
   "native.reminder.body": "事件提醒",
   "native.reminder.channel": "事件提醒",
+  "native.calendar.added": "已加入系统日历",
+  "native.calendar.denied": "没有日历权限，未加入系统日历",
+  "native.calendar.failed": "未能加入系统日历",
 
   "event.title": "标题",
   "event.titlePlaceholder": "事件标题",

@@ -2,6 +2,7 @@
 <resources>
     <string name="app_name">Lịch Âm Bảo</string>
     <string name="title_activity_main">Lịch Âm Bảo</string>
-    <string name="widget_description">Tháng ngày âm hôm nay</string>
-    <string name="widget_placeholder">—</string>
+    <string name="widget_description">Ngày tháng âm lịch hôm nay</string>
+    <string name="widget_preview_month">tháng Giêng</string>
+    <string name="widget_preview_day">1</string>
 </resources>

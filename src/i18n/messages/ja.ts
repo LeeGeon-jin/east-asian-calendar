@@ -111,6 +111,9 @@ const ja: Record<MessageKey, string> = {
 
   "native.reminder.body": "予定の知らせ",
   "native.reminder.channel": "予定の知らせ",
+  "native.calendar.added": "端末の暦に入れました",
+  "native.calendar.denied": "暦の使用が許可されていないため、端末の暦には入れていません",
+  "native.calendar.failed": "端末の暦に入れられませんでした",
 
   "event.title": "件名",
   "event.titlePlaceholder": "予定の件名",

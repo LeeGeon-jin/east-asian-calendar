@@ -5,5 +5,7 @@
     <string name="package_name">io.github.leegeonjin.eastasiancalendar</string>
     <string name="custom_url_scheme">io.github.leegeonjin.eastasiancalendar</string>
     <string name="widget_description">Today\'s traditional month and day</string>
-    <string name="widget_placeholder">—</string>
+    <string name="widget_placeholder" translatable="false">—</string>
+    <string name="widget_preview_month">Month 1</string>
+    <string name="widget_preview_day">1</string>
 </resources>

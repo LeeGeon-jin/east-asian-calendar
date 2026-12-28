@@ -111,6 +111,9 @@ const vi: Record<MessageKey, string> = {
 
   "native.reminder.body": "Nhắc sự kiện",
   "native.reminder.channel": "Nhắc sự kiện",
+  "native.calendar.added": "Đã đưa vào lịch máy",
+  "native.calendar.denied": "Chưa có quyền dùng lịch nên chưa đưa vào lịch máy",
+  "native.calendar.failed": "Không đưa được vào lịch máy",
 
   "event.title": "Tiêu đề",
   "event.titlePlaceholder": "Tiêu đề sự kiện",

@@ -20,6 +20,11 @@ import {
 } from "@/lib/db/schema";
 import { exportToIcs } from "@/lib/ics/export";
 import { appendHakkaFestivalsToIcs } from "@/lib/ics/hakka";
+import { isAndroidNative } from "@/lib/native/platform";
+import {
+  clearSettingsAboutNav,
+  registerSettingsAboutNav,
+} from "@/lib/native/settings-nav";
 import {
   formatSettingsLabel,
   type CalendarSystem,
@@ -61,18 +66,12 @@ export function SettingsSheet() {
   }
 
   useEffect(() => {
-    if (!open) {
-      void import("@/lib/native/settings-nav").then((m) =>
-        m.clearSettingsAboutNav(),
-      );
-      return;
-    }
-    void import("@/lib/native/settings-nav").then((m) =>
-      m.registerSettingsAboutNav({
-        aboutOpen: view === "about",
-        closeAbout: () => setView("tabs"),
-      }),
-    );
+    if (!open) return;
+    registerSettingsAboutNav({
+      aboutOpen: view === "about",
+      closeAbout: () => setView("tabs"),
+    });
+    return clearSettingsAboutNav;
   }, [open, view]);
 
   useEffect(() => {
@@ -411,7 +410,8 @@ export function SettingsSheet() {
             <input
               ref={fileRef}
               type="file"
-              accept="application/json,.json"
+              // Android file pickers often report .json with another type and grey it out.
+              accept={isAndroidNative() ? undefined : "application/json,.json"}
               className="hidden"
               onChange={(e) => {
                 const f = e.target.files?.[0];

@@ -3,5 +3,6 @@
     <string name="app_name">旧暦こよみ</string>
     <string name="title_activity_main">旧暦こよみ</string>
     <string name="widget_description">今日の旧暦の月日</string>
-    <string name="widget_placeholder">—</string>
+    <string name="widget_preview_month">睦月</string>
+    <string name="widget_preview_day">1</string>
 </resources>

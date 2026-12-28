@@ -1,115 +1,118 @@
 package io.github.leegeonjin.eastasiancalendar;
 
-import android.content.Context;
-import android.content.Intent;
-import android.content.SharedPreferences;
-import android.net.Uri;
-import android.print.PrintAttributes;
-import android.print.PrintDocumentAdapter;
-import android.print.PrintManager;
-import android.webkit.WebView;
-import android.webkit.WebViewClient;
-
-import androidx.core.content.FileProvider;
+import android.Manifest;
+import android.graphics.Color;
+import android.widget.Toast;
 
 import com.getcapacitor.JSObject;
+import com.getcapacitor.PermissionState;
 import com.getcapacitor.Plugin;
 import com.getcapacitor.PluginCall;
 import com.getcapacitor.PluginMethod;
 import com.getcapacitor.annotation.CapacitorPlugin;
+import com.getcapacitor.annotation.Permission;
+import com.getcapacitor.annotation.PermissionCallback;
 
-import java.io.File;
-
-@CapacitorPlugin(name = "EastAsianCalendar")
+@CapacitorPlugin(
+    name = "EastAsianCalendar",
+    permissions = {
+        @Permission(
+            alias = EastAsianCalendarPlugin.CALENDAR,
+            strings = { Manifest.permission.READ_CALENDAR, Manifest.permission.WRITE_CALENDAR }
+        ),
+    }
+)
 public class EastAsianCalendarPlugin extends Plugin {
+    static final String CALENDAR = "calendar";
+
+    private HtmlPrinter printer;
 
     @PluginMethod
     public void updateWidget(PluginCall call) {
-        String month = call.getString("monthLine", "");
-        String day = call.getString("dayLine", "");
-        String combined = call.getString("combined", "");
-
-        SharedPreferences prefs = getContext()
-            .getSharedPreferences(TodayWidgetProvider.PREFS, Context.MODE_PRIVATE);
-        prefs.edit()
-            .putString(TodayWidgetProvider.KEY_MONTH, month)
-            .putString(TodayWidgetProvider.KEY_DAY, day)
-            .putString(TodayWidgetProvider.KEY_COMBINED, combined)
-            .putString("locale", call.getString("locale", ""))
-            .putString("calendarSystem", call.getString("calendarSystem", ""))
-            .apply();
-
+        JSObject table = call.getObject("table");
+        if (table == null) {
+            call.reject("table required");
+            return;
+        }
+        WidgetDays.save(getContext(), table);
         TodayWidgetProvider.updateAll(getContext());
         call.resolve();
     }
 
     @PluginMethod
-    public void openIcs(PluginCall call) {
-        String path = call.getString("path");
-        if (path == null || path.isEmpty()) {
-            call.reject("path required");
+    public void requestCalendarAccess(PluginCall call) {
+        if (getPermissionState(CALENDAR) == PermissionState.GRANTED) {
+            resolveCalendarAccess(call);
+        } else {
+            requestPermissionForAlias(CALENDAR, call, "resolveCalendarAccess");
+        }
+    }
+
+    @PermissionCallback
+    private void resolveCalendarAccess(PluginCall call) {
+        call.resolve(
+            new JSObject().put("granted", getPermissionState(CALENDAR) == PermissionState.GRANTED)
+        );
+    }
+
+    @PluginMethod
+    public void insertCalendarEvent(PluginCall call) {
+        JSObject event = call.getObject("event");
+        String calendarName = call.getString("calendarName");
+        if (event == null || calendarName == null) {
+            call.reject("event and calendarName required");
             return;
         }
-        String mime = call.getString("mimeType", "text/calendar");
-        try {
-            Uri uri;
-            if (path.startsWith("content://") || path.startsWith("file://")) {
-                uri = Uri.parse(path);
-                if ("file".equals(uri.getScheme()) && uri.getPath() != null) {
-                    File file = new File(uri.getPath());
-                    uri = FileProvider.getUriForFile(
-                        getContext(),
-                        getContext().getPackageName() + ".fileprovider",
-                        file
-                    );
-                }
-            } else {
-                File file = new File(path);
-                uri = FileProvider.getUriForFile(
-                    getContext(),
-                    getContext().getPackageName() + ".fileprovider",
-                    file
-                );
+        getBridge().execute(() -> {
+            try {
+                int count = DeviceCalendar.insert(getContext(), calendarName, event);
+                call.resolve(new JSObject().put("count", count));
+            } catch (Exception e) {
+                call.reject("Unable to add to the device calendar", e);
             }
-
-            Intent intent = new Intent(Intent.ACTION_VIEW);
-            intent.setDataAndType(uri, mime);
-            intent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
-            intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
-            getContext().startActivity(Intent.createChooser(intent, null));
-            call.resolve();
-        } catch (Exception e) {
-            call.reject("Unable to open calendar file", e);
-        }
+        });
     }
 
     @PluginMethod
     public void printHtml(PluginCall call) {
         String html = call.getString("html");
-        String jobName = call.getString("jobName", "Chinese Calendar");
-        if (html == null) {
-            call.reject("html required");
+        String jobName = call.getString("jobName");
+        if (html == null || jobName == null) {
+            call.reject("html and jobName required");
             return;
         }
-
         getActivity().runOnUiThread(() -> {
-            WebView webView = new WebView(getContext());
-            webView.setWebViewClient(new WebViewClient() {
+            if (printer == null) printer = new HtmlPrinter(getActivity());
+            printer.print(html, jobName, new HtmlPrinter.Callback() {
                 @Override
-                public void onPageFinished(WebView view, String url) {
-                    PrintManager printManager =
-                        (PrintManager) getContext().getSystemService(Context.PRINT_SERVICE);
-                    if (printManager == null) {
-                        call.reject("Print service unavailable");
-                        return;
-                    }
-                    PrintDocumentAdapter adapter =
-                        view.createPrintDocumentAdapter(jobName);
-                    printManager.print(jobName, adapter, new PrintAttributes.Builder().build());
+                public void onStarted() {
                     call.resolve();
                 }
+
+                @Override
+                public void onFailed(Exception error) {
+                    call.reject("Unable to print", error);
+                }
             });
-            webView.loadDataWithBaseURL(null, html, "text/html", "UTF-8", null);
+        });
+    }
+
+    @PluginMethod
+    public void showToast(PluginCall call) {
+        String text = call.getString("text", "");
+        getActivity().runOnUiThread(() -> {
+            Toast.makeText(getContext(), text, Toast.LENGTH_LONG).show();
+            call.resolve();
+        });
+    }
+
+    /** Colour behind the page, visible under the system bars on WebViews without safe-area insets. */
+    @PluginMethod
+    public void setWindowBackground(PluginCall call) {
+        int color = Color.parseColor(call.getString("color", "#F2F2F7"));
+        getActivity().runOnUiThread(() -> {
+            getActivity().getWindow().getDecorView().setBackgroundColor(color);
+            call.resolve();
         });
     }
 }

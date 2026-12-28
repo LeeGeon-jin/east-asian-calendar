@@ -15,11 +15,10 @@ const config: CapacitorConfig = {
     LocalNotifications: {
       smallIcon: "ic_stat_nonglibao",
       iconColor: "#C45C26",
-      sound: "default",
     },
-    StatusBar: {
-      style: "DEFAULT",
-      backgroundColor: "#00000000",
+    SystemBars: {
+      // Same value as the viewport meta tag; avoids a layout jump at launch.
+      initialViewportFitValueHint: "cover",
     },
   },
 };

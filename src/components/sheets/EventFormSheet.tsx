@@ -409,6 +409,16 @@ export function EventFormSheet() {
     }
   }
 
+  function onSyncToSystemCalendarChange(checked: boolean) {
+    setSyncToSystemCalendar(checked);
+    if (!checked || !isAndroidNative()) return;
+    void import("@/lib/native/device-calendar")
+      .then((m) => m.requestDeviceCalendarAccess(locale))
+      .then((granted) => {
+        if (!granted) setSyncToSystemCalendar(false);
+      });
+  }
+
   async function save() {
     if (!title.trim()) return;
     let gregorianDate = selectedYmd;
@@ -486,7 +496,7 @@ export function EventFormSheet() {
       leapMonthEvent: event.leapMonthEvent,
       gregorianDate: event.gregorianDate,
     };
-    const ics = shouldSync
+    const ics = shouldSync && !isAndroidNative()
       ? exportEventForSystemImport(icsInput, system, {
           years: 10,
           reminderText,
@@ -495,7 +505,11 @@ export function EventFormSheet() {
 
     await upsertEvent(event);
 
-    if (shouldSync && ics) {
+    if (shouldSync && isAndroidNative()) {
+      void import("@/lib/native/device-calendar").then((m) =>
+        m.addToDeviceCalendar(icsInput, system, locale),
+      );
+    } else if (shouldSync && ics) {
       handOffIcsToSystemCalendar({
         ics,
         link: {
@@ -926,7 +940,7 @@ export function EventFormSheet() {
           <input
             type="checkbox"
             checked={syncToSystemCalendar}
-            onChange={(e) => setSyncToSystemCalendar(e.target.checked)}
+            onChange={(e) => onSyncToSystemCalendarChange(e.target.checked)}
           />
         </label>
       ) : null}

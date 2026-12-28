@@ -111,6 +111,9 @@ const ko: Record<MessageKey, string> = {
 
   "native.reminder.body": "일정 알림",
   "native.reminder.channel": "일정 알림",
+  "native.calendar.added": "기기 달력에 넣었습니다",
+  "native.calendar.denied": "달력 사용 권한이 없어 기기 달력에 넣지 않았습니다",
+  "native.calendar.failed": "기기 달력에 넣지 못했습니다",
 
   "event.title": "제목",
   "event.titlePlaceholder": "일정 제목",

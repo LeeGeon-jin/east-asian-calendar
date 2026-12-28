@@ -1,6 +1,5 @@
 import { App } from "@capacitor/app";
 import type { SheetKind } from "@/app/providers";
-import { isAndroidNative } from "./platform";
 
 export interface AndroidBackHandlers {
   sheet: SheetKind;
@@ -19,8 +18,6 @@ export interface AndroidBackHandlers {
 export function installAndroidBackButton(
   getHandlers: () => AndroidBackHandlers,
 ): () => void {
-  if (!isAndroidNative()) return () => {};
-
   const sub = App.addListener("backButton", ({ canGoBack }) => {
     const h = getHandlers();
     if (h.aboutOpen && h.closeAbout) {

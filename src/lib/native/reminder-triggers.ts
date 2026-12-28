@@ -1,24 +1,30 @@
-import type { CalendarSystem } from "@/lib/calendar-engine";
-import type { UserEvent } from "@/lib/db/schema";
 import {
-  expandRepeatingWithEnd,
-  expandSystemSyncOccurrences,
-} from "@/lib/events/repeat-end";
+  getMonthLength,
+  toTraditional,
+  type CalendarSystem,
+  type TraditionalDateInfo,
+} from "@/lib/calendar-engine";
+import type { UserEvent } from "@/lib/db/schema";
+import { userEventOccursOnDate } from "@/lib/events/repeat-end";
 import { exportReminderMinutes } from "@/lib/events/reminders";
-import type { ResolvedOccurrence } from "@/lib/events/repeat-rules";
 
-/** How far ahead to schedule local notification alarms (days). */
-export const REMINDER_SCHEDULE_HORIZON_DAYS = 90;
+/**
+ * How far ahead to schedule (days). Longer than a leap traditional year (up to
+ * 385 days), so a yearly event is always covered even if the app stays closed.
+ */
+export const REMINDER_SCHEDULE_HORIZON_DAYS = 400;
 
-/** Soft cap so AlarmManager stays within practical Android limits. */
-export const REMINDER_SCHEDULE_MAX = 64;
+/** Android refuses more than 500 pending alarms per app; leaves room for the widget. */
+export const REMINDER_SCHEDULE_MAX = 400;
+
+/** Longest reminder lead time offered (one week before), rounded up. */
+const MAX_LEAD_DAYS = 8;
 
 export interface ReminderTrigger {
   /** Stable notification id (positive 32-bit). */
   id: number;
   eventId: string;
   title: string;
-  body: string;
   /** Instant the notification should fire (local device clock). */
   at: Date;
   gregorianDate: string;
@@ -48,8 +54,9 @@ export function reminderFireAt(
   if (minutes == null) return null;
 
   if (event.allDay) {
-    const midnight = localMidnight(occurrenceYmd);
-    return new Date(midnight.getTime() - minutes * 60_000);
+    const { y, m, d } = parseYmdLocal(occurrenceYmd);
+    // Wall-clock arithmetic keeps 09:00 at 09:00 on daylight-saving days.
+    return new Date(y, m - 1, d, 0, -minutes);
   }
 
   const start = event.startTime ?? "09:00";
@@ -87,110 +94,65 @@ function todayYmdLocal(now = new Date()): string {
   return `${yy}-${mm}-${dd}`;
 }
 
-function expandEventOccurrences(
-  event: UserEvent,
-  system: CalendarSystem,
-  fromYmd: string,
-  toYmd: string,
-): ResolvedOccurrence[] {
-  const traditional = {
-    year: event.traditionalYear,
-    month: event.traditionalMonth,
-    day: event.traditionalDay,
-    isLeapMonth: event.isLeapMonth,
-  };
-  const fromYear = Number(fromYmd.slice(0, 4)) - 1;
-  const toYear = Number(toYmd.slice(0, 4)) + 1;
-
-  if (event.repeat === "none") {
-    return expandSystemSyncOccurrences(
-      {
-        traditional,
-        repeat: "none",
-        gregorianDate: event.gregorianDate,
-        missingDay30: event.missingDay30,
-        leapMonthRegular: event.leapMonthRegular,
-        leapMonthEvent: event.leapMonthEvent,
-        repeatEnd: event.repeatEnd,
-        repeatCount: event.repeatCount,
-        repeatUntilYear: event.repeatUntilYear,
-        repeatUntilMonth: event.repeatUntilMonth,
-        repeatUntilDay: event.repeatUntilDay,
-        repeatUntilIsLeapMonth: event.repeatUntilIsLeapMonth,
-      },
-      system,
-      1,
-    ).filter((o) => o.gregorian >= fromYmd && o.gregorian <= toYmd);
+/**
+ * Keep at most `max` triggers: first the next one of every event, so a yearly
+ * birthday is not crowded out by monthly events, then the soonest of the rest.
+ */
+function capTriggers(sorted: ReminderTrigger[], max: number): ReminderTrigger[] {
+  if (sorted.length <= max) return sorted;
+  const seen = new Set<string>();
+  const next: ReminderTrigger[] = [];
+  const later: ReminderTrigger[] = [];
+  for (const trigger of sorted) {
+    (seen.has(trigger.eventId) ? later : next).push(trigger);
+    seen.add(trigger.eventId);
   }
-
-  return expandRepeatingWithEnd(
-    {
-      traditional,
-      repeat: event.repeat,
-      gregorianDate: event.gregorianDate,
-      missingDay30: event.missingDay30,
-      leapMonthRegular: event.leapMonthRegular,
-      leapMonthEvent: event.leapMonthEvent,
-      repeatEnd: event.repeatEnd,
-      repeatCount: event.repeatCount,
-      repeatUntilYear: event.repeatUntilYear,
-      repeatUntilMonth: event.repeatUntilMonth,
-      repeatUntilDay: event.repeatUntilDay,
-      repeatUntilIsLeapMonth: event.repeatUntilIsLeapMonth,
-    },
-    system,
-    { fromGregorianYear: fromYear, toGregorianYear: toYear, years: 12 },
-  ).filter((o) => o.gregorian >= fromYmd && o.gregorian <= toYmd);
+  return [...next, ...later]
+    .slice(0, max)
+    .sort((a, b) => a.at.getTime() - b.at.getTime());
 }
 
 /**
- * Build upcoming local-notification triggers for user events.
- * Respects repeat rules and 结束重复; skips past fire times; caps the queue.
+ * Upcoming reminders of all events, soonest first. Respects repeat rules and
+ * 结束重复, and skips reminders that are already past.
  */
 export function buildReminderTriggers(
   events: UserEvent[],
   system: CalendarSystem,
-  options?: {
-    now?: Date;
-    horizonDays?: number;
-    max?: number;
-    /** Localized body under the title (app language). */
-    bodyForEvent?: (event: UserEvent, ymd: string) => string;
-  },
+  options?: { now?: Date; horizonDays?: number; max?: number },
 ): ReminderTrigger[] {
   const now = options?.now ?? new Date();
   const horizon = options?.horizonDays ?? REMINDER_SCHEDULE_HORIZON_DAYS;
   const max = options?.max ?? REMINDER_SCHEDULE_MAX;
-  const fromYmd = todayYmdLocal(now);
-  // Include a week before "today" so day-before / week-before presets still fire.
-  const expandFrom = addDaysYmd(fromYmd, -8);
-  const toYmd = addDaysYmd(fromYmd, horizon);
+  const withReminder = events.filter(
+    (e) => exportReminderMinutes(e.reminderMinutes, e.allDay) != null,
+  );
+  const today = todayYmdLocal(now);
   const out: ReminderTrigger[] = [];
 
-  for (const event of events) {
-    if (exportReminderMinutes(event.reminderMinutes, event.allDay) == null) {
-      continue;
-    }
-    const occurrences = expandEventOccurrences(
-      event,
-      system,
-      expandFrom,
-      toYmd,
-    );
-    for (const occ of occurrences) {
-      const at = reminderFireAt(occ.gregorian, event);
+  // Walk the days with the rule the calendar views use, converting each day once.
+  for (let i = -1; i <= horizon + MAX_LEAD_DAYS && withReminder.length > 0; i++) {
+    const ymd = addDaysYmd(today, i);
+    let traditional: TraditionalDateInfo | undefined;
+    const toTraditionalOnce = () => (traditional ??= toTraditional(ymd, system));
+    for (const event of withReminder) {
+      if (
+        !userEventOccursOnDate(event, ymd, system, getMonthLength, toTraditionalOnce)
+      ) {
+        continue;
+      }
+      const at = reminderFireAt(ymd, event);
       if (!at || at.getTime() <= now.getTime()) continue;
       out.push({
-        id: reminderNotificationId(event.id, occ.gregorian),
+        id: reminderNotificationId(event.id, ymd),
         eventId: event.id,
         title: event.title,
-        body: options?.bodyForEvent?.(event, occ.gregorian) ?? "",
         at,
-        gregorianDate: occ.gregorian,
+        gregorianDate: ymd,
       });
     }
   }
 
   out.sort((a, b) => a.at.getTime() - b.at.getTime());
-  return out.slice(0, max);
+  return capTriggers(out, max);
 }

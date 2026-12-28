@@ -3,5 +3,6 @@
     <string name="app_name">음력달력</string>
     <string name="title_activity_main">음력달력</string>
     <string name="widget_description">오늘의 음력 월일</string>
-    <string name="widget_placeholder">—</string>
+    <string name="widget_preview_month">1월</string>
+    <string name="widget_preview_day">1</string>
 </resources>

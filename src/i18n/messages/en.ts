@@ -113,6 +113,9 @@ const en = {
   // Android native shell (Capacitor)
   "native.reminder.body": "Event reminder",
   "native.reminder.channel": "Event reminders",
+  "native.calendar.added": "Added to the system calendar",
+  "native.calendar.denied": "Calendar access is off, so the event was not added to the system calendar",
+  "native.calendar.failed": "Could not add the event to the system calendar",
 
   // Event form
   "event.title": "Title",

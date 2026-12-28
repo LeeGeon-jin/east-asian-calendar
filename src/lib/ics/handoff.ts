@@ -14,8 +14,6 @@ import {
   buildSystemImportUrl,
   type BuildSystemImportUrlInput,
 } from "@/lib/ics/system-import-link";
-import { openIcsWithSystemCalendar } from "@/lib/native/files";
-import { isAndroidNative } from "@/lib/native/platform";
 
 export { CALENDAR_IMPORT_PATH } from "@/lib/ics/system-import-link";
 
@@ -56,18 +54,12 @@ export interface SystemCalendarHandoffOptions {
 /**
  * Deliver the current event to the system calendar.
  * Call only after the event has been saved to IndexedDB.
- * Capacitor Android uses a native VIEW intent; web Android/desktop keep the blob path.
  */
 export function handOffIcsToSystemCalendar(
   options: SystemCalendarHandoffOptions,
 ): void {
   if (typeof document === "undefined") return;
   const filename = options.filename ?? "event.ics";
-
-  if (isAndroidNative()) {
-    void openIcsWithSystemCalendar(options.ics, filename);
-    return;
-  }
 
   if (isIosLike()) {
     const href = buildSystemImportUrl(options.link);

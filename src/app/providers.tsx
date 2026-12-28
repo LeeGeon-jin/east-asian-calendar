@@ -6,6 +6,7 @@ import {
   useContext,
   useEffect,
   useMemo,
+  useRef,
   useState,
   type ReactNode,
 } from "react";
@@ -31,6 +32,8 @@ import {
   defaultShowSanfuShujiu,
   defaultSystemForLocale,
 } from "@/lib/calendar-engine";
+import { isAndroidNative } from "@/lib/native/platform";
+import { getSettingsAboutNav } from "@/lib/native/settings-nav";
 import { withLinkedSanfuShujiu } from "@/lib/sanfu-shujiu-setting";
 import { withLinkedRokuyo } from "@/lib/rokuyo-setting";
 import { defaultWeekStartForLocale } from "@/lib/week-start";
@@ -160,47 +163,53 @@ export function AppProvider({ children }: { children: ReactNode }) {
     document.title = APP_NAMES[locale];
   }, [settings.theme, locale, hydrated]);
 
+  // Android shell only; every effect below is a no-op on the web.
+  const system = settings.calendarSystem;
+  const nativeRef = useRef({ sheet, view, sync: { events, system, locale } });
   useEffect(() => {
-    if (!hydrated) return;
+    nativeRef.current = { sheet, view, sync: { events, system, locale } };
+  });
+
+  useEffect(() => {
+    if (!hydrated || !isAndroidNative()) return;
+    let disposed = false;
     let removeShell: (() => void) | undefined;
     void (async () => {
-      const {
-        installAndroidShell,
-        syncAndroidNativeState,
-      } = await import("@/lib/native/bootstrap");
-      const { getSettingsAboutNav } = await import("@/lib/native/settings-nav");
+      const { installAndroidShell, syncAndroidData } = await import(
+        "@/lib/native/bootstrap"
+      );
+      if (disposed) return;
       removeShell = installAndroidShell({
-        getBackHandlers: () => {
-          const about = getSettingsAboutNav();
-          return {
-            sheet,
-            closeSheet: () => setSheet(null),
-            aboutOpen: about.aboutOpen,
-            closeAbout: about.closeAbout,
-            view,
-            setView,
-          };
-        },
-      });
-      await syncAndroidNativeState({
-        events,
-        system: settings.calendarSystem,
-        locale,
-        theme: settings.theme,
+        getBackHandlers: () => ({
+          ...getSettingsAboutNav(),
+          sheet: nativeRef.current.sheet,
+          closeSheet: () => {
+            setEditingEvent(null);
+            setSheet(null);
+          },
+          view: nativeRef.current.view,
+          setView,
+        }),
+        onResume: () => void syncAndroidData(nativeRef.current.sync),
       });
     })();
     return () => {
+      disposed = true;
       removeShell?.();
     };
-  }, [
-    hydrated,
-    events,
-    settings.calendarSystem,
-    settings.theme,
-    locale,
-    sheet,
-    view,
-  ]);
+  }, [hydrated]);
+
+  useEffect(() => {
+    if (!hydrated || !isAndroidNative()) return;
+    void import("@/lib/native/bootstrap").then((m) =>
+      m.syncAndroidData({ events, system, locale }),
+    );
+  }, [hydrated, events, system, locale]);
+
+  useEffect(() => {
+    if (!hydrated || !isAndroidNative()) return;
+    void import("@/lib/native/bootstrap").then((m) => m.syncSystemBars());
+  }, [hydrated, settings.theme]);
 
   const updateSettings = useCallback(async (patch: Partial<AppSettings>) => {
     // Language → auto-link calendar system + week start (still overridable later)
