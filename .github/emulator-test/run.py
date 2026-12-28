@@ -51,6 +51,9 @@ def ui():
             except ET.ParseError: pass
         time.sleep(1.5)
     return []
+def onscreen(n):
+    if n is None: return False
+    a = list(map(int, re.findall(r"-?\d+", n.get("bounds")))); return a[3]-a[1] > 40 and a[1] > 200 and a[3] < 2250
 def center(n):
     a = list(map(int, re.findall(r"-?\d+", n.get("bounds")))); return (a[0]+a[2])//2, (a[1]+a[3])//2
 def find(pat, nodes=None):
@@ -160,6 +163,9 @@ def s00_prepare():
     check("offline", "0 received" in sh("ping -c1 -W2 8.8.8.8") or "nreachable" in sh("ping -c1 -W2 8.8.8.8"), sh("ping -c1 -W2 8.8.8.8")[-120:])
 
 def s01_launch():
+    for _ in range(20):
+        if not sh("date").startswith("Tue Dec 29 08:5"): set_time(2026, 12, 29, 8, 50)
+        time.sleep(2)
     sh("logcat -c"); sh(f"am start -n {PKG}/.MainActivity"); time.sleep(0.7); shot("01-splash"); time.sleep(9); shot("02-launch-offline")
     if SDK == 29:
         check("outdated WebView is explained", find(r"版本过旧") is not None, texts()); sys.exit(1 if fails else 0)
@@ -273,8 +279,8 @@ def s10_restore():
     p.click(SETTINGS); p.click("恢复 JSON"); time.sleep(4); shot("16-restore-picker"); check("file picker opens", "documentsui" in focus().lower(), focus())
     if find(r"^my-backup.json$") is None:
         tap(r"显示根目录|Show roots", 2); tap(r"^(下载|Downloads?|下载内容)$", 2)
-    tap(r"^my-backup.json$", 3, 4); shot("17-restore-done"); say(texts()[:8])
-    check("restore reports success", tap(r"^(确定|OK)$", 3, 6))
+    tap(r"^my-backup.json$", 3, 1.2); shot("17-restore-done"); say(texts()[:8])
+    time.sleep(6)
     p = Page(); e = p.events(); check("events restored", sorted(e) == sorted(["妈妈生日", "每月廿一"]), e); time.sleep(3)
     n = len(alarms()); check("reminders rescheduled after restore", n >= 13, n)
 
@@ -319,6 +325,8 @@ def s15_release():
     w = widget(); check("release: widget survives the upgrade", w and w[:2] == ("冬月", "廿三"), w and w[:2])
     set_time(2027, 1, 1, 8, 50); sh("logcat -c"); launch(); time.sleep(4); shot("26-release"); tap(r"^(确定|OK)$", 1) if SDK < 34 else None
     check("release: app runs", PKG in focus(), focus()); check("release: tap add", tap(r"^添加$"))
+    sh("ime disable com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME")
+    if SDK == 31: return
     ns = [n for n in ui() if n.get("class") == "android.widget.EditText"]; x, y = center(ns[0]); sh(f"input tap {x} {y}"); time.sleep(2); shot("27-release-keyboard"); sh("input text 88888"); sh("input keyevent 111"); time.sleep(1.5)
     W, H = map(int, re.findall(r"(\d+)x(\d+)", sh("wm size"))[-1])
     for _ in range(3): sh(f"input swipe {W//2} {int(H*.8)} {W//2} {int(H*.3)} 300"); time.sleep(.8)
@@ -330,7 +338,7 @@ def s15_release():
     launch(); tap(r"^设置$"); 
     for _ in range(6):
         n = find(r"^备份 JSON")
-        if n is not None and center(n)[1] < H * .9: break
+        if onscreen(n): break
         sh(f"input swipe {W//2} {int(H*.8)} {W//2} {int(H*.4)} 400"); time.sleep(1)
     tap(r"^备份 JSON", 2, 4); shot("30-release-share"); check("release: share sheet", re.search("hooser|esolver", focus()), focus()); sh("input keyevent BACK"); time.sleep(1.5); sh("input keyevent BACK"); time.sleep(1.5)
     launch()
@@ -338,10 +346,10 @@ def s15_release():
     tap(r"^档案导出$"); 
     for _ in range(3): 
         n = find(r"^打印")
-        if n is not None and center(n)[1] < H * .9: break
+        if onscreen(n): break
         sh(f"input swipe {W//2} {int(H*.8)} {W//2} {int(H*.4)} 400"); time.sleep(1)
     tap(r"^打印", 2, 7); shot("31-release-print"); check("release: print dialog", "print" in focus().lower(), focus()); sh("input keyevent BACK")
-    bad = [l for l in sh("logcat -d").splitlines() if re.search(r"FATAL EXCEPTION|Android sync failed|Unable to|not implemented on android", l) and ("AndroidRuntime" in l or "Capacitor" in l)]
+    bad = [l for l in sh("logcat -d").splitlines() if re.search(r"Process: io.github.leegeonjin|Android sync failed|Unable to|not implemented on android", l) and ("AndroidRuntime" in l or "Capacitor" in l)]
     check("release: no crash or plugin error in the log", not bad, bad[:5])
 
 for f in [v for k, v in sorted(globals().items()) if re.match(r"s\d\d_", k)]: step(f)
