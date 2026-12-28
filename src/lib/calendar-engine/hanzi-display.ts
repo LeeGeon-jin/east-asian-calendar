@@ -580,7 +580,7 @@ const UI_LABEL_SIDE: Partial<
     search: "尋劍", // Tìm kiếm — tìm=尋, kiếm=劍 (Nôm phonetic “seek”)
     "settings.festivals": "曆注傳統", // Lịch chú truyền thống
     "settings.festivals.solarTerms": "𠄩𨒒四節氣",
-    "settings.festivals.ganZhi": "日干支",
+    "settings.festivals.ganZhi": "干支𣈜", // Can Chi ngày — ngày=𣈜
     "settings.festivals.hanziSideBySide": "顯示𡨸漢 / 喃雙雙",
     "settings.festivals.sanfuShujiu": "數伏與數九",
     "settings.festivals.rokuyo": "六曜日本",

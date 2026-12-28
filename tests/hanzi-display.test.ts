@@ -984,6 +984,9 @@ describe("Settings sheet side-by-side labels", () => {
       formatSettingsLabel("settings.festivals", "전통 역주", "ko", true),
     ).toBe("전통 역주 · 傳統曆註");
     expect(
+      formatSettingsLabel("settings.festivals.ganZhi", "일간지", "ko", true),
+    ).toBe("일간지 · 日干支");
+    expect(
       formatSettingsLabel("settings.packs.religions", "전통 종교", "ko", true),
     ).toBe("전통 종교 · 傳統 宗教");
     expect(
@@ -1287,6 +1290,14 @@ describe("Settings sheet side-by-side labels", () => {
     expect(
       formatSettingsLabel("settings.calendarSystem", "Hệ lịch", "vi", true),
     ).toBe("Hệ lịch · 系曆");
+    expect(
+      formatSettingsLabel(
+        "settings.festivals.ganZhi",
+        "Can Chi ngày",
+        "vi",
+        true,
+      ),
+    ).toBe("Can Chi ngày · 干支𣈜");
     expect(
       formatSettingsLabel("settings.weekStart", "Ngày đầu tuần", "vi", true),
     ).toBe("Ngày đầu tuần · 𣈜頭旬");
