@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Same as the page background (surface colour) in globals.css. -->
+    <color name="app_surface">#F2F2F7</color>
+    <color name="splash_background">@color/ic_launcher_background</color>
+</resources>
