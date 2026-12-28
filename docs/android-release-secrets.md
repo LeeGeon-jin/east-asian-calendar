@@ -29,6 +29,17 @@ base64 -w0 east-asian-calendar-release.jks > keystore.b64
 Paste `keystore.b64` into `ANDROID_KEYSTORE_BASE64`, and set the three password /
 alias secrets to match.
 
+## Version numbers
+
+Tags must look like `v1.2.3`. The build derives both numbers from the tag, so a
+newer tag always installs over an older one:
+
+- `versionName`: `1.2.3`
+- `versionCode`: `major × 1000000 + minor × 1000 + patch`, here `1002003`
+
+Without a tag on the checked-out commit, the build uses the version in
+`package.json`. Pass `-PversionTag=v1.2.3` to Gradle to set it by hand.
+
 ## Notes
 
 - Do **not** commit the keystore or passwords.

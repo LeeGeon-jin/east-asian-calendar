@@ -3,9 +3,42 @@ apply plugin: 'com.android.application'
 def androidxAppCompatVersion = rootProject.ext.androidxAppCompatVersion
 def androidxCoordinatorLayoutVersion = rootProject.ext.androidxCoordinatorLayoutVersion
 def coreSplashScreenVersion = rootProject.ext.coreSplashScreenVersion
-def junitVersion = rootProject.ext.junitVersion
-def androidxJunitVersion = rootProject.ext.androidxJunitVersion
-def androidxEspressoCoreVersion = rootProject.ext.androidxEspressoCoreVersion
+
+// The version comes from the release tag (v1.2.3 -> name 1.2.3, code 1002003), so each
+// release can upgrade the previous one. Order: -PversionTag, then an exact tag on the
+// checked-out commit (F-Droid builds from the tag), then package.json for development.
+def exactGitTag = {
+    try {
+        def result = providers.exec {
+            workingDir rootDir
+            commandLine 'git', 'describe', '--tags', '--exact-match', '--match', 'v[0-9]*', 'HEAD'
+            ignoreExitValue = true
+        }
+        return result.result.get().exitValue == 0 ? result.standardOutput.asText.get().trim() : null
+    } catch (Exception ignored) {
+        return null
+    }
+}
+def resolveAppVersion = {
+    def tag = providers.gradleProperty('versionTag').orNull ?: exactGitTag()
+    def name = tag
+        ? tag.replaceFirst(/^v/, '')
+        : new groovy.json.JsonSlurper().parse(rootProject.file('../package.json')).version
+    def match = name =~ /^(\d+)\.(\d+)\.(\d+)$/
+    if (!match.matches()) {
+        throw new GradleException("Version '${name}' must look like 1.2.3 (tag v1.2.3)")
+    }
+    def (major, minor, patch) = [match.group(1), match.group(2), match.group(3)]*.toInteger()
+    if (major > 2000 || minor > 999 || patch > 999) {
+        throw new GradleException("Version '${name}' is out of range for versionCode")
+    }
+    def code = major * 1000000 + minor * 1000 + patch
+    if (code < 1) {
+        throw new GradleException("Version '${name}' gives versionCode 0")
+    }
+    return [name: name, code: code]
+}
+def appVersion = resolveAppVersion()
 
 android {
     namespace = "io.github.leegeonjin.eastasiancalendar"
@@ -14,9 +47,8 @@ android {
         applicationId "io.github.leegeonjin.eastasiancalendar"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 1
-        versionName "0.1.0"
-        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        versionCode appVersion.code
+        versionName appVersion.name
         aaptOptions {
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
@@ -48,9 +80,6 @@ dependencies {
     implementation "androidx.coordinatorlayout:coordinatorlayout:$androidxCoordinatorLayoutVersion"
     implementation "androidx.core:core-splashscreen:$coreSplashScreenVersion"
     implementation project(':capacitor-android')
-    testImplementation "junit:junit:$junitVersion"
-    androidTestImplementation "androidx.test.ext:junit:$androidxJunitVersion"
-    androidTestImplementation "androidx.test.espresso:espresso-core:$androidxEspressoCoreVersion"
 }
 
 apply from: 'capacitor.build.gradle'

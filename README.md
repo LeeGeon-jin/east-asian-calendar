@@ -38,12 +38,12 @@ Default `npm run build` keeps the server runtime so `/api/calendar-import` can h
 npm run build:static
 ```
 
-That sets `STATIC_EXPORT=1` (`output: "export"`) and temporarily excludes the API route. The Android app packages `out/` into the APK and works offline. System-calendar handoff on Android uses a local ICS intent (no server). Festival images and festival JSON stay under `public/festivals` / `src/data/festivals` and are read from those paths only.
+That sets `STATIC_EXPORT=1` (`output: "export"`) and temporarily excludes the API route. The Android app packages `out/` into the APK and works offline. On Android, reminders are local notifications, and adding an event to the system calendar writes to a local calendar on the phone (no server). Festival images and festival JSON stay under `public/festivals` / `src/data/festivals` and are read from those paths only.
 
 ### Android (Capacitor)
 
 ```bash
-# Capacitor CLI 9 needs Node.js 24+. Also: Android SDK (API 36/37) + JDK 21.
+# Capacitor CLI 9 needs Node.js 24+. Also: Android SDK (API 37) + JDK 21.
 npm run build:static
 npx cap sync android
 cd android && ./gradlew assembleDebug

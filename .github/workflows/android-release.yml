@@ -3,7 +3,8 @@ name: Android release APK
 on:
   push:
     tags:
-      - "v*"
+      # versionName and versionCode come from this tag (see android/app/build.gradle).
+      - "v[0-9]+.[0-9]+.[0-9]+"
 
 permissions:
   contents: write
@@ -32,8 +33,7 @@ jobs:
 
       - name: Install Android platform / build-tools
         run: |
-          sdkmanager "platforms;android-37.0" "platforms;android-36" "build-tools;35.0.0" "platform-tools" || \
-          sdkmanager "platforms;android-37" "platforms;android-36" "build-tools;35.0.0" "platform-tools"
+          sdkmanager "platforms;android-37.0" "platform-tools"
 
       - name: Install JS dependencies
         run: npm ci
@@ -64,6 +64,7 @@ jobs:
           test -n "$ANDROID_KEY_ALIAS"
           test -n "$ANDROID_KEY_PASSWORD"
           ./gradlew assembleRelease \
+            -PversionTag="$GITHUB_REF_NAME" \
             -Pandroid.injected.signing.store.file="$GITHUB_WORKSPACE/android/release.jks" \
             -Pandroid.injected.signing.store.password="$ANDROID_KEYSTORE_PASSWORD" \
             -Pandroid.injected.signing.key.alias="$ANDROID_KEY_ALIAS" \
@@ -72,7 +73,8 @@ jobs:
       - name: Locate APK
         id: apk
         run: |
-          APK=$(ls android/app/build/outputs/apk/release/*.apk | head -n1)
+          APK="android/app/build/outputs/apk/release/east-asian-calendar-$GITHUB_REF_NAME.apk"
+          mv android/app/build/outputs/apk/release/app-release.apk "$APK"
           echo "path=$APK" >> "$GITHUB_OUTPUT"
           echo "name=$(basename "$APK")" >> "$GITHUB_OUTPUT"
           ls -lh "$APK"
