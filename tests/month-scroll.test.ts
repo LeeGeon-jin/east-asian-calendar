@@ -14,6 +14,7 @@ import {
   resolveYearViewFocusYear,
   sameTraditionalMonth,
   sameTraditionalMonthWindow,
+  scrollDeltaToChild,
   traditionalMonthKey,
   yearViewScrollTarget,
 } from "@/lib/month-scroll";
@@ -183,6 +184,16 @@ describe("bidirectional month / year windows", () => {
     ]);
     expect(yearViewScrollTarget(2027, 2026)).toBe("year");
     expect(yearViewScrollTarget(2026, 2026)).toBe("today");
+  });
+
+  it("computes scrollTop deltas without scrollIntoView (WebKit-safe)", () => {
+    // scroller at y=100, height 600; target at y=100 → start delta 0
+    expect(scrollDeltaToChild(100, 600, 100, 800, "start")).toBe(0);
+    // target 916px below scroller top → start delta 916
+    expect(scrollDeltaToChild(100, 600, 1016, 800, "start")).toBe(916);
+    // center: target mid should align with scroller mid
+    // scroller mid = 100+300=400; target mid = 500+50=550 → delta 150
+    expect(scrollDeltaToChild(100, 600, 500, 100, "center")).toBe(150);
   });
 
   it("clamps traditional months and years to 1900–2100", () => {

@@ -24,6 +24,7 @@ import {
   appendYears,
   buildYearWindow,
   prependYears,
+  scrollDeltaToChild,
   yearViewScrollTarget,
 } from "@/lib/month-scroll";
 import {
@@ -41,6 +42,8 @@ interface YearViewProps {
 
 const EXPAND_CHUNK = 2;
 const EDGE_PX = 280;
+/** Hold expand/scroll guards after focus positioning (always instant, never smooth). */
+const FOCUS_HOLD_MS = 180;
 
 export function YearView({ onOpenMonth, focusYear, scrollToken }: YearViewProps) {
   const { settings, locale, t } = useApp();
@@ -63,14 +66,12 @@ export function YearView({ onOpenMonth, focusYear, scrollToken }: YearViewProps)
   const scrollRef = useRef<HTMLDivElement>(null);
   const expandingRef = useRef(false);
   const programmaticScrollRef = useRef(false);
-  // True after mount / Today navigation; cleared only after scrollIntoView runs
+  // True after mount / intentional nav; cleared after focus scrollTop is applied
   // (survives Strict Mode effect re-mount).
   const pendingFocusScrollRef = useRef(true);
   const pendingPrependRef = useRef<{ prevHeight: number; prevTop: number } | null>(
     null,
   );
-  const scrollTokenRef = useRef(scrollToken);
-  scrollTokenRef.current = scrollToken;
   const focusYearScrollRef = useRef(focusYear);
   focusYearScrollRef.current = focusYear;
 
@@ -79,6 +80,9 @@ export function YearView({ onOpenMonth, focusYear, scrollToken }: YearViewProps)
   );
 
   useEffect(() => {
+    // Re-arm focus whenever navigation identity changes. Always replace the
+    // window array so layout re-applies scrollTop (scrollToken alone used to
+    // drive smooth scrollIntoView — that path is gone; scrollTop is instant).
     pendingFocusScrollRef.current = true;
     setYears(buildYearWindow(focusYear, 1, 1));
   }, [scrollToken, focusYear]);
@@ -119,7 +123,30 @@ export function YearView({ onOpenMonth, focusYear, scrollToken }: YearViewProps)
     }
   }, []);
 
-  // Preserve scroll position after prepending years (before paint).
+  const applyFocusScrollTop = useCallback(() => {
+    const root = scrollRef.current;
+    if (!root) return false;
+    const targetYear = focusYearScrollRef.current;
+    const preferToday =
+      yearViewScrollTarget(targetYear, todayTrad.year) === "today";
+    const target = preferToday ? todayRef.current : focusYearRef.current;
+    if (!target) return false;
+    const rootRect = root.getBoundingClientRect();
+    const targetRect = target.getBoundingClientRect();
+    const delta = scrollDeltaToChild(
+      rootRect.top,
+      root.clientHeight,
+      targetRect.top,
+      targetRect.height,
+      preferToday ? "center" : "start",
+    );
+    if (delta !== 0) root.scrollTop += delta;
+    return true;
+  }, [todayTrad.year]);
+
+  // Prepend restore + focus scrollTop in one layout pass (before paint).
+  // Direct scrollTop — never scrollIntoView / smooth — so WebKit cannot leave
+  // the scroller at 0 (which pinned the earlier neighbor year, e.g. 2025).
   useLayoutEffect(() => {
     const pending = pendingPrependRef.current;
     if (pending) {
@@ -128,39 +155,34 @@ export function YearView({ onOpenMonth, focusYear, scrollToken }: YearViewProps)
         el.scrollTop = pending.prevTop + (el.scrollHeight - pending.prevHeight);
       }
       pendingPrependRef.current = null;
+      if (expandingRef.current) expandingRef.current = false;
+      return;
     }
     if (expandingRef.current) {
       expandingRef.current = false;
     }
-  }, [years]);
 
-  // Scroll to the focused year before paint — never on infinite-scroll expand.
-  // useLayoutEffect avoids a one-frame flash of the window's earlier neighbor
-  // (e.g. 2027) when opening on a non-today focus year (e.g. 2028).
-  useLayoutEffect(() => {
     if (!pendingFocusScrollRef.current) return;
 
-    pendingFocusScrollRef.current = false;
     programmaticScrollRef.current = true;
-    const token = scrollTokenRef.current;
-    const targetYear = focusYearScrollRef.current;
-    const preferToday =
-      yearViewScrollTarget(targetYear, todayTrad.year) === "today";
-    const target = preferToday ? todayRef.current : focusYearRef.current;
-    // Opening from month back must land immediately; smooth only for Today token.
-    target?.scrollIntoView({
-      block: preferToday ? "center" : "start",
-      behavior: preferToday && token ? "smooth" : "auto",
+    const applied = applyFocusScrollTop();
+    if (applied) {
+      pendingFocusScrollRef.current = false;
+    }
+    // Re-apply once after paint in case a late layout shifted geometry; still
+    // instant (no smooth) so month→year back stays pinned on the focus year.
+    const raf = requestAnimationFrame(() => {
+      applyFocusScrollTop();
     });
-    const holdMs = preferToday && token ? 650 : 120;
     const timeoutId = setTimeout(() => {
       programmaticScrollRef.current = false;
-    }, holdMs);
+    }, FOCUS_HOLD_MS);
     return () => {
+      cancelAnimationFrame(raf);
       clearTimeout(timeoutId);
       programmaticScrollRef.current = false;
     };
-  }, [years, todayTrad.year]);
+  }, [years, applyFocusScrollTop]);
 
   useEffect(() => {
     const root = scrollRef.current;

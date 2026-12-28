@@ -252,6 +252,30 @@ export function yearViewScrollTarget(
   return focusYear === todayYear ? "today" : "year";
 }
 
+/**
+ * Delta to add to a scroller's scrollTop so `target` lands at block start/center.
+ * Prefer this over Element.scrollIntoView — mobile WebKit often ignores
+ * scrollIntoView on overflow scrollers, leaving scrollTop at 0 (year window
+ * then shows the earlier neighbor, e.g. 2025 for a 2026 focus).
+ */
+export function scrollDeltaToChild(
+  scrollerTop: number,
+  scrollerClientHeight: number,
+  targetTop: number,
+  targetHeight: number,
+  block: "start" | "center",
+): number {
+  if (block === "center") {
+    return (
+      targetTop -
+      scrollerTop -
+      scrollerClientHeight / 2 +
+      targetHeight / 2
+    );
+  }
+  return targetTop - scrollerTop;
+}
+
 /** Year window around `center` within 1900–2100. */
 export function buildYearWindow(
   centerYear: number,
