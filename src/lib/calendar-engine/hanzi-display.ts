@@ -531,6 +531,11 @@ const UI_LABEL_SIDE: Partial<
     "event.date": "𣈜陰曆", // Ngày âm lịch
     allDay: "哿𣈜", // Cả ngày
     "event.repeat": "立吏", // Lặp lại
+    // kết thúc = 結束 (Wiktionary Sino-Vietnamese from 結束); lặp lại = 立吏
+    "event.repeatEnd": "結束立吏",
+    // tại = 在 (SV); ngày = 𣈜 (existing)
+    "event.repeatEnd.endsAt": "結束在",
+    "event.repeatEnd.endDate": "𣈜結束",
     "event.reminder": "𢩮𠲤", // Nhắc nhở
     "event.notes": "記註", // Ghi chú
     // Wiktionary Nôm: đưa=迻, vào=𠓨, lịch=曆, máy=𣛠, mười=𨒒, năm=𢆥, tới=細
@@ -664,6 +669,9 @@ const UI_LABEL_SIDE: Partial<
     "archive.range.gregorian": "新曆",
     "event.syncToSystemCalendar": "加入系統日曆",
     "event.syncToSystemCalendar.decade": "加入系統日曆（未來十年）",
+    "event.repeatEnd": "結束重複",
+    "event.repeatEnd.endsAt": "結束於",
+    "event.repeatEnd.endDate": "結束日期",
   },
   ko: {
     "event.new": "새 日程",
@@ -674,6 +682,9 @@ const UI_LABEL_SIDE: Partial<
     "event.repeat": "反復",
     "event.repeat.yearly": "陰曆 每年",
     "event.repeat.monthly": "陰曆 每月",
+    "event.repeatEnd": "反復 終了",
+    "event.repeatEnd.endsAt": "終了",
+    "event.repeatEnd.endDate": "終了 날짜",
     "event.notes": "記錄",
     "event.syncToSystemCalendar": "機器 달曆에 넣기",
     "event.syncToSystemCalendar.decade": "機器 달曆에 넣기 (앞으로 十年)",

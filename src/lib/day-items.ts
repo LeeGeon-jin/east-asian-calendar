@@ -20,7 +20,7 @@ import {
 } from "@/lib/calendar-engine";
 import type { Locale } from "@/i18n";
 import type { AppSettings, UserEvent } from "@/lib/db/schema";
-import { expandYearlyRange } from "@/lib/events/repeat-rules";
+import { userEventOccursOnDate } from "@/lib/events/repeat-end";
 
 function matchesTraditionalDay(
   entry: FestivalEntry,
@@ -257,37 +257,13 @@ export function itemsForGregorianDate(
   }
 
   for (const ev of userEvents) {
-    let hit = false;
-    if (ev.repeat === "none") {
-      hit = ev.gregorianDate === ymd;
-    } else if (ev.repeat === "yearlyTraditional") {
-      const y = Number(ymd.slice(0, 4));
-      const occ = expandYearlyRange(
-        {
-          year: ev.traditionalYear,
-          month: ev.traditionalMonth,
-          day: ev.traditionalDay,
-          isLeapMonth: ev.isLeapMonth,
-        },
-        system,
-        y,
-        y,
-        {
-          missingDay30: ev.missingDay30,
-          leapMonthRegular: ev.leapMonthRegular,
-          leapMonthEvent: ev.leapMonthEvent,
-        },
-      );
-      hit = occ.some((o) => o.gregorian === ymd);
-    } else if (ev.repeat === "monthlyTraditional") {
-      const trad = toTraditional(ymd, system);
-      const dayMatch =
-        trad.day === ev.traditionalDay ||
-        (ev.traditionalDay === 30 &&
-          trad.day === getMonthLength(trad.year, trad.month, trad.isLeapMonth, system) &&
-          ev.missingDay30 === "advance29");
-      hit = dayMatch;
-    }
+    const hit = userEventOccursOnDate(
+      ev,
+      ymd,
+      system,
+      getMonthLength,
+      toTraditional,
+    );
     if (!hit) continue;
     items.push({
       id: ev.id,

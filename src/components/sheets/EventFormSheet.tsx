@@ -24,6 +24,10 @@ import {
 import type { UserEvent } from "@/lib/db/schema";
 import type { MessageKey } from "@/i18n/messages/en";
 import {
+  defaultRepeatUntilDate,
+  type RepeatEndKind,
+} from "@/lib/events/repeat-end";
+import {
   coerceReminderForMode,
   defaultReminderMinutes,
   reminderLabelKey,
@@ -60,6 +64,12 @@ export function EventFormSheet() {
   const [startTime, setStartTime] = useState("09:00");
   const [endTime, setEndTime] = useState("10:00");
   const [repeat, setRepeat] = useState<UserEvent["repeat"]>("none");
+  const [repeatEnd, setRepeatEnd] = useState<RepeatEndKind>("never");
+  const [repeatCount, setRepeatCount] = useState(1);
+  const [untilYear, setUntilYear] = useState(base.year + 1);
+  const [untilMonth, setUntilMonth] = useState(base.month);
+  const [untilDay, setUntilDay] = useState(base.day);
+  const [untilIsLeapMonth, setUntilIsLeapMonth] = useState(base.isLeapMonth);
   const [reminder, setReminder] = useState<number | null>(
     defaultReminderMinutes(true),
   );
@@ -73,6 +83,22 @@ export function EventFormSheet() {
   const [showSpecial, setShowSpecial] = useState(false);
   const [syncToSystemCalendar, setSyncToSystemCalendar] = useState(true);
 
+  function applyUntilFromStart(
+    y: number,
+    m: number,
+    d: number,
+    leap: boolean,
+  ) {
+    const next = defaultRepeatUntilDate(
+      { year: y, month: m, day: d, isLeapMonth: leap },
+      system,
+    );
+    setUntilYear(next.year);
+    setUntilMonth(next.month);
+    setUntilDay(next.day);
+    setUntilIsLeapMonth(next.isLeapMonth);
+  }
+
   useEffect(() => {
     if (!open) return;
     if (editingEvent) {
@@ -85,6 +111,32 @@ export function EventFormSheet() {
       setStartTime(editingEvent.startTime ?? "09:00");
       setEndTime(editingEvent.endTime ?? "10:00");
       setRepeat(editingEvent.repeat);
+      setRepeatEnd(editingEvent.repeatEnd ?? "never");
+      setRepeatCount(Math.max(1, editingEvent.repeatCount ?? 1));
+      if (
+        editingEvent.repeatUntilYear != null &&
+        editingEvent.repeatUntilMonth != null &&
+        editingEvent.repeatUntilDay != null
+      ) {
+        setUntilYear(editingEvent.repeatUntilYear);
+        setUntilMonth(editingEvent.repeatUntilMonth);
+        setUntilDay(editingEvent.repeatUntilDay);
+        setUntilIsLeapMonth(Boolean(editingEvent.repeatUntilIsLeapMonth));
+      } else {
+        const next = defaultRepeatUntilDate(
+          {
+            year: editingEvent.traditionalYear,
+            month: editingEvent.traditionalMonth,
+            day: editingEvent.traditionalDay,
+            isLeapMonth: editingEvent.isLeapMonth,
+          },
+          system,
+        );
+        setUntilYear(next.year);
+        setUntilMonth(next.month);
+        setUntilDay(next.day);
+        setUntilIsLeapMonth(next.isLeapMonth);
+      }
       setReminder(
         coerceReminderForMode(
           editingEvent.reminderMinutes ?? null,
@@ -107,6 +159,21 @@ export function EventFormSheet() {
       setStartTime("09:00");
       setEndTime("10:00");
       setRepeat("none");
+      setRepeatEnd("never");
+      setRepeatCount(1);
+      const next = defaultRepeatUntilDate(
+        {
+          year: b.year,
+          month: b.month,
+          day: b.day,
+          isLeapMonth: b.isLeapMonth,
+        },
+        system,
+      );
+      setUntilYear(next.year);
+      setUntilMonth(next.month);
+      setUntilDay(next.day);
+      setUntilIsLeapMonth(next.isLeapMonth);
       setReminder(defaultReminderMinutes(true));
       setNotes("");
       setMissingDay30("advance29");
@@ -122,6 +189,11 @@ export function EventFormSheet() {
   }
 
   const yearOptions = useMemo(() => listYearOptions(locale), [locale]);
+  /** End-date years cannot precede the event start year; start picker stays full range. */
+  const untilYearOptions = useMemo(
+    () => yearOptions.filter((opt) => opt.year >= year),
+    [yearOptions, year],
+  );
   const monthOptions = useMemo(
     () => listMonthOptions(year, system, locale),
     [year, system, locale],
@@ -129,6 +201,14 @@ export function EventFormSheet() {
   const dayOptions = useMemo(
     () => listDayOptions(year, month, isLeapMonth, system, locale),
     [year, month, isLeapMonth, system, locale],
+  );
+  const untilMonthOptions = useMemo(
+    () => listMonthOptions(untilYear, system, locale),
+    [untilYear, system, locale],
+  );
+  const untilDayOptions = useMemo(
+    () => listDayOptions(untilYear, untilMonth, untilIsLeapMonth, system, locale),
+    [untilYear, untilMonth, untilIsLeapMonth, system, locale],
   );
 
   const leap = useMemo(
@@ -147,6 +227,61 @@ export function EventFormSheet() {
     if (nextDay !== day) setDay(nextDay);
   }, [year, month, isLeapMonth, day, system]);
 
+  useEffect(() => {
+    const nextLeap = resolveLeapForYear(
+      untilYear,
+      untilMonth,
+      untilIsLeapMonth,
+      system,
+    );
+    if (nextLeap !== untilIsLeapMonth) {
+      setUntilIsLeapMonth(nextLeap);
+      return;
+    }
+    const nextDay = clampDayForMonth(
+      untilYear,
+      untilMonth,
+      untilIsLeapMonth,
+      untilDay,
+      system,
+    );
+    if (nextDay !== untilDay) setUntilDay(nextDay);
+  }, [untilYear, untilMonth, untilIsLeapMonth, untilDay, system]);
+
+  // End date cannot be earlier than the event start (by Gregorian).
+  useEffect(() => {
+    const startG = traditionalToGregorianYmd(
+      year,
+      month,
+      day,
+      isLeapMonth,
+      system,
+    );
+    const untilG = traditionalToGregorianYmd(
+      untilYear,
+      untilMonth,
+      untilDay,
+      untilIsLeapMonth,
+      system,
+    );
+    if (startG && untilG && untilG < startG) {
+      setUntilYear(year);
+      setUntilMonth(month);
+      setUntilDay(day);
+      setUntilIsLeapMonth(isLeapMonth);
+    }
+  }, [
+    year,
+    month,
+    day,
+    isLeapMonth,
+    untilYear,
+    untilMonth,
+    untilDay,
+    untilIsLeapMonth,
+    system,
+  ]);
+
   const gregorianYmd = useMemo(
     () => traditionalToGregorianYmd(year, month, day, isLeapMonth, system),
     [year, month, day, isLeapMonth, system],
@@ -162,8 +297,31 @@ export function EventFormSheet() {
     );
   }, [gregorianYmd, locale, t]);
 
+  const untilGregorianYmd = useMemo(
+    () =>
+      traditionalToGregorianYmd(
+        untilYear,
+        untilMonth,
+        untilDay,
+        untilIsLeapMonth,
+        system,
+      ),
+    [untilYear, untilMonth, untilDay, untilIsLeapMonth, system],
+  );
+
+  const untilGregorianHint = useMemo(() => {
+    if (!untilGregorianYmd) return "";
+    const dow = mondayBasedWeekday(untilGregorianYmd);
+    return formatGregorianConversionHint(
+      untilGregorianYmd,
+      locale,
+      t(`weekday.${dow}` as "weekday.0"),
+    );
+  }, [untilGregorianYmd, locale, t]);
+
   const specialVisible =
     repeat === "yearlyTraditional" && (day === 30 || isLeapMonth || leap === month);
+  const repeatActive = repeat !== "none";
 
   useEffect(() => {
     setShowSpecial(specialVisible);
@@ -189,6 +347,54 @@ export function EventFormSheet() {
     setDay(nextDay);
   }
 
+  function onUntilYearChange(nextYear: number) {
+    const y = Math.min(
+      TRADITIONAL_YEAR_MAX,
+      Math.max(TRADITIONAL_YEAR_MIN, nextYear),
+    );
+    const nextLeap = resolveLeapForYear(y, untilMonth, untilIsLeapMonth, system);
+    const nextDay = clampDayForMonth(y, untilMonth, nextLeap, untilDay, system);
+    setUntilYear(y);
+    setUntilIsLeapMonth(nextLeap);
+    setUntilDay(nextDay);
+  }
+
+  function onUntilMonthChange(value: string) {
+    const { month: nextMonth, isLeapMonth: nextLeap } = decodeMonthValue(value);
+    const nextDay = clampDayForMonth(
+      untilYear,
+      nextMonth,
+      nextLeap,
+      untilDay,
+      system,
+    );
+    setUntilMonth(nextMonth);
+    setUntilIsLeapMonth(nextLeap);
+    setUntilDay(nextDay);
+  }
+
+  function onRepeatChange(next: UserEvent["repeat"]) {
+    setRepeat(next);
+    if (next === "none") {
+      setRepeatEnd("never");
+      return;
+    }
+    // Fresh default end date when turning repeat on
+    if (repeat === "none") {
+      applyUntilFromStart(year, month, day, isLeapMonth);
+      setRepeatCount(1);
+      setRepeatEnd("never");
+    }
+  }
+
+  function onRepeatEndChange(next: RepeatEndKind) {
+    setRepeatEnd(next);
+    if (next === "count") setRepeatCount((c) => Math.max(1, c));
+    if (next === "untilDate") {
+      applyUntilFromStart(year, month, day, isLeapMonth);
+    }
+  }
+
   async function save() {
     if (!title.trim()) return;
     let gregorianDate = selectedYmd;
@@ -201,6 +407,8 @@ export function EventFormSheet() {
       // keep selected
     }
     const now = Date.now();
+    const effectiveEnd: RepeatEndKind =
+      repeat === "none" ? "never" : repeatEnd;
     const event: UserEvent = {
       id: editingEvent?.id ?? `ev-${now}`,
       title: title.trim(),
@@ -214,6 +422,15 @@ export function EventFormSheet() {
       startTime: allDay ? undefined : startTime,
       endTime: allDay ? undefined : endTime,
       repeat,
+      repeatEnd: effectiveEnd,
+      repeatCount: effectiveEnd === "count" ? Math.max(1, repeatCount) : 1,
+      repeatUntilYear:
+        effectiveEnd === "untilDate" ? untilYear : undefined,
+      repeatUntilMonth:
+        effectiveEnd === "untilDate" ? untilMonth : undefined,
+      repeatUntilDay: effectiveEnd === "untilDate" ? untilDay : undefined,
+      repeatUntilIsLeapMonth:
+        effectiveEnd === "untilDate" ? untilIsLeapMonth : false,
       reminderMinutes: reminder,
       missingDay30,
       leapMonthRegular,
@@ -243,6 +460,12 @@ export function EventFormSheet() {
         isLeapMonth: event.isLeapMonth,
       },
       repeat: event.repeat,
+      repeatEnd: event.repeatEnd,
+      repeatCount: event.repeatCount,
+      repeatUntilYear: event.repeatUntilYear,
+      repeatUntilMonth: event.repeatUntilMonth,
+      repeatUntilDay: event.repeatUntilDay,
+      repeatUntilIsLeapMonth: event.repeatUntilIsLeapMonth,
       reminderMinutes: event.reminderMinutes,
       missingDay30: event.missingDay30,
       leapMonthRegular: event.leapMonthRegular,
@@ -273,6 +496,12 @@ export function EventFormSheet() {
           traditionalDay: event.traditionalDay,
           isLeapMonth: event.isLeapMonth,
           repeat: event.repeat,
+          repeatEnd: event.repeatEnd,
+          repeatCount: event.repeatCount,
+          repeatUntilYear: event.repeatUntilYear,
+          repeatUntilMonth: event.repeatUntilMonth,
+          repeatUntilDay: event.repeatUntilDay,
+          repeatUntilIsLeapMonth: event.repeatUntilIsLeapMonth,
           reminderMinutes: event.reminderMinutes,
           missingDay30: event.missingDay30,
           leapMonthRegular: event.leapMonthRegular,
@@ -416,13 +645,173 @@ export function EventFormSheet() {
         <select
           className="w-full rounded-xl bg-[color:var(--surface-elevated)] px-3 py-3"
           value={repeat}
-          onChange={(e) => setRepeat(e.target.value as UserEvent["repeat"])}
+          onChange={(e) => onRepeatChange(e.target.value as UserEvent["repeat"])}
         >
           <option value="none">{t("event.repeat.none")}</option>
           <option value="yearlyTraditional">{label("event.repeat.yearly")}</option>
           <option value="monthlyTraditional">{label("event.repeat.monthly")}</option>
         </select>
       </label>
+
+      {repeatActive ? (
+        <>
+          <label className="mb-3 block" data-testid="repeat-end">
+            <div className="mb-1 text-[13px] text-[color:var(--foreground-secondary)]">
+              {label("event.repeatEnd")}
+            </div>
+            <select
+              className="w-full rounded-xl bg-[color:var(--surface-elevated)] px-3 py-3"
+              value={repeatEnd}
+              onChange={(e) =>
+                onRepeatEndChange(e.target.value as RepeatEndKind)
+              }
+            >
+              <option value="never">{t("event.repeatEnd.never")}</option>
+              <option value="count">{t("event.repeatEnd.count")}</option>
+              <option value="untilDate">{t("event.repeatEnd.onDate")}</option>
+            </select>
+          </label>
+
+          {repeatEnd === "count" ? (
+            <div
+              className="mb-3 flex items-center justify-between gap-3 rounded-xl bg-[color:var(--surface-elevated)] px-3 py-3"
+              data-testid="repeat-end-count"
+            >
+              <span className="text-[13px] text-[color:var(--foreground-secondary)]">
+                {label("event.repeatEnd.endsAt")}
+              </span>
+              <div className="flex shrink-0 items-stretch overflow-hidden rounded-lg bg-[color:var(--event-pill-bg)]">
+                <button
+                  type="button"
+                  className="min-w-[40px] px-3 py-2 text-[17px] leading-none disabled:opacity-40"
+                  aria-label={t("event.repeatEnd.minus")}
+                  disabled={repeatCount <= 1}
+                  onClick={() => setRepeatCount((c) => Math.max(1, c - 1))}
+                >
+                  −
+                </button>
+                <div className="flex min-w-[4.5rem] items-center justify-center border-x border-[color:var(--separator)] px-2 text-[15px]">
+                  {repeatCount === 1
+                    ? t("event.repeatEnd.timesOne")
+                    : t("event.repeatEnd.times", { n: repeatCount })}
+                </div>
+                <button
+                  type="button"
+                  className="min-w-[40px] px-3 py-2 text-[17px] leading-none"
+                  aria-label={t("event.repeatEnd.plus")}
+                  onClick={() => setRepeatCount((c) => c + 1)}
+                >
+                  +
+                </button>
+              </div>
+            </div>
+          ) : null}
+
+          {repeatEnd === "untilDate" ? (
+            <div
+              className="mb-3 rounded-xl bg-[color:var(--surface-elevated)] p-3"
+              data-testid="repeat-end-date"
+            >
+              <div className="mb-2 text-[13px] text-[color:var(--foreground-secondary)]">
+                {label("event.repeatEnd.endDate")}
+              </div>
+              <div
+                className={
+                  locale === "vi"
+                    ? "grid grid-cols-[minmax(0,0.92fr)_minmax(0,1.58fr)_minmax(0,1.70fr)] gap-1"
+                    : "grid grid-cols-[minmax(0,1.45fr)_minmax(0,1.05fr)_minmax(0,0.85fr)] gap-1.5"
+                }
+                data-testid="repeat-end-date-picker"
+              >
+                {locale === "vi" ? (
+                  <>
+                    <select
+                      className={dateSelectClass}
+                      value={untilDay}
+                      aria-label="until-day"
+                      onChange={(e) => setUntilDay(Number(e.target.value))}
+                    >
+                      {untilDayOptions.map((opt) => (
+                        <option key={opt.day} value={opt.day}>
+                          {opt.label}
+                        </option>
+                      ))}
+                    </select>
+                    <select
+                      className={dateSelectClass}
+                      value={encodeMonthValue(untilMonth, untilIsLeapMonth)}
+                      aria-label="until-month"
+                      onChange={(e) => onUntilMonthChange(e.target.value)}
+                    >
+                      {untilMonthOptions.map((opt) => (
+                        <option key={opt.value} value={opt.value}>
+                          {opt.label}
+                        </option>
+                      ))}
+                    </select>
+                    <select
+                      className={dateSelectClass}
+                      value={untilYear}
+                      aria-label="until-year"
+                      onChange={(e) => onUntilYearChange(Number(e.target.value))}
+                    >
+                      {untilYearOptions.map((opt) => (
+                        <option key={opt.year} value={opt.year}>
+                          {opt.label}
+                        </option>
+                      ))}
+                    </select>
+                  </>
+                ) : (
+                  <>
+                    <select
+                      className={dateSelectClass}
+                      value={untilYear}
+                      aria-label="until-year"
+                      onChange={(e) => onUntilYearChange(Number(e.target.value))}
+                    >
+                      {untilYearOptions.map((opt) => (
+                        <option key={opt.year} value={opt.year}>
+                          {opt.label}
+                        </option>
+                      ))}
+                    </select>
+                    <select
+                      className={dateSelectClass}
+                      value={encodeMonthValue(untilMonth, untilIsLeapMonth)}
+                      aria-label="until-month"
+                      onChange={(e) => onUntilMonthChange(e.target.value)}
+                    >
+                      {untilMonthOptions.map((opt) => (
+                        <option key={opt.value} value={opt.value}>
+                          {opt.label}
+                        </option>
+                      ))}
+                    </select>
+                    <select
+                      className={dateSelectClass}
+                      value={untilDay}
+                      aria-label="until-day"
+                      onChange={(e) => setUntilDay(Number(e.target.value))}
+                    >
+                      {untilDayOptions.map((opt) => (
+                        <option key={opt.day} value={opt.day}>
+                          {opt.label}
+                        </option>
+                      ))}
+                    </select>
+                  </>
+                )}
+              </div>
+              {untilGregorianHint ? (
+                <div className="mt-2 text-[12px] leading-snug text-[color:var(--foreground-secondary)]">
+                  {untilGregorianHint}
+                </div>
+              ) : null}
+            </div>
+          ) : null}
+        </>
+      ) : null}
 
       {specialVisible && (
         <div className="mb-3 rounded-xl bg-[color:var(--surface-elevated)] p-3">

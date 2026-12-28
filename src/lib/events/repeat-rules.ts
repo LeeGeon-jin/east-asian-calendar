@@ -295,10 +295,13 @@ export function expandMonthlyFromStart(
  * event's chosen traditional date (not from "today").
  *
  * - none → that single Gregorian date
- * - yearlyTraditional → traditional years [Y, Y+years-1] (years occurrences of the year cycle)
+ * - yearlyTraditional → traditional years [Y, Y+years-1]
  * - monthlyTraditional → every traditional month slot in [start, start+years)
+ *
+ * Prefer `expandSystemSyncOccurrences` from `repeat-end.ts` when end-repeat
+ * fields may be set; this unbound helper remains for the never path and tests.
  */
-export function expandSystemSyncOccurrences(
+export function expandSystemSyncOccurrencesUnbounded(
   input: {
     traditional: TraditionalDate;
     repeat: "none" | "yearlyTraditional" | "monthlyTraditional";
@@ -351,3 +354,7 @@ export function expandSystemSyncOccurrences(
     input.missingDay30 ?? "advance29",
   );
 }
+
+/** @deprecated Use the end-aware export from repeat-end.ts */
+export const expandSystemSyncOccurrences =
+  expandSystemSyncOccurrencesUnbounded;

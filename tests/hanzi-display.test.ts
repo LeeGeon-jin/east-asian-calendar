@@ -719,6 +719,7 @@ describe("Vietnamese date spacing", () => {
           gregorianDate: "2026-12-26",
           allDay: true,
           repeat: "none",
+          repeatEnd: "never",
           reminderMinutes: null,
           missingDay30: "advance29",
           leapMonthRegular: "regularOnly",
@@ -801,6 +802,25 @@ describe("Event form side-by-side labels", () => {
       "Lặp lại · 立吏",
     );
     expect(
+      formatEventFormLabel(
+        "event.repeatEnd",
+        "Kết thúc lặp lại",
+        "vi",
+        true,
+      ),
+    ).toBe("Kết thúc lặp lại · 結束立吏");
+    expect(
+      formatEventFormLabel("event.repeatEnd.endsAt", "Kết thúc tại", "vi", true),
+    ).toBe("Kết thúc tại · 結束在");
+    expect(
+      formatEventFormLabel(
+        "event.repeatEnd.endDate",
+        "Ngày kết thúc",
+        "vi",
+        true,
+      ),
+    ).toBe("Ngày kết thúc · 𣈜結束");
+    expect(
       formatEventFormLabel("event.reminder", "Nhắc nhở", "vi", true),
     ).toBe("Nhắc nhở · 𢩮𠲤");
     expect(formatEventFormLabel("event.notes", "Ghi chú", "vi", true)).toBe(
@@ -859,6 +879,15 @@ describe("Event form side-by-side labels", () => {
     expect(formatEventFormLabel("event.repeat", "반복", "ko", true)).toBe(
       "반복 · 反復",
     );
+    expect(
+      formatEventFormLabel("event.repeatEnd", "반복 종료", "ko", true),
+    ).toBe("반복 종료 · 反復 終了");
+    expect(formatEventFormLabel("event.repeatEnd.endsAt", "종료", "ko", true)).toBe(
+      "종료 · 終了",
+    );
+    expect(
+      formatEventFormLabel("event.repeatEnd.endDate", "종료 날짜", "ko", true),
+    ).toBe("종료 날짜 · 終了 날짜");
     expect(formatEventFormLabel("event.notes", "기록", "ko", true)).toBe(
       "기록 · 記錄",
     );

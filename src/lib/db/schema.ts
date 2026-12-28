@@ -19,6 +19,18 @@ export const UserEventSchema = z.object({
   startTime: z.string().optional(),
   endTime: z.string().optional(),
   repeat: z.enum(["none", "yearlyTraditional", "monthlyTraditional"]).default("none"),
+  /**
+   * When the event repeats: never (default) / after N occurrences / on a
+   * traditional end date. Missing on old rows / backups → never.
+   */
+  repeatEnd: z.enum(["never", "count", "untilDate"]).default("never"),
+  /** Total occurrences including the start date; used when repeatEnd === "count". */
+  repeatCount: z.number().int().min(1).default(1).optional(),
+  /** Inclusive traditional end date; used when repeatEnd === "untilDate". */
+  repeatUntilYear: z.number().int().optional(),
+  repeatUntilMonth: z.number().int().min(1).max(12).optional(),
+  repeatUntilDay: z.number().int().min(1).max(30).optional(),
+  repeatUntilIsLeapMonth: z.boolean().default(false).optional(),
   /** Minutes before start; null = none. All-day 09:00 presets use offsets vs local midnight (see reminders.ts). */
   reminderMinutes: z.number().int().nullable().optional(),
   missingDay30: z.enum(["advance29", "defer1", "skip"]).default("advance29"),
