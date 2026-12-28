@@ -101,7 +101,7 @@ const vi: Record<MessageKey, string> = {
   "about.license": "Giấy phép",
   "about.credits": "Cảm ơn",
   "about.credits.images": "Ảnh lễ hội",
-  "about.credits.font": "Phông chữ tập con chữ Nôm kèm theo",
+  "about.credits.font": "Kiểu chữ Nôm",
   "about.credits.libraries": "Gói nguồn mở",
 
   "event.title": "Tiêu đề",

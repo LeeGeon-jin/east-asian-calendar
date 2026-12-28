@@ -103,7 +103,7 @@ export function AboutPanel({ onBack }: { onBack: () => void }) {
         </details>
 
         <div className="border-t border-[color:var(--separator)] py-3 text-[15px]">
-          <div>{t("about.credits.font")}</div>
+          <div className={nomClass}>{label("about.credits.font")}</div>
           <div className="mt-1 text-[12px] leading-snug text-[color:var(--foreground-secondary)]">
             {NOM_FONT_CREDIT}
           </div>

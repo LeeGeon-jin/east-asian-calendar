@@ -101,7 +101,7 @@ const ko: Record<MessageKey, string> = {
   "about.license": "이용 허락",
   "about.credits": "감사의 글",
   "about.credits.images": "명절 그림",
-  "about.credits.font": "함께 실은 남자 부분집합 글꼴",
+  "about.credits.font": "남자 글꼴",
   "about.credits.libraries": "공개 부품",
 
   "event.title": "제목",

@@ -754,6 +754,8 @@ const UI_LABEL_SIDE: Partial<
     "about.license": "利用 許諾",
     // 감사 is Sino-Korean 感謝; keep native 의 글.
     "about.credits": "感謝의 글",
+    // 남자 alone is ambiguous; pair with 喃字 so the Nôm font label is clear.
+    "about.credits.font": "喃字 글꼴",
     "archive.title": "記錄 保管 내보내기",
     "archive.from": "始作",
     "archive.to": "終了",

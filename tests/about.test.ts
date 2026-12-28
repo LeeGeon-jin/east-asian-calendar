@@ -209,11 +209,8 @@ describe("About i18n labels", () => {
     expect(t("zh-TW", "about.credits.font")).toBe("喃字字型");
     expect(t("en", "about.credits.font")).toBe("Nôm font");
     expect(t("ja", "about.credits.font")).toBe("喃字書体");
-    // Owner still deciding ko/vi font labels — leave unchanged for now.
-    expect(t("ko", "about.credits.font")).toBe("함께 실은 남자 부분집합 글꼴");
-    expect(t("vi", "about.credits.font")).toBe(
-      "Phông chữ tập con chữ Nôm kèm theo",
-    );
+    expect(t("ko", "about.credits.font")).toBe("남자 글꼴");
+    expect(t("vi", "about.credits.font")).toBe("Kiểu chữ Nôm");
 
     expect(t("en", "about.statement")).not.toMatch(/\bLunar\b/);
     expect(t("en", "about.statement")).not.toMatch(/stateless/i);
@@ -244,6 +241,9 @@ describe("About i18n labels", () => {
     expect(
       formatSettingsLabel("about.credits", "감사의 글", "ko", true),
     ).toBe("감사의 글 · 感謝의 글");
+    expect(
+      formatSettingsLabel("about.credits.font", "남자 글꼴", "ko", true),
+    ).toBe("남자 글꼴 · 喃字 글꼴");
 
     expect(
       formatSettingsLabel("settings.about", "Giới thiệu", "vi", true),
