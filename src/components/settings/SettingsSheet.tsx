@@ -295,7 +295,7 @@ export function SettingsSheet() {
               <Radio
                 key={sys}
                 checked={settings.calendarSystem === sys}
-                label={t(`settings.system.${sys}`)}
+                label={label(`settings.system.${sys}`)}
                 onChange={() => toggle("calendarSystem", sys)}
               />
             ))}

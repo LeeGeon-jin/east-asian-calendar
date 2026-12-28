@@ -928,6 +928,23 @@ describe("Settings sheet side-by-side labels", () => {
       ),
     ).toBe("기기 기본값 · 機器 基本값");
     expect(
+      formatSettingsLabel("settings.system.cn", "중국 (UTC+8)", "ko", true),
+    ).toBe("중국 (UTC+8) · 中國");
+    expect(
+      formatSettingsLabel("settings.system.vi", "월남 (UTC+7)", "ko", true),
+    ).toBe("월남 (UTC+7) · 越南");
+    expect(
+      formatSettingsLabel("settings.system.kr", "한국 (UTC+9)", "ko", true),
+    ).toBe("한국 (UTC+9) · 韓國");
+    expect(
+      formatSettingsLabel(
+        "settings.system.jp",
+        "일본 구력 (UTC+9)",
+        "ko",
+        true,
+      ),
+    ).toBe("일본 구력 (UTC+9) · 日本 舊曆");
+    expect(
       formatSettingsLabel(
         "settings.backup",
         "자료 보관 (.json)",
@@ -1213,6 +1230,38 @@ describe("Settings sheet side-by-side labels", () => {
     ).toBe("Mặc định thiết bị · 默定設備");
     expect(
       formatSettingsLabel(
+        "settings.system.cn",
+        "Trung Hoa (UTC+8)",
+        "vi",
+        true,
+      ),
+    ).toBe("Trung Hoa (UTC+8) · 中華");
+    expect(
+      formatSettingsLabel(
+        "settings.system.vi",
+        "Việt Nam (UTC+7)",
+        "vi",
+        true,
+      ),
+    ).toBe("Việt Nam (UTC+7) · 越南");
+    expect(
+      formatSettingsLabel(
+        "settings.system.kr",
+        "Hàn Quốc (UTC+9)",
+        "vi",
+        true,
+      ),
+    ).toBe("Hàn Quốc (UTC+9) · 韓國");
+    expect(
+      formatSettingsLabel(
+        "settings.system.jp",
+        "Nhật Bản lịch cũ (UTC+9)",
+        "vi",
+        true,
+      ),
+    ).toBe("Nhật Bản lịch cũ (UTC+9) · 日本曆舊");
+    expect(
+      formatSettingsLabel(
         "settings.backup",
         "Sao lưu dữ liệu (.json)",
         "vi",
@@ -1426,7 +1475,7 @@ describe("Settings sheet side-by-side labels", () => {
     ).toBe("North China · 北方");
   });
 
-  it("language.system and data buttons have no English side-by-side", () => {
+  it("language.system, calendar systems, and data buttons have no English side-by-side", () => {
     expect(
       formatSettingsLabel(
         "settings.language.system",
@@ -1435,6 +1484,28 @@ describe("Settings sheet side-by-side labels", () => {
         true,
       ),
     ).toBe("System default");
+    expect(
+      formatSettingsLabel("settings.system.cn", "Chinese (UTC+8)", "en", true),
+    ).toBe("Chinese (UTC+8)");
+    expect(
+      formatSettingsLabel(
+        "settings.system.vi",
+        "Vietnamese (UTC+7)",
+        "en",
+        true,
+      ),
+    ).toBe("Vietnamese (UTC+7)");
+    expect(
+      formatSettingsLabel("settings.system.kr", "Korean (UTC+9)", "en", true),
+    ).toBe("Korean (UTC+9)");
+    expect(
+      formatSettingsLabel(
+        "settings.system.jp",
+        "Japanese old calendar (UTC+9)",
+        "en",
+        true,
+      ),
+    ).toBe("Japanese old calendar (UTC+9)");
     expect(
       formatSettingsLabel("settings.backup", "Backup JSON", "en", true),
     ).toBe("Backup JSON");

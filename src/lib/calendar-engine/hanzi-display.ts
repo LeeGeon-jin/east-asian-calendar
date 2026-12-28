@@ -565,6 +565,10 @@ const UI_LABEL_SIDE: Partial<
     "settings.language.system": "默定設備", // Mặc định thiết bị
     "settings.theme": "色態交面", // Sắc thái giao diện
     "settings.calendarSystem": "系曆", // Hệ lịch
+    "settings.system.cn": "中華", // Trung Hoa — no UTC in side text
+    "settings.system.vi": "越南", // Việt Nam
+    "settings.system.kr": "韓國", // Hàn Quốc
+    "settings.system.jp": "日本曆舊", // Nhật Bản lịch cũ
     "settings.weekStart": "𣈜頭旬", // Ngày đầu tuần
     "settings.weekStart.monday": "次𠄩", // Thứ Hai
     "settings.weekStart.sunday": "主日", // Chủ Nhật
@@ -715,6 +719,10 @@ const UI_LABEL_SIDE: Partial<
     "settings.language.system": "機器 基本값",
     "settings.theme": "畫面 色調",
     "settings.calendarSystem": "曆法 體系",
+    "settings.system.cn": "中國",
+    "settings.system.vi": "越南",
+    "settings.system.kr": "韓國",
+    "settings.system.jp": "日本 舊曆",
     "settings.weekStart": "週 始作 曜日",
     "settings.weekStart.monday": "月曜日",
     "settings.weekStart.sunday": "日曜日",
