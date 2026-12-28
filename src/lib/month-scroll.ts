@@ -275,18 +275,24 @@ export function scrollDeltaToChild(
   return targetTop - scrollerTop;
 }
 
-/** Year window around `center` within 1900–2100. */
+/**
+ * Last year YearView can render. Traditional year 2100 runs into Gregorian 2101,
+ * which the engine rejects, so listing it would crash the view.
+ */
+export const YEAR_VIEW_MAX = TRADITIONAL_YEAR_MAX - 1;
+
+/** Year window around `center` within 1900–2099. */
 export function buildYearWindow(
   centerYear: number,
   before = 1,
   after = 1,
 ): number[] {
   const y = Math.min(
-    TRADITIONAL_YEAR_MAX,
+    YEAR_VIEW_MAX,
     Math.max(TRADITIONAL_YEAR_MIN, centerYear),
   );
   const start = Math.max(TRADITIONAL_YEAR_MIN, y - before);
-  const end = Math.min(TRADITIONAL_YEAR_MAX, y + after);
+  const end = Math.min(YEAR_VIEW_MAX, y + after);
   const out: number[] = [];
   for (let i = start; i <= end; i++) out.push(i);
   return out;
@@ -310,7 +316,7 @@ export function appendYears(years: number[], count: number): number[] {
   const added: number[] = [];
   for (let i = 1; i <= count; i++) {
     const y = last + i;
-    if (y > TRADITIONAL_YEAR_MAX) break;
+    if (y > YEAR_VIEW_MAX) break;
     added.push(y);
   }
   return added.length ? [...years, ...added] : years;

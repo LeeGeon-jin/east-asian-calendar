@@ -17,8 +17,14 @@ import {
   scrollDeltaToChild,
   traditionalMonthKey,
   yearViewScrollTarget,
+  YEAR_VIEW_MAX,
 } from "@/lib/month-scroll";
-import { TRADITIONAL_YEAR_MAX, TRADITIONAL_YEAR_MIN } from "@/lib/calendar-engine";
+import {
+  daysInTraditionalMonth,
+  monthsInTraditionalYear,
+  TRADITIONAL_YEAR_MAX,
+  TRADITIONAL_YEAR_MIN,
+} from "@/lib/calendar-engine";
 
 describe("month-scroll helpers", () => {
   it("round-trips traditional month keys", () => {
@@ -218,6 +224,23 @@ describe("bidirectional month / year windows", () => {
     expect(appendYears([TRADITIONAL_YEAR_MAX], 3)).toEqual([
       TRADITIONAL_YEAR_MAX,
     ]);
+  });
+
+  it("year view never lists 2100, which the engine cannot render in full", () => {
+    // Back from a 2099 month must not pull 2100 into the window.
+    expect(buildYearWindow(2099, 1, 1)).toEqual([2098, 2099]);
+    expect(appendYears([2097, 2098], 2)).toEqual([2097, 2098, 2099]);
+    const last = [2098, 2099];
+    expect(appendYears(last, 2)).toBe(last);
+    for (const system of ["cn", "jp", "kr", "vi"] as const) {
+      for (const year of [TRADITIONAL_YEAR_MIN, YEAR_VIEW_MAX]) {
+        for (const m of monthsInTraditionalYear(year, system)) {
+          expect(
+            daysInTraditionalMonth(year, m.month, m.isLeapMonth, system).length,
+          ).toBeGreaterThanOrEqual(29);
+        }
+      }
+    }
   });
 
   it("prepends and appends traditional months without duplicates", () => {
