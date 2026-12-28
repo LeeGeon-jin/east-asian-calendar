@@ -96,3 +96,49 @@ export function IconSettings(props: IconProps) {
     </svg>
   );
 }
+
+/** Envelope — author email contact. */
+export function IconMail(props: IconProps) {
+  return (
+    <svg {...iconProps({ size: 22, ...props })}>
+      <rect x="3" y="5" width="18" height="14" rx="2" />
+      <path d="M3 7l9 7 9-7" />
+    </svg>
+  );
+}
+
+/** GitHub mark — filled brand logo. */
+export function IconGitHub(props: IconProps) {
+  const { size = 22, className, ...rest } = props;
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      aria-hidden="true"
+      className={className}
+      {...rest}
+    >
+      <path d="M12 2C6.477 2 2 6.586 2 12.253c0 4.537 2.865 8.382 6.839 9.74.5.094.683-.223.683-.496 0-.245-.009-.894-.014-1.753-2.782.62-3.369-1.38-3.369-1.38-.455-1.187-1.11-1.504-1.11-1.504-.908-.638.069-.625.069-.625 1.004.073 1.532 1.06 1.532 1.06.892 1.57 2.341 1.116 2.91.854.091-.665.35-1.116.636-1.372-2.22-.26-4.555-1.143-4.555-5.087 0-1.124.39-2.043 1.029-2.764-.103-.26-.446-1.306.098-2.723 0 0 .84-.276 2.75 1.055A9.3 9.3 0 0 1 12 6.912a9.3 9.3 0 0 1 2.504.346c1.909-1.331 2.747-1.055 2.747-1.055.546 1.417.203 2.463.1 2.723.64.721 1.028 1.64 1.028 2.764 0 3.954-2.339 4.824-4.566 5.079.359.318.679.945.679 1.904 0 1.374-.012 2.482-.012 2.82 0 .276.18.595.688.494C19.138 20.63 22 16.787 22 12.253 22 6.586 17.523 2 12 2z" />
+    </svg>
+  );
+}
+
+/** LinkedIn mark — filled brand logo. */
+export function IconLinkedIn(props: IconProps) {
+  const { size = 22, className, ...rest } = props;
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      aria-hidden="true"
+      className={className}
+      {...rest}
+    >
+      <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z" />
+    </svg>
+  );
+}

@@ -606,6 +606,8 @@ const UI_LABEL_SIDE: Partial<
     "settings.about": "介紹",
     // tác giả=作者 (Wiktionary Sino-Vietnamese)
     "about.author": "作者",
+    // thư=書, điện tử=電子
+    "about.author.email": "書電子",
     "about.license": "紙法",
     // mã=碼, nguồn=源 (Wiktionary)
     "about.source": "碼源",
@@ -670,6 +672,7 @@ const UI_LABEL_SIDE: Partial<
     // Background image preset names intentionally have NO side-by-side mapping.
     "settings.about": "關於",
     "about.author": "作者",
+    "about.author.email": "電子郵件",
     "about.license": "授權",
     "about.source": "原始碼",
     "about.credits": "鳴謝",
@@ -759,6 +762,8 @@ const UI_LABEL_SIDE: Partial<
     "settings.about": "情報",
     // 저자=著者 (Wiktionary Sino-Korean)
     "about.author": "著者",
+    // 전자 우편=電子郵便
+    "about.author.email": "電子郵便",
     "about.license": "利用 許諾",
     "about.source": "原本",
     // 감사 is Sino-Korean 感謝; keep native 의 글.

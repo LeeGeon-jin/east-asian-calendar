@@ -13,6 +13,6 @@ Subset of **NomNaTong-Regular** (Vietnamese Nôm Preservation Foundation,
 - Rebuild: download NomNaTong-Regular from the v5.20 release, then run
   `python3 scripts/build-nom-subset.py --source /path/to/NomNaTong-Regular.ttf`
   (requires `fonttools` + `brotli`). Glyphs absent from NomNaTong but required
-  by `UI_LABEL_SIDE.vi` (currently `吤` U+5424, `碼` U+78BC) are scale-merged from
-  DroidSansFallback. Coverage is asserted by `tests/nom-font-glyphs.test.ts`
-  via `scripts/check-nom-glyphs.py`.
+  by `UI_LABEL_SIDE.vi` (currently `吤` U+5424, `碼` U+78BC, `電` U+96FB) are
+  scale-merged from DroidSansFallback. Coverage is asserted by
+  `tests/nom-font-glyphs.test.ts` via `scripts/check-nom-glyphs.py`.

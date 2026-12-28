@@ -99,6 +99,9 @@ const vi: Record<MessageKey, string> = {
   "about.statement":
     "Miễn phí, không quảng cáo. Sự kiện của bạn chỉ lưu trên máy. Trên một số máy, 「Đưa vào lịch máy」 chỉ chuyển tạm thời qua máy chủ, không lưu lại.",
   "about.author": "Tác giả",
+  "about.author.bio":
+    "Người yêu văn hóa truyền thống Đông Á, người tự làm phần mềm tin học, từ Xít Ni, Úc",
+  "about.author.email": "Thư điện tử",
   "about.license": "Giấy phép",
   "about.source": "Mã nguồn",
   "about.credits": "Cảm ơn",

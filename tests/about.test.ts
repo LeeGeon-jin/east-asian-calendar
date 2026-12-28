@@ -226,6 +226,32 @@ describe("About i18n labels", () => {
     expect(t("ko", "about.author")).toBe("저자");
     expect(t("vi", "about.author")).toBe("Tác giả");
 
+    expect(t("zh-CN", "about.author.bio")).toBe(
+      "东亚传统文化爱好者，IT独立开发者，来自澳洲悉尼",
+    );
+    expect(t("zh-TW", "about.author.bio")).toBe(
+      "東亞傳統文化愛好者，IT獨立開發者，來自澳洲雪梨",
+    );
+    expect(t("en", "about.author.bio")).toBe(
+      "Enthusiast of East Asian traditional culture, independent IT developer, from Sydney, Australia",
+    );
+    expect(t("ja", "about.author.bio")).toBe(
+      "東亜伝統文化の愛好者、独力の情報技術開発者、豪州の悉尼出身",
+    );
+    expect(t("ko", "about.author.bio")).toBe(
+      "동아시아 전통문화 애호가, 홀로 하는 정보기술 개발자, 호주 시드니 출신",
+    );
+    expect(t("vi", "about.author.bio")).toBe(
+      "Người yêu văn hóa truyền thống Đông Á, người tự làm phần mềm tin học, từ Xít Ni, Úc",
+    );
+
+    expect(t("zh-CN", "about.author.email")).toBe("电子邮件");
+    expect(t("zh-TW", "about.author.email")).toBe("電子郵件");
+    expect(t("en", "about.author.email")).toBe("Email");
+    expect(t("ja", "about.author.email")).toBe("電子郵便");
+    expect(t("ko", "about.author.email")).toBe("전자 우편");
+    expect(t("vi", "about.author.email")).toBe("Thư điện tử");
+
     expect(t("en", "about.statement")).not.toMatch(/\bLunar\b/);
     expect(t("en", "about.statement")).not.toMatch(/stateless/i);
     expect(t("ja", "about.statement")).not.toMatch(/サーバー|無状態/);
@@ -233,10 +259,16 @@ describe("About i18n labels", () => {
     expect(t("ja", "about.license")).not.toMatch(/ライセンス|License/i);
     expect(t("ja", "about.source")).not.toMatch(/[ァ-ヺー]|ソース|コード/);
     expect(t("ja", "about.author")).not.toMatch(/[ァ-ヺー]|オーサー|Author/i);
+    expect(t("ja", "about.author.bio")).not.toMatch(/[ァ-ヺーA-Za-z]/);
+    expect(t("ja", "about.author.email")).not.toMatch(/[ァ-ヺー]|メール|Email/i);
     expect(t("ko", "about.license")).not.toMatch(/라이선스|License/i);
     expect(t("ko", "about.source")).not.toMatch(/[A-Za-z]|소스|코드/);
     expect(t("ko", "about.author")).not.toMatch(/[A-Za-z]|오서|어써|Author/i);
+    expect(t("ko", "about.author.bio")).not.toMatch(/[A-Za-z]|아이티|IT/);
+    expect(t("ko", "about.author.email")).not.toMatch(/[A-Za-z]|이메일|메일/);
     expect(t("vi", "about.author")).not.toMatch(/author|Author/i);
+    expect(t("vi", "about.author.bio")).not.toMatch(/\b(IT|Sydney|Australia|developer)\b/i);
+    expect(t("vi", "about.author.email")).not.toMatch(/\bemail\b/i);
     expect(t("vi", "about.credits.libraries")).not.toMatch(/library|Library/i);
   });
 
@@ -246,6 +278,9 @@ describe("About i18n labels", () => {
     );
     expect(formatSettingsLabel("about.author", "Author", "en", true)).toBe(
       "Author · 作者",
+    );
+    expect(formatSettingsLabel("about.author.email", "Email", "en", true)).toBe(
+      "Email · 電子郵件",
     );
     expect(formatSettingsLabel("about.license", "License", "en", true)).toBe(
       "License · 授權",
@@ -263,6 +298,9 @@ describe("About i18n labels", () => {
     expect(formatSettingsLabel("about.author", "저자", "ko", true)).toBe(
       "저자 · 著者",
     );
+    expect(
+      formatSettingsLabel("about.author.email", "전자 우편", "ko", true),
+    ).toBe("전자 우편 · 電子郵便");
     expect(formatSettingsLabel("about.license", "이용 허락", "ko", true)).toBe(
       "이용 허락 · 利用 許諾",
     );
@@ -282,6 +320,9 @@ describe("About i18n labels", () => {
     expect(formatSettingsLabel("about.author", "Tác giả", "vi", true)).toBe(
       "Tác giả · 作者",
     );
+    expect(
+      formatSettingsLabel("about.author.email", "Thư điện tử", "vi", true),
+    ).toBe("Thư điện tử · 書電子");
     expect(formatSettingsLabel("about.license", "Giấy phép", "vi", true)).toBe(
       "Giấy phép · 紙法",
     );
@@ -320,26 +361,39 @@ describe("About i18n labels", () => {
     expect(aboutPanel).toContain("APP_AUTHOR");
     expect(aboutPanel).toContain("APP_COPYRIGHT");
     expect(aboutPanel).toContain('label("about.author")');
+    expect(aboutPanel).toContain('t("about.author.bio")');
+    expect(aboutPanel).not.toContain('label("about.author.bio")');
+    expect(aboutPanel).toContain(
+      "mt-1 text-[12px] leading-snug text-[color:var(--foreground-secondary)]",
+    );
     expect(aboutPanel).not.toMatch(/All rights reserved/i);
     expect(aboutPanel).not.toMatch(/保留所有权利|版權所有|無断転載|판권|bản quyền/i);
 
     const statementIdx = aboutPanel.indexOf('t("about.statement")');
     const authorIdx = aboutPanel.indexOf('label("about.author")');
+    const bioIdx = aboutPanel.indexOf('t("about.author.bio")');
+    const emailIdx = aboutPanel.indexOf("mailto:${APP_AUTHOR_EMAIL}");
     const licenseIdx = aboutPanel.indexOf('label("about.license")');
     const copyrightIdx = aboutPanel.indexOf("{APP_COPYRIGHT}");
     expect(statementIdx).toBeGreaterThan(-1);
     expect(authorIdx).toBeGreaterThan(statementIdx);
+    expect(bioIdx).toBeGreaterThan(authorIdx);
+    expect(emailIdx).toBeGreaterThan(bioIdx);
     expect(licenseIdx).toBeGreaterThan(authorIdx);
     expect(copyrightIdx).toBeGreaterThan(licenseIdx);
   });
 
-  it("lists author contact links under the name without new i18n labels", () => {
+  it("shows author contact icons under the bio without visible link text", () => {
     const aboutPanel = readFileSync(
       resolve(__dirname, "../src/components/settings/AboutPanel.tsx"),
       "utf8",
     );
     const credits = readFileSync(
       resolve(__dirname, "../src/lib/about/credits.ts"),
+      "utf8",
+    );
+    const icons = readFileSync(
+      resolve(__dirname, "../src/components/chrome/icons.tsx"),
       "utf8",
     );
     expect(credits).toContain(
@@ -352,28 +406,34 @@ describe("About i18n labels", () => {
       '"https://www.linkedin.com/in/qianchen-li-bb2612169"',
     );
 
-    expect(aboutPanel).toContain("APP_AUTHOR_EMAIL");
+    expect(aboutPanel).toContain("IconMail");
+    expect(aboutPanel).toContain("IconGitHub");
+    expect(aboutPanel).toContain("IconLinkedIn");
     expect(aboutPanel).toContain("mailto:${APP_AUTHOR_EMAIL}");
-    expect(aboutPanel).toContain("break-all");
     expect(aboutPanel).toContain("APP_AUTHOR_GITHUB_URL");
     expect(aboutPanel).toContain("APP_AUTHOR_LINKEDIN_URL");
+    expect(aboutPanel).toContain('label("about.author.email")');
     expect(aboutPanel).toMatch(/aria-label="GitHub"/);
     expect(aboutPanel).toMatch(/aria-label="LinkedIn"/);
-    expect(aboutPanel).toMatch(/>\s*GitHub\s*</);
-    expect(aboutPanel).toMatch(/>\s*LinkedIn\s*</);
+    expect(aboutPanel).not.toContain("break-all");
+    expect(aboutPanel).not.toMatch(/>\s*GitHub\s*</);
+    expect(aboutPanel).not.toMatch(/>\s*LinkedIn\s*</);
+    expect(aboutPanel).not.toContain("liqianchen1211@hotmail.com");
+    expect(icons).toContain("export function IconMail");
+    expect(icons).toContain("export function IconGitHub");
+    expect(icons).toContain("export function IconLinkedIn");
 
-    const nameIdx = aboutPanel.indexOf("{APP_AUTHOR}");
+    const bioIdx = aboutPanel.indexOf('t("about.author.bio")');
     const emailIdx = aboutPanel.indexOf("mailto:${APP_AUTHOR_EMAIL}");
     const githubIdx = aboutPanel.indexOf("href={APP_AUTHOR_GITHUB_URL}");
     const linkedinIdx = aboutPanel.indexOf("href={APP_AUTHOR_LINKEDIN_URL}");
     const licenseIdx = aboutPanel.indexOf('label("about.license")');
-    expect(nameIdx).toBeGreaterThan(-1);
-    expect(emailIdx).toBeGreaterThan(nameIdx);
+    expect(bioIdx).toBeGreaterThan(-1);
+    expect(emailIdx).toBeGreaterThan(bioIdx);
     expect(githubIdx).toBeGreaterThan(emailIdx);
     expect(linkedinIdx).toBeGreaterThan(githubIdx);
     expect(licenseIdx).toBeGreaterThan(linkedinIdx);
 
-    // Web profile links open like the source-code row; mailto does not.
     const githubBlock = aboutPanel.slice(githubIdx, linkedinIdx);
     const linkedinBlock = aboutPanel.slice(linkedinIdx, licenseIdx);
     const emailBlock = aboutPanel.slice(emailIdx, githubIdx);
