@@ -332,4 +332,55 @@ describe("About i18n labels", () => {
     expect(licenseIdx).toBeGreaterThan(authorIdx);
     expect(copyrightIdx).toBeGreaterThan(licenseIdx);
   });
+
+  it("lists author contact links under the name without new i18n labels", () => {
+    const aboutPanel = readFileSync(
+      resolve(__dirname, "../src/components/settings/AboutPanel.tsx"),
+      "utf8",
+    );
+    const credits = readFileSync(
+      resolve(__dirname, "../src/lib/about/credits.ts"),
+      "utf8",
+    );
+    expect(credits).toContain(
+      'APP_AUTHOR_EMAIL = "liqianchen1211@hotmail.com"',
+    );
+    expect(credits).toContain(
+      'APP_AUTHOR_GITHUB_URL = "https://github.com/LeeGeon-jin"',
+    );
+    expect(credits).toContain(
+      '"https://www.linkedin.com/in/qianchen-li-bb2612169"',
+    );
+
+    expect(aboutPanel).toContain("APP_AUTHOR_EMAIL");
+    expect(aboutPanel).toContain("mailto:${APP_AUTHOR_EMAIL}");
+    expect(aboutPanel).toContain("break-all");
+    expect(aboutPanel).toContain("APP_AUTHOR_GITHUB_URL");
+    expect(aboutPanel).toContain("APP_AUTHOR_LINKEDIN_URL");
+    expect(aboutPanel).toMatch(/aria-label="GitHub"/);
+    expect(aboutPanel).toMatch(/aria-label="LinkedIn"/);
+    expect(aboutPanel).toMatch(/>\s*GitHub\s*</);
+    expect(aboutPanel).toMatch(/>\s*LinkedIn\s*</);
+
+    const nameIdx = aboutPanel.indexOf("{APP_AUTHOR}");
+    const emailIdx = aboutPanel.indexOf("mailto:${APP_AUTHOR_EMAIL}");
+    const githubIdx = aboutPanel.indexOf("href={APP_AUTHOR_GITHUB_URL}");
+    const linkedinIdx = aboutPanel.indexOf("href={APP_AUTHOR_LINKEDIN_URL}");
+    const licenseIdx = aboutPanel.indexOf('label("about.license")');
+    expect(nameIdx).toBeGreaterThan(-1);
+    expect(emailIdx).toBeGreaterThan(nameIdx);
+    expect(githubIdx).toBeGreaterThan(emailIdx);
+    expect(linkedinIdx).toBeGreaterThan(githubIdx);
+    expect(licenseIdx).toBeGreaterThan(linkedinIdx);
+
+    // Web profile links open like the source-code row; mailto does not.
+    const githubBlock = aboutPanel.slice(githubIdx, linkedinIdx);
+    const linkedinBlock = aboutPanel.slice(linkedinIdx, licenseIdx);
+    const emailBlock = aboutPanel.slice(emailIdx, githubIdx);
+    expect(githubBlock).toContain('target="_blank"');
+    expect(githubBlock).toContain('rel="noopener noreferrer"');
+    expect(linkedinBlock).toContain('target="_blank"');
+    expect(linkedinBlock).toContain('rel="noopener noreferrer"');
+    expect(emailBlock).not.toContain('target="_blank"');
+  });
 });

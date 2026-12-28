@@ -3,6 +3,9 @@
 import { useApp } from "@/app/providers";
 import {
   APP_AUTHOR,
+  APP_AUTHOR_EMAIL,
+  APP_AUTHOR_GITHUB_URL,
+  APP_AUTHOR_LINKEDIN_URL,
   APP_COPYRIGHT,
   APP_LICENSE_ID,
   APP_VERSION,
@@ -15,6 +18,9 @@ import type { MessageKey } from "@/i18n/messages/en";
 
 const DEPENDENCY_CREDITS = collectDependencyCredits();
 const SOURCE_REPO_URL = "https://github.com/LeeGeon-jin/east-asian-calendar";
+
+const authorLinkClass =
+  "flex w-full items-center justify-between gap-3 border-t border-[color:var(--separator)] py-3 text-left text-[15px] text-[color:var(--accent)]";
 
 export function AboutPanel({ onBack }: { onBack: () => void }) {
   const { t, locale, settings, appName } = useApp();
@@ -70,6 +76,55 @@ export function AboutPanel({ onBack }: { onBack: () => void }) {
         <div className="border-t border-[color:var(--separator)] py-3 text-[15px]">
           {APP_AUTHOR}
         </div>
+        <a
+          href={`mailto:${APP_AUTHOR_EMAIL}`}
+          className={authorLinkClass}
+          aria-label={APP_AUTHOR_EMAIL}
+        >
+          <span className="min-w-0 flex-1 leading-snug break-all">
+            {APP_AUTHOR_EMAIL}
+          </span>
+          <span
+            aria-hidden="true"
+            className="shrink-0 text-[color:var(--foreground-secondary)]"
+          >
+            ›
+          </span>
+        </a>
+        <a
+          href={APP_AUTHOR_GITHUB_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={authorLinkClass}
+          aria-label="GitHub"
+        >
+          <span className="min-w-0 flex-1 leading-snug break-words">
+            GitHub
+          </span>
+          <span
+            aria-hidden="true"
+            className="shrink-0 text-[color:var(--foreground-secondary)]"
+          >
+            ›
+          </span>
+        </a>
+        <a
+          href={APP_AUTHOR_LINKEDIN_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={authorLinkClass}
+          aria-label="LinkedIn"
+        >
+          <span className="min-w-0 flex-1 leading-snug break-words">
+            LinkedIn
+          </span>
+          <span
+            aria-hidden="true"
+            className="shrink-0 text-[color:var(--foreground-secondary)]"
+          >
+            ›
+          </span>
+        </a>
       </section>
 
       <section className="mb-5 overflow-hidden rounded-2xl bg-[color:var(--surface-elevated)] px-4 py-2">

@@ -30,6 +30,12 @@ export const APP_LICENSE_ID: string = packageJson.license;
 /** Display name for the About author row (all locales). */
 export const APP_AUTHOR = "LeeGeon-jin";
 
+/** Author contact links shown under the name on About. */
+export const APP_AUTHOR_EMAIL = "liqianchen1211@hotmail.com";
+export const APP_AUTHOR_GITHUB_URL = "https://github.com/LeeGeon-jin";
+export const APP_AUTHOR_LINKEDIN_URL =
+  "https://www.linkedin.com/in/qianchen-li-bb2612169";
+
 /** Copyright line shown at the bottom of About (no “all rights reserved”). */
 export const APP_COPYRIGHT = `© 2026 ${APP_AUTHOR}`;
 
