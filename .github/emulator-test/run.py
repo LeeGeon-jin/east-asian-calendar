@@ -301,6 +301,9 @@ def s12_links_and_back():
     say(has()); r = []
     for _ in range(2): sh("input keyevent BACK"); time.sleep(1.5); r.append(has())
     check("back: about -> settings -> calendar", '"about":false,"sheet":true' in r[0] and '"sheet":false' in r[1], r)
+    hist = "return !!document.getElementById('settings-historical-calendar-panel')"
+    p.click(SETTINGS); p.js("document.querySelector('#settings-historical-calendar-entry button').click()"); time.sleep(1); a = p.js(hist); shot("20b-historical"); sh("input keyevent BACK"); time.sleep(1.5)
+    check("back: calendar rules -> settings", a and not p.js(hist) and '"sheet":true' in has()); sh("input keyevent BACK"); time.sleep(1.5)
     sh("input keyevent BACK"); time.sleep(1.5); shot("21-year"); sh("input keyevent BACK"); time.sleep(2); check("back from the year view leaves the app", PKG not in focus().split("\n")[0], focus())
 
 def s13_dark():
