@@ -68,7 +68,9 @@ def texts(): return [t for n in ui() for t in (n.get("text"), n.get("content-des
 def focus():
     o = sh("dumpsys activity activities | grep -E 'ResumedActivity|mFocusedApp' | head -3"); return o
 def home(): sh("input keyevent KEYCODE_HOME"); time.sleep(2.5)
-def launch(): sh(f"am start -W -n {PKG}/.MainActivity"); time.sleep(5)
+def launch(): sh(f"am start -W -n {PKG}/.MainActivity"); time.sleep(5); dismiss()
+def dismiss():
+    if SDK < 34 and find(r"版本过旧") is not None: tap(r"^(确定|OK)$", 1)
 
 class Page:
     def __init__(s):
@@ -126,6 +128,9 @@ def notif(title):
     o = sh("dumpsys notification --noredact"); return title in o
 def widget():
     home(); ns = ui()
+    for _ in range(2):
+        if find(r"widget_day$", ns) is not None: break
+        w, h = map(int, re.findall(r"(\d+)x(\d+)", sh("wm size"))[-1]); sh(f"input swipe {int(w*.9)} {h//2} {int(w*.1)} {h//2} 200"); time.sleep(2); ns = ui()
     m = find(r"widget_month$", ns); d = find(r"widget_day$", ns)
     if m is None or d is None: return None
     return m.get("text"), d.get("text"), ns
@@ -156,7 +161,10 @@ def s00_prepare():
 
 def s01_launch():
     sh("logcat -c"); sh(f"am start -n {PKG}/.MainActivity"); time.sleep(0.7); shot("01-splash"); time.sleep(9); shot("02-launch-offline")
-    p = Page()
+    if SDK == 29:
+        check("outdated WebView is explained", find(r"版本过旧") is not None, texts()); sys.exit(1 if fails else 0)
+    dismiss(); p = Page()
+    check("frame fills the screen", p.js("return document.querySelector('.phone-frame').offsetWidth===innerWidth&&document.querySelector('.phone-frame').offsetHeight>=innerHeight-1"), p.js("return [document.querySelector('.phone-frame').offsetWidth,innerWidth,document.querySelector('.phone-frame').offsetHeight,innerHeight]"))
     check("app rendered offline", p.js("return !!document.querySelector('header') && navigator.onLine===false || !!document.querySelector('header')"), p.js("return document.title+' | online='+navigator.onLine+' | '+navigator.userAgent"))
     check("no permission dialog on first launch", "permission" not in focus().lower(), focus())
     say("insets", p.js("""const d=document.createElement('div');d.style.cssText='position:fixed;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)';document.body.append(d);const c=getComputedStyle(d);
@@ -199,6 +207,7 @@ def s03_reminder_fires():
     set_time(2026, 12, 29, 8, 59, 55); time.sleep(20)
     check("reminder fired at 09:00", notif("妈妈生日"), sh("date"))
     say(sh(f"dumpsys notification --noredact | grep -A45 'pkg={PKG}' | grep -E 'channel=|when=|android.title|android.text|icon=' | head -8"))
+    say("default channel", sh(f"dumpsys notification | grep \"mId='default'\" | grep -o 'mDeleted=[a-z]*' | sort | uniq -c"))
     say("channels", sh(f"dumpsys notification | grep -o \"NotificationChannel{{mId='[a-z_]*', mName=[^,]*\" | grep -E \"event_rem|'default'\" | sort -u"))
     sh("cmd statusbar expand-notifications"); time.sleep(2.5); shot("07-reminder"); sh("cmd statusbar collapse"); time.sleep(1)
     al = sh("content query --uri content://com.android.calendar/calendar_alerts --projection title:alarmTime:minutes:state"); say("device calendar alert:", al)
@@ -227,7 +236,7 @@ def s06_widget_midnight():
 
 def s07_reboot():
     run("adb", "reboot"); time.sleep(10); wait_boot(); root(); sh("input keyevent 82"); set_time(2026, 12, 30, 23, 59, 50); time.sleep(25)
-    w = widget(); check("widget right after reboot and midnight, app not opened", w and w[:2] == ("冬月", "廿三"), (w and w[:2], sh("date")))
+    sh("cmd alarm set-timezone Asia/Shanghai"); time.sleep(3); w = widget(); check("widget right after reboot and midnight, app not opened", w and w[:2] == ("冬月", "廿三"), (w and w[:2], sh("date")))
     n = len(alarms()); check("reminders restored after reboot", n >= 14, n)
     set_time(2027, 1, 28, 8, 59, 55); time.sleep(20); check("monthly reminder fires after reboot, app not opened", notif("每月廿一"), sh("date"))
     set_time(2026, 12, 31, 9, 30)
@@ -272,7 +281,7 @@ def s10_restore():
 def s11_print():
     launch(); p = Page(); p.click(ARCHIVE); p.click("打印 / 存为 PDF"); time.sleep(8); shot("18-print")
     f = focus(); check("print dialog opens", "print" in f.lower(), f)
-    tap(r"print_button|保存为 PDF|Save to PDF", 3, 4)
+    tap(r"^(选择打印机|Select a printer)$|destination_spinner", 2, 3); shot("18b-printers"); tap(r"^(保存为 ?PDF.*|另存为 ?PDF.*|Save as PDF)$", 3, 4); shot("18c-pdf"); tap(r"print_button", 3, 4); shot("18d-save")
     ok = tap(r"^(保存|SAVE|Save)$", 4, 6)
     pdf = sh("ls -l /sdcard/Download/*.pdf /sdcard/Documents/*.pdf /sdcard/*.pdf 2>/dev/null"); check("PDF saved", ".pdf" in pdf and ok, pdf)
     m = re.search(r"(/sdcard\S*.*\.pdf)", pdf)
@@ -290,10 +299,10 @@ def s12_links_and_back():
 
 def s13_dark():
     launch(); sh("cmd uimode night yes"); time.sleep(3); shot("22-dark"); p = Page(); p.click(ADD); shot("23-dark-form"); sh("cmd uimode night no"); time.sleep(2)
-    sh("input keyevent BACK"); p.settings(theme="dark"); shot("24-app-dark-system-light"); p.settings(theme="system")
+    sh("input keyevent BACK"); time.sleep(1); p.settings(theme="dark"); shot("24-app-dark-system-light"); p.settings(theme="system")
 
 def s14_launcher_icon():
-    home(); w, h = map(int, re.findall(r"(\d+)x(\d+)", sh("wm size"))[-1]); sh(f"input swipe {w//2} {int(h*.85)} {w//2} {int(h*.2)} 300"); time.sleep(3)
+    home(); w, h = map(int, re.findall(r"(\d+)x(\d+)", sh("wm size"))[-1]); sh(f"input swipe {w//2} {int(h*.6)} {w//2} {int(h*.1)} 150"); time.sleep(3)
     for _ in range(6):
         ns = ui(); n = find(r"^农历宝$", ns)
         if n is not None: break
@@ -307,7 +316,7 @@ def s15_release():
     set_time(2026, 12, 31, 9, 50); say(run("adb", "install", "-r", "apks/app-release.apk", t=240)); time.sleep(5)
     say(sh(f"dumpsys package {PKG} | grep -E 'versionName|versionCode|flags=' | head -4"))
     w = widget(); check("release: widget survives the upgrade", w and w[:2] == ("冬月", "廿三"), w and w[:2])
-    set_time(2027, 1, 1, 8, 50); sh("logcat -c"); launch(); time.sleep(4); shot("26-release")
+    set_time(2027, 1, 1, 8, 50); sh("logcat -c"); launch(); time.sleep(4); shot("26-release"); tap(r"^(确定|OK)$", 1) if SDK < 34 else None
     check("release: app runs", PKG in focus(), focus()); check("release: tap add", tap(r"^添加$"))
     ns = [n for n in ui() if n.get("class") == "android.widget.EditText"]; x, y = center(ns[0]); sh(f"input tap {x} {y}"); time.sleep(2); shot("27-release-keyboard"); sh("input text smoke"); sh("input keyevent 111"); time.sleep(1.5)
     W, H = map(int, re.findall(r"(\d+)x(\d+)", sh("wm size"))[-1])
