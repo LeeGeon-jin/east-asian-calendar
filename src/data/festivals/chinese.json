@@ -41,7 +41,7 @@
     "traditionalDay": 5,
     "color": "#0A84FF",
     "image": "/festivals/cn-yingcaishen.webp",
-    "imageCredit": "Daderot · CC0 · Wikimedia Commons",
+    "imageCredit": "Shizhao · CC BY-SA 3.0 · Wikimedia Commons",
     "system": "cn",
     "type": "festival",
     "isLeapMonth": false,
@@ -321,7 +321,7 @@
     "type": "festival",
     "isLeapMonth": false,
     "flags": {},
-    "imageCredit": "Huangdan2060 · Public domain · Wikimedia Commons"
+    "imageCredit": "上观新闻"
   },
   {
     "id": "cn-qixi",

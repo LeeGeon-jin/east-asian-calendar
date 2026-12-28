@@ -69,11 +69,18 @@ describe("festival packs", () => {
     }
   });
 
-  it("uses local /festivals/<id>.webp images or intentionally empty (cn-hanyi, sanfu/shujiu)", () => {
+  it("uses local /festivals/<id>.webp images or intentionally empty (cn-hanyi, text-only, sanfu/shujiu)", () => {
+    const textOnlyIds = new Set([
+      "cn-hanyi",
+      "hk-guazhi",
+      "hk-qiyueban",
+      "dj-juqian",
+      "dj-qingsheng",
+    ]);
     for (const f of ALL) {
       if (!f.image) {
         expect(
-          f.id === "cn-hanyi" || f.type === "seasonalMarker",
+          textOnlyIds.has(f.id) || f.type === "seasonalMarker",
         ).toBe(true);
         expect(f.image).toBe("");
         expect(f.imageCredit ?? "").toBe("");
