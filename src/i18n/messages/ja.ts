@@ -109,6 +109,11 @@ const ja: Record<MessageKey, string> = {
   "about.credits.font": "喃字書体",
   "about.credits.libraries": "公開の部品",
 
+  "native.reminder.body": "予定の知らせ",
+  "native.reminder.channel": "予定の知らせ",
+  "native.calendar.added": "端末の暦に入れました",
+  "native.calendar.denied": "暦の使用が許可されていないため、端末の暦には入れていません",
+  "native.calendar.failed": "端末の暦に入れられませんでした",
   "settings.historicalCalendar": "過去の暦法の説明",
   "historical.intro":
     "この暦では、1900年から2100年までの旧暦の日付を、原則として各国の現行標準時で計算します。ただし、朔や節気の時刻が現地の真夜中に近い場合、現在の標準時でさかのぼって計算すると、当時公布された暦と一日ずれることがあります。そのため、過去の一部の年は当時の公式の暦に合わせています。",

@@ -36,6 +36,7 @@ import {
 } from "@/lib/events/reminders";
 import { exportEventForSystemImport } from "@/lib/ics/export";
 import { handOffIcsToSystemCalendar } from "@/lib/ics/handoff";
+import { isAndroidNative } from "@/lib/native/platform";
 
 export function EventFormSheet() {
   const {
@@ -82,7 +83,10 @@ export function EventFormSheet() {
   const [leapMonthEvent, setLeapMonthEvent] =
     useState<UserEvent["leapMonthEvent"]>("preferLeap");
   const [showSpecial, setShowSpecial] = useState(false);
-  const [syncToSystemCalendar, setSyncToSystemCalendar] = useState(true);
+  // Web: checked by default. Android Capacitor: unchecked (local notifications cover reminders).
+  const [syncToSystemCalendar, setSyncToSystemCalendar] = useState(
+    () => !isAndroidNative(),
+  );
 
   function applyUntilFromStart(
     y: number,
@@ -180,7 +184,7 @@ export function EventFormSheet() {
       setMissingDay30("advance29");
       setLeapMonthRegular("regularOnly");
       setLeapMonthEvent("preferLeap");
-      setSyncToSystemCalendar(true);
+      setSyncToSystemCalendar(!isAndroidNative());
     }
   }, [open, editingEvent, selectedYmd, system, locale]);
 
@@ -405,6 +409,16 @@ export function EventFormSheet() {
     }
   }
 
+  function onSyncToSystemCalendarChange(checked: boolean) {
+    setSyncToSystemCalendar(checked);
+    if (!checked || !isAndroidNative()) return;
+    void import("@/lib/native/device-calendar")
+      .then((m) => m.requestDeviceCalendarAccess(locale))
+      .then((granted) => {
+        if (!granted) setSyncToSystemCalendar(false);
+      });
+  }
+
   async function save() {
     if (!title.trim()) return;
     let gregorianDate = selectedYmd;
@@ -482,7 +496,7 @@ export function EventFormSheet() {
       leapMonthEvent: event.leapMonthEvent,
       gregorianDate: event.gregorianDate,
     };
-    const ics = shouldSync
+    const ics = shouldSync && !isAndroidNative()
       ? exportEventForSystemImport(icsInput, system, {
           years: 10,
           reminderText,
@@ -491,7 +505,11 @@ export function EventFormSheet() {
 
     await upsertEvent(event);
 
-    if (shouldSync && ics) {
+    if (shouldSync && isAndroidNative()) {
+      void import("@/lib/native/device-calendar").then((m) =>
+        m.addToDeviceCalendar(icsInput, system, locale),
+      );
+    } else if (shouldSync && ics) {
       handOffIcsToSystemCalendar({
         ics,
         link: {
@@ -922,7 +940,7 @@ export function EventFormSheet() {
           <input
             type="checkbox"
             checked={syncToSystemCalendar}
-            onChange={(e) => setSyncToSystemCalendar(e.target.checked)}
+            onChange={(e) => onSyncToSystemCalendarChange(e.target.checked)}
           />
         </label>
       ) : null}

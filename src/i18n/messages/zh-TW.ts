@@ -109,6 +109,11 @@ const zhTW: Record<MessageKey, string> = {
   "about.credits.font": "喃字字型",
   "about.credits.libraries": "開放原始碼依賴",
 
+  "native.reminder.body": "事件提醒",
+  "native.reminder.channel": "事件提醒",
+  "native.calendar.added": "已加入系統日曆",
+  "native.calendar.denied": "沒有日曆權限，未加入系統日曆",
+  "native.calendar.failed": "未能加入系統日曆",
   "settings.historicalCalendar": "歷史曆法說明",
   "historical.intro":
     "本應用在 1900–2100 年間預設依各國現行標準時區推算傳統曆日。但若合朔或節氣落在當地午夜前後，用今天的固定時區回推，會與當年實頒曆書相差一天。因此對若干歷史年份改依當時官頒曆法處理。",

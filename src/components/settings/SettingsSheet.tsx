@@ -21,6 +21,11 @@ import {
 } from "@/lib/db/schema";
 import { exportToIcs } from "@/lib/ics/export";
 import { appendHakkaFestivalsToIcs } from "@/lib/ics/hakka";
+import { isAndroidNative } from "@/lib/native/platform";
+import {
+  clearSettingsSubpageNav,
+  registerSettingsSubpageNav,
+} from "@/lib/native/settings-nav";
 import {
   formatSettingsLabel,
   type CalendarSystem,
@@ -60,6 +65,15 @@ export function SettingsSheet() {
       setView("tabs");
     }
   }
+
+  useEffect(() => {
+    if (!open) return;
+    registerSettingsSubpageNav({
+      subpageOpen: view !== "tabs",
+      closeSubpage: () => setView("tabs"),
+    });
+    return clearSettingsSubpageNav;
+  }, [open, view]);
 
   useEffect(() => {
     if (!open) return;
@@ -125,23 +139,30 @@ export function SettingsSheet() {
 
   async function backup() {
     const json = await exportBackupJson();
-    const blob = new Blob([json], { type: "application/json" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = `east-asian-calendar-backup.json`;
-    a.click();
-    URL.revokeObjectURL(url);
+    const { saveAndShareText } = await import("@/lib/native/files");
+    await saveAndShareText({
+      filename: "east-asian-calendar-backup.json",
+      text: json,
+      mimeType: "application/json",
+      dialogTitle: t("settings.backup"),
+    });
+  }
+
+  async function notify(text: string) {
+    if (!isAndroidNative()) return alert(text);
+    // Capacitor's alert() dialog has an English "OK" button in every language.
+    const { EastAsianCalendar } = await import("@/lib/native/plugin");
+    await EastAsianCalendar.showToast({ text });
   }
 
   async function restoreFile(file: File) {
     try {
       const text = await file.text();
       await importBackupJson(text);
-      alert(t("settings.restoreSuccess"));
+      await notify(t("settings.restoreSuccess"));
       location.reload();
     } catch {
-      alert(t("settings.restoreFail"));
+      await notify(t("settings.restoreFail"));
     }
   }
 
@@ -183,13 +204,15 @@ export function SettingsSheet() {
       settings,
       { years: 10 },
     );
-    const blob = new Blob([ics], { type: "text/calendar;charset=utf-8" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = "east-asian-calendar.ics";
-    a.click();
-    URL.revokeObjectURL(url);
+    void (async () => {
+      const { saveAndShareText } = await import("@/lib/native/files");
+      await saveAndShareText({
+        filename: "east-asian-calendar.ics",
+        text: ics,
+        mimeType: "text/calendar;charset=utf-8",
+        dialogTitle: t("settings.icsExport"),
+      });
+    })();
   }
 
   function selectTab(element: HTMLElement, next: SettingsTab) {
@@ -433,7 +456,8 @@ export function SettingsSheet() {
             <input
               ref={fileRef}
               type="file"
-              accept="application/json,.json"
+              // Android file pickers often report .json with another type and grey it out.
+              accept={isAndroidNative() ? undefined : "application/json,.json"}
               className="hidden"
               onChange={(e) => {
                 const f = e.target.files?.[0];

@@ -109,6 +109,11 @@ const vi: Record<MessageKey, string> = {
   "about.credits.font": "Kiểu chữ Nôm",
   "about.credits.libraries": "Gói nguồn mở",
 
+  "native.reminder.body": "Nhắc sự kiện",
+  "native.reminder.channel": "Nhắc sự kiện",
+  "native.calendar.added": "Đã đưa vào lịch máy",
+  "native.calendar.denied": "Chưa có quyền dùng lịch nên chưa đưa vào lịch máy",
+  "native.calendar.failed": "Không đưa được vào lịch máy",
   "settings.historicalCalendar": "Giải thích lịch pháp lịch sử",
   "historical.intro":
     "Trong khoảng từ năm 1900 đến 2100, lịch này thường tính ngày âm lịch theo múi giờ chuẩn hiện hành của từng nước. Tuy nhiên, khi thời điểm sóc hoặc tiết khí rơi vào gần nửa đêm, cách tính theo múi giờ cố định ngày nay có thể lệch một ngày so với lịch được ban hành thời đó. Vì vậy, một số năm trong quá khứ được tính theo lịch chính thức đương thời.",

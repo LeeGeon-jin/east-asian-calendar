@@ -110,6 +110,12 @@ const en = {
   "about.credits.font": "Nôm font",
   "about.credits.libraries": "Open-source libraries",
 
+  // Android native shell (Capacitor)
+  "native.reminder.body": "Event reminder",
+  "native.reminder.channel": "Event reminders",
+  "native.calendar.added": "Added to the system calendar",
+  "native.calendar.denied": "Calendar access is off, so the event was not added to the system calendar",
+  "native.calendar.failed": "Could not add the event to the system calendar",
   // Historical calendar rules
   "settings.historicalCalendar": "Historical calendar rules",
   "historical.intro":

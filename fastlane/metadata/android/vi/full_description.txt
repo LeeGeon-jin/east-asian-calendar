@@ -1,0 +1,18 @@
+Lịch Âm Bảo cho bạn xem ngày âm và ngày dương cạnh nhau. Chọn lịch Trung Hoa, Việt Nam, Hàn Quốc hoặc Nhật Bản, rồi xem theo tháng, tuần hay năm.
+
+Nhớ những ngày quan trọng
+• Sinh nhật, ngày giỗ, ngày kỷ niệm lặp lại theo ngày âm, hằng năm hoặc hằng tháng
+• Có thể đặt số lần lặp lại hoặc ngày kết thúc
+• Điện thoại nhắc đúng giờ; sự kiện cả ngày mặc định nhắc lúc 9:00 sáng hôm đó
+
+Nhìn là biết hôm nay
+• Ô nhỏ trên màn hình chính hiện ngày tháng âm lịch hôm nay
+• Lễ tết truyền thống và tiết khí có sẵn trong lịch
+
+Dữ liệu ở trong tay bạn
+• Không cần mạng, không cần tài khoản
+• Sao lưu và khôi phục toàn bộ bằng một tệp
+• Xuất sự kiện ra tệp .ics, lưu một khoảng ngày thành Markdown, in hoặc lưu thành PDF
+• Khi thêm sự kiện mới, có thể đưa luôn vào lịch của máy
+
+Có tiếng Việt, tiếng Trung giản thể và phồn thể, tiếng Anh, tiếng Nhật và tiếng Hàn. Miễn phí, mã nguồn mở, không quảng cáo, không theo dõi.

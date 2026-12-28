@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">旧暦こよみ</string>
+    <string name="title_activity_main">旧暦こよみ</string>
+    <string name="webview_outdated">お使いの端末の「%1$s」が古いため、暦を正しく表示できません。更新してから、もう一度開いてください。</string>
+    <string name="widget_description">今日の旧暦の月日</string>
+    <string name="widget_preview_month">睦月</string>
+    <string name="widget_preview_day">1</string>
+</resources>

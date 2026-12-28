@@ -44,6 +44,11 @@ export const APP_COPYRIGHT = `© 2026 ${APP_AUTHOR}`;
  * Kept in sync with installed package.json `license` fields; tests assert coverage.
  */
 export const DEPENDENCY_LICENSE_BY_NAME: Record<string, string> = {
+  "@capacitor/app": "MIT",
+  "@capacitor/core": "MIT",
+  "@capacitor/filesystem": "MIT",
+  "@capacitor/local-notifications": "MIT",
+  "@capacitor/share": "MIT",
   "@nhatnguyet/am-lich": "MIT",
   dexie: "Apache-2.0",
   "dexie-react-hooks": "Apache-2.0",

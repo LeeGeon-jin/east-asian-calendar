@@ -1,0 +1,18 @@
+Chinese Calendar keeps the traditional date next to the everyday one. Choose the Chinese, Vietnamese, Korean or Japanese calendar and browse it by month, week or year.
+
+Remember what matters
+• Birthdays and anniversaries that repeat by the traditional date, every year or every month
+• Repeats that end after a number of times or on a chosen day
+• Reminders on your phone, by default at 9:00 on the day
+
+See today at a glance
+• A small home-screen tile with today's traditional month and day
+• Traditional festivals and solar terms in the calendar
+
+Your data stays yours
+• Works without a network connection and without an account
+• Back up and restore everything as one file
+• Export events as an .ics file, save a period as Markdown, print it or save it as PDF
+• Copy a new event into your phone's calendar if you like
+
+The app is available in Simplified Chinese, Traditional Chinese, English, Japanese, Korean and Vietnamese. It is free, open source, and has no ads or tracking.

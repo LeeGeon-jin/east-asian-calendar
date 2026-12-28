@@ -109,6 +109,11 @@ const ko: Record<MessageKey, string> = {
   "about.credits.font": "남자 글꼴",
   "about.credits.libraries": "공개 부품",
 
+  "native.reminder.body": "일정 알림",
+  "native.reminder.channel": "일정 알림",
+  "native.calendar.added": "기기 달력에 넣었습니다",
+  "native.calendar.denied": "달력 사용 권한이 없어 기기 달력에 넣지 않았습니다",
+  "native.calendar.failed": "기기 달력에 넣지 못했습니다",
   "settings.historicalCalendar": "역사 역법 설명",
   "historical.intro":
     "이 달력은 1900년부터 2100년까지의 음력 날짜를 기본적으로 각 나라의 현행 표준시로 계산합니다. 다만 합삭이나 절기 시각이 현지 자정에 가까우면, 오늘날의 표준시로 거슬러 계산한 날짜가 당시 반포된 역서와 하루 어긋날 수 있습니다. 그래서 과거의 일부 연도는 당시 반포된 역서를 따릅니다.",

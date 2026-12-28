@@ -110,6 +110,11 @@ const zhCN: Record<MessageKey, string> = {
   "about.credits.font": "喃字字体",
   "about.credits.libraries": "开源依赖",
 
+  "native.reminder.body": "事件提醒",
+  "native.reminder.channel": "事件提醒",
+  "native.calendar.added": "已加入系统日历",
+  "native.calendar.denied": "没有日历权限，未加入系统日历",
+  "native.calendar.failed": "未能加入系统日历",
   "settings.historicalCalendar": "历史历法说明",
   "historical.intro":
     "本应用在 1900–2100 年间默认按各国现行标准时区推算传统历日。但若合朔或节气落在当地午夜前后，用今天的固定时区回推，会与当年实颁历书相差一天。因此对若干历史年份改按当时官颁历法处理。",
