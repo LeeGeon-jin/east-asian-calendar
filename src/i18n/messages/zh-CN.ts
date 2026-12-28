@@ -95,6 +95,16 @@ const zhCN: Record<MessageKey, string> = {
   "settings.background.preset.vnVinhhoa": "东湖荣华",
   "settings.background.preview": "预览",
 
+  "settings.about": "关于",
+  "about.version": "版本 {n}",
+  "about.statement":
+    "本应用免费、无广告。您的事件保存在本机。在部分设备上使用「加入系统日历」时，当前事件会经无状态服务转发，服务端不保存。",
+  "about.license": "许可证",
+  "about.credits": "致谢",
+  "about.credits.images": "节日图片",
+  "about.credits.font": "内置喃字子集字体",
+  "about.credits.libraries": "开源依赖",
+
   "event.title": "标题",
   "event.titlePlaceholder": "事件标题",
   "event.date": "农历日期",

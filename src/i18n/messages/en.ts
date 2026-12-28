@@ -94,6 +94,17 @@ const en = {
   "settings.background.preset.vnVinhhoa": "Dong Ho Glory",
   "settings.background.preview": "Preview",
 
+  // About
+  "settings.about": "About",
+  "about.version": "Version {n}",
+  "about.statement":
+    "Free and ad-free. Your events stay on this device. On some phones, Add to System Calendar sends the current event through a stateless server route that stores nothing.",
+  "about.license": "License",
+  "about.credits": "Credits",
+  "about.credits.images": "Festival images",
+  "about.credits.font": "Bundled Nôm subset font",
+  "about.credits.libraries": "Open-source libraries",
+
   // Event form
   "event.title": "Title",
   "event.titlePlaceholder": "Event title",

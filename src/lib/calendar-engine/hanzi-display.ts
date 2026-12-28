@@ -602,6 +602,10 @@ const UI_LABEL_SIDE: Partial<
     "settings.background.overlay": "度鋪",
     "settings.background.blur": "朦𡋂",
     // Background image preset names intentionally have NO side-by-side mapping.
+    // About — giới thiệu=介紹 (Wiktionary); giấy=紙, phép=法; cảm ơn=感恩
+    "settings.about": "介紹",
+    "about.license": "紙法",
+    "about.credits": "感恩",
     "archive.title": "出貯藏",
     "archive.hint": "出名冊諸事件𥪝範圍",
     "archive.from": "自",
@@ -660,6 +664,9 @@ const UI_LABEL_SIDE: Partial<
     "settings.background": "背景",
     "settings.background.preview": "預覽",
     // Background image preset names intentionally have NO side-by-side mapping.
+    "settings.about": "關於",
+    "about.license": "授權",
+    "about.credits": "鳴謝",
     "archive.range.traditional": "農曆",
     "archive.range.gregorian": "新曆",
     "event.syncToSystemCalendar": "加入系統日曆",
@@ -743,6 +750,9 @@ const UI_LABEL_SIDE: Partial<
     "settings.background.overlay": "가림막 濃度",
     "settings.background.blur": "흐림",
     // Background image preset names intentionally have NO side-by-side mapping.
+    "settings.about": "情報",
+    "about.license": "利用 許諾",
+    // 감사의 글 is pure native Korean — no Hanja mapping.
     "archive.title": "記錄 保管 내보내기",
     "archive.from": "始作",
     "archive.to": "終了",
