@@ -188,3 +188,166 @@ export function expandYearlyRange(
   }
   return dedupe(out);
 }
+
+/** Advance one traditional month, including leap-month slots. */
+export function nextTraditionalMonthSlot(
+  year: number,
+  month: number,
+  isLeapMonth: boolean,
+  system: CalendarSystem,
+): { year: number; month: number; isLeapMonth: boolean } {
+  const leap = getLeapMonth(year, system);
+  if (!isLeapMonth && leap === month) {
+    return { year, month, isLeapMonth: true };
+  }
+  if (month === 12) return { year: year + 1, month: 1, isLeapMonth: false };
+  return { year, month: month + 1, isLeapMonth: false };
+}
+
+function monthSlotKey(
+  year: number,
+  month: number,
+  isLeapMonth: boolean,
+): number {
+  return year * 30 + month * 2 + (isLeapMonth ? 1 : 0);
+}
+
+/**
+ * Resolve one concrete traditional day inside a month slot, applying
+ * missing-day-30 rules. Returns null when the day is skipped or absent.
+ */
+export function resolveDayInMonthSlot(
+  year: number,
+  month: number,
+  isLeapMonth: boolean,
+  day: number,
+  system: CalendarSystem,
+  missingDay30: MissingDay30Rule = "advance29",
+): ResolvedOccurrence | null {
+  let candidate: TraditionalDate = { year, month, day, isLeapMonth };
+  if (
+    candidate.day === 30 &&
+    !hasDay30(candidate.year, candidate.month, candidate.isLeapMonth, system)
+  ) {
+    if (missingDay30 === "skip") return null;
+    if (missingDay30 === "advance29") {
+      candidate = { ...candidate, day: 29 };
+    } else if (missingDay30 === "defer1") {
+      const leap = getLeapMonth(candidate.year, system);
+      const next = nextTraditionalMonth(
+        candidate.year,
+        candidate.month,
+        candidate.isLeapMonth,
+        leap,
+      );
+      candidate = {
+        year: next.year,
+        month: next.month,
+        day: 1,
+        isLeapMonth: next.isLeapMonth,
+      };
+    }
+  }
+  if (!traditionalDateExists(candidate, system)) return null;
+  const g = toGregorian(candidate, system);
+  return { traditional: candidate, gregorian: g.date };
+}
+
+/**
+ * Expand monthly traditional repeats for `years` traditional years starting
+ * from the chosen traditional year/month (inclusive), ending before the same
+ * month slot `years` later. Includes leap-month slots so dates match the app.
+ */
+export function expandMonthlyFromStart(
+  templateDay: number,
+  start: Pick<TraditionalDate, "year" | "month" | "isLeapMonth">,
+  system: CalendarSystem,
+  years = 10,
+  missingDay30: MissingDay30Rule = "advance29",
+): ResolvedOccurrence[] {
+  const out: ResolvedOccurrence[] = [];
+  const endKey = monthSlotKey(start.year + years, start.month, start.isLeapMonth);
+  let cur = {
+    year: start.year,
+    month: start.month,
+    isLeapMonth: start.isLeapMonth,
+  };
+  // Safety cap: ~13 months/year * years + buffer
+  const maxSteps = years * 14 + 4;
+  for (let i = 0; i < maxSteps; i++) {
+    if (monthSlotKey(cur.year, cur.month, cur.isLeapMonth) >= endKey) break;
+    const occ = resolveDayInMonthSlot(
+      cur.year,
+      cur.month,
+      cur.isLeapMonth,
+      templateDay,
+      system,
+      missingDay30,
+    );
+    if (occ) out.push(occ);
+    cur = nextTraditionalMonthSlot(cur.year, cur.month, cur.isLeapMonth, system);
+  }
+  return dedupe(out);
+}
+
+/**
+ * Occurrences for a one-shot system-calendar import, always starting from the
+ * event's chosen traditional date (not from "today").
+ *
+ * - none → that single Gregorian date
+ * - yearlyTraditional → traditional years [Y, Y+years-1] (years occurrences of the year cycle)
+ * - monthlyTraditional → every traditional month slot in [start, start+years)
+ */
+export function expandSystemSyncOccurrences(
+  input: {
+    traditional: TraditionalDate;
+    repeat: "none" | "yearlyTraditional" | "monthlyTraditional";
+    gregorianDate?: string;
+    missingDay30?: MissingDay30Rule;
+    leapMonthRegular?: LeapMonthRegularRule;
+    leapMonthEvent?: LeapMonthEventRule;
+  },
+  system: CalendarSystem,
+  years = 10,
+): ResolvedOccurrence[] {
+  const { traditional, repeat } = input;
+  if (repeat === "none") {
+    if (input.gregorianDate) {
+      return [{ traditional, gregorian: input.gregorianDate }];
+    }
+    if (!traditionalDateExists(traditional, system)) return [];
+    return [
+      {
+        traditional,
+        gregorian: toGregorian(traditional, system).date,
+      },
+    ];
+  }
+
+  if (repeat === "yearlyTraditional") {
+    const out: ResolvedOccurrence[] = [];
+    const startYear = traditional.year;
+    const endYear = startYear + years - 1;
+    for (let ty = startYear; ty <= endYear; ty++) {
+      out.push(
+        ...resolveYearlyOccurrences({
+          template: traditional,
+          targetYear: ty,
+          system,
+          missingDay30: input.missingDay30,
+          leapMonthRegular: input.leapMonthRegular,
+          leapMonthEvent: input.leapMonthEvent,
+        }),
+      );
+    }
+    return dedupe(out);
+  }
+
+  return expandMonthlyFromStart(
+    traditional.day,
+    traditional,
+    system,
+    years,
+    input.missingDay30 ?? "advance29",
+  );
+}

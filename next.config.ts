@@ -1,8 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  // Static-export friendly for Vercel + future Capacitor packaging
-  output: "export",
+  // Server runtime required for /api/calendar-import (stateless text/calendar
+  // handoff to iOS Safari / PWA). Static export would block that route.
   images: {
     unoptimized: true,
   },

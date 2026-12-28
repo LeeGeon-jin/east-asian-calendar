@@ -117,6 +117,8 @@ const zhCN: Record<MessageKey, string> = {
   "event.reminder.allDay.twoDaysBefore9": "前两天（上午九点）",
   "event.reminder.allDay.weekBefore9": "一周前（上午九点）",
   "event.notes": "备注",
+  "event.syncToSystemCalendar": "同步到系统日历",
+  "event.syncToSystemCalendar.decade": "同步到系统日历（未来十年）",
   "event.specialRules": "农历特殊日期规则",
   "event.missingDay30": "小月无三十",
   "event.missingDay30.advance29": "提前到廿九（默认）",

@@ -533,6 +533,8 @@ const UI_LABEL_SIDE: Partial<
     "event.repeat": "立吏", // Lặp lại
     "event.reminder": "𢩮𠲤", // Nhắc nhở
     "event.notes": "記註", // Ghi chú
+    "event.syncToSystemCalendar": "入曆機", // Đưa vào lịch máy
+    "event.syncToSystemCalendar.decade": "入曆機（未來十年）", // Đưa vào lịch máy (mười năm tới)
     save: "留", // Lưu
     "event.category": "曆", // Lịch
     "event.details": "細節", // Chi tiết
@@ -659,6 +661,8 @@ const UI_LABEL_SIDE: Partial<
     // Background image preset names intentionally have NO side-by-side mapping.
     "archive.range.traditional": "農曆",
     "archive.range.gregorian": "新曆",
+    "event.syncToSystemCalendar": "同步到系統日曆",
+    "event.syncToSystemCalendar.decade": "同步到系統日曆（未來十年）",
   },
   ko: {
     "event.new": "새 日程",
@@ -670,6 +674,8 @@ const UI_LABEL_SIDE: Partial<
     "event.repeat.yearly": "陰曆 每年",
     "event.repeat.monthly": "陰曆 每月",
     "event.notes": "記錄",
+    "event.syncToSystemCalendar": "機器 달曆에 넣기",
+    "event.syncToSystemCalendar.decade": "機器 달曆에 넣기 (앞으로 十年)",
     save: "貯藏",
     "event.specialRules": "陰曆 特殊 날짜 規則",
     "event.leapMonth": "閏月",

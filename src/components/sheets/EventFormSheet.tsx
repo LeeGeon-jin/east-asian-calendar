@@ -29,6 +29,8 @@ import {
   reminderLabelKey,
   reminderOptionsForMode,
 } from "@/lib/events/reminders";
+import { exportEventForSystemImport } from "@/lib/ics/export";
+import { handOffIcsToSystemCalendar } from "@/lib/ics/handoff";
 
 export function EventFormSheet() {
   const {
@@ -69,6 +71,7 @@ export function EventFormSheet() {
   const [leapMonthEvent, setLeapMonthEvent] =
     useState<UserEvent["leapMonthEvent"]>("preferLeap");
   const [showSpecial, setShowSpecial] = useState(false);
+  const [syncToSystemCalendar, setSyncToSystemCalendar] = useState(false);
 
   useEffect(() => {
     if (!open) return;
@@ -92,6 +95,7 @@ export function EventFormSheet() {
       setMissingDay30(editingEvent.missingDay30);
       setLeapMonthRegular(editingEvent.leapMonthRegular);
       setLeapMonthEvent(editingEvent.leapMonthEvent);
+      setSyncToSystemCalendar(false);
     } else {
       const b = toTraditional(selectedYmd, system, locale);
       setTitle("");
@@ -108,6 +112,7 @@ export function EventFormSheet() {
       setMissingDay30("advance29");
       setLeapMonthRegular("regularOnly");
       setLeapMonthEvent("preferLeap");
+      setSyncToSystemCalendar(false);
     }
   }, [open, editingEvent, selectedYmd, system, locale]);
 
@@ -218,6 +223,42 @@ export function EventFormSheet() {
       updatedAt: now,
     };
     await upsertEvent(event);
+
+    // One-shot import of this new event only — never on edit (would duplicate).
+    if (!editingEvent && syncToSystemCalendar) {
+      const ics = exportEventForSystemImport(
+        {
+          id: event.id,
+          title: event.title,
+          notes: event.notes,
+          allDay: event.allDay,
+          startTime: event.startTime,
+          endTime: event.endTime,
+          traditional: {
+            year: event.traditionalYear,
+            month: event.traditionalMonth,
+            day: event.traditionalDay,
+            isLeapMonth: event.isLeapMonth,
+          },
+          repeat: event.repeat,
+          reminderMinutes: event.reminderMinutes,
+          missingDay30: event.missingDay30,
+          leapMonthRegular: event.leapMonthRegular,
+          leapMonthEvent: event.leapMonthEvent,
+          gregorianDate: event.gregorianDate,
+        },
+        system,
+        {
+          years: 10,
+          reminderText:
+            locale === "ja" || locale === "ko" || locale === "vi"
+              ? t("event.reminder")
+              : undefined,
+        },
+      );
+      handOffIcsToSystemCalendar(ics);
+    }
+
     setEditingEvent(null);
     closeSheet();
   }
@@ -425,7 +466,7 @@ export function EventFormSheet() {
         </select>
       </label>
 
-      <label className="mb-4 block">
+      <label className="mb-3 block">
         <div className="mb-1 text-[13px] text-[color:var(--foreground-secondary)]">{label("event.notes")}</div>
         <textarea
           className="min-h-[80px] w-full rounded-xl bg-[color:var(--surface-elevated)] px-3 py-3"
@@ -433,6 +474,26 @@ export function EventFormSheet() {
           onChange={(e) => setNotes(e.target.value)}
         />
       </label>
+
+      {!editingEvent ? (
+        <label
+          className="mb-4 flex items-center justify-between rounded-xl bg-[color:var(--surface-elevated)] px-3 py-3"
+          data-testid="sync-to-system-calendar"
+        >
+          <span>
+            {label(
+              repeat === "none"
+                ? "event.syncToSystemCalendar"
+                : "event.syncToSystemCalendar.decade",
+            )}
+          </span>
+          <input
+            type="checkbox"
+            checked={syncToSystemCalendar}
+            onChange={(e) => setSyncToSystemCalendar(e.target.checked)}
+          />
+        </label>
+      ) : null}
 
       <button
         type="button"
