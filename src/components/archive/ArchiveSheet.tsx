@@ -23,6 +23,7 @@ import {
   listYearOptions,
   parseYmd,
   resolveLeapForYear,
+  settingsLabelParts,
   toTraditional,
   todayInSystem,
   traditionalToGregorianYmd,
@@ -124,6 +125,13 @@ export function ArchiveSheet() {
 
   const label = (key: MessageKey) =>
     formatSettingsLabel(key, t(key), locale, sideBySide);
+
+  const archiveHint = settingsLabelParts(
+    "archive.hint",
+    t("archive.hint"),
+    locale,
+    sideBySide,
+  );
 
   const yearOptions = useMemo(() => listYearOptions(locale), [locale]);
   const gYearOptions = useMemo(
@@ -227,12 +235,16 @@ export function ArchiveSheet() {
         >
           {label("archive.title")}
         </h2>
-        <p
-          className={`mb-4 text-[13px] text-[color:var(--foreground-secondary)]${
-            locale === "vi" && sideBySide ? " font-nom" : ""
-          }`}
-        >
-          {label("archive.hint")}
+        <p className="mb-4 text-[13px] leading-snug text-[color:var(--foreground-secondary)]">
+          <span className="block">{archiveHint.primary}</span>
+          {archiveHint.hanzi ? (
+            <span
+              className={`block${locale === "vi" ? " font-nom" : ""}`}
+              data-testid="archive-hint-hanzi"
+            >
+              {archiveHint.hanzi}
+            </span>
+          ) : null}
         </p>
 
         <div

@@ -23,6 +23,8 @@ import {
   getYearStemBranchLocalized,
   localeShowsHanziSideBySide,
   MONTH_NOM_VI,
+  settingsLabelParts,
+  uiLabelSideKeys,
   vietnameseNomGlyphCorpus,
   weekDayHeadingParts,
   weekdayShortParts,
@@ -883,6 +885,48 @@ describe("Event form side-by-side labels", () => {
     );
   });
 
+  it("English New Event form labels use Traditional Hanzi", () => {
+    expect(formatEventFormLabel("event.title", "Title", "en", true)).toBe(
+      "Title · 標題",
+    );
+    expect(
+      formatEventFormLabel("event.date", "Traditional date", "en", true),
+    ).toBe("Traditional date · 農曆日期");
+    expect(formatEventFormLabel("allDay", "All-day", "en", true)).toBe(
+      "All-day · 全天",
+    );
+    expect(formatEventFormLabel("event.repeat", "Repeat", "en", true)).toBe(
+      "Repeat · 重複",
+    );
+    expect(
+      formatEventFormLabel("event.reminder", "Reminder", "en", true),
+    ).toBe("Reminder · 提醒");
+    expect(formatEventFormLabel("event.notes", "Notes", "en", true)).toBe(
+      "Notes · 備註",
+    );
+    expect(formatEventFormLabel("save", "Save", "en", true)).toBe(
+      "Save · 儲存",
+    );
+    expect(
+      formatEventFormLabel(
+        "event.repeat.yearly",
+        "Every traditional year",
+        "en",
+        true,
+      ),
+    ).toBe("Every traditional year · 每年按農曆重複");
+    expect(formatEventFormLabel("save", "Save", "en", false)).toBe("Save");
+    // Reminder dropdown options stay primary-only (same as ko / vi).
+    expect(
+      formatEventFormLabel(
+        "event.reminder.allDay.onDay9",
+        "On day of event (9:00 AM)",
+        "en",
+        true,
+      ),
+    ).toBe("On day of event (9:00 AM)");
+  });
+
   it("Edit Event title side-by-side for vi / ko / en", () => {
     expect(
       formatEventFormLabel("event.edit", "Sửa sự kiện", "vi", true),
@@ -1031,6 +1075,48 @@ describe("Settings sheet side-by-side labels", () => {
     ).toBe(
       "범위 안 모든 일정의 목록을 내보냅니다 · 範圍 안 모든 日程의 目錄을 내보냅니다",
     );
+    // Archive UI stacks hint Hanzi on its own line (no · between lines).
+    expect(
+      settingsLabelParts(
+        "archive.hint",
+        "범위 안 모든 일정의 목록을 내보냅니다",
+        "ko",
+        true,
+      ),
+    ).toEqual({
+      primary: "범위 안 모든 일정의 목록을 내보냅니다",
+      hanzi: "範圍 안 모든 日程의 目錄을 내보냅니다",
+    });
+    expect(
+      settingsLabelParts(
+        "archive.hint",
+        "Xuất danh sách mọi sự kiện trong phạm vi",
+        "vi",
+        true,
+      ),
+    ).toEqual({
+      primary: "Xuất danh sách mọi sự kiện trong phạm vi",
+      hanzi: "出名冊諸事件𥪝範圍",
+    });
+    expect(
+      settingsLabelParts(
+        "archive.hint",
+        "Export a list of all events in the selected range",
+        "en",
+        true,
+      ),
+    ).toEqual({
+      primary: "Export a list of all events in the selected range",
+      hanzi: "匯出範圍內所有事件的列表",
+    });
+    expect(
+      settingsLabelParts(
+        "archive.hint",
+        "범위 안 모든 일정의 목록을 내보냅니다",
+        "ko",
+        false,
+      ),
+    ).toEqual({ primary: "범위 안 모든 일정의 목록을 내보냅니다" });
     expect(formatSettingsLabel("settings", "설정", "ko", true)).not.toMatch(
       /[（）()]/,
     );
@@ -1360,6 +1446,137 @@ describe("Settings sheet side-by-side labels", () => {
     expect(
       formatEventFormLabel("category.beifang", "North China", "en", true),
     ).toBe("North China · 北方");
+    expect(
+      formatSettingsLabel(
+        "settings.festivals.rokuyo",
+        "Japanese Rokuyo",
+        "en",
+        true,
+      ),
+    ).toBe("Japanese Rokuyo · 日本六曜");
+    expect(
+      formatSettingsLabel(
+        "settings.festivals.hanziSideBySide",
+        "Show traditional Hanzi / Han-Nom side-by-side",
+        "en",
+        true,
+      ),
+    ).toBe(
+      "Show traditional Hanzi / Han-Nom side-by-side · 並列顯示傳統漢字 / 漢喃字",
+    );
+    expect(
+      formatSettingsLabel(
+        "settings.language.system",
+        "System default",
+        "en",
+        true,
+      ),
+    ).toBe("System default · 跟隨系統");
+    expect(
+      formatSettingsLabel("settings.system.cn", "Chinese (UTC+8)", "en", true),
+    ).toBe("Chinese · 中華 (UTC+8)");
+    expect(
+      formatSettingsLabel(
+        "settings.system.vi",
+        "Vietnamese (UTC+7)",
+        "en",
+        true,
+      ),
+    ).toBe("Vietnamese · 越南 (UTC+7)");
+    expect(
+      formatSettingsLabel("settings.system.kr", "Korean (UTC+9)", "en", true),
+    ).toBe("Korean · 韓國 (UTC+9)");
+    expect(
+      formatSettingsLabel(
+        "settings.system.jp",
+        "Japanese old calendar (UTC+9)",
+        "en",
+        true,
+      ),
+    ).toBe("Japanese old calendar · 日本舊曆 (UTC+9)");
+    expect(
+      formatSettingsLabel("settings.backup", "Backup JSON", "en", true),
+    ).toBe("Backup JSON · 備份");
+    expect(
+      formatSettingsLabel("settings.restore", "Restore JSON", "en", true),
+    ).toBe("Restore JSON · 還原");
+    expect(
+      formatSettingsLabel(
+        "settings.icsExport",
+        "Export .ics (10 years)",
+        "en",
+        true,
+      ),
+    ).toBe("Export .ics (10 years · 十年)");
+    expect(
+      formatSettingsLabel("archive.title", "Archive export", "en", true),
+    ).toBe("Archive export · 檔案匯出");
+    expect(formatSettingsLabel("archive.from", "From", "en", true)).toBe(
+      "From · 起始",
+    );
+    expect(formatSettingsLabel("archive.to", "To", "en", true)).toBe(
+      "To · 結束",
+    );
+    expect(
+      formatSettingsLabel(
+        "archive.hint",
+        "Export a list of all events in the selected range",
+        "en",
+        true,
+      ),
+    ).toBe("Export a list of all events in the selected range · 匯出範圍內所有事件的列表");
+    expect(
+      formatEventFormLabel("category.festival", "Traditional festivals", "en", true),
+    ).toBe("Traditional festivals · 傳統節日");
+    expect(
+      formatEventFormLabel("category.user", "My events", "en", true),
+    ).toBe("My events · 我的事件");
+    expect(
+      formatEventFormLabel("category.cn", "Chinese traditional", "en", true),
+    ).toBe("Chinese traditional · 中華傳統");
+    expect(
+      formatSettingsLabel("settings.background.overlay", "Overlay", "en", true),
+    ).toBe("Overlay · 遮罩");
+    expect(
+      formatSettingsLabel("settings.background.blur", "Blur", "en", true),
+    ).toBe("Blur · 模糊");
+    expect(
+      formatSettingsLabel("settings.background.presets", "Presets", "en", true),
+    ).toBe("Presets · 預設");
+    // Theme options and background preset names stay primary-only.
+    expect(
+      formatSettingsLabel("settings.theme.dark", "Dark", "en", true),
+    ).toBe("Dark");
+    expect(
+      formatSettingsLabel(
+        "settings.background.preset.mountains",
+        "Mountains",
+        "en",
+        true,
+      ),
+    ).toBe("Mountains");
+    expect(
+      formatSettingsLabel("settings.backup", "Backup JSON", "en", false),
+    ).toBe("Backup JSON");
+    expect(
+      formatSettingsLabel(
+        "settings.icsExport",
+        "Export .ics (10 years)",
+        "en",
+        false,
+      ),
+    ).toBe("Export .ics (10 years)");
+  });
+
+  it("English UI_LABEL_SIDE covers every ko and vi chrome key", () => {
+    const enKeys = new Set(uiLabelSideKeys("en"));
+    for (const locale of ["ko", "vi"] as const) {
+      for (const key of uiLabelSideKeys(locale)) {
+        expect(enKeys.has(key), `${key} missing from English side-by-side`).toBe(
+          true,
+        );
+      }
+    }
   });
 
   it("settings festival labels stay primary-only when side-by-side is off", () => {

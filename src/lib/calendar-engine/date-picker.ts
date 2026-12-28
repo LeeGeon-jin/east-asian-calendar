@@ -10,6 +10,18 @@ import {
   parseYmd,
   toGregorian,
 } from "./adapter";
+import { WEEKDAY_HANJA_KO_FULL, WEEKDAY_NOM_VI } from "./hanzi-display";
+
+/** Monday-first traditional weekday Hanzi for English Gregorian hint line. */
+const WEEKDAY_HANZI_EN = [
+  "周一",
+  "周二",
+  "周三",
+  "周四",
+  "周五",
+  "周六",
+  "周日",
+] as const;
 
 /** Engine-supported traditional year span (@nhatnguyet/am-lich YEAR_RANGE). */
 export const TRADITIONAL_YEAR_MIN = 1900;
@@ -290,4 +302,36 @@ export function formatGregorianConversionHint(
   }
   // en — never use the word "Lunar"
   return `Gregorian ${formatGregorianDate(ymd, "en")} · ${weekdayLabel}`;
+}
+
+/**
+ * Parallel traditional-character line under the Gregorian conversion hint.
+ * Korean / English / Vietnamese when `hanziSideBySide` is on; other locales
+ * stay null. Arabic year/month/day numerals are kept.
+ *
+ * Vietnamese mirrors the primary hint (`Dương lịch DD-MM-YYYY · weekday`) as
+ * `陽曆 DD-MM-YYYY · {WEEKDAY_NOM_VI}` — same segment order as the line above.
+ */
+export function formatGregorianConversionHintHanzi(
+  ymd: string,
+  locale: AppLocale,
+  sideBySide: boolean,
+): string | null {
+  if (!sideBySide) return null;
+  const g = parseYmd(ymd);
+  const dow = mondayBasedWeekday(ymd);
+  if (locale === "ko") {
+    const weekday = WEEKDAY_HANJA_KO_FULL[dow] ?? "";
+    return `陽曆 ${g.year}年 ${g.month}月 ${g.day}日 · ${weekday}`;
+  }
+  if (locale === "en") {
+    const weekday = WEEKDAY_HANZI_EN[dow] ?? "";
+    return `新曆 ${g.year}年${g.month}月${g.day}日 · ${weekday}`;
+  }
+  if (locale === "vi") {
+    const weekday = WEEKDAY_NOM_VI[dow] ?? "";
+    // Same structure as `Dương lịch ${DD-MM-YYYY} · ${weekday}` above.
+    return `陽曆 ${formatGregorianDate(ymd, "vi")} · ${weekday}`;
+  }
+  return null;
 }
