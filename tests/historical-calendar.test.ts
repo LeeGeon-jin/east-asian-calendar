@@ -4,6 +4,7 @@ import {
   CN_SOLAR_TERM_OVERRIDES,
   KR_MONTH_START_OVERRIDES,
   VI_NEW_YEAR_1968,
+  formatUtcOffset,
   getLeapMonth,
   getMonthLength,
   getNewYearGregorian,
@@ -11,7 +12,29 @@ import {
   toGregorian,
   toTraditional,
   traditionalDateExists,
+  type CalendarSystem,
 } from "@/lib/calendar-engine";
+import { SOLAR_TERM_FESTIVALS } from "@/data/festivals";
+import { itemsForGregorianDate } from "@/lib/day-items";
+import { DEFAULT_SETTINGS } from "@/lib/db/schema";
+
+/** Last line of the solar-term item shown for a day, e.g. `23:47 (UTC+8)`. */
+function shownSolarTerm(ymd: string, system: CalendarSystem) {
+  const item = itemsForGregorianDate(
+    ymd,
+    system,
+    "zh-CN",
+    { ...DEFAULT_SETTINGS, calendarSystem: system, showSolarTerms: true },
+    [],
+  ).find((i) => i.kind === "solarTerm");
+  const meta = SOLAR_TERM_FESTIVALS.find((f) => f.id === item?.id);
+  const intro = item?.introduction ?? "";
+  return {
+    title: item?.title,
+    clock: intro.match(/\d{2}:\d{2} \(.*\)$/)?.[0] ?? null,
+    endsWithIntro: intro === meta?.introductions["zh-CN"],
+  };
+}
 
 describe("Chinese historical month starts (pre-1929)", () => {
   it.each([
@@ -87,7 +110,106 @@ describe("Chinese historical solar terms", () => {
     const dahan = terms.find((t) => t.index === 20);
     expect(dahan?.date).toBe("1979-01-21");
     expect(toTraditional("1979-01-21", "cn", "zh-CN").solarTerm).toBe("大寒");
-    expect(toTraditional("1979-01-20", "cn", "zh-CN").solarTerm).not.toBe("大寒");
+    expect(toTraditional("1979-01-20", "cn", "zh-CN").solarTerm).toBe("小寒");
+  });
+
+  it.each([
+    ["1912-11-22", "立冬"],
+    ["1912-11-23", "小雪"],
+    ["1913-09-23", "白露"],
+    ["1913-09-24", "秋分"],
+    ["1917-12-06", "小雪"],
+    ["1917-12-07", "大雪"],
+    ["1927-09-07", "处暑"],
+    ["1927-09-08", "白露"],
+    ["1928-06-20", "芒种"],
+    ["1928-06-21", "夏至"],
+  ])("the term in effect on %s is %s for cn and vi", (ymd, name) => {
+    expect(toTraditional(ymd, "cn", "zh-CN").solarTerm).toBe(name);
+    expect(toTraditional(ymd, "vi", "zh-CN").solarTerm).toBe(name);
+  });
+});
+
+describe("Displayed solar-term clock time and zone", () => {
+  it("formats whole-hour and local-mean-time offsets", () => {
+    expect(formatUtcOffset(8)).toBe("UTC+8");
+    expect(formatUtcOffset(7 + 46 / 60)).toBe("UTC+7:46");
+  });
+
+  it.each([
+    ["1917-12-07", "大雪", "23:47 (UTC+7:46)"],
+    ["1927-09-08", "白露", "23:52 (UTC+7:46)"],
+    ["1928-06-21", "夏至", "23:53 (UTC+7:46)"],
+  ])("%s %s shows Beijing local mean time %s", (ymd, title, clock) => {
+    expect(shownSolarTerm(ymd, "cn")).toMatchObject({ title, clock });
+    expect(shownSolarTerm(ymd, "vi")).toMatchObject({ title, clock });
+  });
+
+  it.each([
+    ["1912-11-23", "小雪"],
+    ["1913-09-24", "秋分"],
+  ])("%s %s shows no clock time", (ymd, title) => {
+    for (const system of ["cn", "vi"] as const) {
+      expect(shownSolarTerm(ymd, system)).toEqual({
+        title,
+        clock: null,
+        endsWithIntro: true,
+      });
+    }
+  });
+
+  it("keeps 1979 大寒 at 00:00 (UTC+8)", () => {
+    expect(shownSolarTerm("1979-01-21", "cn")).toMatchObject({
+      title: "大寒",
+      clock: "00:00 (UTC+8)",
+    });
+  });
+
+  it("labels Vietnamese terms UTC+8 through 1967 and UTC+7 from 1968", () => {
+    for (const term of getSolarTerms(1967, "vi")) expect(term.timeZone).toBe(8);
+    for (const term of getSolarTerms(1968, "vi")) expect(term.timeZone).toBe(7);
+    const [vi, cn] = (["vi", "cn"] as const).map(
+      (system) => getSolarTerms(1950, system).map((t) => [t.date, t.time]),
+    );
+    expect(vi).toEqual(cn);
+    const last = getSolarTerms(1967, "vi").at(-1)!;
+    expect(shownSolarTerm(last.date, "vi").clock).toBe(`${last.time} (UTC+8)`);
+  });
+
+  it("keeps Korean terms on UTC+9 before 1912", () => {
+    const terms = getSolarTerms(1903, "kr", "zh-CN");
+    expect(terms.every((t) => t.timeZone === 9)).toBe(true);
+    // 1903 夏至 falls on different days in UTC+8 and UTC+9.
+    expect(terms.find((t) => t.index === 6)?.date).toBe("1903-06-23");
+    expect(toTraditional("1903-06-22", "kr", "zh-CN").solarTerm).toBe("芒种");
+    expect(toTraditional("1903-06-22", "cn", "zh-CN").solarTerm).toBe("夏至");
+  });
+});
+
+describe("Zodiac and country follow the selected system", () => {
+  it.each(["1951-06-01", "1975-06-01"])("%s is a Cat year for vi", (ymd) => {
+    expect(toTraditional(ymd, "vi", "vi").zodiac).toBe("Mèo");
+    expect(toTraditional(ymd, "vi", "zh-CN").zodiac).toBe("猫");
+    expect(toTraditional(ymd, "vi", "en").zodiac).toBe("Cat");
+    for (const system of ["cn", "kr", "jp"] as const) {
+      expect(toTraditional(ymd, system, "en").zodiac).toBe("Rabbit");
+    }
+  });
+
+  it("uses Water Buffalo only for vi", () => {
+    for (const ymd of ["1901-06-01", "1949-06-01", "2021-06-01"]) {
+      expect(toTraditional(ymd, "vi", "en").zodiac).toBe("Water Buffalo");
+      expect(toTraditional(ymd, "vi", "zh-CN").zodiac).toBe("水牛");
+      for (const system of ["cn", "kr", "jp"] as const) {
+        expect(toTraditional(ymd, system, "en").zodiac).toBe("Ox");
+        expect(toTraditional(ymd, system, "zh-CN").zodiac).toBe("牛");
+      }
+    }
+  });
+
+  it("returns the system's own country and zone on historical dates", () => {
+    expect(toTraditional("1951-06-01", "vi")).toMatchObject({ country: "VN", timeZone: 7 });
+    expect(toTraditional("1905-06-01", "kr")).toMatchObject({ country: "KR", timeZone: 9 });
   });
 });
 
@@ -133,7 +255,6 @@ describe("Vietnamese historical alignment", () => {
       getSolarTerms(1912, "vi", "zh-CN").find((t) => t.index === 16)?.date,
     ).toBe("1912-11-23");
     expect(getSolarTerms(1967, "vi")).toHaveLength(24);
-    // 1968+ keep Vietnamese zone (nominal timeZoneHours 7).
     expect(getSolarTerms(1968, "vi")[0]?.timeZone).toBe(7);
   });
 });

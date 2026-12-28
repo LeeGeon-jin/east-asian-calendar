@@ -35,8 +35,9 @@ export interface SolarTermMoment {
   kind: "jie" | "qi";
   /** Local date YYYY-MM-DD */
   date: string;
-  /** Local time HH:MM */
-  time: string;
+  /** Local time HH:MM in `timeZone`; null when only the date is known */
+  time: string | null;
+  /** Offset in hours of `date` / `time`; fractional for local mean time */
   timeZone: number;
   longitude: number;
 }

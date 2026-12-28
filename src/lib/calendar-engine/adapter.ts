@@ -3,6 +3,8 @@ import {
   toSolar,
   solarTerms as amSolarTerms,
   yearPillar,
+  zodiacName,
+  solarTermOn,
   dayPillar,
   allTietKhi,
   kinhDoMatTroiUT,
@@ -27,7 +29,7 @@ import {
   solarTermOverridesFor,
   solarTermTimeZoneHours,
 } from "./historical";
-import type { LunarFn, SolarFn } from "./historical";
+import type { EngineTraditionalFn, EngineGregorianFn } from "./historical";
 
 /** Vietnam civil zone used by @nhatnguyet/am-lich solar-term solver. */
 const TIME_ZONE_VN = 7;
@@ -153,50 +155,48 @@ function amLang(locale: AppLocale): "zh" | "en" | "vi" {
   return "en";
 }
 
-function vietnamZodiac(zodiac: string, locale: AppLocale): string {
-  if (locale === "en" && zodiac === "Ox") return "Water Buffalo";
-  if (
-    (locale === "zh-CN" || locale === "zh-TW") &&
-    (zodiac === "牛" || zodiac === "Ox")
-  ) {
-    return "水牛";
+/**
+ * Zodiac animal of a traditional year, named by the calendar system's own
+ * convention (Vietnamese: Cat and Water Buffalo), whichever engine country
+ * supplied the date.
+ */
+function zodiacFor(year: number, system: CalendarSystem, locale: AppLocale): string {
+  const branch = (((year - 4) % 12) + 12) % 12;
+  if (system === "vi" && branch === 1) {
+    if (locale === "en") return "Water Buffalo";
+    if (locale === "zh-CN" || locale === "zh-TW") return "水牛";
   }
-  return zodiac;
+  return zodiacName(branch, amLang(locale), SYSTEMS[system].country);
 }
 
-/** Patch library solar-term label when an official override moves the civil day. */
-function patchSolarTermLabel(
+/** First year `getSolarTerms` can solve; am-lich needs the preceding years. */
+const FIRST_SOLAR_TERM_TABLE_YEAR = 1902;
+
+/**
+ * Name of the solar term in effect on a date, consistent with
+ * `getSolarTerms`. The engine's own label is kept except where the historical
+ * rules date the terms differently.
+ */
+function activeSolarTerm(
   solarDate: string,
   system: CalendarSystem,
   locale: AppLocale,
-  libraryTerm: string | null,
+  engineCountry: string,
+  engineTerm: string | null,
 ): string | null {
-  const y = Number(solarDate.slice(0, 4));
-  const overrides = [y - 1, y, y + 1].flatMap((oy) =>
-    solarTermOverridesFor(system, oy),
-  );
-  if (overrides.length === 0) return libraryTerm;
-
-  let solarTerm = libraryTerm;
-  const hit = overrides.find((o) => o.date === solarDate);
-  const movedAway = overrides.some((o) => {
-    if (o.date === solarDate) return false;
-    const tk = allTietKhi().find((t) => t.index === o.index);
-    if (!tk) return false;
-    const uncorrected = formatSolarTermLocal(
-      exactSolarTermJdVn(tk.kinhDo, tk.index, o.year),
-      solarTermTimeZoneHours(system, o.year),
-    );
-    return uncorrected.date === solarDate;
-  });
-  if (movedAway) solarTerm = null;
-  if (hit) {
-    const named = getSolarTerms(hit.year, system, locale).find(
-      (t) => t.index === hit.index,
-    );
-    solarTerm = named?.name ?? solarTerm;
+  // Korean dates through 1911 borrow Chinese months, but terms stay UTC+9.
+  if (system === "kr" && engineCountry !== "KR") {
+    return solarTermOn(solarDate, { country: "KR", lang: amLang(locale) }).current.name;
   }
-  return solarTerm;
+  const y = Number(solarDate.slice(0, 4));
+  const usesHistoricalTerms =
+    solarTermOverridesFor(system, y).length > 0 ||
+    (system === "vi" && engineCountry === "CN" && y >= FIRST_SOLAR_TERM_TABLE_YEAR);
+  if (!usesHistoricalTerms) return engineTerm;
+
+  const started = getSolarTerms(y, system, locale).filter((t) => t.date <= solarDate);
+  // Before the year's first term the previous Winter Solstice is in effect.
+  return started.at(-1)?.name ?? engineTerm;
 }
 
 /** Convert Gregorian → traditional date for a calendar system */
@@ -225,14 +225,13 @@ export function toTraditional(
   let isLeapMonth = Boolean(raw.leap);
   let yearStemBranch = raw.yearName as string;
   let monthStemBranch = raw.monthName as string;
-  let zodiac = vietnamZodiac(raw.zodiac as string, locale);
 
   if (overrides.length > 0) {
     const corrected = correctTraditionalFromSolar(
       system,
       solarDate,
-      toLunar as unknown as LunarFn,
-      toSolar as unknown as SolarFn,
+      toLunar as unknown as EngineTraditionalFn,
+      toSolar as unknown as EngineGregorianFn,
     );
     year = corrected.year;
     month = corrected.month;
@@ -258,7 +257,6 @@ export function toTraditional(
         const labeled = toLunar(engDate, { country, lang, terms: "han" });
         yearStemBranch = labeled.yearName as string;
         monthStemBranch = labeled.monthName as string;
-        zodiac = vietnamZodiac(labeled.zodiac as string, locale);
       } catch {
         try {
           yearStemBranch = yearPillar(year, { lang, terms: "han" }).label;
@@ -278,14 +276,15 @@ export function toTraditional(
     yearStemBranch,
     monthStemBranch,
     dayStemBranch: raw.dayName as string,
-    zodiac,
-    solarTerm: patchSolarTermLabel(
+    zodiac: zodiacFor(year, system, locale),
+    solarTerm: activeSolarTerm(
       solarDate,
       system,
       locale,
+      country,
       (raw.solarTerm as string) || null,
     ),
-    country,
+    country: SYSTEMS[system].country,
     timeZone: SYSTEMS[system].timeZoneHours,
   };
 }
@@ -298,7 +297,7 @@ export function toGregorian(
   const r = correctSolarFromTraditional(
     system,
     traditional,
-    toSolar as unknown as SolarFn,
+    toSolar as unknown as EngineGregorianFn,
   );
   return { year: r.year, month: r.month, day: r.day, date: r.date };
 }
@@ -420,41 +419,14 @@ export function getSolarTerms(
         kind: meta?.kind ?? (tk.laTiet ? "jie" : "qi"),
         date: local.date,
         time: local.time,
-        // Report the calendar system's nominal zone (vi stays 7) even when the
-        // historical solve used Chinese UT+8 for years ≤ 1967.
-        timeZone: SYSTEMS[system].timeZoneHours,
+        timeZone,
         longitude: tk.kinhDo,
       });
     }
   }
 
   out = applySolarTermOverrides(system, year, out);
-  // After date overrides, a term may have moved across the Gregorian year line.
-  out = out.filter((t) => Number(t.date.slice(0, 4)) === year);
-
-  const have = new Set(out.map((t) => t.index));
-  for (const o of solarTermOverridesFor(system, year)) {
-    if (have.has(o.index)) continue;
-    // Uncorrected solve landed in year±1; insert the official moment.
-    const tk = allTietKhi().find((t) => t.index === o.index);
-    if (!tk) continue;
-    const meta = metaByLon.get(tk.kinhDo);
-    out.push({
-      index: tk.index,
-      name: meta?.name ?? (lang === "vi" ? tk.ten : tk.tenEn),
-      nameVi: meta?.nameVi ?? tk.ten,
-      kind: meta?.kind ?? (tk.laTiet ? "jie" : "qi"),
-      date: o.date,
-      time: o.time,
-      timeZone: SYSTEMS[system].timeZoneHours,
-      longitude: tk.kinhDo,
-    });
-    have.add(o.index);
-  }
-
-  out.sort((a, b) =>
-    a.date === b.date ? a.time.localeCompare(b.time) : a.date.localeCompare(b.date),
-  );
+  out.sort((a, b) => a.date.localeCompare(b.date));
   solarTermsCache.set(cacheKey, out);
   return out;
 }

@@ -10,6 +10,7 @@ import {
 import {
   addGregorianDays,
   findNthStemDayOnOrAfter,
+  formatUtcOffset,
   getDayStemBranchHanzi,
   getMonthLength,
   getSolarTerms,
@@ -99,8 +100,8 @@ function solarTermsAroundYear(
   system: CalendarSystem,
   locale: Locale,
 ): SolarTermMoment[] {
-  // Strictly the active calendar system's timezone (cn UTC+8 / vi UTC+7 /
-  // kr·jp UTC+9) — never mixes other systems' solar-term civil dates.
+  // Strictly the active calendar system's own solar terms (cn UTC+8 / vi UTC+7
+  // from 1968, UTC+8 before / kr·jp UTC+9, plus historical almanac dates).
   return [
     ...getSolarTerms(year - 1, system, locale),
     ...getSolarTerms(year, system, locale),
@@ -231,7 +232,9 @@ export function itemsForGregorianDate(
         image: meta.image,
         kind: "solarTerm",
         allDay: true,
-        introduction: `${loc.introduction}\n${term.time} (UTC+${term.timeZone})`,
+        introduction: term.time
+          ? `${loc.introduction}\n${term.time} (${formatUtcOffset(term.timeZone)})`
+          : loc.introduction,
         source: meta,
       });
     }

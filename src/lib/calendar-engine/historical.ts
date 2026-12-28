@@ -61,26 +61,41 @@ export const KR_MONTH_START_OVERRIDES: readonly MonthStartOverride[] = [
   { year: 1911, month: 11, leap: false, start: "1911-12-20" },
 ] as const;
 
+/**
+ * Beijing local mean time (116°23′–116°28′E ≈ UTC+7:46), the civil basis of
+ * the Chinese calendar in 1914–1928.
+ */
+export const BEIJING_MEAN_TIME_HOURS = 7 + 46 / 60;
+
 /** Official solar-term civil date/time overrides (Chinese almanac). */
 export interface SolarTermOverride {
   year: number;
   /** am-lich `allTietKhi` / getSolarTerms index. */
   index: number;
   date: string;
-  time: string;
+  /** HH:MM in `timeZone`; null when no reliable clock time can be given. */
+  time: string | null;
+  /** Offset in hours that `time` is expressed in. */
+  timeZone: number;
 }
 
 /**
  * Chinese solar-term dates that differ from a pure UTC+8 rounding of the
- * modern ephemeris. Times follow the issued almanac (ytliu0 / HKO notes).
+ * modern ephemeris.
+ *
+ * - 1912 / 1913: the Shixian almanac used Beijing apparent solar time and its
+ *   own solar theory, so no fixed UTC offset describes its clock time; only
+ *   the date is given.
+ * - 1917 / 1927 / 1928: ephemeris moment in Beijing local mean time.
+ * - 1979: the almanac date; the moment falls within seconds of midnight UTC+8.
  */
 export const CN_SOLAR_TERM_OVERRIDES: readonly SolarTermOverride[] = [
-  { year: 1912, index: 16, date: "1912-11-23", time: "00:39" }, // 小雪
-  { year: 1913, index: 12, date: "1913-09-24", time: "00:48" }, // 秋分
-  { year: 1917, index: 17, date: "1917-12-07", time: "23:47" }, // 大雪
-  { year: 1927, index: 11, date: "1927-09-08", time: "23:52" }, // 白露
-  { year: 1928, index: 6, date: "1928-06-21", time: "23:53" }, // 夏至
-  { year: 1979, index: 20, date: "1979-01-21", time: "00:00" }, // 大寒
+  { year: 1912, index: 16, date: "1912-11-23", time: null, timeZone: 8 }, // 小雪
+  { year: 1913, index: 12, date: "1913-09-24", time: null, timeZone: 8 }, // 秋分
+  { year: 1917, index: 17, date: "1917-12-07", time: "23:47", timeZone: BEIJING_MEAN_TIME_HOURS }, // 大雪
+  { year: 1927, index: 11, date: "1927-09-08", time: "23:52", timeZone: BEIJING_MEAN_TIME_HOURS }, // 白露
+  { year: 1928, index: 6, date: "1928-06-21", time: "23:53", timeZone: BEIJING_MEAN_TIME_HOURS }, // 夏至
+  { year: 1979, index: 20, date: "1979-01-21", time: "00:00", timeZone: 8 }, // 大寒
 ] as const;
 
 /** Vietnamese New Year 1968 under UTC+7. */
@@ -127,7 +142,7 @@ function utcDayNumber(ymd: string): number {
   return Date.UTC(g.year, g.month - 1, g.day) / 86400000;
 }
 
-type RawLunar = {
+type RawTraditional = {
   year: number;
   month: number;
   day: number;
@@ -136,12 +151,12 @@ type RawLunar = {
 
 type RawSolar = { year: number; month: number; day: number; date: string };
 
-export type LunarFn = (
+export type EngineTraditionalFn = (
   solarDate: string,
   opts: { country: "CN" | "KR" | "VN" | "JP"; lang: string; terms: string },
-) => RawLunar;
+) => RawTraditional;
 
-export type SolarFn = (
+export type EngineGregorianFn = (
   traditional: { year: number; month: number; day: number; leap: boolean },
   opts: { country: "CN" | "KR" | "VN" | "JP" },
 ) => RawSolar;
@@ -157,13 +172,13 @@ function engineStartForOverride(o: MonthStartOverride): string {
  */
 function overriddenMonthLastDay(
   o: MonthStartOverride,
-  toSolarRaw: SolarFn,
+  engineToGregorian: EngineGregorianFn,
   country: "CN" | "KR",
 ): string {
   const engStart = engineStartForOverride(o);
   let len = 29;
   try {
-    toSolarRaw(
+    engineToGregorian(
       { year: o.year, month: o.month, day: 30, leap: o.leap },
       { country },
     );
@@ -176,13 +191,13 @@ function overriddenMonthLastDay(
 
 function applyMonthStartsToTraditional(
   solarDate: string,
-  raw: RawLunar,
+  raw: RawTraditional,
   overrides: readonly MonthStartOverride[],
-  toSolarRaw: SolarFn,
+  engineToGregorian: EngineGregorianFn,
   country: "CN" | "KR",
-): RawLunar {
+): RawTraditional {
   for (const o of overrides) {
-    const last = overriddenMonthLastDay(o, toSolarRaw, country);
+    const last = overriddenMonthLastDay(o, engineToGregorian, country);
     if (compareYmd(solarDate, o.start) < 0 || compareYmd(solarDate, last) > 0) {
       continue;
     }
@@ -195,7 +210,7 @@ function applyMonthStartsToTraditional(
 function applyMonthStartToGregorian(
   traditional: TraditionalDate,
   overrides: readonly MonthStartOverride[],
-  toSolarRaw: SolarFn,
+  engineToGregorian: EngineGregorianFn,
   country: "CN" | "KR",
 ): RawSolar | null {
   const hit = overrides.find(
@@ -206,7 +221,7 @@ function applyMonthStartToGregorian(
   );
   if (!hit) return null;
 
-  const last = overriddenMonthLastDay(hit, toSolarRaw, country);
+  const last = overriddenMonthLastDay(hit, engineToGregorian, country);
   const officialLen = utcDayNumber(last) - utcDayNumber(hit.start) + 1;
   if (traditional.day < 1 || traditional.day > officialLen) {
     throw new Error("Invalid traditional date");
@@ -223,7 +238,7 @@ function applyMonthStartToGregorian(
 function previousMonthLosesDay30(
   traditional: TraditionalDate,
   overrides: readonly MonthStartOverride[],
-  toSolarRaw: SolarFn,
+  engineToGregorian: EngineGregorianFn,
   country: "CN" | "KR",
 ): boolean {
   if (traditional.day !== 30) return false;
@@ -246,7 +261,7 @@ function previousMonthLosesDay30(
       continue;
     }
     try {
-      const eng = toSolarRaw(
+      const eng = engineToGregorian(
         {
           year: traditional.year,
           month: traditional.month,
@@ -330,11 +345,11 @@ export function solarTermTimeZoneHours(
 export function correctTraditionalFromSolar(
   system: CalendarSystem,
   solarDate: string,
-  toLunarRaw: LunarFn,
-  toSolarRaw: SolarFn,
-): RawLunar & { country: "CN" | "KR" | "VN" | "JP"; timeZone: number } {
+  engineToTraditional: EngineTraditionalFn,
+  engineToGregorian: EngineGregorianFn,
+): RawTraditional {
   const country = baseCountryForGregorian(system, solarDate);
-  const raw = toLunarRaw(solarDate, {
+  const raw = engineToTraditional(solarDate, {
     country,
     lang: "en",
     terms: "han",
@@ -347,7 +362,7 @@ export function correctTraditionalFromSolar(
           solarDate,
           raw,
           overrides,
-          toSolarRaw,
+          engineToGregorian,
           "CN",
         );
 
@@ -356,15 +371,13 @@ export function correctTraditionalFromSolar(
     month: adjusted.month,
     day: adjusted.day,
     leap: Boolean(adjusted.leap),
-    country,
-    timeZone: systemTimeZoneHours(system),
   };
 }
 
 export function correctSolarFromTraditional(
   system: CalendarSystem,
   traditional: TraditionalDate,
-  toSolarRaw: SolarFn,
+  engineToGregorian: EngineGregorianFn,
 ): RawSolar {
   // Vietnamese 1967/12/30 would be 1968-01-29 under Chinese rules, but that
   // Gregorian day is already 1968 New Year under UTC+7. Reject it so the
@@ -383,19 +396,19 @@ export function correctSolarFromTraditional(
   const overrides = monthStartOverridesFor(system, country);
 
   if (overrides.length > 0) {
-    if (previousMonthLosesDay30(traditional, overrides, toSolarRaw, "CN")) {
+    if (previousMonthLosesDay30(traditional, overrides, engineToGregorian, "CN")) {
       throw new Error("Invalid traditional date");
     }
     const hit = applyMonthStartToGregorian(
       traditional,
       overrides,
-      toSolarRaw,
+      engineToGregorian,
       "CN",
     );
     if (hit) return hit;
   }
 
-  return toSolarRaw(
+  return engineToGregorian(
     {
       year: traditional.year,
       month: traditional.month,
@@ -416,9 +429,17 @@ export function solarTermOverridesFor(
   return [];
 }
 
+/** `UTC+8`, or `UTC+7:46` when the offset is not a whole hour. */
+export function formatUtcOffset(hours: number): string {
+  const total = Math.round(Math.abs(hours) * 60);
+  const minutes = total % 60;
+  const sign = hours < 0 ? "-" : "+";
+  return `UTC${sign}${Math.floor(total / 60)}${minutes ? `:${pad(minutes)}` : ""}`;
+}
+
 /** Apply date/time overrides to a computed solar-term list (same year). */
 export function applySolarTermOverrides<
-  T extends { index: number; date: string; time: string },
+  T extends { index: number; date: string; time: string | null; timeZone: number },
 >(system: CalendarSystem, year: number, terms: T[]): T[] {
   const overrides = solarTermOverridesFor(system, year);
   if (overrides.length === 0) return terms;
@@ -426,6 +447,6 @@ export function applySolarTermOverrides<
   return terms.map((t) => {
     const o = byIndex.get(t.index);
     if (!o) return t;
-    return { ...t, date: o.date, time: o.time };
+    return { ...t, date: o.date, time: o.time, timeZone: o.timeZone };
   });
 }
