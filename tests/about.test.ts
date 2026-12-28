@@ -207,7 +207,7 @@ describe("About i18n labels", () => {
       expect(t(locale, "about.statement").length).toBeGreaterThan(0);
       expect(t(locale, "about.license").length).toBeGreaterThan(0);
       expect(t(locale, "about.credits").length).toBeGreaterThan(0);
-      expect(t(locale, "about.version", { n: "0.1.0" })).toContain("0.1.0");
+      expect(t(locale, "about.version", { n: "0.1.1" })).toContain("0.1.1");
     }
 
     expect(t("zh-CN", "settings.about")).toBe("关于");

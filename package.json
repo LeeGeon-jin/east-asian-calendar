@@ -1,6 +1,6 @@
 {
   "name": "east-asian-calendar",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "East Asian traditional calendar Web App (Chinese / Korean / Vietnamese / Japanese old calendar)",
   "license": "Apache-2.0",
