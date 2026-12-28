@@ -567,8 +567,13 @@ const UI_LABEL_SIDE: Partial<
     "settings.tab.festivals": "禮會", // Lễ hội
     "settings.tab.appearance": "色態", // Sắc thái
     "settings.language": "言語顯示", // Ngôn ngữ hiển thị
+    "settings.language.system": "默定設備", // Mặc định thiết bị
     "settings.theme": "色態交面", // Sắc thái giao diện
     "settings.calendarSystem": "系曆", // Hệ lịch
+    "settings.system.cn": "中華", // Trung Hoa — no UTC in side text
+    "settings.system.vi": "越南", // Việt Nam
+    "settings.system.kr": "韓國", // Hàn Quốc
+    "settings.system.jp": "日本曆舊", // Nhật Bản lịch cũ
     "settings.weekStart": "𣈜頭旬", // Ngày đầu tuần
     "settings.weekStart.monday": "次𠄩", // Thứ Hai
     "settings.weekStart.sunday": "主日", // Chủ Nhật
@@ -580,7 +585,7 @@ const UI_LABEL_SIDE: Partial<
     search: "尋劍", // Tìm kiếm — tìm=尋, kiếm=劍 (Nôm phonetic “seek”)
     "settings.festivals": "曆注傳統", // Lịch chú truyền thống
     "settings.festivals.solarTerms": "𠄩𨒒四節氣",
-    "settings.festivals.ganZhi": "日干支",
+    "settings.festivals.ganZhi": "干支𣈜", // Can Chi ngày — ngày=𣈜
     "settings.festivals.hanziSideBySide": "顯示𡨸漢 / 喃雙雙",
     "settings.festivals.sanfuShujiu": "數伏與數九",
     "settings.festivals.rokuyo": "六曜日本",
@@ -600,6 +605,9 @@ const UI_LABEL_SIDE: Partial<
     "settings.packs.beifang": "北方", // Bắc Phương
     "category.sanfuShujiu": "數伏與數九",
     "settings.data": "抄留與料",
+    "settings.backup": "抄留與料 (.json)",
+    "settings.restore": "恢復與料 (.json)",
+    "settings.icsExport": "出 .ics (𨒒𢆥)",
     "settings.background": "形𡋂", // Hình nền — nền=𡋂
     // Preview is a section heading (not a background image name).
     "settings.background.preview": "䀡𠓀", // Xem trước
@@ -735,8 +743,13 @@ const UI_LABEL_SIDE: Partial<
     "settings.tab.festivals": "名節",
     "settings.tab.appearance": "畫面",
     "settings.language": "表示 言語",
+    "settings.language.system": "機器 基本값",
     "settings.theme": "畫面 色調",
     "settings.calendarSystem": "曆法 體系",
+    "settings.system.cn": "中國",
+    "settings.system.vi": "越南",
+    "settings.system.kr": "韓國",
+    "settings.system.jp": "日本 舊曆",
     "settings.weekStart": "週 始作 曜日",
     "settings.weekStart.monday": "月曜日",
     "settings.weekStart.sunday": "日曜日",
@@ -764,6 +777,10 @@ const UI_LABEL_SIDE: Partial<
     "settings.packs.beifang": "北方",
     "category.sanfuShujiu": "三伏·數九",
     "settings.data": "資料 保管",
+    "settings.backup": "資料 保管 (.json)",
+    "settings.restore": "資料 되돌리기 (.json)",
+    // Nested inside the primary parentheses: `.ics 내보내기 (십 년 · 十年)`.
+    "settings.icsExport": "十年",
     "settings.background": "背景",
     // 미리보기 is pure native Korean — no Hanja mapping (heading stays Hangul-only).
     "settings.background.presets": "基本 그림",
@@ -1025,6 +1042,45 @@ export function weekdayShortParts(
   return { primary, hanzi: WEEKDAY_HANJA_KO[index] };
 }
 
+/** Calendar-system radios keep `(UTC±N)` after the Hanzi side text. */
+const CALENDAR_SYSTEM_UTC_SUFFIX = /^(.*?)\s*(\(UTC[+-]\d+\))$/;
+
+function joinCalendarSystemWithHanzi(primary: string, hanzi: string): string {
+  const match = CALENDAR_SYSTEM_UTC_SUFFIX.exec(primary);
+  if (!match) return joinWithHanzi(primary, hanzi);
+  const [, base, utc] = match;
+  return `${base} · ${hanzi} ${utc}`;
+}
+
+/** Backup/restore buttons keep a single `(.json)` after the Hanzi side. */
+const JSON_SUFFIX = /^(.*?)\s*(\(\.json\))$/i;
+
+function joinJsonSuffixWithHanzi(primary: string, hanzi: string): string {
+  const primaryMatch = JSON_SUFFIX.exec(primary);
+  if (!primaryMatch) return joinWithHanzi(primary, hanzi);
+  const [, base] = primaryMatch;
+  // Prefer the Hanzi side's own `(.json)` when present; otherwise reuse primary's.
+  const hanziMatch = JSON_SUFFIX.exec(hanzi);
+  if (hanziMatch) {
+    return `${base} · ${hanzi}`;
+  }
+  return `${base} · ${hanzi} ${primaryMatch[2]}`;
+}
+
+/**
+ * Korean ICS export nests Hanja inside the decade parentheses:
+ * `.ics 내보내기 (십 년)` + `十年` → `.ics 내보내기 (십 년 · 十年)`.
+ */
+const PAREN_SUFFIX = /^(.*?)\((.+)\)\s*$/;
+
+function joinNestedParenWithHanzi(primary: string, hanzi: string): string {
+  const match = PAREN_SUFFIX.exec(primary);
+  if (!match) return joinWithHanzi(primary, hanzi);
+  const [, prefix, inner] = match;
+  const hanziInner = PAREN_SUFFIX.exec(hanzi)?.[2] ?? hanzi;
+  return `${prefix}(${inner} · ${hanziInner})`;
+}
+
 function formatUiSideBySideLabel(
   key: string,
   primary: string,
@@ -1034,6 +1090,15 @@ function formatUiSideBySideLabel(
   if (!sideBySide || !localeShowsHanziSideBySide(locale)) return primary;
   const hanzi = UI_LABEL_SIDE[locale]?.[key];
   if (!hanzi || hanzi === primary) return primary;
+  if (key.startsWith("settings.system.")) {
+    return joinCalendarSystemWithHanzi(primary, hanzi);
+  }
+  if (key === "settings.backup" || key === "settings.restore") {
+    return joinJsonSuffixWithHanzi(primary, hanzi);
+  }
+  if (key === "settings.icsExport" && locale === "ko") {
+    return joinNestedParenWithHanzi(primary, hanzi);
+  }
   return joinWithHanzi(primary, hanzi);
 }
 

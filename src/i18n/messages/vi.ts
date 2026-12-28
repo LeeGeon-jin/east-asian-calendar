@@ -63,7 +63,7 @@ const vi: Record<MessageKey, string> = {
   "settings.data": "Sao lưu dữ liệu",
   "settings.backup": "Sao lưu dữ liệu (.json)",
   "settings.restore": "Khôi phục dữ liệu (.json)",
-  "settings.icsExport": "Xuất .ics (10 năm)",
+  "settings.icsExport": "Xuất .ics (mười năm)",
   "settings.restoreSuccess": "Khôi phục thành công",
   "settings.restoreFail": "Tệp không hợp lệ",
   "settings.background": "Hình nền",

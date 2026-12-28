@@ -949,6 +949,55 @@ describe("Settings sheet side-by-side labels", () => {
       formatSettingsLabel("settings.language", "표시 언어", "ko", true),
     ).toBe("표시 언어 · 表示 言語");
     expect(
+      formatSettingsLabel(
+        "settings.language.system",
+        "기기 기본값",
+        "ko",
+        true,
+      ),
+    ).toBe("기기 기본값 · 機器 基本값");
+    expect(
+      formatSettingsLabel("settings.system.cn", "중국 (UTC+8)", "ko", true),
+    ).toBe("중국 · 中國 (UTC+8)");
+    expect(
+      formatSettingsLabel("settings.system.vi", "월남 (UTC+7)", "ko", true),
+    ).toBe("월남 · 越南 (UTC+7)");
+    expect(
+      formatSettingsLabel("settings.system.kr", "한국 (UTC+9)", "ko", true),
+    ).toBe("한국 · 韓國 (UTC+9)");
+    expect(
+      formatSettingsLabel(
+        "settings.system.jp",
+        "일본 구력 (UTC+9)",
+        "ko",
+        true,
+      ),
+    ).toBe("일본 구력 · 日本 舊曆 (UTC+9)");
+    expect(
+      formatSettingsLabel(
+        "settings.backup",
+        "자료 보관 (.json)",
+        "ko",
+        true,
+      ),
+    ).toBe("자료 보관 · 資料 保管 (.json)");
+    expect(
+      formatSettingsLabel(
+        "settings.restore",
+        "자료 되돌리기 (.json)",
+        "ko",
+        true,
+      ),
+    ).toBe("자료 되돌리기 · 資料 되돌리기 (.json)");
+    expect(
+      formatSettingsLabel(
+        "settings.icsExport",
+        ".ics 내보내기 (십 년)",
+        "ko",
+        true,
+      ),
+    ).toBe(".ics 내보내기 (십 년 · 十年)");
+    expect(
       formatSettingsLabel("settings.calendarSystem", "역법 체계", "ko", true),
     ).toBe("역법 체계 · 曆法 體系");
     expect(
@@ -963,6 +1012,9 @@ describe("Settings sheet side-by-side labels", () => {
     expect(
       formatSettingsLabel("settings.festivals", "전통 역주", "ko", true),
     ).toBe("전통 역주 · 傳統曆註");
+    expect(
+      formatSettingsLabel("settings.festivals.ganZhi", "일간지", "ko", true),
+    ).toBe("일간지 · 日干支");
     expect(
       formatSettingsLabel("settings.packs.religions", "전통 종교", "ko", true),
     ).toBe("전통 종교 · 傳統 宗教");
@@ -1201,8 +1253,80 @@ describe("Settings sheet side-by-side labels", () => {
       formatSettingsLabel("settings.language", "Ngôn ngữ hiển thị", "vi", true),
     ).toBe("Ngôn ngữ hiển thị · 言語顯示");
     expect(
+      formatSettingsLabel(
+        "settings.language.system",
+        "Mặc định thiết bị",
+        "vi",
+        true,
+      ),
+    ).toBe("Mặc định thiết bị · 默定設備");
+    expect(
+      formatSettingsLabel(
+        "settings.system.cn",
+        "Trung Hoa (UTC+8)",
+        "vi",
+        true,
+      ),
+    ).toBe("Trung Hoa · 中華 (UTC+8)");
+    expect(
+      formatSettingsLabel(
+        "settings.system.vi",
+        "Việt Nam (UTC+7)",
+        "vi",
+        true,
+      ),
+    ).toBe("Việt Nam · 越南 (UTC+7)");
+    expect(
+      formatSettingsLabel(
+        "settings.system.kr",
+        "Hàn Quốc (UTC+9)",
+        "vi",
+        true,
+      ),
+    ).toBe("Hàn Quốc · 韓國 (UTC+9)");
+    expect(
+      formatSettingsLabel(
+        "settings.system.jp",
+        "Nhật Bản lịch cũ (UTC+9)",
+        "vi",
+        true,
+      ),
+    ).toBe("Nhật Bản lịch cũ · 日本曆舊 (UTC+9)");
+    expect(
+      formatSettingsLabel(
+        "settings.backup",
+        "Sao lưu dữ liệu (.json)",
+        "vi",
+        true,
+      ),
+    ).toBe("Sao lưu dữ liệu · 抄留與料 (.json)");
+    expect(
+      formatSettingsLabel(
+        "settings.restore",
+        "Khôi phục dữ liệu (.json)",
+        "vi",
+        true,
+      ),
+    ).toBe("Khôi phục dữ liệu · 恢復與料 (.json)");
+    expect(
+      formatSettingsLabel(
+        "settings.icsExport",
+        "Xuất .ics (mười năm)",
+        "vi",
+        true,
+      ),
+    ).toBe("Xuất .ics (mười năm) · 出 .ics (𨒒𢆥)");
+    expect(
       formatSettingsLabel("settings.calendarSystem", "Hệ lịch", "vi", true),
     ).toBe("Hệ lịch · 系曆");
+    expect(
+      formatSettingsLabel(
+        "settings.festivals.ganZhi",
+        "Can Chi ngày",
+        "vi",
+        true,
+      ),
+    ).toBe("Can Chi ngày · 干支𣈜");
     expect(
       formatSettingsLabel("settings.weekStart", "Ngày đầu tuần", "vi", true),
     ).toBe("Ngày đầu tuần · 𣈜頭旬");
@@ -1391,7 +1515,124 @@ describe("Settings sheet side-by-side labels", () => {
     ).toBe("North China · 北方");
   });
 
+  it("language.system, calendar systems, and data buttons have no English side-by-side", () => {
+    expect(
+      formatSettingsLabel(
+        "settings.language.system",
+        "System default",
+        "en",
+        true,
+      ),
+    ).toBe("System default");
+    expect(
+      formatSettingsLabel("settings.system.cn", "Chinese (UTC+8)", "en", true),
+    ).toBe("Chinese (UTC+8)");
+    expect(
+      formatSettingsLabel(
+        "settings.system.vi",
+        "Vietnamese (UTC+7)",
+        "en",
+        true,
+      ),
+    ).toBe("Vietnamese (UTC+7)");
+    expect(
+      formatSettingsLabel("settings.system.kr", "Korean (UTC+9)", "en", true),
+    ).toBe("Korean (UTC+9)");
+    expect(
+      formatSettingsLabel(
+        "settings.system.jp",
+        "Japanese old calendar (UTC+9)",
+        "en",
+        true,
+      ),
+    ).toBe("Japanese old calendar (UTC+9)");
+    expect(
+      formatSettingsLabel("settings.backup", "Backup JSON", "en", true),
+    ).toBe("Backup JSON");
+    expect(
+      formatSettingsLabel("settings.restore", "Restore JSON", "en", true),
+    ).toBe("Restore JSON");
+    expect(
+      formatSettingsLabel(
+        "settings.icsExport",
+        "Export .ics (10 years)",
+        "en",
+        true,
+      ),
+    ).toBe("Export .ics (10 years)");
+  });
+
+  it("settings.theme.system stays primary-only for ko / vi", () => {
+    expect(
+      formatSettingsLabel(
+        "settings.theme.system",
+        "기기 기본값",
+        "ko",
+        true,
+      ),
+    ).toBe("기기 기본값");
+    expect(
+      formatSettingsLabel(
+        "settings.theme.system",
+        "Mặc định thiết bị",
+        "vi",
+        true,
+      ),
+    ).toBe("Mặc định thiết bị");
+  });
+
   it("settings festival labels stay primary-only when side-by-side is off", () => {
+    expect(
+      formatSettingsLabel(
+        "settings.language.system",
+        "기기 기본값",
+        "ko",
+        false,
+      ),
+    ).toBe("기기 기본값");
+    expect(
+      formatSettingsLabel(
+        "settings.language.system",
+        "Mặc định thiết bị",
+        "vi",
+        false,
+      ),
+    ).toBe("Mặc định thiết bị");
+    expect(
+      formatSettingsLabel("settings.system.vi", "월남 (UTC+7)", "ko", false),
+    ).toBe("월남 (UTC+7)");
+    expect(
+      formatSettingsLabel(
+        "settings.system.vi",
+        "Việt Nam (UTC+7)",
+        "vi",
+        false,
+      ),
+    ).toBe("Việt Nam (UTC+7)");
+    expect(
+      formatSettingsLabel(
+        "settings.system.jp",
+        "Nhật Bản lịch cũ (UTC+9)",
+        "vi",
+        false,
+      ),
+    ).toBe("Nhật Bản lịch cũ (UTC+9)");
+    expect(
+      formatSettingsLabel(
+        "settings.backup",
+        "자료 보관 (.json)",
+        "ko",
+        false,
+      ),
+    ).toBe("자료 보관 (.json)");
+    expect(
+      formatSettingsLabel(
+        "settings.icsExport",
+        "Xuất .ics (mười năm)",
+        "vi",
+        false,
+      ),
+    ).toBe("Xuất .ics (mười năm)");
     expect(
       formatSettingsLabel("settings.tab.festivals", "명절", "ko", false),
     ).toBe("명절");
