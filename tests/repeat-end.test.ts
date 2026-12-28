@@ -1,12 +1,14 @@
 import { describe, expect, it } from "vitest";
 import { toGregorian, getMonthLength, toTraditional } from "@/lib/calendar-engine";
 import {
+  clearUserEventOccurrenceCache,
   defaultRepeatUntilDate,
   expandSystemSyncOccurrences,
   expandRepeatingWithEnd,
   limitOccurrencesByRepeatEnd,
   normalizeRepeatEnd,
   userEventOccursOnDate,
+  userEventOccursOnDateUncached,
 } from "@/lib/events/repeat-end";
 import { exportEventForSystemImport, exportToIcs } from "@/lib/ics/export";
 import {
@@ -481,4 +483,281 @@ describe("limitOccurrencesByRepeatEnd", () => {
     expect(limited).toHaveLength(1);
     expect(limited[0]?.gregorian).toBe("2026-02-01");
   });
+});
+
+describe("userEventOccursOnDate cache matches uncached logic", () => {
+  function daysAround(centerYmd: string, before: number, after: number): string[] {
+    const [y, m, d] = centerYmd.split("-").map(Number);
+    const out: string[] = [];
+    for (let i = -before; i <= after; i++) {
+      const dt = new Date(Date.UTC(y, m - 1, d + i));
+      const yy = dt.getUTCFullYear();
+      const mm = String(dt.getUTCMonth() + 1).padStart(2, "0");
+      const dd = String(dt.getUTCDate()).padStart(2, "0");
+      out.push(`${yy}-${mm}-${dd}`);
+    }
+    return out;
+  }
+
+  function assertMatches(
+    ev: Parameters<typeof userEventOccursOnDate>[0],
+    dates: string[],
+  ) {
+    clearUserEventOccurrenceCache();
+    for (const ymd of dates) {
+      const cached = userEventOccursOnDate(
+        ev,
+        ymd,
+        "cn",
+        getMonthLength,
+        toTraditional,
+      );
+      const direct = userEventOccursOnDateUncached(
+        ev,
+        ymd,
+        "cn",
+        getMonthLength,
+        toTraditional,
+      );
+      expect(cached, ymd).toBe(direct);
+    }
+    // Second pass hits cache; still identical.
+    for (const ymd of dates) {
+      expect(
+        userEventOccursOnDate(ev, ymd, "cn", getMonthLength, toTraditional),
+      ).toBe(
+        userEventOccursOnDateUncached(
+          ev,
+          ymd,
+          "cn",
+          getMonthLength,
+          toTraditional,
+        ),
+      );
+    }
+  }
+
+  const yearlyStart = {
+    year: 2026,
+    month: 1,
+    day: 15,
+    isLeapMonth: false,
+  };
+  const yearlyG = toGregorian(yearlyStart, "cn").date;
+
+  const monthlyStart = {
+    year: 2026,
+    month: 3,
+    day: 15,
+    isLeapMonth: false,
+  };
+  const monthlyG = toGregorian(monthlyStart, "cn").date;
+
+  it("never yearly includes dates before the stored start", () => {
+    const ev = {
+      repeat: "yearlyTraditional" as const,
+      gregorianDate: yearlyG,
+      traditionalYear: yearlyStart.year,
+      traditionalMonth: yearlyStart.month,
+      traditionalDay: yearlyStart.day,
+      isLeapMonth: false,
+      repeatEnd: "never" as const,
+      missingDay30: "advance29" as const,
+      leapMonthRegular: "regularOnly" as const,
+      leapMonthEvent: "preferLeap" as const,
+    };
+    // 2025 正月十五 is before start but never still shows it.
+    const before = toGregorian(
+      { year: 2025, month: 1, day: 15, isLeapMonth: false },
+      "cn",
+    ).date;
+    assertMatches(ev, [
+      ...daysAround(before, 2, 2),
+      ...daysAround(yearlyG, 3, 3),
+      ...daysAround(
+        toGregorian({ year: 2028, month: 1, day: 15, isLeapMonth: false }, "cn")
+          .date,
+        2,
+        2,
+      ),
+    ]);
+    expect(
+      userEventOccursOnDate(ev, before, "cn", getMonthLength, toTraditional),
+    ).toBe(true);
+  });
+
+  it("never monthly matches day-of-month including before start", () => {
+    const ev = {
+      repeat: "monthlyTraditional" as const,
+      gregorianDate: monthlyG,
+      traditionalYear: monthlyStart.year,
+      traditionalMonth: monthlyStart.month,
+      traditionalDay: monthlyStart.day,
+      isLeapMonth: false,
+      repeatEnd: "never" as const,
+      missingDay30: "advance29" as const,
+    };
+    assertMatches(ev, [
+      ...daysAround("2025-06-01", 0, 40),
+      ...daysAround(monthlyG, 5, 40),
+    ]);
+  });
+
+  it("yearly and monthly count membership matches uncached", () => {
+    assertMatches(
+      {
+        repeat: "yearlyTraditional",
+        gregorianDate: yearlyG,
+        traditionalYear: yearlyStart.year,
+        traditionalMonth: yearlyStart.month,
+        traditionalDay: yearlyStart.day,
+        isLeapMonth: false,
+        repeatEnd: "count",
+        repeatCount: 3,
+      },
+      [
+        ...daysAround(yearlyG, 2, 2),
+        ...daysAround(
+          toGregorian(
+            { year: 2027, month: 1, day: 15, isLeapMonth: false },
+            "cn",
+          ).date,
+          2,
+          2,
+        ),
+        ...daysAround(
+          toGregorian(
+            { year: 2028, month: 1, day: 15, isLeapMonth: false },
+            "cn",
+          ).date,
+          2,
+          2,
+        ),
+        ...daysAround(
+          toGregorian(
+            { year: 2029, month: 1, day: 15, isLeapMonth: false },
+            "cn",
+          ).date,
+          2,
+          2,
+        ),
+        "2025-02-01",
+      ],
+    );
+
+    assertMatches(
+      {
+        repeat: "monthlyTraditional",
+        gregorianDate: monthlyG,
+        traditionalYear: monthlyStart.year,
+        traditionalMonth: monthlyStart.month,
+        traditionalDay: monthlyStart.day,
+        isLeapMonth: false,
+        repeatEnd: "count",
+        repeatCount: 4,
+        missingDay30: "advance29",
+      },
+      daysAround(monthlyG, 5, 120),
+    );
+  });
+
+  it("untilDate yearly/monthly matches uncached inclusive end", () => {
+    assertMatches(
+      {
+        repeat: "yearlyTraditional",
+        gregorianDate: yearlyG,
+        traditionalYear: yearlyStart.year,
+        traditionalMonth: yearlyStart.month,
+        traditionalDay: yearlyStart.day,
+        isLeapMonth: false,
+        repeatEnd: "untilDate",
+        repeatUntilYear: 2028,
+        repeatUntilMonth: 1,
+        repeatUntilDay: 15,
+        repeatUntilIsLeapMonth: false,
+      },
+      [
+        ...daysAround(yearlyG, 2, 2),
+        ...daysAround(
+          toGregorian(
+            { year: 2028, month: 1, day: 15, isLeapMonth: false },
+            "cn",
+          ).date,
+          2,
+          2,
+        ),
+        ...daysAround(
+          toGregorian(
+            { year: 2029, month: 1, day: 15, isLeapMonth: false },
+            "cn",
+          ).date,
+          2,
+          2,
+        ),
+      ],
+    );
+
+    assertMatches(
+      {
+        repeat: "monthlyTraditional",
+        gregorianDate: monthlyG,
+        traditionalYear: monthlyStart.year,
+        traditionalMonth: monthlyStart.month,
+        traditionalDay: monthlyStart.day,
+        isLeapMonth: false,
+        repeatEnd: "untilDate",
+        repeatUntilYear: 2026,
+        repeatUntilMonth: 6,
+        repeatUntilDay: 15,
+        repeatUntilIsLeapMonth: false,
+        missingDay30: "advance29",
+      },
+      daysAround(monthlyG, 5, 150),
+    );
+  });
+
+  it(
+    "day-30 skip count matches uncached",
+    () => {
+      const start = {
+        year: 2027,
+        month: 7,
+        day: 30,
+        isLeapMonth: false,
+      };
+      let gStart: string;
+      try {
+        gStart = toGregorian(start, "cn").date;
+      } catch {
+        gStart = toGregorian({ ...start, day: 29 }, "cn").date;
+      }
+      // Sparse samples: uncached occurrenceIndexThrough is intentionally slow.
+      assertMatches(
+        {
+          repeat: "yearlyTraditional",
+          gregorianDate: gStart,
+          traditionalYear: start.year,
+          traditionalMonth: start.month,
+          traditionalDay: start.day,
+          isLeapMonth: false,
+          repeatEnd: "count",
+          repeatCount: 3,
+          missingDay30: "skip",
+          leapMonthRegular: "regularOnly",
+          leapMonthEvent: "preferLeap",
+        },
+        [
+          ...daysAround(gStart, 1, 1),
+          "2028-08-18",
+          "2028-08-19",
+          "2029-08-07",
+          "2029-08-08",
+          "2030-08-28",
+          "2030-08-29",
+          "2031-08-20",
+        ],
+      );
+    },
+    20_000,
+  );
 });
