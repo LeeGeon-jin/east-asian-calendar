@@ -29,6 +29,8 @@ import {
   reminderLabelKey,
   reminderOptionsForMode,
 } from "@/lib/events/reminders";
+import { exportEventForSystemImport } from "@/lib/ics/export";
+import { handOffIcsToSystemCalendar } from "@/lib/ics/handoff";
 
 export function EventFormSheet() {
   const {
@@ -69,6 +71,7 @@ export function EventFormSheet() {
   const [leapMonthEvent, setLeapMonthEvent] =
     useState<UserEvent["leapMonthEvent"]>("preferLeap");
   const [showSpecial, setShowSpecial] = useState(false);
+  const [syncToSystemCalendar, setSyncToSystemCalendar] = useState(true);
 
   useEffect(() => {
     if (!open) return;
@@ -92,6 +95,7 @@ export function EventFormSheet() {
       setMissingDay30(editingEvent.missingDay30);
       setLeapMonthRegular(editingEvent.leapMonthRegular);
       setLeapMonthEvent(editingEvent.leapMonthEvent);
+      setSyncToSystemCalendar(false);
     } else {
       const b = toTraditional(selectedYmd, system, locale);
       setTitle("");
@@ -108,6 +112,7 @@ export function EventFormSheet() {
       setMissingDay30("advance29");
       setLeapMonthRegular("regularOnly");
       setLeapMonthEvent("preferLeap");
+      setSyncToSystemCalendar(true);
     }
   }, [open, editingEvent, selectedYmd, system, locale]);
 
@@ -217,7 +222,68 @@ export function EventFormSheet() {
       createdAt: editingEvent?.createdAt ?? now,
       updatedAt: now,
     };
+    // One-shot import of this new event only — never on edit (would duplicate).
+    // Save to IndexedDB first; then hand off (iOS: same-tab GET; others: blob).
+    const shouldSync = !editingEvent && syncToSystemCalendar;
+    const reminderText =
+      locale === "ja" || locale === "ko" || locale === "vi"
+        ? t("event.reminder")
+        : undefined;
+    const icsInput = {
+      id: event.id,
+      title: event.title,
+      notes: event.notes,
+      allDay: event.allDay,
+      startTime: event.startTime,
+      endTime: event.endTime,
+      traditional: {
+        year: event.traditionalYear,
+        month: event.traditionalMonth,
+        day: event.traditionalDay,
+        isLeapMonth: event.isLeapMonth,
+      },
+      repeat: event.repeat,
+      reminderMinutes: event.reminderMinutes,
+      missingDay30: event.missingDay30,
+      leapMonthRegular: event.leapMonthRegular,
+      leapMonthEvent: event.leapMonthEvent,
+      gregorianDate: event.gregorianDate,
+    };
+    const ics = shouldSync
+      ? exportEventForSystemImport(icsInput, system, {
+          years: 10,
+          reminderText,
+        })
+      : "";
+
     await upsertEvent(event);
+
+    if (shouldSync && ics) {
+      handOffIcsToSystemCalendar({
+        ics,
+        link: {
+          id: event.id,
+          title: event.title,
+          notes: event.notes,
+          allDay: event.allDay,
+          startTime: event.startTime,
+          endTime: event.endTime,
+          traditionalYear: event.traditionalYear,
+          traditionalMonth: event.traditionalMonth,
+          traditionalDay: event.traditionalDay,
+          isLeapMonth: event.isLeapMonth,
+          repeat: event.repeat,
+          reminderMinutes: event.reminderMinutes,
+          missingDay30: event.missingDay30,
+          leapMonthRegular: event.leapMonthRegular,
+          leapMonthEvent: event.leapMonthEvent,
+          gregorianDate: event.gregorianDate,
+          system,
+          reminderText,
+        },
+      });
+    }
+
     setEditingEvent(null);
     closeSheet();
   }
@@ -425,7 +491,7 @@ export function EventFormSheet() {
         </select>
       </label>
 
-      <label className="mb-4 block">
+      <label className="mb-3 block">
         <div className="mb-1 text-[13px] text-[color:var(--foreground-secondary)]">{label("event.notes")}</div>
         <textarea
           className="min-h-[80px] w-full rounded-xl bg-[color:var(--surface-elevated)] px-3 py-3"
@@ -433,6 +499,26 @@ export function EventFormSheet() {
           onChange={(e) => setNotes(e.target.value)}
         />
       </label>
+
+      {!editingEvent ? (
+        <label
+          className="mb-4 flex items-center justify-between rounded-xl bg-[color:var(--surface-elevated)] px-3 py-3"
+          data-testid="sync-to-system-calendar"
+        >
+          <span>
+            {label(
+              repeat === "none"
+                ? "event.syncToSystemCalendar"
+                : "event.syncToSystemCalendar.decade",
+            )}
+          </span>
+          <input
+            type="checkbox"
+            checked={syncToSystemCalendar}
+            onChange={(e) => setSyncToSystemCalendar(e.target.checked)}
+          />
+        </label>
+      ) : null}
 
       <button
         type="button"

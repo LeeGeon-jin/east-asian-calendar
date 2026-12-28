@@ -115,6 +115,8 @@ const ja: Record<MessageKey, string> = {
   "event.reminder.allDay.twoDaysBefore9": "2日前（午前9時）",
   "event.reminder.allDay.weekBefore9": "1週間前（午前9時）",
   "event.notes": "覚書",
+  "event.syncToSystemCalendar": "端末の暦に入れる",
+  "event.syncToSystemCalendar.decade": "端末の暦に入れる（これから十年）",
   "event.specialRules": "旧暦の特殊な日付の定め",
   "event.missingDay30": "30日がない月",
   "event.missingDay30.advance29": "29日に繰り上げ（既定）",

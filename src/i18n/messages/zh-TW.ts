@@ -115,6 +115,8 @@ const zhTW: Record<MessageKey, string> = {
   "event.reminder.allDay.twoDaysBefore9": "前兩天（上午九點）",
   "event.reminder.allDay.weekBefore9": "一週前（上午九點）",
   "event.notes": "備註",
+  "event.syncToSystemCalendar": "加入系統日曆",
+  "event.syncToSystemCalendar.decade": "加入系統日曆（未來十年）",
   "event.specialRules": "農曆特殊日期規則",
   "event.missingDay30": "小月無三十",
   "event.missingDay30.advance29": "提前到廿九（預設）",

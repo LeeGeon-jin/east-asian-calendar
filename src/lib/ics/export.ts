@@ -1,5 +1,8 @@
 import type { CalendarSystem, TraditionalDate } from "@/lib/calendar-engine";
-import { expandYearlyRange } from "@/lib/events/repeat-rules";
+import {
+  expandSystemSyncOccurrences,
+  expandYearlyRange,
+} from "@/lib/events/repeat-rules";
 import {
   buildAlarmTrigger,
   exportReminderMinutes,
@@ -238,6 +241,58 @@ export function exportToIcs(
       );
     }
   }
+
+  parts.push("END:VCALENDAR");
+  return parts.join("\r\n") + "\r\n";
+}
+
+/**
+ * Build a one-event .ics for importing into the device calendar.
+ * Expands repeats from the event's chosen traditional date for `years`
+ * (default 10), reusing the same VEVENT / VALARM encoding as bulk export.
+ */
+export function exportEventForSystemImport(
+  event: IcsEventInput,
+  system: CalendarSystem,
+  options?: { years?: number; reminderText?: string },
+): string {
+  const years = options?.years ?? 10;
+  const occurrences = expandSystemSyncOccurrences(
+    {
+      traditional: event.traditional,
+      repeat: event.repeat,
+      gregorianDate: event.gregorianDate,
+      missingDay30: event.missingDay30,
+      leapMonthRegular: event.leapMonthRegular,
+      leapMonthEvent: event.leapMonthEvent,
+    },
+    system,
+    years,
+  );
+
+  const parts: string[] = [
+    "BEGIN:VCALENDAR",
+    "VERSION:2.0",
+    "PRODID:-//East Asian Calendar//EN",
+    "CALSCALE:GREGORIAN",
+    "METHOD:PUBLISH",
+  ];
+
+  occurrences.forEach((o, i) => {
+    parts.push(
+      vevent({
+        uid: `${event.id}-${o.gregorian}-${i}@east-asian-calendar`,
+        title: event.title,
+        notes: event.notes,
+        ymd: o.gregorian,
+        allDay: event.allDay,
+        startTime: event.startTime,
+        endTime: event.endTime,
+        reminderMinutes: event.reminderMinutes,
+        reminderText: options?.reminderText,
+      }),
+    );
+  });
 
   parts.push("END:VCALENDAR");
   return parts.join("\r\n") + "\r\n";
