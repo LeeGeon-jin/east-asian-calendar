@@ -109,6 +109,9 @@ const zhTW: Record<MessageKey, string> = {
   "about.credits.font": "喃字字型",
   "about.credits.libraries": "開放原始碼依賴",
 
+  "native.reminder.body": "事件提醒",
+  "native.reminder.channel": "事件提醒",
+
   "event.title": "標題",
   "event.titlePlaceholder": "事件標題",
   "event.date": "農曆日期",

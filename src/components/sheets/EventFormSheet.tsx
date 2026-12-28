@@ -36,6 +36,7 @@ import {
 } from "@/lib/events/reminders";
 import { exportEventForSystemImport } from "@/lib/ics/export";
 import { handOffIcsToSystemCalendar } from "@/lib/ics/handoff";
+import { isAndroidNative } from "@/lib/native/platform";
 
 export function EventFormSheet() {
   const {
@@ -82,7 +83,10 @@ export function EventFormSheet() {
   const [leapMonthEvent, setLeapMonthEvent] =
     useState<UserEvent["leapMonthEvent"]>("preferLeap");
   const [showSpecial, setShowSpecial] = useState(false);
-  const [syncToSystemCalendar, setSyncToSystemCalendar] = useState(true);
+  // Web: checked by default. Android Capacitor: unchecked (local notifications cover reminders).
+  const [syncToSystemCalendar, setSyncToSystemCalendar] = useState(
+    () => !isAndroidNative(),
+  );
 
   function applyUntilFromStart(
     y: number,
@@ -180,7 +184,7 @@ export function EventFormSheet() {
       setMissingDay30("advance29");
       setLeapMonthRegular("regularOnly");
       setLeapMonthEvent("preferLeap");
-      setSyncToSystemCalendar(true);
+      setSyncToSystemCalendar(!isAndroidNative());
     }
   }, [open, editingEvent, selectedYmd, system, locale]);
 

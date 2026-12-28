@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">農曆寶</string>
+    <string name="title_activity_main">農曆寶</string>
+    <string name="widget_description">今日農曆月日</string>
+    <string name="widget_placeholder">—</string>
+</resources>

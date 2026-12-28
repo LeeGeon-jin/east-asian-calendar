@@ -1,0 +1,10 @@
+Lịch Âm Bảo hiện ngày truyền thống Đông Á (Trung · Hàn · Việt · Nhật cũ) ngay trên máy, không cần mạng.
+
+• Xem tháng / tuần / năm kèm chú thích truyền thống
+• Sự kiện riêng, lặp lại và kết thúc lặp lại
+• Nhắc trong máy (cả ngày mặc định 9:00 ngày sự kiện)
+• Sao lưu JSON, xuất .ics, lưu trữ Markdown / in
+• Tuỳ chọn đưa một lần vào lịch hệ thống
+• Ô màn hình chính với tháng ngày âm hôm nay
+
+Miễn phí, không quảng cáo, không theo dõi. Sự kiện ở lại trên máy. Hướng F-Droid: không Google Play Services, Firebase hay quảng cáo.

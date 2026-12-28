@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">음력달력</string>
+    <string name="title_activity_main">음력달력</string>
+    <string name="widget_description">오늘의 음력 월일</string>
+    <string name="widget_placeholder">—</string>
+</resources>

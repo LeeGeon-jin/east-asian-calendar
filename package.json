@@ -8,12 +8,21 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "build:static": "bash scripts/build-static.sh",
+    "cap:sync": "npm run build:static && npx cap sync android",
+    "android:debug": "npm run cap:sync && cd android && ./gradlew assembleDebug",
     "start": "next start",
     "lint": "next lint",
     "test": "vitest run",
     "test:watch": "vitest"
   },
   "dependencies": {
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/browser": "^9.0.3",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/local-notifications": "^9.0.1",
+    "@capacitor/share": "^9.0.3",
+    "@capacitor/status-bar": "^9.0.3",
     "@nhatnguyet/am-lich": "^0.4.0",
     "dexie": "^4.0.11",
     "dexie-react-hooks": "^1.1.7",
@@ -23,6 +32,8 @@
     "zod": "^3.25.0"
   },
   "devDependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/cli": "^9.2.1",
     "@eslint/eslintrc": "^3.3.0",
     "@tailwindcss/postcss": "^4.1.0",
     "@types/node": "^22.15.0",

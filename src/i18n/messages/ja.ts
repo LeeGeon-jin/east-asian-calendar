@@ -109,6 +109,9 @@ const ja: Record<MessageKey, string> = {
   "about.credits.font": "喃字書体",
   "about.credits.libraries": "公開の部品",
 
+  "native.reminder.body": "予定の知らせ",
+  "native.reminder.channel": "予定の知らせ",
+
   "event.title": "件名",
   "event.titlePlaceholder": "予定の件名",
   "event.date": "旧暦の日付",

@@ -61,6 +61,21 @@ export function SettingsSheet() {
   }
 
   useEffect(() => {
+    if (!open) {
+      void import("@/lib/native/settings-nav").then((m) =>
+        m.clearSettingsAboutNav(),
+      );
+      return;
+    }
+    void import("@/lib/native/settings-nav").then((m) =>
+      m.registerSettingsAboutNav({
+        aboutOpen: view === "about",
+        closeAbout: () => setView("tabs"),
+      }),
+    );
+  }, [open, view]);
+
+  useEffect(() => {
     if (!open) return;
     let objectUrl: string | null = null;
     let cancelled = false;
@@ -120,13 +135,13 @@ export function SettingsSheet() {
 
   async function backup() {
     const json = await exportBackupJson();
-    const blob = new Blob([json], { type: "application/json" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = `east-asian-calendar-backup.json`;
-    a.click();
-    URL.revokeObjectURL(url);
+    const { saveAndShareText } = await import("@/lib/native/files");
+    await saveAndShareText({
+      filename: "east-asian-calendar-backup.json",
+      text: json,
+      mimeType: "application/json",
+      dialogTitle: t("settings.backup"),
+    });
   }
 
   async function restoreFile(file: File) {
@@ -178,13 +193,15 @@ export function SettingsSheet() {
       settings,
       { years: 10 },
     );
-    const blob = new Blob([ics], { type: "text/calendar;charset=utf-8" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = "east-asian-calendar.ics";
-    a.click();
-    URL.revokeObjectURL(url);
+    void (async () => {
+      const { saveAndShareText } = await import("@/lib/native/files");
+      await saveAndShareText({
+        filename: "east-asian-calendar.ics",
+        text: ics,
+        mimeType: "text/calendar;charset=utf-8",
+        dialogTitle: t("settings.icsExport"),
+      });
+    })();
   }
 
   function selectTab(element: HTMLElement, next: SettingsTab) {

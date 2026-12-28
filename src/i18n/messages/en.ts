@@ -110,6 +110,10 @@ const en = {
   "about.credits.font": "Nôm font",
   "about.credits.libraries": "Open-source libraries",
 
+  // Android native shell (Capacitor)
+  "native.reminder.body": "Event reminder",
+  "native.reminder.channel": "Event reminders",
+
   // Event form
   "event.title": "Title",
   "event.titlePlaceholder": "Event title",

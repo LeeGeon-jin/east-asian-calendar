@@ -110,6 +110,9 @@ const zhCN: Record<MessageKey, string> = {
   "about.credits.font": "喃字字体",
   "about.credits.libraries": "开源依赖",
 
+  "native.reminder.body": "事件提醒",
+  "native.reminder.channel": "事件提醒",
+
   "event.title": "标题",
   "event.titlePlaceholder": "事件标题",
   "event.date": "农历日期",

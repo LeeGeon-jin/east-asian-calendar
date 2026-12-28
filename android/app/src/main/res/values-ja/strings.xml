@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">旧暦こよみ</string>
+    <string name="title_activity_main">旧暦こよみ</string>
+    <string name="widget_description">今日の旧暦の月日</string>
+    <string name="widget_placeholder">—</string>
+</resources>

@@ -160,6 +160,48 @@ export function AppProvider({ children }: { children: ReactNode }) {
     document.title = APP_NAMES[locale];
   }, [settings.theme, locale, hydrated]);
 
+  useEffect(() => {
+    if (!hydrated) return;
+    let removeShell: (() => void) | undefined;
+    void (async () => {
+      const {
+        installAndroidShell,
+        syncAndroidNativeState,
+      } = await import("@/lib/native/bootstrap");
+      const { getSettingsAboutNav } = await import("@/lib/native/settings-nav");
+      removeShell = installAndroidShell({
+        getBackHandlers: () => {
+          const about = getSettingsAboutNav();
+          return {
+            sheet,
+            closeSheet: () => setSheet(null),
+            aboutOpen: about.aboutOpen,
+            closeAbout: about.closeAbout,
+            view,
+            setView,
+          };
+        },
+      });
+      await syncAndroidNativeState({
+        events,
+        system: settings.calendarSystem,
+        locale,
+        theme: settings.theme,
+      });
+    })();
+    return () => {
+      removeShell?.();
+    };
+  }, [
+    hydrated,
+    events,
+    settings.calendarSystem,
+    settings.theme,
+    locale,
+    sheet,
+    view,
+  ]);
+
   const updateSettings = useCallback(async (patch: Partial<AppSettings>) => {
     // Language → auto-link calendar system + week start (still overridable later)
     if (patch.locale && patch.localeMode === "manual") {

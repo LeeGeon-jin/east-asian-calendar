@@ -109,6 +109,9 @@ const vi: Record<MessageKey, string> = {
   "about.credits.font": "Kiểu chữ Nôm",
   "about.credits.libraries": "Gói nguồn mở",
 
+  "native.reminder.body": "Nhắc sự kiện",
+  "native.reminder.channel": "Nhắc sự kiện",
+
   "event.title": "Tiêu đề",
   "event.titlePlaceholder": "Tiêu đề sự kiện",
   "event.date": "Ngày âm lịch",

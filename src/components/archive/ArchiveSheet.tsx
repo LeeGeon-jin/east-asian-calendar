@@ -198,17 +198,34 @@ export function ArchiveSheet() {
         hanziSideBySide: settings.hanziSideBySide,
       },
     );
-    const blob = new Blob([md], { type: "text/markdown;charset=utf-8" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = `east-asian-calendar-${startLabel}_${endLabel}.md`;
-    a.click();
-    URL.revokeObjectURL(url);
+    void (async () => {
+      const { saveAndShareText } = await import("@/lib/native/files");
+      await saveAndShareText({
+        filename: `east-asian-calendar-${startLabel}_${endLabel}.md`,
+        text: md,
+        mimeType: "text/markdown;charset=utf-8",
+        dialogTitle: t("archive.exportMd"),
+      });
+    })();
   }
 
   function printPdf() {
-    window.print();
+    void (async () => {
+      const { printHtmlDocument } = await import("@/lib/native/files");
+      const start = from <= to ? from : to;
+      const end = from <= to ? to : from;
+      const startLabel = formatGregorianDate(start, locale);
+      const endLabel = formatGregorianDate(end, locale);
+      const printRoot = document.querySelector(".print-only.print-archive");
+      const bodyHtml = printRoot?.innerHTML ?? "";
+      const html = `<!doctype html><html><head><meta charset="utf-8"/><title>${startLabel} – ${endLabel}</title>
+<style>
+body{font-family:serif;padding:16px;color:#111}
+h1{font-size:18px} h2{font-size:15px;margin-top:1em}
+ul{padding-left:1.2em} li{margin:0.25em 0}
+</style></head><body>${bodyHtml}</body></html>`;
+      await printHtmlDocument(html, t("archive.printPdf"));
+    })();
   }
 
   function setYmdFromTraditional(

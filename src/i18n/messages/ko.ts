@@ -109,6 +109,9 @@ const ko: Record<MessageKey, string> = {
   "about.credits.font": "남자 글꼴",
   "about.credits.libraries": "공개 부품",
 
+  "native.reminder.body": "일정 알림",
+  "native.reminder.channel": "일정 알림",
+
   "event.title": "제목",
   "event.titlePlaceholder": "일정 제목",
   "event.date": "음력 날짜",
