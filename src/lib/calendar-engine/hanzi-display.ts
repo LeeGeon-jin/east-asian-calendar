@@ -1013,6 +1013,21 @@ function joinCalendarSystemWithHanzi(primary: string, hanzi: string): string {
   return `${base} · ${hanzi} ${utc}`;
 }
 
+/** Backup/restore buttons keep a single `(.json)` after the Hanzi side. */
+const JSON_SUFFIX = /^(.*?)\s*(\(\.json\))$/i;
+
+function joinJsonSuffixWithHanzi(primary: string, hanzi: string): string {
+  const primaryMatch = JSON_SUFFIX.exec(primary);
+  if (!primaryMatch) return joinWithHanzi(primary, hanzi);
+  const [, base] = primaryMatch;
+  // Prefer the Hanzi side's own `(.json)` when present; otherwise reuse primary's.
+  const hanziMatch = JSON_SUFFIX.exec(hanzi);
+  if (hanziMatch) {
+    return `${base} · ${hanzi}`;
+  }
+  return `${base} · ${hanzi} ${primaryMatch[2]}`;
+}
+
 function formatUiSideBySideLabel(
   key: string,
   primary: string,
@@ -1024,6 +1039,9 @@ function formatUiSideBySideLabel(
   if (!hanzi || hanzi === primary) return primary;
   if (key.startsWith("settings.system.")) {
     return joinCalendarSystemWithHanzi(primary, hanzi);
+  }
+  if (key === "settings.backup" || key === "settings.restore") {
+    return joinJsonSuffixWithHanzi(primary, hanzi);
   }
   return joinWithHanzi(primary, hanzi);
 }

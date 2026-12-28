@@ -951,7 +951,7 @@ describe("Settings sheet side-by-side labels", () => {
         "ko",
         true,
       ),
-    ).toBe("자료 보관 (.json) · 資料 保管 (.json)");
+    ).toBe("자료 보관 · 資料 保管 (.json)");
     expect(
       formatSettingsLabel(
         "settings.restore",
@@ -959,7 +959,7 @@ describe("Settings sheet side-by-side labels", () => {
         "ko",
         true,
       ),
-    ).toBe("자료 되돌리기 (.json) · 資料 되돌리기 (.json)");
+    ).toBe("자료 되돌리기 · 資料 되돌리기 (.json)");
     expect(
       formatSettingsLabel(
         "settings.icsExport",
@@ -1270,7 +1270,7 @@ describe("Settings sheet side-by-side labels", () => {
         "vi",
         true,
       ),
-    ).toBe("Sao lưu dữ liệu (.json) · 抄留與料 (.json)");
+    ).toBe("Sao lưu dữ liệu · 抄留與料 (.json)");
     expect(
       formatSettingsLabel(
         "settings.restore",
@@ -1278,7 +1278,7 @@ describe("Settings sheet side-by-side labels", () => {
         "vi",
         true,
       ),
-    ).toBe("Khôi phục dữ liệu (.json) · 恢復與料 (.json)");
+    ).toBe("Khôi phục dữ liệu · 恢復與料 (.json)");
     expect(
       formatSettingsLabel(
         "settings.icsExport",
