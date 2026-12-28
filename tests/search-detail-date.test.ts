@@ -139,6 +139,7 @@ describe("Search → EventDetailSheet date resolution", () => {
       gregorianDate: "2026-04-20",
       allDay: true,
       repeat: "none",
+      repeatEnd: "never",
       missingDay30: "advance29",
       leapMonthRegular: "regularOnly",
       leapMonthEvent: "preferLeap",

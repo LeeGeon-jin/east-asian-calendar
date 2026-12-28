@@ -1,8 +1,9 @@
 import type { CalendarSystem, TraditionalDate } from "@/lib/calendar-engine";
 import {
+  expandRepeatingWithEnd,
   expandSystemSyncOccurrences,
-  expandYearlyRange,
-} from "@/lib/events/repeat-rules";
+  type RepeatEndKind,
+} from "@/lib/events/repeat-end";
 import {
   buildAlarmTrigger,
   exportReminderMinutes,
@@ -24,6 +25,12 @@ export interface IcsEventInput {
   /** Base traditional date */
   traditional: TraditionalDate;
   repeat: "none" | "yearlyTraditional" | "monthlyTraditional";
+  repeatEnd?: RepeatEndKind;
+  repeatCount?: number;
+  repeatUntilYear?: number;
+  repeatUntilMonth?: number;
+  repeatUntilDay?: number;
+  repeatUntilIsLeapMonth?: boolean;
   reminderMinutes?: number | null;
   missingDay30?: MissingDay30Rule;
   leapMonthRegular?: LeapMonthRegularRule;
@@ -130,6 +137,7 @@ function vevent(opts: {
 /**
  * Export events to iCalendar (.ics) with 10-year Gregorian expansion
  * for traditional yearly repeats, including VALARM reminders.
+ * Bounded ends stop earlier within that window.
  */
 export function exportToIcs(
   events: IcsEventInput[],
@@ -149,78 +157,7 @@ export function exportToIcs(
   ];
 
   for (const ev of events) {
-    if (ev.repeat === "yearlyTraditional") {
-      const occ = expandYearlyRange(
-        ev.traditional,
-        system,
-        fromYear,
-        endYear,
-        {
-          missingDay30: ev.missingDay30,
-          leapMonthRegular: ev.leapMonthRegular,
-          leapMonthEvent: ev.leapMonthEvent,
-        },
-      );
-      occ.forEach((o, i) => {
-        parts.push(
-          vevent({
-            uid: `${ev.id}-${o.gregorian}-${i}@east-asian-calendar`,
-            title: ev.title,
-            notes: ev.notes,
-            ymd: o.gregorian,
-            allDay: ev.allDay,
-            startTime: ev.startTime,
-            endTime: ev.endTime,
-            reminderMinutes: ev.reminderMinutes,
-            reminderText: options?.reminderText,
-          }),
-        );
-      });
-    } else if (ev.repeat === "monthlyTraditional") {
-      // Expand month-by-month across traditional years covering the range
-      for (let y = fromYear - 1; y <= endYear + 1; y++) {
-        for (let m = 1; m <= 12; m++) {
-          for (const leap of [false, true]) {
-            if (leap && m !== ev.traditional.month) continue;
-            const occ = expandYearlyRange(
-              {
-                year: y,
-                month: m,
-                day: ev.traditional.day,
-                isLeapMonth: leap,
-              },
-              system,
-              fromYear,
-              endYear,
-              {
-                missingDay30: ev.missingDay30,
-                leapMonthRegular: "regularOnly",
-                leapMonthEvent: "preferLeap",
-              },
-            );
-            // Only keep same day-of-month occurrences in this rough monthly expand
-            for (const o of occ) {
-              if (o.traditional.day !== ev.traditional.day && o.traditional.day !== 29)
-                continue;
-              if (o.traditional.month !== m) continue;
-              parts.push(
-                vevent({
-                  uid: `${ev.id}-${o.gregorian}@east-asian-calendar`,
-                  title: ev.title,
-                  notes: ev.notes,
-                  ymd: o.gregorian,
-                  allDay: ev.allDay,
-                  startTime: ev.startTime,
-                  endTime: ev.endTime,
-                  reminderMinutes: ev.reminderMinutes,
-                  reminderText: options?.reminderText,
-                }),
-              );
-            }
-          }
-        }
-      }
-    } else {
+    if (ev.repeat === "none") {
       const ymd = ev.gregorianDate;
       if (!ymd) continue;
       parts.push(
@@ -239,7 +176,55 @@ export function exportToIcs(
           pack: ev.pack,
         }),
       );
+      continue;
     }
+
+    const occ = expandRepeatingWithEnd(
+      {
+        traditional: ev.traditional,
+        repeat: ev.repeat,
+        gregorianDate: ev.gregorianDate,
+        missingDay30: ev.missingDay30,
+        leapMonthRegular: ev.leapMonthRegular,
+        leapMonthEvent: ev.leapMonthEvent,
+        repeatEnd: ev.repeatEnd,
+        repeatCount: ev.repeatCount,
+        repeatUntilYear: ev.repeatUntilYear,
+        repeatUntilMonth: ev.repeatUntilMonth,
+        repeatUntilDay: ev.repeatUntilDay,
+        repeatUntilIsLeapMonth: ev.repeatUntilIsLeapMonth,
+      },
+      system,
+      {
+        years,
+        fromGregorianYear: fromYear,
+        toGregorianYear: endYear,
+      },
+    );
+
+    // For never ends, expandRepeatingWithEnd already clipped to the Gregorian
+    // window. For bounded ends it starts at the event date — still intersect
+    // with the export window so bulk export stays within fromYear..endYear.
+    const windowed = occ.filter((o) => {
+      const y = Number(o.gregorian.slice(0, 4));
+      return y >= fromYear && y <= endYear;
+    });
+
+    windowed.forEach((o, i) => {
+      parts.push(
+        vevent({
+          uid: `${ev.id}-${o.gregorian}-${i}@east-asian-calendar`,
+          title: ev.title,
+          notes: ev.notes,
+          ymd: o.gregorian,
+          allDay: ev.allDay,
+          startTime: ev.startTime,
+          endTime: ev.endTime,
+          reminderMinutes: ev.reminderMinutes,
+          reminderText: options?.reminderText,
+        }),
+      );
+    });
   }
 
   parts.push("END:VCALENDAR");
@@ -265,6 +250,12 @@ export function exportEventForSystemImport(
       missingDay30: event.missingDay30,
       leapMonthRegular: event.leapMonthRegular,
       leapMonthEvent: event.leapMonthEvent,
+      repeatEnd: event.repeatEnd,
+      repeatCount: event.repeatCount,
+      repeatUntilYear: event.repeatUntilYear,
+      repeatUntilMonth: event.repeatUntilMonth,
+      repeatUntilDay: event.repeatUntilDay,
+      repeatUntilIsLeapMonth: event.repeatUntilIsLeapMonth,
     },
     system,
     years,

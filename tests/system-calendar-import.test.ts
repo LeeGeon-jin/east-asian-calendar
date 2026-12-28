@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   expandSystemSyncOccurrences,
-} from "@/lib/events/repeat-rules";
+} from "@/lib/events/repeat-end";
 import { exportEventForSystemImport } from "@/lib/ics/export";
 import {
   ALL_DAY_REMINDER_ON_DAY_9AM,
