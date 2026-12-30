@@ -1,0 +1,849 @@
+[
+  {
+    "id": "oa-sougwachi",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 1,
+    "traditionalDay": 1,
+    "isLeapMonth": false,
+    "color": "#E63946",
+    "image": "/festivals/oa-sougwachi.webp",
+    "imageCredit": "Pending",
+    "titles": {
+      "zh-CN": "冲绳旧正月",
+      "zh-TW": "沖繩舊正月",
+      "en": "Okinawan Old New Year",
+      "ja": "旧正月",
+      "ko": "오키나와 구정",
+      "vi": "Tết cũ Lưu Cầu"
+    },
+    "hanzi": {
+      "zh-CN": "冲绳旧正月",
+      "zh-TW": "沖繩舊正月",
+      "en": "沖繩舊正月",
+      "ja": "旧正月",
+      "ko": "沖繩舊正月",
+      "vi": "節舊琉球"
+    },
+    "introductions": {
+      "zh-CN": "旧历正月初一，冲绳话称“正月”为ソーグヮチ。如今多数家庭以公历新年为主，但渔村、离岛和奄美一些地方仍隆重过旧正月，年底店里会摆出旧正月食材。清晨汲来“若水”供奉佛坛与火神，向祖先和家神拜年，再与亲族围桌共享年菜。",
+      "zh-TW": "舊曆正月初一，沖繩話稱「正月」為ソーグヮチ。如今多數家庭以公曆新年為主，但漁村、離島和奄美一些地方仍隆重過舊正月，年底店裡會擺出舊正月食材。清晨汲來「若水」供奉佛壇與火神，向祖先和家神拜年，再與親族圍桌共享年菜。",
+      "en": "Okinawan Old New Year, called Sougwachi, falls on the first day of the first month in the old calendar. Most families now mark the Gregorian New Year, yet fishing villages, outlying islands, and parts of Amami still celebrate the old one with gusto, and shops stock its foods at year's end. At dawn people draw fresh young water for the family altar and the hearth deity, greet their ancestors and household gods, and then share festive dishes with relatives.",
+      "ja": "旧暦の正月一日で、沖縄の言葉では「そうぐゎち」と呼びます。今は新暦の正月を祝う家が多いものの、漁村や離島、奄美の一部では今も旧正月を盛大に迎え、年の暮れには店先に旧正月の食材が並びます。朝に汲んだ若水を仏壇と火の神に供え、祖先や家の神に年始の挨拶をしてから、親族で正月料理を囲みます。",
+      "ko": "구력 정월 초하루로, 오키나와 말로는 ‘소과치’라 부릅니다. 지금은 신력 설을 쇠는 집이 많지만 어촌과 외딴섬, 아마미 일부에서는 여전히 구정을 크게 쇠며 연말이면 가게에 구정 먹거리가 놓입니다. 아침에 길어 온 새해 첫물을 불단과 부엌의 화신께 올리고, 조상과 집안 신께 세배한 뒤 친척이 둘러앉아 설음식을 나눕니다.",
+      "vi": "Mùng một tháng Giêng lịch cũ là Tết cũ của người Lưu Cầu. Ngày nay nhiều nhà đón Tết dương lịch, nhưng các làng chài, đảo xa và một số nơi ở Yểm Mỹ vẫn ăn Tết cũ linh đình, cuối năm hàng quán bày bán thực phẩm Tết. Sáng sớm người ta múc nước đầu năm dâng bàn thờ và thần Bếp, chúc Tết tổ tiên, thần nhà, rồi cùng họ hàng quây quần bên mâm cỗ."
+    },
+    "flags": {}
+  },
+  {
+    "id": "oa-juurokunichi",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 1,
+    "traditionalDay": 16,
+    "isLeapMonth": false,
+    "color": "#E63946",
+    "image": "/festivals/oa-juurokunichi.webp",
+    "imageCredit": "Pending",
+    "titles": {
+      "zh-CN": "十六日祭",
+      "zh-TW": "十六日祭",
+      "en": "Sixteenth-Day Festival",
+      "ja": "十六日祭",
+      "ko": "십육일제",
+      "vi": "Lễ mười sáu"
+    },
+    "hanzi": {
+      "zh-CN": "十六日祭",
+      "zh-TW": "十六日祭",
+      "en": "十六日祭",
+      "ja": "十六日祭",
+      "ko": "十六日祭",
+      "vi": "十六日祭"
+    },
+    "introductions": {
+      "zh-CN": "旧历正月十六被看作“后生”（祖先所在的来世）的正月，在宫古、八重山、久米岛等离岛以及本岛北部、奄美尤其盛行。亲族带着重箱料理和酒聚到墓前，向先祖拜年、焚烧纸钱，然后在墓地一起用餐。八重山有学校在这天下午放假。",
+      "zh-TW": "舊曆正月十六被看作「後生」（祖先所在的來世）的正月，在宮古、八重山、久米島等離島以及本島北部、奄美尤其盛行。親族帶著重箱料理和酒聚到墓前，向先祖拜年、焚燒紙錢，然後在墓地一起用餐。八重山有學校在這天下午放假。",
+      "en": "The sixteenth day of the first month in the old calendar is regarded as the New Year of the afterworld, where the ancestors dwell. It is kept especially on Miyako, Yaeyama, Kume and other islands, in northern Okinawa Island, and in Amami. Relatives gather at the family tomb with tiered boxes of food and drink, offer New Year greetings and paper money, and eat together there; some Yaeyama schools let pupils out for the afternoon.",
+      "ja": "旧暦の正月十六日は「後生（ぐそう）の正月」とされ、宮古、八重山、久米島などの離島や沖縄本島北部、奄美でとくに大切にされています。親族が重箱料理や酒を携えて墓前に集まり、祖先に新年の挨拶をして紙銭を焚き、そのまま墓の前で食事をともにします。八重山では午後を休みにする学校もあります。",
+      "ko": "구력 정월 열엿새는 조상이 계신 저세상의 설로 여기며, 미야코·야에야마·구메지마 같은 외딴섬과 본섬 북부, 아마미에서 특히 성합니다. 친척들이 찬합 음식과 술을 들고 무덤 앞에 모여 조상께 새해 인사를 올리고 종이돈을 사른 뒤 그 자리에서 함께 먹습니다. 야에야마에는 이날 오후 수업을 쉬는 학교도 있습니다.",
+      "vi": "Ngày mười sáu tháng Giêng lịch cũ được xem là Tết của cõi âm, nơi tổ tiên đang ở; tục này đặc biệt thịnh ở các đảo Cung Cổ, Bát Trùng Sơn, Cửu Mễ, miền bắc đảo chính và Yểm Mỹ. Họ hàng mang hộp cơm nhiều tầng và rượu ra trước mộ, chúc Tết tổ tiên, đốt tiền giấy rồi cùng ăn ngay tại đó. Ở Bát Trùng Sơn, có trường cho học trò nghỉ buổi chiều."
+    },
+    "flags": {}
+  },
+  {
+    "id": "oa-hachikasougwachi",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 1,
+    "traditionalDay": 20,
+    "isLeapMonth": false,
+    "color": "#E63946",
+    "image": "/festivals/oa-hachikasougwachi.webp",
+    "imageCredit": "Pending",
+    "titles": {
+      "zh-CN": "二十日正月",
+      "zh-TW": "二十日正月",
+      "en": "Twentieth-Day New Year",
+      "ja": "二十日正月",
+      "ko": "이십일 정월",
+      "vi": "Tết hai mươi tháng Giêng"
+    },
+    "hanzi": {
+      "zh-CN": "二十日正月",
+      "zh-TW": "二十日正月",
+      "en": "二十日正月",
+      "ja": "二十日正月",
+      "ko": "二十日正月",
+      "vi": "節二十𣎃正"
+    },
+    "introductions": {
+      "zh-CN": "旧历正月二十是正月的收尾日，冲绳话称ハチカソーグヮチ，又称“收尾正月”。家里收起剩下的正月装饰，把过年的食物吃完，向佛坛和火神简单供奉，感谢正月平安度过。过了这天，生活便完全回到平常。",
+      "zh-TW": "舊曆正月二十是正月的收尾日，沖繩話稱ハチカソーグヮチ，又稱「收尾正月」。家裡收起剩下的正月裝飾，把過年的食物吃完，向佛壇和火神簡單供奉，感謝正月平安度過。過了這天，生活便完全回到平常。",
+      "en": "The twentieth day of the first month in the old calendar, called Hachika Sougwachi or the closing New Year, brings the holiday season to an end. Households put away the last decorations, finish the festive food, and make simple offerings at the family altar and to the hearth deity in thanks for a safe New Year. From then on, daily life fully resumes.",
+      "ja": "旧暦の正月二十日は正月の締めくくりで、「はちかそうぐゎち」または「終わり正月」と呼ばれます。残っていた正月飾りを片づけ、正月の食べ物を食べ納め、仏壇と火の神に簡単な供え物をして無事に正月を過ごせたことに感謝します。この日を境に、暮らしはすっかり普段に戻ります。",
+      "ko": "구력 정월 스무날은 정월을 마무리하는 날로, ‘하치카 소과치’ 또는 끝 정월이라 부릅니다. 남은 설 장식을 치우고 설음식을 마저 먹으며, 불단과 부엌의 화신께 간소한 제물을 올려 정월을 무사히 보낸 것에 감사합니다. 이날이 지나면 생활은 온전히 평소로 돌아갑니다.",
+      "vi": "Ngày hai mươi tháng Giêng lịch cũ khép lại mùa Tết, còn gọi là Tết cuối. Các nhà dọn nốt đồ trang hoàng, ăn hết món Tết còn lại, dâng lễ đơn sơ lên bàn thờ và thần Bếp để tạ ơn một tháng Giêng bình an. Sau ngày này, nhịp sống hoàn toàn trở lại như thường."
+    },
+    "flags": {}
+  },
+  {
+    "id": "oa-shiimii",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "solarTermIndex": 3,
+    "color": "#E63946",
+    "image": "/festivals/oa-shiimii.webp",
+    "imageCredit": "Pending",
+    "titles": {
+      "zh-CN": "清明祭",
+      "zh-TW": "清明祭",
+      "en": "Shiimii Ancestral Grave Festival",
+      "ja": "清明祭",
+      "ko": "청명제",
+      "vi": "Lễ Thanh Minh"
+    },
+    "hanzi": {
+      "zh-CN": "清明祭",
+      "zh-TW": "清明祭",
+      "en": "清明祭",
+      "ja": "清明祭",
+      "ko": "清明祭",
+      "vi": "節清明"
+    },
+    "introductions": {
+      "zh-CN": "冲绳的清明祭（シーミー）与正月、旧盆并称三大家族节事。从节气清明起约十五天内，各家自选日子，多挑周末；日历只标在清明当天。亲族齐聚家族墓前，供上重箱料理与纸钱祭祖，礼毕就在墓庭里一起用餐叙旧。",
+      "zh-TW": "沖繩的清明祭（シーミー）與正月、舊盆並稱三大家族節事。從節氣清明起約十五天內，各家自選日子，多挑週末；日曆只標在清明當天。親族齊聚家族墓前，供上重箱料理與紙錢祭祖，禮畢就在墓庭裡一起用餐敘舊。",
+      "en": "Shiimii, the Okinawan Qingming grave festival, ranks with New Year and Old Bon among the great family occasions. Each household picks its own day within about fifteen days of the Qingming solar term, often a weekend; the calendar marks only the first day. Relatives gather at the family tomb, offer tiered boxes of food and paper money to the ancestors, and then share a meal in the tomb forecourt.",
+      "ja": "沖縄の清明祭（しいみい）は、正月、旧盆と並ぶ一族の大きな行事です。二十四節気の清明から十五日ほどの間に、家ごとに都合のよい日を選び、週末に行うことが多く、暦には清明の当日だけを記しています。親族が一門の墓に集まり、重箱料理と紙銭を供えて祖先を拝んだあと、墓の庭で食事を囲んで語らいます。",
+      "ko": "오키나와의 청명제(시미)는 정월, 옛 백중과 함께 꼽히는 집안의 큰 행사입니다. 절기 청명부터 보름쯤 사이에 집마다 날을 골라 주로 주말에 지내며, 달력에는 청명 당일만 표시합니다. 친척들이 문중 무덤에 모여 찬합 음식과 종이돈을 올려 조상께 절한 뒤, 무덤 마당에서 함께 음식을 나누며 정을 나눕니다.",
+      "vi": "Lễ Thanh Minh ở Lưu Cầu cùng với Tết và Vu Lan cũ là ba dịp lớn của gia tộc. Trong khoảng mười lăm ngày kể từ tiết Thanh Minh, mỗi nhà tự chọn ngày, thường là cuối tuần; lịch chỉ đánh dấu đúng ngày Thanh Minh. Họ hàng tụ về mộ chung của dòng họ, dâng hộp cơm nhiều tầng và tiền giấy cúng tổ tiên, rồi cùng ăn uống trò chuyện ở sân mộ."
+    },
+    "flags": {}
+  },
+  {
+    "id": "oa-hamauri",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 3,
+    "traditionalDay": 3,
+    "isLeapMonth": false,
+    "color": "#E63946",
+    "image": "/festivals/oa-hamauri.webp",
+    "imageCredit": "Pending",
+    "titles": {
+      "zh-CN": "浜下り",
+      "zh-TW": "浜下り",
+      "en": "Hamauri Seashore Cleansing",
+      "ja": "浜下り",
+      "ko": "바닷가 나들이",
+      "vi": "Ngày xuống biển"
+    },
+    "hanzi": {
+      "zh-CN": "浜下り",
+      "zh-TW": "浜下り",
+      "en": "浜下り",
+      "ja": "浜下り",
+      "ko": "浜下り",
+      "vi": "浜下り"
+    },
+    "introductions": {
+      "zh-CN": "旧历三月初三正逢大潮，冲绳人下到海滨净身祈福，称“浜下り”；宫古叫サニツ，八重山叫サニズ，奄美叫“浜下れ”。它原是女性的节日，女子用海水洗手足、祓除不净，如今常全家出动拾贝赶海。奄美还会把初过节的婴儿的脚浸入海水，祈愿健康成长。",
+      "zh-TW": "舊曆三月初三正逢大潮，沖繩人下到海濱淨身祈福，稱「浜下り」；宮古叫サニツ，八重山叫サニズ，奄美叫「浜下れ」。它原是女性的節日，女子用海水洗手足、祓除不淨，如今常全家出動拾貝趕海。奄美還會把初過節的嬰兒的腳浸入海水，祈願健康成長。",
+      "en": "On the third day of the third month in the old calendar, when the spring tide is at its widest, islanders go down to the shore to be cleansed, a custom called Hamauri and known as Sanitsu on Miyako and Sanizu in Yaeyama. It began as a women's day of washing hands and feet in seawater to ward off impurity; today whole families also gather shellfish on the exposed flats. In Amami, babies meeting their first such festival have their feet dipped in the sea for good health.",
+      "ja": "旧暦の三月三日は大潮にあたり、浜へ下りて身を清める「浜下り」が行われます。宮古では「さにつ」、八重山では「さにず」、奄美では「浜下れ」と呼びます。もとは女性が海水で手足を洗って穢れを祓う節句で、今は家族そろって潮干狩りを楽しむ姿も多く見られます。奄美では初節句の赤子の足を海水に浸し、健やかな成長を願います。",
+      "ko": "구력 삼월 초사흘은 물이 가장 많이 빠지는 사리여서, 섬사람들은 바닷가에 내려가 몸을 정화합니다. ‘하마우리’라 하며 미야코에서는 ‘사니쓰’, 야에야마에서는 ‘사니즈’라 부릅니다. 본디 여성이 바닷물에 손발을 씻어 부정을 떨치던 날이었고, 지금은 온 가족이 갯벌에서 조개를 잡기도 합니다. 아마미에서는 첫 명절을 맞은 아기의 발을 바닷물에 담가 건강을 빕니다.",
+      "vi": "Mùng ba tháng Ba lịch cũ đúng kỳ triều cường, người dân đảo ra bãi biển tẩy uế cầu phúc. Vốn là ngày của phụ nữ, rửa tay chân bằng nước biển để trừ điều ô uế, nay cả nhà thường cùng nhau bắt ốc nhặt sò trên bãi cạn. Ở Yểm Mỹ, người ta nhúng chân em bé đón lễ đầu tiên xuống nước biển, mong bé lớn lên khỏe mạnh."
+    },
+    "flags": {}
+  },
+  {
+    "id": "oa-yukkanuhi",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 5,
+    "traditionalDay": 4,
+    "isLeapMonth": false,
+    "color": "#E63946",
+    "image": "/festivals/oa-yukkanuhi.webp",
+    "imageCredit": "Pending",
+    "titles": {
+      "zh-CN": "四日の日",
+      "zh-TW": "四日の日",
+      "en": "Yukkanuhi Sea Festival",
+      "ja": "四日の日",
+      "ko": "초나흘날",
+      "vi": "Ngày mùng bốn"
+    },
+    "hanzi": {
+      "zh-CN": "四日の日",
+      "zh-TW": "四日の日",
+      "en": "四日の日",
+      "ja": "四日の日",
+      "ko": "四日の日",
+      "vi": "四日の日"
+    },
+    "introductions": {
+      "zh-CN": "旧历五月初四，冲绳话称ユッカヌヒー，是渔村祭海神、祈求丰渔和航海平安的日子。冲绳本岛、宫古、八重山的许多渔港在这天划爬龙船竞渡，鼓声与呐喊响彻海面；只有那霸的大型赛事改在公历五月举行。旧时这一天还开玩具市，给孩子买玩具。",
+      "zh-TW": "舊曆五月初四，沖繩話稱ユッカヌヒー，是漁村祭海神、祈求豐漁和航海平安的日子。沖繩本島、宮古、八重山的許多漁港在這天划爬龍船競渡，鼓聲與吶喊響徹海面；只有那霸的大型賽事改在公曆五月舉行。舊時這一天還開玩具市，給孩子買玩具。",
+      "en": "Yukkanuhi, the fourth day of the fifth month in the old calendar, is when fishing communities honour the sea deity and pray for rich catches and safe voyages. Many harbours on Okinawa Island, Miyako, and Yaeyama race dragon boats to drums and cheering, although the large Naha races have moved to May in the Gregorian calendar. In earlier times a toy market opened on this day for the children.",
+      "ja": "旧暦の五月四日は「ゆっかぬひい」と呼ばれ、漁村が海の神を祀り、豊漁と航海の安全を祈る日です。沖縄本島や宮古、八重山の多くの漁港では爬竜船の競漕が行われ、鉦や太鼓と歓声が海に響きます。那覇の大きな大会は新暦の五月に移りましたが、各地の漁港は今もこの日を守っています。かつては子どものための玩具市も立ちました。",
+      "ko": "구력 오월 초나흘은 ‘윳카누히’라 하여, 어촌에서 바다 신을 제사하고 풍어와 뱃길의 안전을 비는 날입니다. 오키나와 본섬과 미야코, 야에야마의 여러 포구에서 북소리와 함성 속에 용선 경주를 벌이며, 나하의 큰 대회만 신력 오월로 옮겨 갔습니다. 옛날에는 이날 아이들을 위한 장난감 장이 서기도 했습니다.",
+      "vi": "Mùng bốn tháng Năm lịch cũ là ngày các làng chài cúng thần biển, cầu cá tôm đầy khoang và đi biển bình yên. Nhiều bến cá ở đảo chính, Cung Cổ và Bát Trùng Sơn đua thuyền rồng giữa tiếng trống và tiếng hò reo, riêng cuộc đua lớn ở Na Bá đã chuyển sang tháng Năm dương lịch. Xưa kia, hôm ấy còn có phiên chợ đồ chơi cho trẻ nhỏ."
+    },
+    "flags": {}
+  },
+  {
+    "id": "oa-unke",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 7,
+    "traditionalDay": 13,
+    "isLeapMonth": false,
+    "color": "#E63946",
+    "image": "/festivals/oa-unke.webp",
+    "imageCredit": "Pending",
+    "titles": {
+      "zh-CN": "旧盆·御迎",
+      "zh-TW": "舊盆·御迎",
+      "en": "Old Bon: Welcoming Day",
+      "ja": "旧盆・御迎え",
+      "ko": "옛 백중 맞이",
+      "vi": "Vu Lan cũ: ngày đón"
+    },
+    "hanzi": {
+      "zh-CN": "旧盆·御迎",
+      "zh-TW": "舊盆·御迎",
+      "en": "舊盆·御迎え",
+      "ja": "旧盆・御迎え",
+      "ko": "舊盆·御迎え",
+      "vi": "舊盆·御迎え"
+    },
+    "introductions": {
+      "zh-CN": "冲绳和奄美多按旧历过盂兰盆，首日七月十三称ウンケー，意为迎接。傍晚在门口点香、挂起灯笼，把祖先的灵引回家中，佛坛上摆好水果、甘蔗和晚饭。许多公司这天允许请假或提早下班。",
+      "zh-TW": "沖繩和奄美多按舊曆過盂蘭盆，首日七月十三稱ウンケー，意為迎接。傍晚在門口點香、掛起燈籠，把祖先的靈引回家中，佛壇上擺好水果、甘蔗和晚飯。許多公司這天允許請假或提早下班。",
+      "en": "Okinawa and Amami largely keep Bon by the old calendar, and its first day, the thirteenth of the seventh month, is called Unkee, the welcoming. At dusk families light incense at the gate and hang lanterns to guide the ancestral spirits home, then set fruit, sugarcane, and supper on the altar. Many workplaces let staff take leave or go home early.",
+      "ja": "沖縄や奄美では旧暦でお盆を営むことが多く、初日の七月十三日は「うんけえ」と呼ばれる御迎えの日です。夕方になると門口で線香を焚き、提灯を灯して祖先の霊を家へ招き、仏壇には果物や砂糖黍、夕飯を供えます。この日は休暇や早退を認める職場も少なくありません。",
+      "ko": "오키나와와 아마미는 대개 구력으로 백중을 쇠며, 첫날인 칠월 열사흘은 ‘운케’라 하는 맞이의 날입니다. 해 질 무렵 문 앞에 향을 피우고 등롱을 밝혀 조상의 혼을 집으로 모신 뒤, 불단에 과일과 사탕수수, 저녁밥을 올립니다. 이날은 휴가나 조퇴를 허락하는 직장도 많습니다.",
+      "vi": "Lưu Cầu và Yểm Mỹ phần lớn giữ lễ Vu Lan theo lịch cũ; ngày đầu, mười ba tháng Bảy, là ngày đón tổ tiên. Chiều xuống, các nhà thắp hương trước cổng, treo đèn lồng dẫn hương linh về, rồi bày trái cây, mía và cơm tối lên bàn thờ. Nhiều nơi làm việc cho phép nghỉ hoặc về sớm."
+    },
+    "flags": {}
+  },
+  {
+    "id": "oa-nakanuhi",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 7,
+    "traditionalDay": 14,
+    "isLeapMonth": false,
+    "color": "#E63946",
+    "image": "/festivals/oa-nakanuhi.webp",
+    "imageCredit": "Pending",
+    "titles": {
+      "zh-CN": "旧盆·中日",
+      "zh-TW": "舊盆·中日",
+      "en": "Old Bon: Middle Day",
+      "ja": "旧盆・中の日",
+      "ko": "옛 백중 가운뎃날",
+      "vi": "Vu Lan cũ: ngày giữa"
+    },
+    "hanzi": {
+      "zh-CN": "旧盆·中日",
+      "zh-TW": "舊盆·中日",
+      "en": "舊盆·中の日",
+      "ja": "旧盆・中の日",
+      "ko": "舊盆·中の日",
+      "vi": "舊盆·中の日"
+    },
+    "introductions": {
+      "zh-CN": "旧历七月十四是旧盆的中间一天，称ナカヌヒー或ナカビ。佛坛上一日三餐照常供奉，仿佛祖先仍在家中同住。分家的人带着礼品走访供奉牌位的本家和亲戚，上香拜祖，路上常因此拥堵。",
+      "zh-TW": "舊曆七月十四是舊盆的中間一天，稱ナカヌヒー或ナカビ。佛壇上一日三餐照常供奉，彷彿祖先仍在家中同住。分家的人帶著禮品走訪供奉牌位的本家和親戚，上香拜祖，路上常因此擁堵。",
+      "en": "The fourteenth day of the seventh month in the old calendar is the middle day of Old Bon, called Nakanuhi or Nakabi. Three meals are offered at the altar as though the ancestors were living in the house. Members of branch families take gifts to the main household that keeps the memorial tablets, and to other relatives, to burn incense there, so the roads are often crowded.",
+      "ja": "旧暦の七月十四日は旧盆の中の日で、「なかぬひい」「なかび」と呼ばれます。祖先が家にいるものとして、仏壇には朝昼晩の食事を供えます。分家の人々は手土産を携えて位牌を預かる本家や親戚を回り、線香を上げて祖先を拝むため、道が混み合うこともよくあります。",
+      "ko": "구력 칠월 열나흘은 옛 백중의 가운뎃날로 ‘나카누히’ 또는 ‘나카비’라 합니다. 조상이 집에 함께 머무는 것처럼 불단에 하루 세 끼를 올립니다. 분가한 사람들은 선물을 들고 위패를 모신 큰집과 친척 집을 돌며 향을 올리기 때문에 길이 붐비곤 합니다.",
+      "vi": "Ngày mười bốn tháng Bảy lịch cũ là ngày giữa của lễ Vu Lan. Bàn thờ được dâng đủ ba bữa cơm, như thể tổ tiên đang sống cùng con cháu trong nhà. Người ở chi thứ mang quà đến nhà trưởng giữ bài vị và thăm họ hàng để thắp hương bái tổ, nên đường sá thường đông đúc."
+    },
+    "flags": {}
+  },
+  {
+    "id": "oa-ukui",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 7,
+    "traditionalDay": 15,
+    "isLeapMonth": false,
+    "color": "#E63946",
+    "image": "/festivals/oa-ukui.webp",
+    "imageCredit": "Pending",
+    "titles": {
+      "zh-CN": "旧盆·御送",
+      "zh-TW": "舊盆·御送",
+      "en": "Old Bon: Send-off Day",
+      "ja": "旧盆・御送り",
+      "ko": "옛 백중 배웅",
+      "vi": "Vu Lan cũ: ngày tiễn"
+    },
+    "hanzi": {
+      "zh-CN": "旧盆·御送",
+      "zh-TW": "舊盆·御送",
+      "en": "舊盆·御送り",
+      "ja": "旧盆・御送り",
+      "ko": "舊盆·御送り",
+      "vi": "舊盆·御送り"
+    },
+    "introductions": {
+      "zh-CN": "旧历七月十五是旧盆最后一天，称ウークイ。夜里亲族聚在佛坛前共进晚餐，随后在门口焚烧纸钱ウチカビ，让祖先带着盘缠返回后生。当晚各地青年会敲着太鼓、跳着エイサー巡游街巷，为祖灵送行。",
+      "zh-TW": "舊曆七月十五是舊盆最後一天，稱ウークイ。夜裡親族聚在佛壇前共進晚餐，隨後在門口焚燒紙錢ウチカビ，讓祖先帶著盤纏返回後生。當晚各地青年會敲著太鼓、跳著エイサー巡遊街巷，為祖靈送行。",
+      "en": "The fifteenth day of the seventh month in the old calendar closes Old Bon and is called Ukui, the send-off. After an evening meal before the altar, relatives burn special paper money at the gate so the ancestors have funds for the journey back to the afterworld. That night youth groups parade through the streets performing Eisa drum dances to see the spirits off.",
+      "ja": "旧暦の七月十五日は旧盆の最後の日で、「ううくい」と呼ばれる御送りです。夜、親族が仏壇の前で食事をともにしたあと、門口で打ち紙（うちかび）という紙銭を焚き、祖先が後生へ帰る道中の費用として持たせます。この晩は各地の青年会が太鼓を打ち鳴らして踊り歩き、祖先の霊を見送ります。",
+      "ko": "구력 칠월 보름은 옛 백중의 마지막 날로 ‘우쿠이’라 하는 배웅의 날입니다. 밤에 친척이 불단 앞에서 함께 식사한 뒤, 문 앞에서 ‘우치카비’라는 종이돈을 살라 조상이 저세상으로 돌아가는 노자로 삼게 합니다. 이날 밤에는 마을마다 청년회가 북을 치며 ‘에이사’ 춤으로 거리를 돌면서 조상의 혼을 배웅합니다.",
+      "vi": "Rằm tháng Bảy lịch cũ là ngày cuối của lễ Vu Lan, ngày tiễn tổ tiên. Buổi tối, họ hàng cùng ăn trước bàn thờ, rồi đốt tiền giấy ngoài cổng để tổ tiên có lộ phí trở về cõi âm. Đêm ấy, thanh niên các làng vừa đánh trống vừa múa đi khắp phố phường để đưa tiễn hương linh."
+    },
+    "flags": {}
+  },
+  {
+    "id": "oa-juuguya",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 8,
+    "traditionalDay": 15,
+    "isLeapMonth": false,
+    "color": "#E63946",
+    "image": "/festivals/oa-juuguya.webp",
+    "imageCredit": "Pending",
+    "titles": {
+      "zh-CN": "十五夜",
+      "zh-TW": "十五夜",
+      "en": "Juuguya Full Moon Night",
+      "ja": "十五夜",
+      "ko": "십오야",
+      "vi": "Đêm rằm tháng Tám"
+    },
+    "hanzi": {
+      "zh-CN": "十五夜",
+      "zh-TW": "十五夜",
+      "en": "十五夜",
+      "ja": "十五夜",
+      "ko": "十五夜",
+      "vi": "十五夜"
+    },
+    "introductions": {
+      "zh-CN": "冲绳的十五夜（ジューグヤ）在旧历八月十五。家家做ふちゃぎ——裹满红豆的长条年糕，供在佛坛和火神前，一面赏月，一面感谢这半年来阖家平安健康。奄美各村落则在这天举办丰年祭，相扑、舞蹈与拔河热闹整夜。",
+      "zh-TW": "沖繩的十五夜（ジューグヤ）在舊曆八月十五。家家做ふちゃぎ——裹滿紅豆的長條年糕，供在佛壇和火神前，一面賞月，一面感謝這半年來闔家平安健康。奄美各村落則在這天舉辦豐年祭，相撲、舞蹈與拔河熱鬧整夜。",
+      "en": "Juuguya falls on the fifteenth of the eighth month in the old calendar. Okinawan homes make fuchagi, oblong rice cakes coated with whole azuki beans, offer them at the family altar and to the hearth deity, and watch the moon while giving thanks for the family's health over the past half year. Villages across Amami hold harvest festivals on the same day, with sumo, dancing, and tug-of-war.",
+      "ja": "沖縄の十五夜（じゅうぐや）は旧暦の八月十五日です。小豆をまぶした細長い餅「ふちゃぎ」を作って仏壇と火の神に供え、月を拝みながら、この半年の家族の健康と無事に感謝します。奄美の集落ではこの日に豊年祭が開かれ、相撲や踊り、綱引きで賑わいます。",
+      "ko": "오키나와의 십오야는 구력 팔월 보름입니다. 팥을 잔뜩 묻힌 길쭉한 떡 ‘후차기’를 빚어 불단과 부엌의 화신께 올리고, 달을 보며 지난 반년 동안 가족이 건강하고 무사했음에 감사합니다. 아마미의 마을들은 이날 풍년제를 열어 씨름과 춤, 줄다리기로 떠들썩합니다.",
+      "vi": "Đêm rằm tháng Tám lịch cũ, các nhà ở Lưu Cầu làm loại bánh nếp thuôn dài lăn đầy đậu đỏ, dâng bàn thờ và thần Bếp, rồi vừa ngắm trăng vừa tạ ơn nửa năm qua cả nhà mạnh khỏe bình an. Cũng ngày này, các làng ở Yểm Mỹ mở hội mừng được mùa với đấu vật, ca múa và kéo co."
+    },
+    "flags": {}
+  },
+  {
+    "id": "oa-kajimaya",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 9,
+    "traditionalDay": 7,
+    "isLeapMonth": false,
+    "color": "#E63946",
+    "image": "/festivals/oa-kajimaya.webp",
+    "imageCredit": "Pending",
+    "titles": {
+      "zh-CN": "风车祝",
+      "zh-TW": "風車祝",
+      "en": "Kajimaya Windmill Celebration",
+      "ja": "風車",
+      "ko": "풍차 잔치",
+      "vi": "Mừng thọ chong chóng"
+    },
+    "hanzi": {
+      "zh-CN": "风车祝",
+      "zh-TW": "風車祝",
+      "en": "風車祝",
+      "ja": "風車",
+      "ko": "風車祝",
+      "vi": "風車祝"
+    },
+    "introductions": {
+      "zh-CN": "旧历九月初七，冲绳为虚岁九十七的老人庆寿，称カジマヤー，即风车。相传人到这个年纪返老还童，寿星手持彩色风车，乘着装饰华丽的车巡游街坊，沿途邻里争相握手沾福，地方报纸也常报道。此俗见于冲绳，奄美几乎没有。",
+      "zh-TW": "舊曆九月初七，沖繩為虛歲九十七的老人慶壽，稱カジマヤー，即風車。相傳人到這個年紀返老還童，壽星手持彩色風車，乘著裝飾華麗的車巡遊街坊，沿途鄰里爭相握手沾福，地方報紙也常報導。此俗見於沖繩，奄美幾乎沒有。",
+      "en": "On the seventh of the ninth month in the old calendar, Okinawa celebrates elders who have reached ninety-seven by traditional count, a rite called Kajimaya, meaning windmill. At this age a person is said to return to childhood, so the honoree holds a bright pinwheel and rides through the neighbourhood in a decorated vehicle while people reach out to share the blessing. The custom belongs to Okinawa and is rarely seen in Amami.",
+      "ja": "旧暦の九月七日は、数え年九十七歳の長寿を祝う「かじまやあ」、すなわち風車の祝いです。この歳になると童心に返るといわれ、主役のお年寄りは色鮮やかな風車を手に、飾りつけた車で地域を練り歩きます。沿道の人々は握手をして長寿にあやかります。沖縄の習わしで、奄美ではほとんど見られません。",
+      "ko": "구력 구월 초이레에 오키나와에서는 세는나이 아흔일곱 살 어르신의 장수를 축하합니다. 풍차를 뜻하는 ‘카지마야’라 하는데, 이 나이가 되면 아이로 돌아간다고 하여 주인공은 알록달록한 바람개비를 들고 꾸민 차를 타고 동네를 돕니다. 이웃들은 손을 잡으며 장수의 복을 나눠 받습니다. 오키나와의 풍습으로 아마미에서는 거의 볼 수 없습니다.",
+      "vi": "Mùng bảy tháng Chín lịch cũ, người Lưu Cầu mừng thọ các cụ chín mươi bảy tuổi mụ, gọi là lễ chong chóng. Người ta tin rằng đến tuổi này con người trở lại thời thơ ấu, nên cụ cầm chong chóng rực rỡ, ngồi xe kết hoa đi quanh xóm, bà con chen nhau bắt tay để hưởng lây phúc thọ. Tục này có ở Lưu Cầu, còn ở Yểm Mỹ hầu như không thấy."
+    },
+    "flags": {}
+  },
+  {
+    "id": "oa-muchi",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 12,
+    "traditionalDay": 8,
+    "isLeapMonth": false,
+    "color": "#E63946",
+    "image": "/festivals/oa-muchi.webp",
+    "imageCredit": "Pending",
+    "titles": {
+      "zh-CN": "鬼饼",
+      "zh-TW": "鬼餅",
+      "en": "Muuchii Rice Cake Day",
+      "ja": "鬼餅",
+      "ko": "도깨비떡 날",
+      "vi": "Lễ bánh trừ quỷ"
+    },
+    "hanzi": {
+      "zh-CN": "鬼饼",
+      "zh-TW": "鬼餅",
+      "en": "鬼餅",
+      "ja": "鬼餅",
+      "ko": "鬼餅",
+      "vi": "節鬼餅"
+    },
+    "introductions": {
+      "zh-CN": "旧历十二月初八是冲绳的鬼饼日（ムーチー）。人们用月桃叶把糯米团裹成长条蒸熟，清香四溢，供过火神和佛坛后分给家人，吃了祈求健康、驱除邪气；添了婴儿的人家还会分送亲邻。这时节常有寒潮，当地称为“鬼饼寒”。",
+      "zh-TW": "舊曆十二月初八是沖繩的鬼餅日（ムーチー）。人們用月桃葉把糯米糰裹成長條蒸熟，清香四溢，供過火神和佛壇後分給家人，吃了祈求健康、驅除邪氣；添了嬰兒的人家還會分送親鄰。這時節常有寒潮，當地稱為「鬼餅寒」。",
+      "en": "The eighth day of the twelfth month in the old calendar is Muuchii, the day of the demon rice cake. Glutinous rice dough is wrapped in fragrant shell ginger leaves and steamed, offered to the hearth deity and at the family altar, then eaten for health and protection against evil; homes with a new baby also share batches with relatives and neighbours. The cold snap typical of this time is known locally as the Muuchii chill.",
+      "ja": "旧暦の十二月八日は、沖縄の鬼餅（むうちい）の日です。餅粉の生地を月桃の葉で包んで蒸し上げ、香りのよい餅を火の神と仏壇に供えてから家族で食べ、健康を願い厄を払います。赤子が生まれた家では親戚や近所にも配ります。この頃の厳しい冷え込みは「鬼餅寒（むうちいびいさ）」と呼ばれます。",
+      "ko": "구력 섣달 초여드레는 오키나와의 ‘무치’, 곧 도깨비떡 날입니다. 찹쌀 반죽을 향긋한 월도 잎에 싸서 쪄 낸 뒤 부엌의 화신과 불단에 올리고 가족이 나눠 먹으며 건강과 액막이를 빕니다. 아기가 태어난 집은 친척과 이웃에게도 돌립니다. 이 무렵의 매서운 추위를 ‘무치 추위’라 부릅니다.",
+      "vi": "Mùng tám tháng Chạp lịch cũ là ngày bánh trừ quỷ ở Lưu Cầu. Người ta gói bột nếp trong lá riềng thơm rồi hấp chín, dâng thần Bếp và bàn thờ, sau đó cả nhà cùng ăn để cầu mạnh khỏe, xua tà khí; nhà mới có em bé còn đem biếu họ hàng, lối xóm. Đợt rét đậm thường đến vào dịp này được gọi là rét bánh."
+    },
+    "flags": {}
+  },
+  {
+    "id": "oa-tunji",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "solarTermIndex": 18,
+    "color": "#E63946",
+    "image": "/festivals/oa-tunji.webp",
+    "imageCredit": "Pending",
+    "titles": {
+      "zh-CN": "冬至",
+      "zh-TW": "冬至",
+      "en": "Tunji Winter Solstice",
+      "ja": "冬至",
+      "ko": "동지",
+      "vi": "Đông chí"
+    },
+    "hanzi": {
+      "zh-CN": "冬至",
+      "zh-TW": "冬至",
+      "en": "冬至",
+      "ja": "冬至",
+      "ko": "冬至",
+      "vi": "冬至"
+    },
+    "introductions": {
+      "zh-CN": "冲绳话把冬至叫トゥンジー。家里用猪肉、芋头和米煮成冬至杂炊饭（トゥンジージューシー），先供奉火神和佛坛，禀告冬天到来、祈求阖家健康，再一起享用。冬至前后转冷，当地称作“冬至寒”。",
+      "zh-TW": "沖繩話把冬至叫トゥンジー。家裡用豬肉、芋頭和米煮成冬至雜炊飯（トゥンジージューシー），先供奉火神和佛壇，稟告冬天到來、祈求闔家健康，再一起享用。冬至前後轉冷，當地稱作「冬至寒」。",
+      "en": "Okinawans call the winter solstice Tunji. Families cook a seasoned rice of pork and taro known as Tunji juushii, offer it first to the hearth deity and at the family altar to announce that winter has arrived and to ask for good health, and then eat it together. The cold that sets in around this day is called the solstice chill.",
+      "ja": "沖縄では冬至を「とぅんじい」と呼びます。豚肉や里芋を炊き込んだ冬至の雑炊（じゅうしい）を作り、まず火の神と仏壇に供えて冬の訪れを告げ、家族の健康を祈ってからいただきます。この頃の冷え込みは「冬至寒（とぅんじいびいさ）」と呼ばれます。",
+      "ko": "오키나와에서는 동지를 ‘툰지’라 부릅니다. 돼지고기와 토란을 넣어 지은 동지 밥 ‘주시’를 만들어 먼저 부엌의 화신과 불단에 올려 겨울이 왔음을 아뢰고 가족의 건강을 빈 뒤 함께 먹습니다. 이 무렵 찾아오는 추위를 ‘동지 추위’라 합니다.",
+      "vi": "Vào tiết Đông chí, các nhà ở Lưu Cầu nấu cơm thịt heo với khoai môn, trước hết dâng thần Bếp và bàn thờ để báo tin mùa đông đã đến, cầu cả nhà mạnh khỏe, rồi mới cùng nhau thưởng thức. Cái lạnh ùa về quanh ngày này được gọi là rét Đông chí."
+    },
+    "flags": {}
+  },
+  {
+    "id": "oa-tushinuyuru",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 12,
+    "traditionalDay": 30,
+    "isLeapMonth": false,
+    "color": "#E63946",
+    "image": "/festivals/oa-tushinuyuru.webp",
+    "imageCredit": "Pending",
+    "titles": {
+      "zh-CN": "年の夜",
+      "zh-TW": "年の夜",
+      "en": "Tushinuyuru, Old Year's Eve",
+      "ja": "年の夜",
+      "ko": "섣달그믐 밤",
+      "vi": "Đêm cuối năm"
+    },
+    "hanzi": {
+      "zh-CN": "年の夜",
+      "zh-TW": "年の夜",
+      "en": "年の夜",
+      "ja": "年の夜",
+      "ko": "年の夜",
+      "vi": "年の夜"
+    },
+    "introductions": {
+      "zh-CN": "旧历十二月最后一天是冲绳的除夕，称トゥシヌユール，即“年之夜”，遇小月则在廿九。白天备好正月料理，向火神和佛坛禀告一年平安结束；入夜后全家与亲戚围坐，喝排骨汤、吃三层肉，送旧迎新。",
+      "zh-TW": "舊曆十二月最後一天是沖繩的除夕，稱トゥシヌユール，即「年之夜」，遇小月則在廿九。白天備好正月料理，向火神和佛壇稟告一年平安結束；入夜後全家與親戚圍坐，喝排骨湯、吃三層肉，送舊迎新。",
+      "en": "Tushinuyuru, the night of the year, is Okinawa's eve of the Old New Year, held on the last day of the twelfth month in the old calendar, whether the twenty-ninth or the thirtieth. After preparing New Year dishes and reporting the year's safe close to the hearth deity and at the family altar, family and relatives gather over pork rib soup and simmered pork belly to see the old year out.",
+      "ja": "旧暦の十二月の末日は「とぅしぬゆうる」、すなわち年の夜で、小の月なら二十九日になります。日中に正月料理を整え、火の神と仏壇に一年の無事を報告し、夜は家族や親戚が集まって豚の骨つき肉の汁や三枚肉を囲み、旧い年を送ります。",
+      "ko": "구력 섣달의 마지막 날은 오키나와의 섣달그믐으로 ‘투시누유루’, 곧 해의 밤이라 하며 작은달이면 스무아흐레가 됩니다. 낮에 설음식을 마련하고 부엌의 화신과 불단에 한 해를 무사히 마쳤음을 아뢴 뒤, 밤에는 가족과 친척이 모여 돼지갈빗국과 삼겹살 조림을 나누며 묵은해를 보냅니다.",
+      "vi": "Ngày cuối tháng Chạp lịch cũ, tức hăm chín nếu là tháng thiếu, là đêm trừ tịch của người Lưu Cầu. Ban ngày sửa soạn món Tết, báo với thần Bếp và tổ tiên rằng một năm đã khép lại bình an; đến tối, cả nhà cùng họ hàng quây quần bên canh sườn heo và thịt ba chỉ kho để tiễn năm cũ."
+    },
+    "flags": {
+      "lastDayOfMonth12": true
+    }
+  },
+  {
+    "id": "oa-arasetsu",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "color": "#E63946",
+    "image": "/festivals/oa-arasetsu.webp",
+    "imageCredit": "Pending",
+    "titles": {
+      "zh-CN": "新节",
+      "zh-TW": "新節",
+      "en": "Arasetsu, the New Season",
+      "ja": "新節",
+      "ko": "신절",
+      "vi": "Tân Tiết"
+    },
+    "hanzi": {
+      "zh-CN": "新节",
+      "zh-TW": "新節",
+      "en": "新節",
+      "ja": "新節",
+      "ko": "新節",
+      "vi": "新節"
+    },
+    "introductions": {
+      "zh-CN": "新节（アラセツ）是奄美大岛旧历八月的第一个丙日；若丙日正逢初一，则顺延到下一个丙日。它开启“三八月”的祭期，相当于当地的新年，村人供新米、拜火神，跳八月舞直到深夜。龙乡町秋名的新节行事被指定为国家重要无形民俗文化财。",
+      "zh-TW": "新節（アラセツ）是奄美大島舊曆八月的第一個丙日；若丙日正逢初一，則順延到下一個丙日。它開啟「三八月」的祭期，相當於當地的新年，村人供新米、拜火神，跳八月舞直到深夜。龍鄉町秋名的新節行事被指定為國家重要無形民俗文化財。",
+      "en": "On Amami Oshima, Arasetsu is the first hinoe (yang fire) day of the eighth month in the old calendar, moving to the next one if it would fall on the first of the month. It opens the Three August Festivals, a kind of island new year: villagers offer new rice to the hearth deity and dance the August dances late into the night. The rites held at Akina in Tatsugo are a nationally designated Important Intangible Folk Cultural Property.",
+      "ja": "新節（あらせつ）は、奄美大島で旧暦八月最初の丙の日に行われます。丙の日が一日にあたる年は、次の丙の日へ送ります。「三八月」と呼ばれる節目の始まりで、島の正月ともいわれ、新米を供えて火の神を祀り、夜更けまで八月踊りを踊ります。龍郷町秋名の新節行事は国の重要無形民俗文化財に指定されています。",
+      "ko": "신절(아라세쓰)은 아마미오섬에서 구력 팔월의 첫 병일에 지내며, 병일이 초하루와 겹치면 다음 병일로 미룹니다. ‘미하치가쓰’라 하는 팔월 큰 명절의 시작이자 섬의 설과 같은 때로, 햅쌀을 올려 화신을 모시고 밤늦도록 팔월 춤을 춥니다. 다쓰고정 아키나의 신절 행사는 일본의 국가 중요무형민속문화재로 지정되었습니다.",
+      "vi": "Tân Tiết ở đảo lớn Yểm Mỹ là ngày Bính đầu tiên của tháng Tám lịch cũ; nếu trúng mùng một thì dời sang ngày Bính kế tiếp. Đây là lễ mở đầu chuỗi ba tiết lớn tháng Tám, được ví như Tết của đảo: dân làng dâng gạo mới cúng thần Bếp và múa điệu tháng Tám đến khuya. Nghi lễ ở làng Thu Danh, thị trấn Long Hương, được công nhận là di sản văn hóa dân gian phi vật thể quan trọng cấp quốc gia."
+    },
+    "flags": {
+      "firstHeavenlyStemInTraditionalMonth": {
+        "stem": "丙",
+        "month": 8,
+        "skipIfDayOne": true
+      }
+    }
+  },
+  {
+    "id": "oa-shibasashi",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "color": "#E63946",
+    "image": "/festivals/oa-shibasashi.webp",
+    "imageCredit": "Pending",
+    "titles": {
+      "zh-CN": "柴差し",
+      "zh-TW": "柴差し",
+      "en": "Shibasashi Grass-Setting Day",
+      "ja": "柴差し",
+      "ko": "억새 꽂는 날",
+      "vi": "Ngày cắm cỏ lau"
+    },
+    "hanzi": {
+      "zh-CN": "柴差し",
+      "zh-TW": "柴差し",
+      "en": "柴差し",
+      "ja": "柴差し",
+      "ko": "柴差し",
+      "vi": "柴差し"
+    },
+    "introductions": {
+      "zh-CN": "柴差し（シバサシ）是奄美大岛在新节之后的第一个壬日，从新节数起正好第七天。人们把芒草插在田地和宅院的四角驱邪避灾，有的村落前一夜还在门口焚火。村中仍跳八月舞，如今各地做法多有简化。",
+      "zh-TW": "柴差し（シバサシ）是奄美大島在新節之後的第一個壬日，從新節數起正好第七天。人們把芒草插在田地和宅院的四角驅邪避災，有的村落前一夜還在門口焚火。村中仍跳八月舞，如今各地做法多有簡化。",
+      "en": "Shibasashi on Amami Oshima is the first mizunoe (yang water) day after Arasetsu, the seventh day counting from it. People stick susuki grass at the corners of fields and house plots to keep evil away, and in some villages a fire is lit at the gate the night before. August dancing continues, though many places now observe the rite in simpler form.",
+      "ja": "柴差し（しばさし）は、奄美大島で新節のあとに来る最初の壬の日で、新節から数えて七日目にあたります。柴挿とも書きます。田畑や屋敷の四隅に薄を挿して魔除けとし、前の晩に門口で火を焚く集落もあります。八月踊りも続きますが、近年は簡略になった地域が多くなりました。",
+      "ko": "시바사시는 아마미오섬에서 신절 뒤에 오는 첫 임일로, 신절부터 세어 이레째입니다. 밭과 집터의 네 귀퉁이에 억새를 꽂아 잡귀를 막으며, 전날 밤 문 앞에 불을 피우는 마을도 있습니다. 팔월 춤도 이어지지만 요즘은 간소하게 지내는 곳이 많습니다.",
+      "vi": "Ngày cắm cỏ lau ở đảo lớn Yểm Mỹ là ngày Nhâm đầu tiên sau Tân Tiết, tính từ Tân Tiết là ngày thứ bảy. Người ta cắm cỏ lau ở bốn góc ruộng vườn và nền nhà để trừ tà, có làng còn đốt lửa trước cổng từ đêm hôm trước. Điệu múa tháng Tám vẫn tiếp nối, tuy nay nhiều nơi đã làm giản tiện hơn."
+    },
+    "flags": {
+      "nthStemBranchAfterFestival": {
+        "afterFestivalId": "oa-arasetsu",
+        "stemBranchOrStem": "壬",
+        "exclusive": true
+      }
+    }
+  },
+  {
+    "id": "oa-dunga",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "color": "#E63946",
+    "image": "/festivals/oa-dunga.webp",
+    "imageCredit": "Pending",
+    "titles": {
+      "zh-CN": "嫩芽",
+      "zh-TW": "嫩芽",
+      "en": "Dunga Closing Dance",
+      "ja": "嫩芽",
+      "ko": "눈아절",
+      "vi": "Lễ Nộn Nha"
+    },
+    "hanzi": {
+      "zh-CN": "嫩芽",
+      "zh-TW": "嫩芽",
+      "en": "嫩芽",
+      "ja": "嫩芽",
+      "ko": "嫩芽",
+      "vi": "節嫩芽"
+    },
+    "introductions": {
+      "zh-CN": "嫩芽（ドゥンガ）是奄美大岛柴差し之后的第一个甲子日，为“三八月”祭期的收尾。入夜后村人跳本季最后一场八月舞，向这一季告别；旧时还有在前后为先人改葬洗骨的习俗。如今继续举行的村落已经不多。",
+      "zh-TW": "嫩芽（ドゥンガ）是奄美大島柴差し之後的第一個甲子日，為「三八月」祭期的收尾。入夜後村人跳本季最後一場八月舞，向這一季告別；舊時還有在前後為先人改葬洗骨的習俗。如今繼續舉行的村落已經不多。",
+      "en": "Dunga is the first kinoe-ne (wood rat) day after Shibasashi on Amami Oshima and brings the Three August Festivals to a close. At night villagers perform the August dance for the last time that season as a farewell; in the past, ancestors' bones were also washed and reburied around this day. Only a limited number of villages still keep it.",
+      "ja": "嫩芽（どんが）は、奄美大島で柴差しのあと最初の甲子の日にあたり、「三八月」の締めくくりです。夜には集落の人々が八月踊りを踊り納め、この季節に別れを告げます。かつてはこの日の前後に改葬を行う風習もありました。今も続ける集落は少なくなっています。",
+      "ko": "눈아(동가)는 아마미오섬에서 시바사시 뒤 첫 갑자일로, 팔월 큰 명절을 마무리하는 날입니다. 밤이 되면 마을 사람들이 그 철의 마지막 팔월 춤을 추며 작별합니다. 옛날에는 이 무렵 조상의 뼈를 씻어 다시 장사 지내는 풍습도 있었습니다. 지금까지 이어 가는 마을은 많지 않습니다.",
+      "vi": "Lễ Nộn Nha ở đảo lớn Yểm Mỹ rơi vào ngày Giáp Tý đầu tiên sau ngày cắm cỏ lau, khép lại chuỗi ba tiết tháng Tám. Đêm đến, dân làng múa điệu tháng Tám lần cuối trong mùa để từ biệt; xưa kia quanh ngày này còn có tục cải táng tổ tiên. Nay chỉ còn ít làng duy trì lễ này."
+    },
+    "flags": {
+      "nthStemBranchAfterFestival": {
+        "afterFestivalId": "oa-shibasashi",
+        "stemBranchOrStem": "甲子",
+        "exclusive": true
+      }
+    }
+  },
+  {
+    "id": "oa-hinukan-tsuitachi",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 0,
+    "traditionalDay": 0,
+    "isLeapMonth": false,
+    "color": "#E63946",
+    "image": "",
+    "titles": {
+      "zh-CN": "朔望拜火神",
+      "zh-TW": "朔望拜火神",
+      "en": "First and Fifteenth Household Prayers",
+      "ja": "一日十五日の拝み",
+      "ko": "삭망 화신 기도",
+      "vi": "Cúng thần Bếp ngày sóc vọng"
+    },
+    "hanzi": {
+      "zh-CN": "朔望拜火神",
+      "zh-TW": "朔望拜火神",
+      "en": "朔望拜火神",
+      "ja": "一日十五日の拝み",
+      "ko": "朔望拜火神",
+      "vi": "朔望拜火神"
+    },
+    "introductions": {
+      "zh-CN": "每逢旧历初一和十五，冲绳许多家庭向厨房的火神（ヒヌカン）和佛坛上香，是旧历行事最基本的日课。多由主妇备上盐、水、米或酒与清茶，感谢半月平安，祈求家人健康。仪式简短安静，不算热闹的节庆。",
+      "zh-TW": "每逢舊曆初一和十五，沖繩許多家庭向廚房的火神（ヒヌカン）和佛壇上香，是舊曆行事最基本的日課。多由主婦備上鹽、水、米或酒與清茶，感謝半月平安，祈求家人健康。儀式簡短安靜，不算熱鬧的節慶。",
+      "en": "On the first and fifteenth of every month in the old calendar, many Okinawan households offer incense to the hearth deity in the kitchen and at the family altar, the steady rhythm beneath all other old-calendar observances. Usually the woman of the house sets out salt, water, rice or liquor, and tea, gives thanks for the past half month, and asks for the family's health. It is a brief, quiet prayer rather than a public festival.",
+      "ja": "旧暦の毎月一日と十五日には、多くの家で台所の火の神（ひぬかん）と仏壇に線香を上げて拝みます。旧暦の行事の軸となる日々の習いです。塩や水、米、酒、お茶などを供え、半月の無事に感謝し、家族の健康を願います。賑やかな祭りではなく、家の中で静かに営む短い祈りです。",
+      "ko": "구력으로 매달 초하루와 보름이면 오키나와의 많은 집에서 부엌의 화신(히누칸)과 불단에 향을 올립니다. 구력 행사의 바탕이 되는 일상의 예입니다. 주로 안주인이 소금과 물, 쌀이나 술, 차를 차려 지난 보름의 평안에 감사하고 가족의 건강을 빕니다. 떠들썩한 명절이 아니라 집 안에서 조용히 올리는 짧은 기도입니다.",
+      "vi": "Vào mùng một và ngày rằm mỗi tháng lịch cũ, nhiều gia đình ở Lưu Cầu thắp hương cho thần Bếp và bàn thờ tổ tiên; đây là nếp nền tảng của mọi lễ tiết theo lịch cũ. Thường người phụ nữ trong nhà bày muối, nước, gạo hoặc rượu và trà, tạ ơn nửa tháng bình an, cầu cho người thân mạnh khỏe. Đó là lời khấn ngắn và lặng lẽ, không phải ngày hội rộn ràng."
+    },
+    "flags": {
+      "monthlyTraditionalDays": [1, 15]
+    }
+  },
+  {
+    "id": "oa-hinukan-unke",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 1,
+    "traditionalDay": 4,
+    "isLeapMonth": false,
+    "color": "#E63946",
+    "image": "",
+    "titles": {
+      "zh-CN": "火神迎",
+      "zh-TW": "火神迎",
+      "en": "Welcoming Back the Hearth Deity",
+      "ja": "火の神迎え",
+      "ko": "화신 맞이",
+      "vi": "Rước thần Bếp"
+    },
+    "hanzi": {
+      "zh-CN": "火神迎",
+      "zh-TW": "火神迎",
+      "en": "火の神迎え",
+      "ja": "火の神迎え",
+      "ko": "火の神迎え",
+      "vi": "火の神迎え"
+    },
+    "introductions": {
+      "zh-CN": "旧历正月初四，冲绳称ヒヌカンウンケー，是迎回火神的日子。腊月廿四上天禀报的火神在这天返回人间，家里把炉灶周围收拾干净，换上清水与盐，上香供酒，请火神继续护佑一家。它与十二月的御愿解前后呼应。",
+      "zh-TW": "舊曆正月初四，沖繩稱ヒヌカンウンケー，是迎回火神的日子。臘月廿四上天稟報的火神在這天返回人間，家裡把爐灶周圍收拾乾淨，換上清水與鹽，上香供酒，請火神繼續護佑一家。它與十二月的御願解前後呼應。",
+      "en": "On the fourth day of the first month in the old calendar, Okinawan households welcome back the hearth deity, who rose to heaven on the twenty-fourth of the twelfth month to report on the family. The area around the stove is cleaned, fresh water and salt are set out, and incense and liquor are offered with a request for another year of protection. It forms a pair with the year-end release of prayers.",
+      "ja": "旧暦の正月四日は「火の神迎え（ひぬかんうんけえ）」の日です。前年の十二月二十四日に天へ上った火の神が戻るとされ、竈のまわりを清め、水と塩を新しくして、線香と酒を供え、今年も一家を守ってくださるよう祈ります。年の暮れの御願解きと対になる行事です。",
+      "ko": "구력 정월 초나흘은 화신을 다시 맞이하는 날입니다. 섣달 스무나흘에 하늘로 올라가 집안일을 아뢴 부엌의 화신이 이날 돌아온다고 하여, 부뚜막 둘레를 깨끗이 하고 물과 소금을 새로 갈며 향과 술을 올려 올해도 집안을 지켜 달라고 빕니다. 섣달의 기원 풀이와 짝을 이룹니다.",
+      "vi": "Mùng bốn tháng Giêng lịch cũ là ngày người Lưu Cầu rước thần Bếp trở về, sau khi thần lên trời tâu việc trong nhà từ hai mươi bốn tháng Chạp. Gia chủ lau dọn quanh bếp, thay nước và muối mới, dâng hương và rượu, xin thần tiếp tục che chở cả nhà trong năm mới. Lễ này đi đôi với lễ giải nguyện cuối năm."
+    },
+    "flags": {}
+  },
+  {
+    "id": "oa-ugwanbutuchi",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 12,
+    "traditionalDay": 24,
+    "isLeapMonth": false,
+    "color": "#E63946",
+    "image": "",
+    "titles": {
+      "zh-CN": "御愿解",
+      "zh-TW": "御願解",
+      "en": "Year-End Release of Prayers",
+      "ja": "御願解き",
+      "ko": "기원 풀이",
+      "vi": "Lễ giải nguyện"
+    },
+    "hanzi": {
+      "zh-CN": "御愿解",
+      "zh-TW": "御願解",
+      "en": "御願解き",
+      "ja": "御願解き",
+      "ko": "御願解き",
+      "vi": "御願解き"
+    },
+    "introductions": {
+      "zh-CN": "旧历十二月廿四，冲绳称ウグヮンブトゥチ，意为把一年来许下的愿一一解开、还愿道谢。火神在这天上天，向天神报告一家这一年的事情。人们清扫炉灶周围，向火神与宅地各处上香致谢，为新年腾出清净。",
+      "zh-TW": "舊曆十二月廿四，沖繩稱ウグヮンブトゥチ，意為把一年來許下的願一一解開、還願道謝。火神在這天上天，向天神報告一家這一年的事情。人們清掃爐灶周圍，向火神與宅地各處上香致謝，為新年騰出清淨。",
+      "en": "The twenty-fourth day of the twelfth month in the old calendar is Ugwanbutuchi, when the prayers made during the year are released with thanks. The hearth deity is said to ascend that day to report the household's year to heaven. Families clean around the stove and offer incense to the hearth deity and at points around the house plot, clearing the way for the new year.",
+      "ja": "旧暦の十二月二十四日は「御願解き（うぐゎんぶとぅち）」で、一年の間に立てた願いを感謝とともに解く日です。この日、火の神は天に上り、一家の一年の出来事を天の神に報告するとされます。竈のまわりを掃き清め、火の神や屋敷の要所に線香を上げて礼を述べ、清らかに新年を迎える準備をします。",
+      "ko": "구력 섣달 스무나흘은 한 해 동안 올린 기원을 감사하며 풀어 드리는 날입니다. 이날 부엌의 화신이 하늘에 올라 집안의 한 해를 아뢴다고 합니다. 부뚜막 둘레를 말끔히 치우고 화신과 집터 곳곳에 향을 올려 감사하며, 깨끗한 마음으로 새해를 맞을 채비를 합니다.",
+      "vi": "Hai mươi bốn tháng Chạp lịch cũ là ngày tạ và giải những lời khấn nguyện đã dâng suốt năm. Tương truyền hôm ấy thần Bếp lên trời tâu lại mọi việc trong nhà. Gia chủ quét dọn quanh bếp, thắp hương tạ ơn thần Bếp và các góc đất ở, dọn lòng thanh sạch để đón năm mới."
+    },
+    "flags": {}
+  },
+  {
+    "id": "oa-tushibi",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 1,
+    "traditionalDay": 1,
+    "isLeapMonth": false,
+    "color": "#E63946",
+    "image": "",
+    "titles": {
+      "zh-CN": "生年祝",
+      "zh-TW": "生年祝",
+      "en": "Birth-Year Celebration",
+      "ja": "生年祝い",
+      "ko": "생년 축하",
+      "vi": "Mừng năm tuổi"
+    },
+    "hanzi": {
+      "zh-CN": "生年祝",
+      "zh-TW": "生年祝",
+      "en": "生年祝い",
+      "ja": "生年祝い",
+      "ko": "生年祝い",
+      "vi": "生年祝い"
+    },
+    "introductions": {
+      "zh-CN": "生年祝（トゥシビー）因人而异：在旧历正月初一到十三之间，第一个与本人出生年地支相同的日子就是自己的祝日；本条仅标在正月初一作提示。逢虚岁十三、二十五、三十七、四十九、六十一、七十三、八十五时尤其隆重，原是年初祓厄祈健康，高龄者则转为祝寿。",
+      "zh-TW": "生年祝（トゥシビー）因人而異：在舊曆正月初一到十三之間，第一個與本人出生年地支相同的日子就是自己的祝日；本條僅標在正月初一作提示。逢虛歲十三、二十五、三十七、四十九、六十一、七十三、八十五時尤其隆重，原是年初祓厄祈健康，高齡者則轉為祝壽。",
+      "en": "Tushibi, the birth-year celebration, differs from person to person: it is the first day between the first and thirteenth of the first month in the old calendar whose earthly branch matches that of one's birth year. This entry sits on New Year's Day only as a reminder. The major ages by traditional count are 13, 25, 37, 49, 61, 73, and 85; what begins as a prayer against misfortune becomes a longevity celebration in later life.",
+      "ja": "生年祝い（とぅしびい）の日取りは人によって異なります。旧暦の正月一日から十三日までの間で、生まれ年の十二支と同じ支の日が最初に巡ってくる日が、その人の祝いの日です。ここでは目安として元日に掲げています。数え年の十三、二十五、三十七、四十九、六十一、七十三、八十五歳がとくに大きな節目で、年の初めの厄払いは、高齢になるにつれて長寿の祝いとなります。",
+      "ko": "생년 축하(투시비)의 날짜는 사람마다 다릅니다. 구력 정월 초하루부터 열사흘 사이에 태어난 해와 같은 지지의 날이 처음 돌아오는 날이 그 사람의 축하일이며, 여기서는 알림 삼아 초하루에만 표시합니다. 세는나이 13, 25, 37, 49, 61, 73, 85세가 큰 마디이며, 연초의 액막이가 나이가 들수록 장수 잔치가 됩니다.",
+      "vi": "Ngày mừng năm tuổi mỗi người một khác: đó là ngày đầu tiên, trong khoảng mùng một đến mười ba tháng Giêng lịch cũ, có địa chi trùng với địa chi năm sinh của mình; lịch chỉ ghi ở mùng một để nhắc nhớ. Các mốc lớn tính theo tuổi mụ là 13, 25, 37, 49, 61, 73 và 85; lời cầu giải hạn đầu năm về già trở thành lễ mừng thọ."
+    },
+    "flags": {}
+  },
+  {
+    "id": "oa-suukou",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 7,
+    "traditionalDay": 15,
+    "isLeapMonth": false,
+    "color": "#E63946",
+    "image": "",
+    "titles": {
+      "zh-CN": "年忌烧香",
+      "zh-TW": "年忌燒香",
+      "en": "Memorial Anniversary Incense Rites",
+      "ja": "年忌焼香",
+      "ko": "연기 분향",
+      "vi": "Giỗ các năm kỵ"
+    },
+    "hanzi": {
+      "zh-CN": "年忌烧香",
+      "zh-TW": "年忌燒香",
+      "en": "年忌燒香",
+      "ja": "年忌焼香",
+      "ko": "年忌燒香",
+      "vi": "年忌燒香"
+    },
+    "introductions": {
+      "zh-CN": "冲绳按旧历忌日为故人做年忌法事，称スーコー（烧香），依次在一、三、七、十三、二十五、三十三年忌举行，三十三年忌为最后一次。本条是说明资料，借旧盆之日标示，并不代表当天是某家的忌日。各家可为忌日新建按旧历每年重复的日程；应用暂不会自动挑出逢年忌的年份。",
+      "zh-TW": "沖繩按舊曆忌日為故人做年忌法事，稱スーコー（燒香），依次在一、三、七、十三、二十五、三十三年忌舉行，三十三年忌為最後一次。本條是說明資料，借舊盆之日標示，並不代表當天是某家的忌日。各家可為忌日新建按舊曆每年重複的日程；應用暫不會自動挑出逢年忌的年份。",
+      "en": "Okinawan families hold memorial rites called Suukou, the offering of incense, on the old-calendar anniversary of a death, in the first, third, seventh, thirteenth, twenty-fifth, and thirty-third memorial years, the last being final. This entry is reference information shown during Old Bon and does not mark anyone's actual anniversary. You can create a yearly event on the old-calendar death date; the app does not yet pick out the memorial years automatically.",
+      "ja": "沖縄では、亡くなった人の旧暦の命日に年忌の法要「焼香（すうこう）」を営みます。一年忌、三年忌、七年忌、十三年忌、二十五年忌、三十三年忌と重ね、三十三年忌を最後とします。この項目は旧盆の日に掲げる参考の説明で、特定の家の命日を示すものではありません。命日は旧暦で毎年繰り返す予定として登録できますが、年忌にあたる年を自動で選び出すことはまだできません。",
+      "ko": "오키나와에서는 고인의 구력 기일에 ‘스코’라 하는 연기 분향 제사를 지냅니다. 1, 3, 7, 13, 25, 33주기에 올리며 33주기가 마지막입니다. 이 항목은 옛 백중 날에 보여 주는 참고 설명일 뿐 어느 집의 실제 기일을 뜻하지 않습니다. 기일은 구력으로 해마다 되풀이되는 일정으로 직접 만들 수 있으나, 해당 주기의 해만 골라 주는 기능은 아직 없습니다.",
+      "vi": "Người Lưu Cầu làm lễ dâng hương cho người đã khuất đúng ngày giỗ theo lịch cũ, vào các năm kỵ thứ 1, 3, 7, 13, 25 và 33, trong đó năm thứ 33 là lần cuối. Mục này chỉ để tham khảo, được đặt vào dịp Vu Lan cũ chứ không phải ngày giỗ của nhà nào. Bạn có thể tự tạo lịch nhắc lặp lại hằng năm theo lịch cũ cho ngày giỗ; hiện chưa tự động chọn riêng các năm kỵ."
+    },
+    "flags": {}
+  },
+  {
+    "id": "oa-tookachi",
+    "system": "jp",
+    "type": "festival",
+    "traditionalMonth": 8,
+    "traditionalDay": 8,
+    "isLeapMonth": false,
+    "color": "#E63946",
+    "image": "/festivals/oa-tookachi.webp",
+    "imageCredit": "Pending",
+    "titles": {
+      "zh-CN": "米寿",
+      "zh-TW": "米壽",
+      "en": "Tookachi 88th-Birthday Celebration",
+      "ja": "米寿",
+      "ko": "미수 잔치",
+      "vi": "Mừng thọ tám mươi tám"
+    },
+    "hanzi": {
+      "zh-CN": "米寿",
+      "zh-TW": "米壽",
+      "en": "米壽",
+      "ja": "米寿",
+      "ko": "米壽",
+      "vi": "米壽"
+    },
+    "introductions": {
+      "zh-CN": "旧历八月初八，冲绳为虚岁八十八的老人庆米寿，称トーカチ，名称来自量米时刮平斗口的“斗搔”。寿家设宴招待亲友，有的地方让寿星坐上装饰车巡游村落，宾客带回斗搔作纪念，分享长寿的福气。奄美也在这天办八十八岁贺寿。",
+      "zh-TW": "舊曆八月初八，沖繩為虛歲八十八的老人慶米壽，稱トーカチ，名稱來自量米時刮平斗口的「斗搔」。壽家設宴招待親友，有的地方讓壽星坐上裝飾車巡遊村落，賓客帶回斗搔作紀念，分享長壽的福氣。奄美也在這天辦八十八歲賀壽。",
+      "en": "On the eighth of the eighth month in the old calendar, families celebrate elders who have reached eighty-eight by traditional count. The Okinawan name Tookachi comes from the stick used to level rice in a measure, a play on the rice character hidden in the number. Relatives and friends are feasted, some villages parade the elder in a decorated vehicle, and guests may take home a levelling stick to share the long life; Amami also marks the occasion on this day.",
+      "ja": "旧暦の八月八日は、数え年八十八歳の米寿を祝う「とうかち」の日です。名は枡の米を平らにならす斗掻に由来します。親族や知人を招いて祝宴を開き、飾りつけた車で集落を回る地域もあります。客は斗掻を持ち帰って長寿にあやかります。奄美でもこの日に八十八の歳祝いを行います。",
+      "ko": "구력 팔월 초여드레에는 세는나이 여든여덟 어르신의 미수를 축하합니다. 오키나와 이름 ‘토카치’는 됫박의 쌀을 평평하게 미는 평미레에서 왔습니다. 친척과 벗을 초대해 잔치를 열고, 어떤 마을에서는 꾸민 차에 어르신을 태워 마을을 돕니다. 손님은 평미레를 받아 가며 장수의 복을 나눕니다. 아마미에서도 이날 여든여덟 잔치를 엽니다.",
+      "vi": "Mùng tám tháng Tám lịch cũ là ngày mừng thọ các cụ tám mươi tám tuổi mụ, chữ Hán gọi là mễ thọ. Tên gọi ở Lưu Cầu bắt nguồn từ chiếc que gạt cho bằng miệng đấu gạo. Gia đình mở tiệc đãi bà con bè bạn, có làng còn rước cụ đi quanh xóm trên xe kết hoa, khách mang que gạt về để hưởng lây phúc thọ. Ở Yểm Mỹ cũng mừng thọ vào ngày này."
+    },
+    "flags": {}
+  }
+]

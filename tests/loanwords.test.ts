@@ -18,6 +18,7 @@ import {
   ZHONGNAN_FESTIVALS,
   XINAN_FESTIVALS,
   BEIFANG_FESTIVALS,
+  OKINAWA_AMAMI_FESTIVALS,
   SOLAR_TERM_FESTIVALS,
   SANFU_SHUJIU_MARKERS,
 } from "@/data/festivals";
@@ -109,6 +110,7 @@ function festivalLocaleBlob(
     ...ZHONGNAN_FESTIVALS,
     ...XINAN_FESTIVALS,
     ...BEIFANG_FESTIVALS,
+    ...OKINAWA_AMAMI_FESTIVALS,
     ...SOLAR_TERM_FESTIVALS,
     ...SANFU_SHUJIU_MARKERS,
   ];
@@ -200,6 +202,7 @@ describe("ja / ko / vi strict traditional vocabulary", () => {
         ...ZHONGNAN_FESTIVALS,
         ...XINAN_FESTIVALS,
         ...BEIFANG_FESTIVALS,
+        ...OKINAWA_AMAMI_FESTIVALS,
         ...SOLAR_TERM_FESTIVALS,
       ].flatMap((f) => [
         [`${f.id}.title`, f.titles.ja],
