@@ -503,12 +503,12 @@ describe("Mahayana Buddhist festival pack", () => {
   },
   );
 
-  it("preserves new-year festivals across all four calendar systems", () => {
+  it("preserves new-year festivals across calendar systems that keep a base New Year", () => {
+    // Japanese base pack keeps only 十五夜 / 十三夜 (no old-calendar New Year).
     const cases = [
       { system: "cn", locale: "zh-CN", base: "cn-chunjie" },
       { system: "kr", locale: "ko", base: "kr-seollal" },
       { system: "vi", locale: "vi", base: "vn-tet" },
-      { system: "jp", locale: "ja", base: "jp-kyuushogatsu" },
     ] as const;
     for (const c of cases) {
       const g = toGregorian(
@@ -534,6 +534,28 @@ describe("Mahayana Buddhist festival pack", () => {
         ).toHaveLength(1);
       }
     }
+
+    // Japanese 正月初一 still shows Buddhist New Year items without a JP base festival.
+    const jp = toGregorian(
+      { year: 2026, month: 1, day: 1, isLeapMonth: false },
+      "jp",
+    );
+    const jpItems = itemsForGregorianDate(
+      jp.date,
+      "jp",
+      "ja",
+      {
+        ...DEFAULT_SETTINGS,
+        calendarSystem: "jp",
+        packBuddhist: true,
+        hanziSideBySide: true,
+      },
+      [],
+    );
+    for (const id of ["bd-mile", "bd-zhaiyue-1"] as const) {
+      expect(jpItems.filter((i) => i.id === id), `jp ${id}`).toHaveLength(1);
+    }
+    expect(jpItems.some((i) => i.id.startsWith("jp-"))).toBe(false);
   });
 
   it("localizes sample Buddhist titles for detail/search chrome", () => {
