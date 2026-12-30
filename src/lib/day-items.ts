@@ -189,6 +189,15 @@ function matchesNthHeavenlyStemOnOrAfterTerm(
   }
 }
 
+/** Okinawa·Amami always uses Japanese old-calendar UTC+9, even when the
+ *  active base calendar is 中华 / 越南 / 韩国. */
+function matchSystemForFestival(
+  entry: FestivalEntry,
+  activeSystem: CalendarSystem,
+): CalendarSystem {
+  return entry.pack === "okinawa-amami" ? "jp" : activeSystem;
+}
+
 export function itemsForGregorianDate(
   ymd: string,
   system: CalendarSystem,
@@ -200,6 +209,21 @@ export function itemsForGregorianDate(
   const items: DayItem[] = [];
   const year = Number(ymd.slice(0, 4));
   const termsAround = solarTermsAroundYear(year, system, locale);
+  // Lazily compute JP terms / traditional date when an OA entry needs them.
+  let jpTermsAround: SolarTermMoment[] | undefined;
+  let jpTraditional: ReturnType<typeof toTraditional> | undefined;
+  const termsFor = (matchSystem: CalendarSystem): SolarTermMoment[] => {
+    if (matchSystem === system) return termsAround;
+    if (!jpTermsAround) jpTermsAround = solarTermsAroundYear(year, "jp", locale);
+    return jpTermsAround;
+  };
+  const traditionalFor = (
+    matchSystem: CalendarSystem,
+  ): ReturnType<typeof toTraditional> => {
+    if (matchSystem === system) return t;
+    if (!jpTraditional) jpTraditional = toTraditional(ymd, "jp", locale);
+    return jpTraditional;
+  };
 
   // Stem-branch seasons (天赦) may wrap across New Year — include year+1
   // terms only when an active entry needs them (Daoist 天赦日).
@@ -216,21 +240,30 @@ export function itemsForGregorianDate(
 
   const festivals = getActiveFestivals(system, settings);
   for (const f of festivals) {
+    const matchSystem = matchSystemForFestival(f, system);
+    const tMatch = traditionalFor(matchSystem);
+    const termsMatch = termsFor(matchSystem);
     const hit =
       f.flags?.daysAfterPrevWinterSolstice != null
-        ? matchesDaysAfterPrevWinterSolstice(f, ymd, year, termsAround)
+        ? matchesDaysAfterPrevWinterSolstice(f, ymd, year, termsMatch)
         : f.flags?.nthHeavenlyStemOnOrAfterTerm != null
-          ? matchesNthHeavenlyStemOnOrAfterTerm(f, ymd, year, termsAround)
+          ? matchesNthHeavenlyStemOnOrAfterTerm(f, ymd, year, termsMatch)
           : f.flags?.firstHeavenlyStemInTraditionalMonth != null ||
               f.flags?.nthStemBranchAfterFestival != null
-            ? matchesTraditionalYearStemRule(f, ymd, t.year, system, festivals)
+            ? matchesTraditionalYearStemRule(
+                f,
+                ymd,
+                tMatch.year,
+                matchSystem,
+                festivals,
+              )
             : f.flags?.dayStemBranch != null
               ? matchesDayStemBranch(f, ymd)
               : f.flags?.seasonalStemBranches != null
                 ? matchesSeasonalStemBranch(f, ymd, stemBranchTerms())
                 : f.solarTermIndex != null
-                  ? matchesSolarTermLinkedFestival(f, ymd, termsAround)
-                  : matchesTraditionalDay(f, t, system);
+                  ? matchesSolarTermLinkedFestival(f, ymd, termsMatch)
+                  : matchesTraditionalDay(f, tMatch, matchSystem);
     if (!hit) continue;
     const loc = localizeFestival(f, locale);
     items.push({

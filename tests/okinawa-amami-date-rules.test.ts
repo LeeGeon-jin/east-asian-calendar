@@ -204,3 +204,65 @@ describe("monthlyTraditionalDays [1, 15]", () => {
     expect(gregorianYmdForFestivalEntry(HINUKAN, next, "jp")).toBe(next);
   });
 });
+
+describe("solar-term and fixed-day rows stay on JP UTC+9", () => {
+  it("oa-shiimii tracks 清明 (solarTermIndex 1), e.g. 2027-04-05", () => {
+    const shiimii = OKINAWA_AMAMI_FESTIVALS.find((e) => e.id === "oa-shiimii")!;
+    expect(shiimii.solarTermIndex).toBe(1);
+    expect(gregorianYmdForFestivalEntry(shiimii, "2027-01-01", "jp")).toBe(
+      "2027-04-05",
+    );
+    expect(gregorianYmdForFestivalEntry(shiimii, "2027-01-01", "cn")).toBe(
+      "2027-04-05",
+    );
+    const settings = {
+      ...DEFAULT_SETTINGS,
+      calendarSystem: "cn" as const,
+      packOkinawaAmami: true,
+      showSolarTerms: false,
+    };
+    expect(
+      itemsForGregorianDate("2027-04-05", "cn", "zh-CN", settings, []).some(
+        (i) => i.id === "oa-shiimii",
+      ),
+    ).toBe(true);
+  });
+
+  it.each(["cn", "vi"] as const)(
+    "oa-sougwachi 2027 is 2027-02-07 under %s (not the base calendar's 正月)",
+    (sys) => {
+      const sougwachi = OKINAWA_AMAMI_FESTIVALS.find(
+        (e) => e.id === "oa-sougwachi",
+      )!;
+      // Anchor after JP 正月 so the traditional year is 2027.
+      expect(gregorianYmdForFestivalEntry(sougwachi, "2027-06-01", sys)).toBe(
+        "2027-02-07",
+      );
+      // Base 中华/越南 New Year for 2027 is a day earlier.
+      expect(toTraditional("2027-02-06", sys)).toMatchObject({
+        month: 1,
+        day: 1,
+      });
+      expect(toTraditional("2027-02-07", "jp")).toMatchObject({
+        month: 1,
+        day: 1,
+      });
+      const settings = {
+        ...DEFAULT_SETTINGS,
+        calendarSystem: sys,
+        packOkinawaAmami: true,
+        showSolarTerms: false,
+      };
+      expect(
+        itemsForGregorianDate("2027-02-07", sys, "zh-CN", settings, []).some(
+          (i) => i.id === "oa-sougwachi",
+        ),
+      ).toBe(true);
+      expect(
+        itemsForGregorianDate("2027-02-06", sys, "zh-CN", settings, []).some(
+          (i) => i.id === "oa-sougwachi",
+        ),
+      ).toBe(false);
+    },
+  );
+});

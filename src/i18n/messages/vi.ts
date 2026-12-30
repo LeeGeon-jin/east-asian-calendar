@@ -61,7 +61,7 @@ const vi: Record<MessageKey, string> = {
   "settings.packs.xinan": "Tây Nam",
   "settings.packs.beifang": "Bắc Phương",
   "settings.packs.other": "Khác",
-  "settings.packs.okinawaAmami": "Lưu Cầu · Am Mỹ",
+  "settings.packs.okinawaAmami": "Xung Thằng · Yểm Mỹ",
   "settings.data": "Sao lưu dữ liệu",
   "settings.backup": "Sao lưu dữ liệu (.json)",
   "settings.restore": "Khôi phục dữ liệu (.json)",
@@ -232,7 +232,7 @@ const vi: Record<MessageKey, string> = {
   "category.zhongnan": "Trung Nam",
   "category.xinan": "Tây Nam",
   "category.beifang": "Bắc Phương",
-  "category.okinawaAmami": "Lưu Cầu · Am Mỹ",
+  "category.okinawaAmami": "Xung Thằng · Yểm Mỹ",
   "common.loading": "Đang tải…",
   "common.error": "Đã xảy ra lỗi",
 };

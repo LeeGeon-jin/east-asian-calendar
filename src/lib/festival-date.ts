@@ -140,17 +140,20 @@ export function gregorianYmdForFestivalEntry(
   system: CalendarSystem,
   festivals?: readonly FestivalEntry[],
 ): string | null {
+  // Okinawa·Amami dates are always Japanese old calendar (UTC+9).
+  const resolveSystem: CalendarSystem =
+    entry.pack === "okinawa-amami" ? "jp" : system;
   const gregorianYear = Number(anchorYmd.slice(0, 4));
   if (!Number.isFinite(gregorianYear)) return null;
 
   if (entry.type === "seasonalMarker") {
-    return seasonalMarkerYmd(entry.id, anchorYmd, system);
+    return seasonalMarkerYmd(entry.id, anchorYmd, resolveSystem);
   }
 
   const daysAfter = entry.flags?.daysAfterPrevWinterSolstice;
   if (daysAfter != null) {
     try {
-      return getHansikGregorianDate(gregorianYear, system, daysAfter);
+      return getHansikGregorianDate(gregorianYear, resolveSystem, daysAfter);
     } catch {
       return null;
     }
@@ -158,7 +161,7 @@ export function gregorianYmdForFestivalEntry(
 
   if (entry.solarTermIndex != null) {
     try {
-      const terms = getSolarTerms(gregorianYear, system);
+      const terms = getSolarTerms(gregorianYear, resolveSystem);
       return terms.find((t) => t.index === entry.solarTermIndex)?.date ?? null;
     } catch {
       return null;
@@ -168,7 +171,7 @@ export function gregorianYmdForFestivalEntry(
   const nthStem = entry.flags?.nthHeavenlyStemOnOrAfterTerm;
   if (nthStem) {
     try {
-      const terms = getSolarTerms(gregorianYear, system);
+      const terms = getSolarTerms(gregorianYear, resolveSystem);
       const start = terms.find((t) => t.index === nthStem.solarTermIndex);
       if (!start) return null;
       return findNthStemDayOnOrAfter(start.date, nthStem.stem, nthStem.n);
@@ -181,12 +184,17 @@ export function gregorianYmdForFestivalEntry(
 
   const monthlyDays = entry.flags?.monthlyTraditionalDays;
   if (monthlyDays) {
-    return nextMonthlyTraditionalDay(anchorYmd, monthlyDays, system);
+    return nextMonthlyTraditionalDay(anchorYmd, monthlyDays, resolveSystem);
   }
 
   try {
-    const tradYear = toTraditional(anchorYmd, system).year;
-    return gregorianYmdInTraditionalYear(entry, tradYear, system, festivals);
+    const tradYear = toTraditional(anchorYmd, resolveSystem).year;
+    return gregorianYmdInTraditionalYear(
+      entry,
+      tradYear,
+      resolveSystem,
+      festivals,
+    );
   } catch {
     return null;
   }
