@@ -99,12 +99,56 @@ describe("Wu-Yue (吴越) regional folk pack", () => {
 
   it("renames festival titles in all 6 locales", () => {
     const taibo = WUYUE_FESTIVALS.find((f) => f.id === "jn-taibo-miaohui")!;
-    expect(taibo.titles["zh-CN"]).toBe("泰伯祭");
-    expect(taibo.titles["zh-TW"]).toBe("泰伯祭");
-    expect(taibo.titles.en).toBe("Taibo Offering");
-    expect(taibo.titles.ja).toBe("泰伯祭");
-    expect(taibo.titles.ko).toBe("태백제");
-    expect(taibo.titles.vi).toBe("Thái Bá tế");
+    expect(taibo.titles["zh-CN"]).toBe("泰伯诞日");
+    expect(taibo.titles["zh-TW"]).toBe("泰伯誕日");
+    expect(taibo.titles.en).toBe("Birthday of Taibo");
+    expect(taibo.titles.ja).toBe("泰伯の誕生日");
+    expect(taibo.titles.ko).toBe("태백 탄일");
+    expect(taibo.titles.vi).toBe("Ngày đản Thái Bá");
+    expect(taibo.hanzi["zh-CN"]).toBe("泰伯诞日");
+    expect(taibo.hanzi["zh-TW"]).toBe("泰伯誕日");
+    expect(taibo.hanzi.en).toBe("泰伯誕日");
+    expect(taibo.hanzi.ja).toBe("泰伯誕日");
+    expect(taibo.hanzi.ko).toBe("泰伯誕日");
+    expect(taibo.hanzi.vi).toBe("𣈜誕泰伯");
+    expect(taibo.introductions["zh-CN"]).toMatch(/^无锡泰伯诞日/);
+    expect(taibo.introductions["zh-TW"]).toMatch(/^無錫泰伯誕日/);
+    expect(taibo.introductions.en).toMatch(/^The Birthday of Taibo/);
+    expect(taibo.introductions.ja).toMatch(/^無錫の泰伯の誕生日/);
+    expect(taibo.introductions.ko).toMatch(/^무석 태백 탄일은/);
+    expect(taibo.introductions.vi).toMatch(/^Ngày đản Thái Bá/);
+
+    const xiyumiao = WUYUE_FESTIVALS.find((f) => f.id === "jn-xiyumiao")!;
+    expect(xiyumiao.titles["zh-CN"]).toBe("游禹庙");
+    expect(xiyumiao.titles["zh-TW"]).toBe("遊禹廟");
+    expect(xiyumiao.titles.en).toBe("Yu Temple Outing");
+    expect(xiyumiao.titles.ja).toBe("遊禹廟");
+    expect(xiyumiao.titles.ko).toBe("유우묘");
+    expect(xiyumiao.titles.vi).toBe("Du Vũ miếu");
+    expect(xiyumiao.hanzi["zh-CN"]).toBe("游禹庙");
+    expect(xiyumiao.hanzi["zh-TW"]).toBe("遊禹廟");
+    expect(xiyumiao.hanzi.en).toBe("遊禹廟");
+    expect(xiyumiao.hanzi.ja).toBe("遊禹廟");
+    expect(xiyumiao.hanzi.ko).toBe("遊禹廟");
+    expect(xiyumiao.hanzi.vi).toBe("遊禹廟");
+    expect(xiyumiao.introductions["zh-CN"]).toMatch(
+      /^游禹庙在三月初五，相传是大禹生日，绍兴民间到禹陵、禹庙一带游玩踏青。/,
+    );
+    expect(xiyumiao.introductions["zh-TW"]).toMatch(
+      /^遊禹廟在三月初五，相傳是大禹生日，紹興民間到禹陵、禹廟一帶遊玩踏青。/,
+    );
+    expect(xiyumiao.introductions.en).toMatch(
+      /^The Yu Temple Outing falls on the fifth of the third traditional month, said to be Yu the Great’s birthday, when Shaoxing folk go for a spring outing around the Yu Mausoleum and temple\./,
+    );
+    expect(xiyumiao.introductions.ja).toMatch(
+      /^遊禹廟は三月五日、大禹の誕生日と伝えられ、紹興の人々が禹陵・禹廟一帯へ遊びに出かけ春を楽しみます。/,
+    );
+    expect(xiyumiao.introductions.ko).toMatch(
+      /^유우묘는 삼월 초닷새, 대우의 생일로 전해지는 날로 소흥 사람들이 우릉·우묘 일대로 봄나들이를 나갑니다\./,
+    );
+    expect(xiyumiao.introductions.vi).toMatch(
+      /^Du Vũ miếu nhằm mùng năm tháng Ba, tương truyền là ngày sinh Đại Vũ, dân Thiệu Hưng đến quanh Vũ Lăng, Vũ Miếu dạo chơi xuân\./,
+    );
 
     const canhua = WUYUE_FESTIVALS.find((f) => f.id === "jn-hanshan-canhua")!;
     expect(canhua.titles["zh-CN"]).toBe("含山轧蚕花");
@@ -291,7 +335,7 @@ describe("Wu-Yue (吴越) regional folk pack", () => {
     );
     const hit = items.find((i) => i.id === "jn-taibo-miaohui");
     expect(hit).toBeTruthy();
-    expect(hit!.title).toBe("泰伯祭");
+    expect(hit!.title).toBe("泰伯诞日");
     expect(hit!.pack).toBe("wuyue");
     expect(hit!.color).toBe("#5B7B3A");
   });
