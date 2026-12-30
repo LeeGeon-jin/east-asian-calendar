@@ -107,14 +107,50 @@ describe("Wu-Yue (吴越) regional folk pack", () => {
     expect(taibo.titles.vi).toBe("Thái Bá tế");
 
     const canhua = WUYUE_FESTIVALS.find((f) => f.id === "jn-hanshan-canhua")!;
-    expect(canhua.titles["zh-CN"]).toBe("含山蚕花节");
-    expect(canhua.titles["zh-TW"]).toBe("含山蠶花節");
+    expect(canhua.titles["zh-CN"]).toBe("含山轧蚕花");
+    expect(canhua.titles["zh-TW"]).toBe("含山軋蠶花");
+    expect(canhua.titles.en).toBe("Hanshan Silkworm Flower Crowding");
+    expect(canhua.titles.ja).toBe("含山軋蚕花");
+    expect(canhua.titles.ko).toBe("함산압잠화");
+    expect(canhua.titles.vi).toBe("Cấn hoa tằm Hàm Sơn");
+    expect(canhua.hanzi["zh-CN"]).toBe("含山轧蚕花");
+    expect(canhua.hanzi["zh-TW"]).toBe("含山軋蠶花");
+    expect(canhua.hanzi.en).toBe("含山軋蠶花");
+    expect(canhua.hanzi.ja).toBe("含山軋蚕花");
+    expect(canhua.hanzi.ko).toBe("含山軋蠶花");
+    expect(canhua.hanzi.vi).toBe("軋花蠶含山");
+    expect(canhua.introductions["zh-CN"]).toMatch(/^含山轧蚕花/);
+    expect(canhua.introductions["zh-TW"]).toMatch(/^含山軋蠶花/);
+    expect(canhua.introductions.en).toMatch(/^The Hanshan Silkworm Flower Crowding/);
+    expect(canhua.introductions.ja).toMatch(/^含山軋蚕花/);
+    expect(canhua.introductions.ko).toMatch(/^함산압잠화/);
+    expect(canhua.introductions.vi).toMatch(/^Cấn hoa tằm Hàm Sơn/);
 
     const hehua = WUYUE_FESTIVALS.find((f) => f.id === "jn-hehua-shengri")!;
-    expect(hehua.titles["zh-CN"]).toBe("观莲节");
-    expect(hehua.titles["zh-TW"]).toBe("觀蓮節");
-    expect(hehua.titles.ko).toBe("연꽃 구경 명절");
-    expect(hehua.hanzi.ko).toBe("연꽃 구경 名節");
+    expect(hehua.titles["zh-CN"]).toBe("荷花生日");
+    expect(hehua.titles["zh-TW"]).toBe("荷花生日");
+    expect(hehua.titles.en).toBe("Lotus Birthday");
+    expect(hehua.titles.ja).toBe("蓮の誕生日");
+    expect(hehua.titles.ko).toBe("연꽃의 생일");
+    expect(hehua.titles.vi).toBe("Ngày vía hoa sen");
+    expect(hehua.hanzi["zh-CN"]).toBe("荷花生日");
+    expect(hehua.hanzi["zh-TW"]).toBe("荷花生日");
+    expect(hehua.hanzi.en).toBe("荷花生日");
+    expect(hehua.hanzi.ja).toBe("荷花生日");
+    expect(hehua.hanzi.ko).toBe("연꽃의 生日");
+    expect(hehua.hanzi.vi).toBe("𣈜𤽸蓮");
+    expect(hehua.introductions["zh-CN"]).toMatch(/^荷花生日在六月廿四，又称观莲节，/);
+    expect(hehua.introductions["zh-TW"]).toMatch(/^荷花生日在六月廿四，又稱觀蓮節，/);
+    expect(hehua.introductions.en).toMatch(
+      /^Lotus Birthday falls on the twenty-fourth of the sixth traditional month, also called the Lotus-Viewing Festival,/,
+    );
+    expect(hehua.introductions.ja).toMatch(/^蓮の誕生日は六月二十四日、観蓮節とも呼ばれ、/);
+    expect(hehua.introductions.ko).toMatch(
+      /^연꽃의 생일은 유월 스무나흘, 연꽃 구경 명절이라고도 하며,/,
+    );
+    expect(hehua.introductions.vi).toMatch(
+      /^Ngày vía hoa sen nhằm ngày hai mươi bốn tháng Sáu, còn gọi Quan liên tiết,/,
+    );
     expect(hehua.introductions.ko).toMatch(/스무나흘/);
 
     const hugong = WUYUE_FESTIVALS.find((f) => f.id === "zn-fangyan-hugong")!;
