@@ -25,11 +25,12 @@ describe("Okinawa·Amami festival copy", () => {
     expect(missing).toEqual([]);
   });
 
-  it("annotates ko / vi names with Han characters rather than repeating them", () => {
+  it("annotates ko / vi names with traditional Han forms (Hanja / Chữ Hán)", () => {
     for (const entry of entries) {
       for (const locale of ["ko", "vi"] as const) {
         const annotation = entry.hanzi[locale];
         expect(annotation, `${entry.id}.${locale}`).toMatch(/\p{Script=Han}/u);
+        // Annotation is the parallel Han form, not a repeat of the vernacular title.
         expect(annotation, `${entry.id}.${locale}`).not.toMatch(
           /[\p{Script=Hangul}\p{Script=Latin}]/u,
         );
@@ -42,6 +43,13 @@ describe("Okinawa·Amami festival copy", () => {
     for (const entry of entries) {
       expect(entry.titles.en, entry.id).not.toMatch(/lunar/i);
       expect(entry.introductions.en, entry.id).not.toMatch(/lunar/i);
+    }
+  });
+
+  it("keeps Japanese titles and intros free of katakana and Latin", () => {
+    for (const entry of entries) {
+      expect(entry.titles.ja, entry.id).not.toMatch(/[ァ-ヺーA-Za-z]/);
+      expect(entry.introductions.ja, entry.id).not.toMatch(/[ァ-ヺーA-Za-z]/);
     }
   });
 });

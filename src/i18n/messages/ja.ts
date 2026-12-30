@@ -1,7 +1,7 @@
 import type { MessageKey } from "./en";
 
 const ja: Record<MessageKey, string> = {
-  "appName": "旧暦こよみ",
+  "appName": "旧暦宝典",
   "today": "今日",
   "search": "検索",
   "add": "追加",

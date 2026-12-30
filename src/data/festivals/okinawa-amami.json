@@ -8,7 +8,7 @@
     "isLeapMonth": false,
     "color": "#E63946",
     "image": "/festivals/oa-sougwachi.webp",
-    "imageCredit": "Pending",
+    "imageCredit": "Wikimedia / Wikipedia · Japanese New Year",
     "titles": {
       "zh-CN": "冲绳旧正月",
       "zh-TW": "沖繩舊正月",
@@ -23,7 +23,7 @@
       "en": "沖繩舊正月",
       "ja": "旧正月",
       "ko": "沖繩舊正月",
-      "vi": "節舊琉球"
+      "vi": "琉球舊正月"
     },
     "introductions": {
       "zh-CN": "旧历正月初一，冲绳话称“正月”为ソーグヮチ。如今多数家庭以公历新年为主，但渔村、离岛和奄美一些地方仍隆重过旧正月，年底店里会摆出旧正月食材。清晨汲来“若水”供奉佛坛与火神，向祖先和家神拜年，再与亲族围桌共享年菜。",
@@ -44,7 +44,7 @@
     "isLeapMonth": false,
     "color": "#E63946",
     "image": "/festivals/oa-juurokunichi.webp",
-    "imageCredit": "Pending",
+    "imageCredit": "Kugel~commonswiki · CC BY-SA 4.0 · Wikimedia Commons",
     "titles": {
       "zh-CN": "十六日祭",
       "zh-TW": "十六日祭",
@@ -80,13 +80,13 @@
     "isLeapMonth": false,
     "color": "#E63946",
     "image": "/festivals/oa-hachikasougwachi.webp",
-    "imageCredit": "Pending",
+    "imageCredit": "Haruhiko Okumura · CC BY 2.0 · Wikimedia Commons",
     "titles": {
       "zh-CN": "二十日正月",
       "zh-TW": "二十日正月",
       "en": "Twentieth-Day New Year",
       "ja": "二十日正月",
-      "ko": "이십일 정월",
+      "ko": "스무날 정월",
       "vi": "Tết hai mươi tháng Giêng"
     },
     "hanzi": {
@@ -95,7 +95,7 @@
       "en": "二十日正月",
       "ja": "二十日正月",
       "ko": "二十日正月",
-      "vi": "節二十𣎃正"
+      "vi": "二十日正月"
     },
     "introductions": {
       "zh-CN": "旧历正月二十是正月的收尾日，冲绳话称ハチカソーグヮチ，又称“收尾正月”。家里收起剩下的正月装饰，把过年的食物吃完，向佛坛和火神简单供奉，感谢正月平安度过。过了这天，生活便完全回到平常。",
@@ -117,7 +117,7 @@
     "solarTermIndex": 3,
     "color": "#E63946",
     "image": "/festivals/oa-shiimii.webp",
-    "imageCredit": "Pending",
+    "imageCredit": "Fg2 · Public domain · Wikimedia Commons",
     "titles": {
       "zh-CN": "清明祭",
       "zh-TW": "清明祭",
@@ -132,7 +132,7 @@
       "en": "清明祭",
       "ja": "清明祭",
       "ko": "清明祭",
-      "vi": "節清明"
+      "vi": "清明祭"
     },
     "introductions": {
       "zh-CN": "冲绳的清明祭（シーミー）与正月、旧盆并称三大家族节事。从节气清明起约十五天内，各家自选日子，多挑周末；日历只标在清明当天。亲族齐聚家族墓前，供上重箱料理与纸钱祭祖，礼毕就在墓庭里一起用餐叙旧。",
@@ -153,7 +153,7 @@
     "isLeapMonth": false,
     "color": "#E63946",
     "image": "/festivals/oa-hamauri.webp",
-    "imageCredit": "Pending",
+    "imageCredit": "663highland · CC BY 2.5 · Wikimedia Commons",
     "titles": {
       "zh-CN": "浜下り",
       "zh-TW": "浜下り",
@@ -189,7 +189,7 @@
     "isLeapMonth": false,
     "color": "#E63946",
     "image": "/festivals/oa-yukkanuhi.webp",
-    "imageCredit": "Pending",
+    "imageCredit": "U.S. Army USAG-O by Natalie Stanley · Public domain · Wikimedia Commons",
     "titles": {
       "zh-CN": "四日の日",
       "zh-TW": "四日の日",
@@ -203,8 +203,8 @@
       "zh-TW": "四日の日",
       "en": "四日の日",
       "ja": "四日の日",
-      "ko": "四日の日",
-      "vi": "四日の日"
+      "ko": "四日",
+      "vi": "四日"
     },
     "introductions": {
       "zh-CN": "旧历五月初四，冲绳话称ユッカヌヒー，是渔村祭海神、祈求丰渔和航海平安的日子。冲绳本岛、宫古、八重山的许多渔港在这天划爬龙船竞渡，鼓声与呐喊响彻海面；只有那霸的大型赛事改在公历五月举行。旧时这一天还开玩具市，给孩子买玩具。",
@@ -225,7 +225,7 @@
     "isLeapMonth": false,
     "color": "#E63946",
     "image": "/festivals/oa-unke.webp",
-    "imageCredit": "Pending",
+    "imageCredit": "xiquinhosilva · CC BY 2.0 · Wikimedia Commons",
     "titles": {
       "zh-CN": "旧盆·御迎",
       "zh-TW": "舊盆·御迎",
@@ -261,7 +261,7 @@
     "isLeapMonth": false,
     "color": "#E63946",
     "image": "/festivals/oa-nakanuhi.webp",
-    "imageCredit": "Pending",
+    "imageCredit": "TSGT Jason W. Edwards · Public domain · Wikimedia Commons",
     "titles": {
       "zh-CN": "旧盆·中日",
       "zh-TW": "舊盆·中日",
@@ -297,7 +297,7 @@
     "isLeapMonth": false,
     "color": "#E63946",
     "image": "/festivals/oa-ukui.webp",
-    "imageCredit": "Pending",
+    "imageCredit": "xiquinhosilva · CC BY 2.0 · Wikimedia Commons",
     "titles": {
       "zh-CN": "旧盆·御送",
       "zh-TW": "舊盆·御送",
@@ -333,7 +333,7 @@
     "isLeapMonth": false,
     "color": "#E63946",
     "image": "/festivals/oa-juuguya.webp",
-    "imageCredit": "Pending",
+    "imageCredit": "Motoki Kurabayashi · CC BY-SA 4.0 · Wikimedia Commons",
     "titles": {
       "zh-CN": "十五夜",
       "zh-TW": "十五夜",
@@ -369,22 +369,22 @@
     "isLeapMonth": false,
     "color": "#E63946",
     "image": "/festivals/oa-kajimaya.webp",
-    "imageCredit": "Pending",
+    "imageCredit": "Shisa.jpg · Public domain · Wikimedia Commons",
     "titles": {
-      "zh-CN": "风车祝",
-      "zh-TW": "風車祝",
+      "zh-CN": "风车",
+      "zh-TW": "風車",
       "en": "Kajimaya Windmill Celebration",
       "ja": "風車",
       "ko": "풍차 잔치",
       "vi": "Mừng thọ chong chóng"
     },
     "hanzi": {
-      "zh-CN": "风车祝",
-      "zh-TW": "風車祝",
-      "en": "風車祝",
+      "zh-CN": "风车",
+      "zh-TW": "風車",
+      "en": "風車",
       "ja": "風車",
-      "ko": "風車祝",
-      "vi": "風車祝"
+      "ko": "風車",
+      "vi": "風車"
     },
     "introductions": {
       "zh-CN": "旧历九月初七，冲绳为虚岁九十七的老人庆寿，称カジマヤー，即风车。相传人到这个年纪返老还童，寿星手持彩色风车，乘着装饰华丽的车巡游街坊，沿途邻里争相握手沾福，地方报纸也常报道。此俗见于冲绳，奄美几乎没有。",
@@ -405,7 +405,7 @@
     "isLeapMonth": false,
     "color": "#E63946",
     "image": "/festivals/oa-muchi.webp",
-    "imageCredit": "Pending",
+    "imageCredit": "N · Public domain · Wikimedia Commons",
     "titles": {
       "zh-CN": "鬼饼",
       "zh-TW": "鬼餅",
@@ -420,7 +420,7 @@
       "en": "鬼餅",
       "ja": "鬼餅",
       "ko": "鬼餅",
-      "vi": "節鬼餅"
+      "vi": "鬼餅"
     },
     "introductions": {
       "zh-CN": "旧历十二月初八是冲绳的鬼饼日（ムーチー）。人们用月桃叶把糯米团裹成长条蒸熟，清香四溢，供过火神和佛坛后分给家人，吃了祈求健康、驱除邪气；添了婴儿的人家还会分送亲邻。这时节常有寒潮，当地称为“鬼饼寒”。",
@@ -442,7 +442,7 @@
     "solarTermIndex": 18,
     "color": "#E63946",
     "image": "/festivals/oa-tunji.webp",
-    "imageCredit": "Pending",
+    "imageCredit": "Haruhiko Okumura · CC BY 2.0 · Wikimedia Commons",
     "titles": {
       "zh-CN": "冬至",
       "zh-TW": "冬至",
@@ -478,7 +478,7 @@
     "isLeapMonth": false,
     "color": "#E63946",
     "image": "/festivals/oa-tushinuyuru.webp",
-    "imageCredit": "Pending",
+    "imageCredit": "Wikimedia / Wikipedia · Japanese New Year",
     "titles": {
       "zh-CN": "年の夜",
       "zh-TW": "年の夜",
@@ -516,7 +516,7 @@
     "isLeapMonth": false,
     "color": "#E63946",
     "image": "/festivals/oa-arasetsu.webp",
-    "imageCredit": "Pending",
+    "imageCredit": "TSGT Jason W. Edwards · Public domain · Wikimedia Commons",
     "titles": {
       "zh-CN": "新节",
       "zh-TW": "新節",
@@ -558,7 +558,7 @@
     "isLeapMonth": false,
     "color": "#E63946",
     "image": "/festivals/oa-shibasashi.webp",
-    "imageCredit": "Pending",
+    "imageCredit": "Motoki Kurabayashi · CC BY-SA 4.0 · Wikimedia Commons",
     "titles": {
       "zh-CN": "柴差し",
       "zh-TW": "柴差し",
@@ -600,7 +600,7 @@
     "isLeapMonth": false,
     "color": "#E63946",
     "image": "/festivals/oa-dunga.webp",
-    "imageCredit": "Pending",
+    "imageCredit": "N · Public domain · Wikimedia Commons",
     "titles": {
       "zh-CN": "嫩芽",
       "zh-TW": "嫩芽",
@@ -615,7 +615,7 @@
       "en": "嫩芽",
       "ja": "嫩芽",
       "ko": "嫩芽",
-      "vi": "節嫩芽"
+      "vi": "嫩芽"
     },
     "introductions": {
       "zh-CN": "嫩芽（ドゥンガ）是奄美大岛柴差し之后的第一个甲子日，为“三八月”祭期的收尾。入夜后村人跳本季最后一场八月舞，向这一季告别；旧时还有在前后为先人改葬洗骨的习俗。如今继续举行的村落已经不多。",
@@ -667,7 +667,10 @@
       "vi": "Vào mùng một và ngày rằm mỗi tháng lịch cũ, nhiều gia đình ở Lưu Cầu thắp hương cho thần Bếp và bàn thờ tổ tiên; đây là nếp nền tảng của mọi lễ tiết theo lịch cũ. Thường người phụ nữ trong nhà bày muối, nước, gạo hoặc rượu và trà, tạ ơn nửa tháng bình an, cầu cho người thân mạnh khỏe. Đó là lời khấn ngắn và lặng lẽ, không phải ngày hội rộn ràng."
     },
     "flags": {
-      "monthlyTraditionalDays": [1, 15]
+      "monthlyTraditionalDays": [
+        1,
+        15
+      ]
     }
   },
   {
@@ -819,7 +822,7 @@
     "isLeapMonth": false,
     "color": "#E63946",
     "image": "/festivals/oa-tookachi.webp",
-    "imageCredit": "Pending",
+    "imageCredit": "Shisa.jpg · Public domain · Wikimedia Commons",
     "titles": {
       "zh-CN": "米寿",
       "zh-TW": "米壽",

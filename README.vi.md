@@ -76,7 +76,7 @@ Lịch Âm Bảo là ứng dụng xem lịch lấy ngày âm làm chính. Mỗi 
 | Tiếng Trung phồn thể | 農曆寶 |
 | Tiếng Việt | Lịch Âm Bảo |
 | Tiếng Hàn | 음력달력 |
-| Tiếng Nhật | 旧暦こよみ |
+| Tiếng Nhật | 旧暦宝典 |
 | Tiếng Anh | Chinese Calendar |
 
 ## Bắt đầu nhanh

@@ -76,7 +76,7 @@ Chinese Calendar puts the traditional date first. Each day shows the Gregorian d
 | Traditional Chinese | 農曆寶 |
 | Vietnamese | Lịch Âm Bảo |
 | Korean | 음력달력 |
-| Japanese | 旧暦こよみ |
+| Japanese | 旧暦宝典 |
 | English | Chinese Calendar |
 
 ## Quick start
