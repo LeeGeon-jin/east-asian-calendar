@@ -335,44 +335,69 @@ def main() -> int:
         if not ok:
             spot_fail.append({"id": eid, "year": year, "app": got, "expect": expect})
 
-    # Classify: hard = synodic day off by >1, jieqi lon fail, amami stem fail, spot fail
-    # soft = month 中气 label disagreement (often 朔/节气 midnight boundary vs am-lich)
-    hard, soft = [], []
+    # Classify:
+    # - hard: stem/pillar failures, jieqi lon fail, synDay off by >1, spot fail
+    # - one_day_offsets: explicit ±1 synodic-day / month-end civil-date boundary list
+    # - soft_zhongqi: month-name 中气 label disagreements (not day offsets)
+    hard, one_day, soft_zq = [], [], []
     for m in mismatches:
-        if "pillar" in m or "earlier" in m or "synDay" in m or "monthEnd" in m or "sunLon" in m or m.get("note") == "null date":
-            # synDay off by 1 is soft if abs(syn-want)==1
-            if "synDay" in m and abs(m["synDay"] - m["wantDay"]) <= 1:
-                soft.append(m)
-            elif "monthEnd" in m:
-                # last-day: allow end±1
-                soft.append(m)
-            else:
-                hard.append(m)
+        if "synDay" in m and abs(m["synDay"] - m["wantDay"]) == 1:
+            one_day.append({**m, "kind": "synodic_day_offset_1"})
+        elif "monthEnd" in m:
+            # last-day ±1 around 朔 midnight
+            one_day.append({**m, "kind": "month_end_offset"})
+        elif "pillar" in m or "earlier" in m or "synDay" in m or "sunLon" in m or m.get("note") == "null date":
+            hard.append(m)
         elif "wantMonth" in m or "zhongqi" in m:
-            soft.append(m)
+            soft_zq.append(m)
         else:
             hard.append(m)
+
+    # 2074 旧盆 decision note (app vs independent Skyfield 朔)
+    note_2074 = (
+        "App oa-unke/nakanuhi/ukui 2074 = 2074-09-03/04/05 (旧7/13–15 via am-lich). "
+        "Skyfield de440s new moon is 2074-08-23 00:00:23 JST (23s after midnight), so "
+        "independent synodic labeling makes 2074-09-03 = 旧7/12 (1-day earlier). "
+        "Decision: keep am-lich/app dates; list this as an explicit 1-day offset, not a hard fail. "
+        "No public NAOJ/日常 old-calendar table for 2074 was available to adjudicate the "
+        "midnight-朔 civil date; am-lich matches the project's other published spot anchors."
+    )
 
     report = {
         "checked": checked,
         "hard_mismatch_count": len(hard),
-        "soft_mismatch_count": len(soft),
+        "one_day_offset_count": len(one_day),
+        "soft_zhongqi_count": len(soft_zq),
+        "soft_mismatch_count": len(one_day) + len(soft_zq),  # backward-compatible total
         "spot_failures": spot_fail,
         "hard_sample": hard[:30],
-        "soft_sample": soft[:20],
+        "one_day_offsets": one_day,  # full explicit list
+        "soft_zhongqi_sample": soft_zq[:20],
+        "soft_sample": one_day[:10] + soft_zq[:10],  # mixed preview
+        "bon_2074": {
+            "app": {
+                "oa-unke": "2074-09-03",
+                "oa-nakanuhi": "2074-09-04",
+                "oa-ukui": "2074-09-05",
+            },
+            "skyfield_synodic_day_for_unke": 12,
+            "decision": note_2074,
+        },
         "leap_2033_app": app.get("leap2033"),
         "leap_2033_policy": (
             "閏11月 — 暦文協推奨; matches common JP almanacs / Okinawa 旧暦 tables; "
-            "app getLeapMonth(2033)=11. Skyfield de440s places 冬至 at 2033-12-22 09:49 JST "
-            "while am-lich (app) places it at 2033-12-21 22:46 JST — the ~11h difference "
-            "moves 冬至 across the 2033-12-22 03:46 朔, so pure DE440s labeling prefers a "
-            "different leap layout; this project stays with am-lich/暦文協 閏11月."
+            "app getLeapMonth(2033)=11. Skyfield almanac.seasons(de440s) 冬至 = "
+            "2033-12-21 22:46 JST, same civil instant the app/am-lich uses. "
+            "Independent DE440s 朔/中气 month labeling can still disagree with am-lich "
+            "on leap placement near 2033-12-22 03:46 朔; this project stays with "
+            "am-lich/暦文協 閏11月."
         ),
-        "ephemeris": "skyfield de440s, Asia/Tokyo civil dates",
+        "ephemeris": "skyfield de440s (almanac.seasons + moon_phases), Asia/Tokyo civil dates",
         "soft_note": (
-            "Soft mismatches are month-name 中气 disagreements or ±1 朔-boundary day "
-            "offsets between DE440s and @nhatnguyet/am-lich; day pillars / spot-published "
-            "dates / Amami stem chains are hard checks."
+            "one_day_offsets = explicit ±1 synodic-day / month-end civil-date offsets "
+            "(not silent). soft_zhongqi = month-name 中气 label disagreements. "
+            "Hard checks remain: day pillars, Amami stem chains, spot-published dates, "
+            "jieqi longitude, synDay off by >1."
         ),
     }
     out = Path("scripts/fixtures/okinawa-amami-crosscheck-report.json")
@@ -383,7 +408,8 @@ def main() -> int:
             {
                 "checked": checked,
                 "hard_mismatch_count": len(hard),
-                "soft_mismatch_count": len(soft),
+                "one_day_offset_count": len(one_day),
+                "soft_zhongqi_count": len(soft_zq),
                 "spot_failures": len(spot_fail),
                 "leap_2033_policy": report["leap_2033_policy"],
             },
@@ -396,7 +422,7 @@ def main() -> int:
         for m in hard[:20]:
             print(m, file=sys.stderr)
         return 1
-    print(f"OK: 0 hard, {len(soft)} soft (朔/中气 boundary notes)")
+    print(f"OK: 0 hard, {len(one_day)} one-day offsets, {len(soft_zq)} soft 中气 labels")
     return 0
 
 

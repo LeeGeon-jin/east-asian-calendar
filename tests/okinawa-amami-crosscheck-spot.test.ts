@@ -64,5 +64,10 @@ describe("Okinawa·Amami independent-check spot anchors", () => {
     expect(report.hard_mismatch_count).toBe(0);
     expect(report.spot_failures).toEqual([]);
     expect(report.leap_2033_app).toBe(11);
+    // ±1 civil-day synodic/month-end offsets stay explicit (not folded into silent soft).
+    expect(Array.isArray(report.one_day_offsets)).toBe(true);
+    expect(report.one_day_offset_count).toBe(report.one_day_offsets.length);
+    expect(report.leap_2033_policy).toMatch(/2033-12-21 22:46 JST/);
+    expect(report.bon_2074?.decision).toMatch(/1-day offset/);
   });
 });

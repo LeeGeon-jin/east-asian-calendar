@@ -148,6 +148,8 @@ describe("ko / vi traditional vocabulary (no Western loanwords)", () => {
   });
 
   it("Japanese and Okinawa·Amami Vietnamese copy uses only Vietnamese syllables", () => {
+    // Customary local Latin spellings kept in Vietnamese UI (not invented Sino-Viet).
+    const CUSTOMARY = new Set(["okinawa", "amami", "dunga"]);
     const violations: string[] = [];
     for (const f of [...JAPANESE_FESTIVALS, ...OKINAWA_AMAMI_FESTIVALS]) {
       for (const [field, value] of [
@@ -156,6 +158,7 @@ describe("ko / vi traditional vocabulary (no Western loanwords)", () => {
       ] as const) {
         for (const word of value.match(/[\p{L}\p{M}]+/gu) ?? []) {
           const lower = word.toLowerCase();
+          if (CUSTOMARY.has(lower)) continue;
           const base = lower.normalize("NFD").replace(/\p{M}/gu, "").replace(/đ/g, "d");
           const valid =
             /^[a-z]+$/.test(base) &&
@@ -322,6 +325,10 @@ describe("ja / ko / vi strict traditional vocabulary", () => {
       if (key === "about.author.bio") {
         remaining = remaining.replace(/\bSydney\b/g, " ");
       }
+      // Customary local names for the Okinawa·Amami pack (vi UI convention).
+      remaining = remaining
+        .replace(/\bOkinawa\b/g, " ")
+        .replace(/\bAmami\b/g, " ");
       for (const word of remaining.match(/[\p{L}\p{M}]+/gu) ?? []) {
         // Vietnamese syllables use only the Vietnamese alphabet and have
         // restricted initial and final consonants.

@@ -53,7 +53,7 @@ describe("Okinawa·Amami festival copy", () => {
     const dunga = entries.find((e) => e.id === "oa-dunga");
     expect(dunga).toBeTruthy();
     expect(dunga!.titles.ko).toBe("둥가");
-    expect(dunga!.titles.vi).toBe("Đun Ga");
+    expect(dunga!.titles.vi).toBe("Dunga");
     for (const locale of LOCALES) {
       expect(dunga!.hanzi[locale]).toBe("");
       expect(dunga!.titles[locale]).not.toMatch(/嫩芽/);
@@ -101,5 +101,24 @@ describe("Okinawa·Amami festival copy", () => {
       hashes.set(digest, entry.id);
     }
     expect(missing).toEqual([]);
+  });
+
+  it("credits every photo with author, license string, and source URL (no placeholders)", () => {
+    const license =
+      /(?:CC BY(?:-SA)? \d(?:\.\d)?|CC0|Public domain|GFDL|KOGL)/i;
+    const placeholder =
+      /placeholder|TODO|TBD|unknown author|author name|lorem ipsum|FIXME/i;
+    for (const entry of entries) {
+      const credit = entry.imageCredit?.trim() ?? "";
+      expect(credit, entry.id).toBeTruthy();
+      expect(credit, entry.id).toMatch(license);
+      expect(credit, entry.id).not.toMatch(placeholder);
+      const parts = credit.split(" · ").map((p) => p.trim());
+      expect(parts.length, entry.id).toBeGreaterThanOrEqual(3);
+      expect(parts[0], entry.id).toBeTruthy();
+      expect(parts[parts.length - 1], entry.id).toMatch(
+        /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/,
+      );
+    }
   });
 });
