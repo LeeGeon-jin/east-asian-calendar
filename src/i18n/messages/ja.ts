@@ -60,6 +60,8 @@ const ja: Record<MessageKey, string> = {
   "settings.packs.zhongnan": "中南",
   "settings.packs.xinan": "西南",
   "settings.packs.beifang": "北方",
+  "settings.packs.other": "その他",
+  "settings.packs.okinawaAmami": "沖縄・奄美",
   "settings.data": "記録の保管",
   "settings.backup": "控え保存（JSON）",
   "settings.restore": "控えの復元（JSON）",
@@ -230,6 +232,7 @@ const ja: Record<MessageKey, string> = {
   "category.zhongnan": "中南",
   "category.xinan": "西南",
   "category.beifang": "北方",
+  "category.okinawaAmami": "沖縄・奄美",
   "common.loading": "読み込み中…",
   "common.error": "処理に失敗しました",
 };

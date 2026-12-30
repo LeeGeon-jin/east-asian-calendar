@@ -573,6 +573,17 @@ export function SettingsSheet() {
               onChange={(v) => toggle("packBeifang", v)}
             />
           </Section>
+
+          <Section
+            title={label("settings.packs.other")}
+            titleClassName={nomClass}
+          >
+            <Toggle
+              label={label("settings.packs.okinawaAmami")}
+              checked={settings.packOkinawaAmami}
+              onChange={(v) => toggle("packOkinawaAmami", v)}
+            />
+          </Section>
         </div>
       ) : (
         <div
