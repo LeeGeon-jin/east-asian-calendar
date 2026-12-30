@@ -25,6 +25,7 @@ export const FestivalPackSchema = z.enum([
   "zhongnan",
   "xinan",
   "beifang",
+  "okinawa-amami",
 ]);
 
 export type FestivalPackId = z.infer<typeof FestivalPackSchema>;
@@ -91,6 +92,37 @@ export const FestivalEntrySchema = z.object({
           stem: z.string().min(1).max(1),
           n: z.number().int().positive(),
           solarTermIndex: z.number().int().min(0).max(23),
+        })
+        .optional(),
+      /**
+       * Match these traditional days in every month, leap months included
+       * (Okinawa ヒヌカン: 1st and 15th).
+       */
+      monthlyTraditionalDays: z
+        .array(z.number().int().min(1).max(30))
+        .optional(),
+      /**
+       * First day with heavenly stem `stem` in traditional `month`. With
+       * `skipIfDayOne`, a match on day 1 moves to the next such stem day
+       * (Amami アラセツ: 丙, month 8).
+       */
+      firstHeavenlyStemInTraditionalMonth: z
+        .object({
+          stem: z.string().min(1).max(1),
+          month: z.number().int().min(1).max(12),
+          skipIfDayOne: z.boolean().optional(),
+        })
+        .optional(),
+      /**
+       * Next day after another festival (same traditional year) whose pillar
+       * equals `stemBranchOrStem` (甲子), or whose stem does when it is one
+       * character (壬). Used for Amami シバサシ and ドゥンガ.
+       */
+      nthStemBranchAfterFestival: z
+        .object({
+          afterFestivalId: z.string(),
+          stemBranchOrStem: z.string().min(1),
+          exclusive: z.boolean().default(true),
         })
         .optional(),
     })

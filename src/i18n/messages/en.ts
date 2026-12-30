@@ -60,6 +60,8 @@ const en = {
   "settings.packs.zhongnan": "Central-South China",
   "settings.packs.xinan": "Southwest China",
   "settings.packs.beifang": "North China",
+  "settings.packs.other": "Other",
+  "settings.packs.okinawaAmami": "Okinawa · Amami",
   "settings.data": "Data & sync",
   "settings.backup": "Backup JSON",
   "settings.restore": "Restore JSON",
@@ -243,6 +245,7 @@ const en = {
   "category.zhongnan": "Central-South China",
   "category.xinan": "Southwest China",
   "category.beifang": "North China",
+  "category.okinawaAmami": "Okinawa · Amami",
 
   "common.loading": "Loading…",
   "common.error": "Something went wrong",

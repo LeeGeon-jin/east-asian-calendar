@@ -18,6 +18,7 @@ import {
   ZHONGNAN_FESTIVALS,
   XINAN_FESTIVALS,
   BEIFANG_FESTIVALS,
+  OKINAWA_AMAMI_FESTIVALS,
   SOLAR_TERM_FESTIVALS,
   SANFU_SHUJIU_MARKERS,
 } from "@/data/festivals";
@@ -109,6 +110,7 @@ function festivalLocaleBlob(
     ...ZHONGNAN_FESTIVALS,
     ...XINAN_FESTIVALS,
     ...BEIFANG_FESTIVALS,
+    ...OKINAWA_AMAMI_FESTIVALS,
     ...SOLAR_TERM_FESTIVALS,
     ...SANFU_SHUJIU_MARKERS,
   ];
@@ -145,6 +147,32 @@ describe("ko / vi traditional vocabulary (no Western loanwords)", () => {
     expect(match, `Forbidden Vietnamese festival loanword: ${match?.[0] ?? ""}`).toBeNull();
   });
 
+  it("Japanese and Okinawa·Amami Vietnamese copy uses only Vietnamese syllables", () => {
+    // Customary local Latin spellings kept in Vietnamese UI (not invented Sino-Viet).
+    const CUSTOMARY = new Set(["okinawa", "amami", "dunga"]);
+    const violations: string[] = [];
+    for (const f of [...JAPANESE_FESTIVALS, ...OKINAWA_AMAMI_FESTIVALS]) {
+      for (const [field, value] of [
+        ["title", f.titles.vi],
+        ["introduction", f.introductions.vi],
+      ] as const) {
+        for (const word of value.match(/[\p{L}\p{M}]+/gu) ?? []) {
+          const lower = word.toLowerCase();
+          if (CUSTOMARY.has(lower)) continue;
+          const base = lower.normalize("NFD").replace(/\p{M}/gu, "").replace(/đ/g, "d");
+          const valid =
+            /^[a-z]+$/.test(base) &&
+            !/[fjwz]/.test(base) &&
+            /^(?:ngh|ng|nh|ch|gh|gi|kh|ph|qu|th|tr|[bcdghklmnpqrstvx])?[aeiouy]+(?:ch|ng|nh|[cmnpt])?$/.test(
+              base,
+            );
+          if (!valid) violations.push(`${f.id}.${field}: ${word}`);
+        }
+      }
+    }
+    expect(violations).toEqual([]);
+  });
+
   it("obsolete Xiaonian settings keys are removed from ko/vi dictionaries", () => {
     expect(ko).not.toHaveProperty("settings.festivals.xiaonian23");
     expect(ko).not.toHaveProperty("settings.festivals.xiaonian24");
@@ -165,10 +193,51 @@ const JA_LOANWORDS = [
   "リンク", "アイコン", "デザイン", "イメージ", "テキスト", "コンテンツ",
   "サービス", "プログラム", "インターネット", "オンライン", "オフライン",
   "リセット", "ピクセル", "ドラゴンボート", "ブランコ", "リズム", "ベトナム",
+  "パレード", "フェスティバル", "スタート", "シーズン", "ファミリー",
+  "メイン", "ポイント", "スーパー",
+] as const;
+
+/**
+ * Okinawan / Amami native words written in katakana (Ryukyuan), not Western
+ * gairaigo. Strip before treating remaining katakana as loanword hits.
+ */
+const RYUKYUAN_NATIVE_KATAKANA = [
+  "ソーグヮチ",
+  "ムーチー",
+  "カジマヤー",
+  "ヒヌカン",
+  "ウンケー",
+  "ドゥンガ",
+  "シイミー",
+  "ハマウリ",
+  "ユッカヌヒー",
+  "ナカヌヒー",
+  "ウークイ",
+  "ジューグヤ",
+  "トゥンジー",
+  "トゥシヌユール",
+  "アラセツ",
+  "シバサシ",
+  "トーカチ",
+  "スークー",
+  "トゥシビー",
+  "ウグヮンブトゥチ",
+  "フチャギ",
+  "ジューシー",
 ] as const;
 
 function japaneseKatakana(text: string): string[] {
   return text.normalize("NFKC").match(/[ァ-ヺー]+/g) ?? [];
+}
+
+function stripRyukyuanNativeKatakana(text: string): string {
+  let out = text.normalize("NFKC");
+  // Longer forms first so partial overlaps do not leave fragments.
+  const ordered = [...RYUKYUAN_NATIVE_KATAKANA].sort((a, b) => b.length - a.length);
+  for (const word of ordered) {
+    out = out.replaceAll(word, "");
+  }
+  return out;
 }
 
 function unexpectedLatin(text: string): string[] {
@@ -200,6 +269,7 @@ describe("ja / ko / vi strict traditional vocabulary", () => {
         ...ZHONGNAN_FESTIVALS,
         ...XINAN_FESTIVALS,
         ...BEIFANG_FESTIVALS,
+        ...OKINAWA_AMAMI_FESTIVALS,
         ...SOLAR_TERM_FESTIVALS,
       ].flatMap((f) => [
         [`${f.id}.title`, f.titles.ja],
@@ -216,6 +286,8 @@ describe("ja / ko / vi strict traditional vocabulary", () => {
           normalized = normalized.replaceAll(place, "");
         }
       }
+      // Festival / pack copy may keep Ryukyuan native katakana.
+      normalized = stripRyukyuanNativeKatakana(normalized);
       const hits = [
         ...collectHits(normalized, JA_LOANWORDS),
         ...japaneseKatakana(normalized),
@@ -253,6 +325,10 @@ describe("ja / ko / vi strict traditional vocabulary", () => {
       if (key === "about.author.bio") {
         remaining = remaining.replace(/\bSydney\b/g, " ");
       }
+      // Customary local names for the Okinawa·Amami pack (vi UI convention).
+      remaining = remaining
+        .replace(/\bOkinawa\b/g, " ")
+        .replace(/\bAmami\b/g, " ");
       for (const word of remaining.match(/[\p{L}\p{M}]+/gu) ?? []) {
         // Vietnamese syllables use only the Vietnamese alphabet and have
         // restricted initial and final consonants.

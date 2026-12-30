@@ -24,22 +24,20 @@ const KR_NEW = [
   { id: "kr-bucheonim", month: 4, day: 8 },
 ] as const;
 
-const JP_NEW = [
-  { id: "jp-juurokunichi", month: 1, day: 16 },
-  { id: "jp-kanbutsue", month: 4, day: 8 },
-  { id: "jp-yokanoihi", month: 5, day: 4 },
+/** Japanese base pack: only nationwide old-calendar moon-viewing nights. */
+const JP_KEPT = [
+  { id: "jp-tsukimi", month: 8, day: 15 },
   { id: "jp-jusanya", month: 9, day: 13 },
-  { id: "jp-tookanya", month: 10, day: 10 },
 ] as const;
 
 describe("supplemental traditional festivals", () => {
-  it("updates base pack counts after additions", () => {
+  it("updates base pack counts after additions / Japanese trim", () => {
     expect(VIETNAMESE_FESTIVALS).toHaveLength(15);
     expect(KOREAN_FESTIVALS).toHaveLength(14);
-    expect(JAPANESE_FESTIVALS).toHaveLength(17);
+    expect(JAPANESE_FESTIVALS).toHaveLength(2);
   });
 
-  it("includes the ten new festivals on the expected traditional dates", () => {
+  it("includes the expected festivals on traditional dates", () => {
     for (const row of VI_NEW) {
       const f = VIETNAMESE_FESTIVALS.find((x) => x.id === row.id);
       expect(f, row.id).toBeTruthy();
@@ -54,7 +52,7 @@ describe("supplemental traditional festivals", () => {
       expect(f!.traditionalDay).toBe(row.day);
       expect(f!.system).toBe("kr");
     }
-    for (const row of JP_NEW) {
+    for (const row of JP_KEPT) {
       const f = JAPANESE_FESTIVALS.find((x) => x.id === row.id);
       expect(f, row.id).toBeTruthy();
       expect(f!.traditionalMonth).toBe(row.month);
@@ -63,11 +61,11 @@ describe("supplemental traditional festivals", () => {
     }
   });
 
-  it("ships local webp images for every new festival", () => {
+  it("ships local webp images for every listed festival", () => {
     const all = [
       ...VI_NEW.map((r) => r.id),
       ...KR_NEW.map((r) => r.id),
-      ...JP_NEW.map((r) => r.id),
+      ...JP_KEPT.map((r) => r.id),
     ];
     for (const id of all) {
       const file = path.join(PUBLIC, "festivals", `${id}.webp`);
@@ -122,11 +120,8 @@ describe("supplemental traditional festivals", () => {
 
   it("uses clean Japanese Kanji festival names without katakana titles", () => {
     const expected: Record<string, string> = {
-      "jp-juurokunichi": "十六日祭",
-      "jp-kanbutsue": "灌仏会",
-      "jp-yokanoihi": "四日之日",
+      "jp-tsukimi": "月見",
       "jp-jusanya": "十三夜",
-      "jp-tookanya": "十日夜",
     };
     for (const [id, title] of Object.entries(expected)) {
       const f = JAPANESE_FESTIVALS.find((x) => x.id === id)!;
@@ -143,7 +138,7 @@ describe("supplemental traditional festivals", () => {
       KOREAN_FESTIVALS,
       JAPANESE_FESTIVALS,
     ]) {
-      for (const row of [...VI_NEW, ...KR_NEW, ...JP_NEW]) {
+      for (const row of [...VI_NEW, ...KR_NEW, ...JP_KEPT]) {
         const f = pack.find((x) => x.id === row.id);
         if (!f) continue;
         const blob = `${f.titles.en}\n${f.introductions.en}`;
@@ -252,5 +247,12 @@ describe("supplemental traditional festivals", () => {
     expect(fifteenth.traditionalDay).toBe(15);
     expect(thirteenth.traditionalMonth).toBe(9);
     expect(thirteenth.traditionalDay).toBe(13);
+  });
+
+  it("Japanese base pack contains only 十五夜 and 十三夜", () => {
+    expect(JAPANESE_FESTIVALS.map((f) => f.id).sort()).toEqual([
+      "jp-jusanya",
+      "jp-tsukimi",
+    ]);
   });
 });

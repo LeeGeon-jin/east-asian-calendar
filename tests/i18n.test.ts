@@ -31,7 +31,7 @@ describe("i18n key completeness", () => {
     expect(appNameFor("zh-CN")).toBe("农历宝");
     expect(appNameFor("zh-TW")).toBe("農曆寶");
     expect(appNameFor("en")).toBe("Chinese Calendar");
-    expect(appNameFor("ja")).toBe("旧暦こよみ");
+    expect(appNameFor("ja")).toBe("旧暦宝典");
     expect(appNameFor("ko")).toBe("음력달력");
     expect(appNameFor("vi")).toBe("Lịch Âm Bảo");
   });

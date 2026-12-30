@@ -40,7 +40,7 @@ describe("festival packs", () => {
     expect(CHINESE_FESTIVALS.length).toBeGreaterThanOrEqual(20);
     expect(KOREAN_FESTIVALS.length).toBeGreaterThanOrEqual(14);
     expect(VIETNAMESE_FESTIVALS.length).toBeGreaterThanOrEqual(15);
-    expect(JAPANESE_FESTIVALS.length).toBeGreaterThanOrEqual(17);
+    expect(JAPANESE_FESTIVALS).toHaveLength(2);
     expect(SOLAR_TERM_FESTIVALS).toHaveLength(24);
   });
 

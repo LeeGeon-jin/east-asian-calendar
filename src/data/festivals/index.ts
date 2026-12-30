@@ -21,6 +21,7 @@ import daoist from "./daoist.json";
 import zhongnan from "./zhongnan.json";
 import xinan from "./xinan.json";
 import beifang from "./beifang.json";
+import okinawaAmami from "./okinawa-amami.json";
 import solarTerms from "./solar-terms.json";
 import sanfuShujiu from "./sanfu-shujiu.json";
 import type { AppSettings } from "@/lib/db/schema";
@@ -88,6 +89,11 @@ export const BEIFANG_FESTIVALS = stampFestivalPack(
   parseAll(beifang as unknown[]),
   "beifang",
 );
+/** Okinawa·Amami pack — hibiscus red accent. */
+export const OKINAWA_AMAMI_FESTIVALS = stampFestivalPack(
+  parseAll(okinawaAmami as unknown[]),
+  "okinawa-amami",
+);
 export const SOLAR_TERM_FESTIVALS = parseAll(solarTerms as unknown[]);
 export const SANFU_SHUJIU_MARKERS = parseAll(sanfuShujiu as unknown[]);
 
@@ -119,7 +125,10 @@ export function getActiveFestivals(
     | "packDaoist"
   > &
     Partial<
-      Pick<AppSettings, "packZhongnan" | "packXinan" | "packBeifang">
+      Pick<
+        AppSettings,
+        "packZhongnan" | "packXinan" | "packBeifang" | "packOkinawaAmami"
+      >
     >,
 ): FestivalEntry[] {
   const out = [...getBaseFestivals(system)];
@@ -134,6 +143,7 @@ export function getActiveFestivals(
   if (settings.packZhongnan) out.push(...ZHONGNAN_FESTIVALS);
   if (settings.packXinan) out.push(...XINAN_FESTIVALS);
   if (settings.packBeifang) out.push(...BEIFANG_FESTIVALS);
+  if (settings.packOkinawaAmami) out.push(...OKINAWA_AMAMI_FESTIVALS);
   return out;
 }
 

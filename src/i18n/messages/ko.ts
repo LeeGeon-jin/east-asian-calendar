@@ -60,6 +60,8 @@ const ko: Record<MessageKey, string> = {
   "settings.packs.zhongnan": "중남",
   "settings.packs.xinan": "서남",
   "settings.packs.beifang": "북방",
+  "settings.packs.other": "기타",
+  "settings.packs.okinawaAmami": "오키나와·아마미",
   "settings.data": "자료 보관",
   "settings.backup": "자료 보관 (.json)",
   "settings.restore": "자료 되돌리기 (.json)",
@@ -230,6 +232,7 @@ const ko: Record<MessageKey, string> = {
   "category.zhongnan": "중남",
   "category.xinan": "서남",
   "category.beifang": "북방",
+  "category.okinawaAmami": "오키나와·아마미",
   "common.loading": "불러오는 중…",
   "common.error": "오류가 발생했습니다",
 };

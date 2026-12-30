@@ -12,6 +12,7 @@ import {
   KOREAN_FESTIVALS,
   MINDONG_FESTIVALS,
   MINNAN_TAIWAN_FESTIVALS,
+  OKINAWA_AMAMI_FESTIVALS,
   SANFU_SHUJIU_MARKERS,
   SOLAR_TERM_FESTIVALS,
   VIETNAMESE_FESTIVALS,
@@ -66,7 +67,7 @@ export const NOM_FONT_CREDIT =
  * Pack order for About image credits:
  * base calendars 中华 → 越南 → 韩国 → 日本, then solar terms,
  * then expansion packs in Settings 节日 tab order
- * (religions → regional → ethnic).
+ * (religions → regional → ethnic → other).
  * sanfu/shujiu currently have no images; included for completeness.
  */
 const FESTIVAL_CREDIT_PACKS: FestivalEntry[][] = [
@@ -86,6 +87,7 @@ const FESTIVAL_CREDIT_PACKS: FestivalEntry[][] = [
   ZHONGNAN_FESTIVALS,
   XINAN_FESTIVALS,
   BEIFANG_FESTIVALS,
+  OKINAWA_AMAMI_FESTIVALS,
   SANFU_SHUJIU_MARKERS,
 ];
 

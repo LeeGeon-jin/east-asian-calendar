@@ -4,6 +4,7 @@ import type { CalendarSystem } from "@/lib/calendar-engine";
 import type { Locale } from "@/i18n";
 import { resolveShowSanfuShujiu } from "@/lib/sanfu-shujiu-setting";
 import { resolveShowRokuyo } from "@/lib/rokuyo-setting";
+import { resolvePackOkinawaAmami } from "@/lib/okinawa-amami-setting";
 import { defaultWeekStartForLocale } from "@/lib/week-start";
 
 export const UserEventSchema = z.object({
@@ -88,6 +89,12 @@ export const SettingsSchema = z.object({
   packZhongnan: z.boolean().default(false),
   packXinan: z.boolean().default(false),
   packBeifang: z.boolean().default(false),
+  packOkinawaAmami: z.boolean().default(false),
+  /**
+   * When false, `packOkinawaAmami` follows the UI language (on for ja).
+   * Set true when the user toggles it.
+   */
+  packOkinawaAmamiManual: z.boolean().default(false),
   backgroundMode: z.enum(["none", "preset", "upload"]).default("none"),
   backgroundPresetId: z.string().nullable().optional(),
   backgroundOverlay: z.number().min(0.3).max(0.9).default(0.68),
@@ -124,6 +131,8 @@ export const DEFAULT_SETTINGS: AppSettings = {
   packZhongnan: false,
   packXinan: false,
   packBeifang: false,
+  packOkinawaAmami: false,
+  packOkinawaAmamiManual: false,
   backgroundMode: "none",
   backgroundPresetId: null,
   backgroundOverlay: 0.68,
@@ -219,6 +228,11 @@ export function finalizeSettings(parsed: AppSettings): AppSettings {
         next = { ...next, showRokuyo: linked };
       }
     }
+  }
+
+  const okinawaAmami = resolvePackOkinawaAmami(next);
+  if (okinawaAmami !== next.packOkinawaAmami) {
+    next = { ...next, packOkinawaAmami: okinawaAmami };
   }
 
   return next;

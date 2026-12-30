@@ -562,6 +562,7 @@ const UI_LABEL_SIDE: Partial<
     "category.zhongnan": "中南", // Trung Nam
     "category.xinan": "西南", // Tây Nam
     "category.beifang": "北方", // Bắc Phương
+    "category.okinawaAmami": "沖繩·奄美",
     settings: "掑達", // Cài đặt — cài=掑, đặt=達 (Wiktionary)
     "settings.tab.general": "終", // Chung
     "settings.tab.festivals": "禮會", // Lễ hội
@@ -603,6 +604,8 @@ const UI_LABEL_SIDE: Partial<
     "settings.packs.zhongnan": "中南", // Trung Nam
     "settings.packs.xinan": "西南", // Tây Nam
     "settings.packs.beifang": "北方", // Bắc Phương
+    "settings.packs.other": "其他",
+    "settings.packs.okinawaAmami": "沖繩·奄美",
     "category.sanfuShujiu": "數伏與數九",
     "settings.data": "抄留與料",
     "settings.backup": "抄留與料 (.json)",
@@ -703,6 +706,8 @@ const UI_LABEL_SIDE: Partial<
     "settings.packs.zhongnan": "中南",
     "settings.packs.xinan": "西南",
     "settings.packs.beifang": "北方",
+    "settings.packs.other": "其他",
+    "settings.packs.okinawaAmami": "沖繩·奄美",
     "category.chaoshan": "潮汕",
     "category.minnanTaiwan": "閩南·臺灣",
     "category.hakka": "客家",
@@ -714,6 +719,7 @@ const UI_LABEL_SIDE: Partial<
     "category.zhongnan": "中南",
     "category.xinan": "西南",
     "category.beifang": "北方",
+    "category.okinawaAmami": "沖繩·奄美",
     "category.sanfuShujiu": "數伏與數九",
     "settings.data": "資料",
     // Do not repeat "JSON" in the Hanzi side (`Backup JSON · 備份`).
@@ -796,6 +802,7 @@ const UI_LABEL_SIDE: Partial<
     "category.zhongnan": "中南",
     "category.xinan": "西南",
     "category.beifang": "北方",
+    "category.okinawaAmami": "沖繩·奄美",
     settings: "設定",
     "settings.tab.general": "一般",
     "settings.tab.festivals": "名節",
@@ -833,6 +840,8 @@ const UI_LABEL_SIDE: Partial<
     "settings.packs.zhongnan": "中南",
     "settings.packs.xinan": "西南",
     "settings.packs.beifang": "北方",
+    "settings.packs.other": "其他",
+    "settings.packs.okinawaAmami": "沖繩·奄美",
     "category.sanfuShujiu": "三伏·數九",
     "settings.data": "資料 保管",
     "settings.backup": "資料 保管 (.json)",

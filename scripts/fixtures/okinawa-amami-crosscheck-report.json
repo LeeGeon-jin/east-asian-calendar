@@ -1,0 +1,512 @@
+{
+  "checked": 4418,
+  "hard_mismatch_count": 0,
+  "one_day_offset_count": 4,
+  "soft_zhongqi_count": 55,
+  "soft_mismatch_count": 59,
+  "spot_failures": [],
+  "hard_sample": [],
+  "one_day_offsets": [
+    {
+      "id": "oa-unke",
+      "year": 2074,
+      "ymd": "2074-09-03",
+      "synDay": 12,
+      "wantDay": 13,
+      "kind": "synodic_day_offset_1"
+    },
+    {
+      "id": "oa-nakanuhi",
+      "year": 2074,
+      "ymd": "2074-09-04",
+      "synDay": 13,
+      "wantDay": 14,
+      "kind": "synodic_day_offset_1"
+    },
+    {
+      "id": "oa-ukui",
+      "year": 2074,
+      "ymd": "2074-09-05",
+      "synDay": 14,
+      "wantDay": 15,
+      "kind": "synodic_day_offset_1"
+    },
+    {
+      "id": "oa-suukou",
+      "year": 2074,
+      "ymd": "2074-09-05",
+      "synDay": 14,
+      "wantDay": 15,
+      "kind": "synodic_day_offset_1"
+    }
+  ],
+  "soft_zhongqi_sample": [
+    {
+      "id": "oa-sougwachi",
+      "year": 1985,
+      "ymd": "1985-02-20",
+      "wantMonth": 1,
+      "zhongqi": [
+        [
+          0.0,
+          2
+        ]
+      ],
+      "syn": [
+        "1985-02-20",
+        "1985-03-20"
+      ]
+    },
+    {
+      "id": "oa-sougwachi",
+      "year": 2099,
+      "ymd": "2099-01-21",
+      "wantMonth": 1,
+      "zhongqi": [
+        [
+          300.0,
+          12
+        ]
+      ],
+      "syn": [
+        "2099-01-21",
+        "2099-02-19"
+      ]
+    },
+    {
+      "id": "oa-juurokunichi",
+      "year": 1985,
+      "ymd": "1985-03-07",
+      "wantMonth": 1,
+      "zhongqi": [
+        [
+          0.0,
+          2
+        ]
+      ],
+      "syn": [
+        "1985-02-20",
+        "1985-03-20"
+      ]
+    },
+    {
+      "id": "oa-juurokunichi",
+      "year": 2099,
+      "ymd": "2099-02-05",
+      "wantMonth": 1,
+      "zhongqi": [
+        [
+          300.0,
+          12
+        ]
+      ],
+      "syn": [
+        "2099-01-21",
+        "2099-02-19"
+      ]
+    },
+    {
+      "id": "oa-hachikasougwachi",
+      "year": 1985,
+      "ymd": "1985-03-11",
+      "wantMonth": 1,
+      "zhongqi": [
+        [
+          0.0,
+          2
+        ]
+      ],
+      "syn": [
+        "1985-02-20",
+        "1985-03-20"
+      ]
+    },
+    {
+      "id": "oa-hachikasougwachi",
+      "year": 2099,
+      "ymd": "2099-02-09",
+      "wantMonth": 1,
+      "zhongqi": [
+        [
+          300.0,
+          12
+        ]
+      ],
+      "syn": [
+        "2099-01-21",
+        "2099-02-19"
+      ]
+    },
+    {
+      "id": "oa-hamauri",
+      "year": 1917,
+      "ymd": "1917-04-23",
+      "wantMonth": 3,
+      "zhongqi": [
+        [
+          60.0,
+          4
+        ]
+      ],
+      "syn": [
+        "1917-04-21",
+        "1917-05-20"
+      ]
+    },
+    {
+      "id": "oa-hamauri",
+      "year": 2061,
+      "ymd": "2061-03-24",
+      "wantMonth": 3,
+      "zhongqi": [],
+      "syn": [
+        "2061-03-22",
+        "2061-04-19"
+      ]
+    },
+    {
+      "id": "oa-hamauri",
+      "year": 2080,
+      "ymd": "2080-03-23",
+      "wantMonth": 3,
+      "zhongqi": [
+        [
+          0.0,
+          2
+        ]
+      ],
+      "syn": [
+        "2080-03-21",
+        "2080-04-19"
+      ]
+    },
+    {
+      "id": "oa-hamauri",
+      "year": 2099,
+      "ymd": "2099-03-24",
+      "wantMonth": 3,
+      "zhongqi": [
+        [
+          0.0,
+          2
+        ]
+      ],
+      "syn": [
+        "2099-03-22",
+        "2099-04-20"
+      ]
+    },
+    {
+      "id": "oa-yukkanuhi",
+      "year": 2039,
+      "ymd": "2039-05-26",
+      "wantMonth": 5,
+      "zhongqi": [],
+      "syn": [
+        "2039-05-23",
+        "2039-06-21"
+      ]
+    },
+    {
+      "id": "oa-yukkanuhi",
+      "year": 2085,
+      "ymd": "2085-05-26",
+      "wantMonth": 5,
+      "zhongqi": [],
+      "syn": [
+        "2085-05-23",
+        "2085-06-21"
+      ]
+    },
+    {
+      "id": "oa-unke",
+      "year": 2044,
+      "ymd": "2044-08-06",
+      "wantMonth": 7,
+      "zhongqi": [],
+      "syn": [
+        "2044-07-25",
+        "2044-08-22"
+      ]
+    },
+    {
+      "id": "oa-unke",
+      "year": 2063,
+      "ymd": "2063-08-07",
+      "wantMonth": 7,
+      "zhongqi": [],
+      "syn": [
+        "2063-07-26",
+        "2063-08-23"
+      ]
+    },
+    {
+      "id": "oa-unke",
+      "year": 2082,
+      "ymd": "2082-08-07",
+      "wantMonth": 7,
+      "zhongqi": [],
+      "syn": [
+        "2082-07-26",
+        "2082-08-23"
+      ]
+    },
+    {
+      "id": "oa-nakanuhi",
+      "year": 2044,
+      "ymd": "2044-08-07",
+      "wantMonth": 7,
+      "zhongqi": [],
+      "syn": [
+        "2044-07-25",
+        "2044-08-22"
+      ]
+    },
+    {
+      "id": "oa-nakanuhi",
+      "year": 2063,
+      "ymd": "2063-08-08",
+      "wantMonth": 7,
+      "zhongqi": [],
+      "syn": [
+        "2063-07-26",
+        "2063-08-23"
+      ]
+    },
+    {
+      "id": "oa-nakanuhi",
+      "year": 2082,
+      "ymd": "2082-08-08",
+      "wantMonth": 7,
+      "zhongqi": [],
+      "syn": [
+        "2082-07-26",
+        "2082-08-23"
+      ]
+    },
+    {
+      "id": "oa-ukui",
+      "year": 2044,
+      "ymd": "2044-08-08",
+      "wantMonth": 7,
+      "zhongqi": [],
+      "syn": [
+        "2044-07-25",
+        "2044-08-22"
+      ]
+    },
+    {
+      "id": "oa-ukui",
+      "year": 2063,
+      "ymd": "2063-08-09",
+      "wantMonth": 7,
+      "zhongqi": [],
+      "syn": [
+        "2063-07-26",
+        "2063-08-23"
+      ]
+    }
+  ],
+  "soft_sample": [
+    {
+      "id": "oa-unke",
+      "year": 2074,
+      "ymd": "2074-09-03",
+      "synDay": 12,
+      "wantDay": 13,
+      "kind": "synodic_day_offset_1"
+    },
+    {
+      "id": "oa-nakanuhi",
+      "year": 2074,
+      "ymd": "2074-09-04",
+      "synDay": 13,
+      "wantDay": 14,
+      "kind": "synodic_day_offset_1"
+    },
+    {
+      "id": "oa-ukui",
+      "year": 2074,
+      "ymd": "2074-09-05",
+      "synDay": 14,
+      "wantDay": 15,
+      "kind": "synodic_day_offset_1"
+    },
+    {
+      "id": "oa-suukou",
+      "year": 2074,
+      "ymd": "2074-09-05",
+      "synDay": 14,
+      "wantDay": 15,
+      "kind": "synodic_day_offset_1"
+    },
+    {
+      "id": "oa-sougwachi",
+      "year": 1985,
+      "ymd": "1985-02-20",
+      "wantMonth": 1,
+      "zhongqi": [
+        [
+          0.0,
+          2
+        ]
+      ],
+      "syn": [
+        "1985-02-20",
+        "1985-03-20"
+      ]
+    },
+    {
+      "id": "oa-sougwachi",
+      "year": 2099,
+      "ymd": "2099-01-21",
+      "wantMonth": 1,
+      "zhongqi": [
+        [
+          300.0,
+          12
+        ]
+      ],
+      "syn": [
+        "2099-01-21",
+        "2099-02-19"
+      ]
+    },
+    {
+      "id": "oa-juurokunichi",
+      "year": 1985,
+      "ymd": "1985-03-07",
+      "wantMonth": 1,
+      "zhongqi": [
+        [
+          0.0,
+          2
+        ]
+      ],
+      "syn": [
+        "1985-02-20",
+        "1985-03-20"
+      ]
+    },
+    {
+      "id": "oa-juurokunichi",
+      "year": 2099,
+      "ymd": "2099-02-05",
+      "wantMonth": 1,
+      "zhongqi": [
+        [
+          300.0,
+          12
+        ]
+      ],
+      "syn": [
+        "2099-01-21",
+        "2099-02-19"
+      ]
+    },
+    {
+      "id": "oa-hachikasougwachi",
+      "year": 1985,
+      "ymd": "1985-03-11",
+      "wantMonth": 1,
+      "zhongqi": [
+        [
+          0.0,
+          2
+        ]
+      ],
+      "syn": [
+        "1985-02-20",
+        "1985-03-20"
+      ]
+    },
+    {
+      "id": "oa-hachikasougwachi",
+      "year": 2099,
+      "ymd": "2099-02-09",
+      "wantMonth": 1,
+      "zhongqi": [
+        [
+          300.0,
+          12
+        ]
+      ],
+      "syn": [
+        "2099-01-21",
+        "2099-02-19"
+      ]
+    },
+    {
+      "id": "oa-hamauri",
+      "year": 1917,
+      "ymd": "1917-04-23",
+      "wantMonth": 3,
+      "zhongqi": [
+        [
+          60.0,
+          4
+        ]
+      ],
+      "syn": [
+        "1917-04-21",
+        "1917-05-20"
+      ]
+    },
+    {
+      "id": "oa-hamauri",
+      "year": 2061,
+      "ymd": "2061-03-24",
+      "wantMonth": 3,
+      "zhongqi": [],
+      "syn": [
+        "2061-03-22",
+        "2061-04-19"
+      ]
+    },
+    {
+      "id": "oa-hamauri",
+      "year": 2080,
+      "ymd": "2080-03-23",
+      "wantMonth": 3,
+      "zhongqi": [
+        [
+          0.0,
+          2
+        ]
+      ],
+      "syn": [
+        "2080-03-21",
+        "2080-04-19"
+      ]
+    },
+    {
+      "id": "oa-hamauri",
+      "year": 2099,
+      "ymd": "2099-03-24",
+      "wantMonth": 3,
+      "zhongqi": [
+        [
+          0.0,
+          2
+        ]
+      ],
+      "syn": [
+        "2099-03-22",
+        "2099-04-20"
+      ]
+    }
+  ],
+  "bon_2074": {
+    "app": {
+      "oa-unke": "2074-09-03",
+      "oa-nakanuhi": "2074-09-04",
+      "oa-ukui": "2074-09-05"
+    },
+    "skyfield_synodic_day_for_unke": 12,
+    "decision": "App oa-unke/nakanuhi/ukui 2074 = 2074-09-03/04/05 (旧7/13–15 via am-lich). Skyfield de440s new moon is 2074-08-23 00:00:23 JST (23s after midnight), so independent synodic labeling makes 2074-09-03 = 旧7/12 (1-day earlier). Decision: keep am-lich/app dates; list this as an explicit 1-day offset, not a hard fail. No public NAOJ/日常 old-calendar table for 2074 was available to adjudicate the midnight-朔 civil date; am-lich matches the project's other published spot anchors."
+  },
+  "leap_2033_app": 11,
+  "leap_2033_policy": "閏11月 — 暦文協推奨; matches common JP almanacs / Okinawa 旧暦 tables; app getLeapMonth(2033)=11. Skyfield almanac.seasons(de440s) 冬至 = 2033-12-21 22:46 JST, same civil instant the app/am-lich uses. Independent DE440s 朔/中气 month labeling can still disagree with am-lich on leap placement near 2033-12-22 03:46 朔; this project stays with am-lich/暦文協 閏11月.",
+  "ephemeris": "skyfield de440s (almanac.seasons + moon_phases), Asia/Tokyo civil dates",
+  "soft_note": "one_day_offsets = explicit ±1 synodic-day / month-end civil-date offsets (not silent). soft_zhongqi = month-name 中气 label disagreements. Hard checks remain: day pillars, Amami stem chains, spot-published dates, jieqi longitude, synDay off by >1."
+}

@@ -61,6 +61,8 @@ const zhCN: Record<MessageKey, string> = {
   "settings.packs.zhongnan": "中南",
   "settings.packs.xinan": "西南",
   "settings.packs.beifang": "北方",
+  "settings.packs.other": "其他",
+  "settings.packs.okinawaAmami": "冲绳·奄美",
   "settings.data": "数据与同步",
   "settings.backup": "备份 JSON",
   "settings.restore": "恢复 JSON",
@@ -234,6 +236,7 @@ const zhCN: Record<MessageKey, string> = {
   "category.zhongnan": "中南",
   "category.xinan": "西南",
   "category.beifang": "北方",
+  "category.okinawaAmami": "冲绳·奄美",
 
   "common.loading": "加载中…",
   "common.error": "出错了",

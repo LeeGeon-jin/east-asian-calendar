@@ -12,6 +12,7 @@ import type { FestivalEntry, FestivalPackId } from "./schema";
  * Wu-Yue uses moss green `#5B7B3A` (former Jiangnan accent).
  * Mahayana Buddhist uses warm saffron/amber gold `#C99716`.
  * 中南 uses sienna `#A0522D`; 西南 steel blue `#4B6A88`; 北方 brick `#8B3A3A`.
+ * Okinawa·Amami uses hibiscus / deigo red `#E63946`.
  */
 export const PACK_COLORS: Record<FestivalPackId, string> = {
   chaoshan: "#C45C26",
@@ -25,6 +26,7 @@ export const PACK_COLORS: Record<FestivalPackId, string> = {
   zhongnan: "#A0522D",
   xinan: "#4B6A88",
   beifang: "#8B3A3A",
+  "okinawa-amami": "#E63946",
 };
 
 /** Settings → 节日 pack toggles map 1:1 onto category.* message keys. */
@@ -43,6 +45,7 @@ export function packCategoryMessageKey(
   | "category.zhongnan"
   | "category.xinan"
   | "category.beifang"
+  | "category.okinawaAmami"
 > {
   switch (pack) {
     case "chaoshan":
@@ -67,6 +70,8 @@ export function packCategoryMessageKey(
       return "category.xinan";
     case "beifang":
       return "category.beifang";
+    case "okinawa-amami":
+      return "category.okinawaAmami";
   }
 }
 

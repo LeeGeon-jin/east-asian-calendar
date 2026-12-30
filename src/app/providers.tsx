@@ -36,6 +36,10 @@ import { isAndroidNative } from "@/lib/native/platform";
 import { getSettingsSubpageNav } from "@/lib/native/settings-nav";
 import { withLinkedSanfuShujiu } from "@/lib/sanfu-shujiu-setting";
 import { withLinkedRokuyo } from "@/lib/rokuyo-setting";
+import {
+  resolvePackOkinawaAmami,
+  withLinkedOkinawaAmami,
+} from "@/lib/okinawa-amami-setting";
 import { defaultWeekStartForLocale } from "@/lib/week-start";
 
 export type ViewMode = "month" | "year" | "week";
@@ -139,6 +143,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
           }
         }
         s.locale = loc;
+        // getSettings resolved this against the stored locale, not the device one.
+        s.packOkinawaAmami = resolvePackOkinawaAmami(s);
       }
       setSettings(s);
       applyTheme(s.theme);
@@ -224,9 +230,14 @@ export function AppProvider({ children }: { children: ReactNode }) {
       const linkedWeek = defaultWeekStartForLocale(loc);
       if (!patch.weekStart) patch = { ...patch, weekStart: linkedWeek };
     }
+    // The stored locale can lag the device language; locale-linked defaults need it current.
+    if ((patch.localeMode ?? settings.localeMode) === "system") {
+      patch = { ...patch, locale: detectSystemLocale(navigator.language) };
+    }
     // Calendar system → 数伏/数九 & Rokuyo defaults unless manually overridden
     patch = withLinkedSanfuShujiu(settings, patch);
     patch = withLinkedRokuyo(settings, patch);
+    patch = withLinkedOkinawaAmami(settings, patch);
     const next = await saveSettings(patch);
     setSettings(next);
   }, [settings]);
