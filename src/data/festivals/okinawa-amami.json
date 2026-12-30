@@ -80,7 +80,7 @@
     "isLeapMonth": false,
     "color": "#E63946",
     "image": "/festivals/oa-hachikasougwachi.webp",
-    "imageCredit": "Haruhiko Okumura · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Osechi_ryori.jpg",
+    "imageCredit": "dnak (Dave Nakayama) · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Osechi_ryori.jpg",
     "titles": {
       "zh-CN": "二十日正月",
       "zh-TW": "二十日正月",
@@ -153,7 +153,7 @@
     "isLeapMonth": false,
     "color": "#E63946",
     "image": "/festivals/oa-hamauri.webp",
-    "imageCredit": "kota · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Miyako_Island_at_Okinawa_in_Japan_(44222330692).jpg",
+    "imageCredit": "663highland · CC BY 2.5 · https://commons.wikimedia.org/wiki/File:Yubu_Island_Okinawa_Pref_Japan27n4500.jpg",
     "titles": {
       "zh-CN": "浜下り",
       "zh-TW": "浜下り",
@@ -261,7 +261,7 @@
     "isLeapMonth": false,
     "color": "#E63946",
     "image": "/festivals/oa-nakanuhi.webp",
-    "imageCredit": "藤谷良秀 (Yoshihide Fujitani) · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Obon.jpg",
+    "imageCredit": "Dabide · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Obon.jpg",
     "titles": {
       "zh-CN": "旧盆·中日",
       "zh-TW": "舊盆·中日",
@@ -516,7 +516,7 @@
     "isLeapMonth": false,
     "color": "#E63946",
     "image": "/festivals/oa-arasetsu.webp",
-    "imageCredit": "HaeB · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Eisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0854.jpg",
+    "imageCredit": "KQuhen · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Taneoroshi_Akaogi_Tatsugo.jpg",
     "titles": {
       "zh-CN": "新节",
       "zh-TW": "新節",
@@ -558,7 +558,7 @@
     "isLeapMonth": false,
     "color": "#E63946",
     "image": "/festivals/oa-shibasashi.webp",
-    "imageCredit": "Kenpei · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Miscanthus_sinensis0.jpg",
+    "imageCredit": "Kurt Stueber · GFDL · https://commons.wikimedia.org/wiki/File:Miscanthus_sinensis0.jpg",
     "titles": {
       "zh-CN": "柴差し",
       "zh-TW": "柴差し",
@@ -600,7 +600,7 @@
     "isLeapMonth": false,
     "color": "#E63946",
     "image": "/festivals/oa-dunga.webp",
-    "imageCredit": "HaeB · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Eisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0873.jpg",
+    "imageCredit": "KQuhen · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Taneoroshi_Akina_Tatsugo.jpg",
     "titles": {
       "zh-CN": "ドゥンガ",
       "zh-TW": "ドゥンガ",
@@ -672,7 +672,7 @@
         15
       ]
     },
-    "imageCredit": "N (えぬ) · Public domain · https://commons.wikimedia.org/wiki/File:Hirauko.jpg"
+    "imageCredit": "M2s1 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Funasa_hettsui.jpg"
   },
   {
     "id": "oa-hinukan-unke",
@@ -780,7 +780,7 @@
       "vi": "Ngày mừng năm tuổi mỗi người một khác: đó là ngày đầu tiên, trong khoảng mùng một đến mười ba tháng Giêng lịch cũ, có địa chi trùng với địa chi năm sinh của mình; lịch chỉ ghi ở mùng một để nhắc nhớ. Các mốc lớn tính theo tuổi mụ là 13, 25, 37, 49, 61, 73 và 85; lời cầu giải hạn đầu năm về già trở thành lễ mừng thọ."
     },
     "flags": {},
-    "imageCredit": "KKPCW · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Big_Kagami_mochi_of_Konomiya_Hadaka_Matsuri_-_1.jpg"
+    "imageCredit": "サフィル · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:JapaneseNewYearRoundRiceCake_KagamiMochi.jpg"
   },
   {
     "id": "oa-suukou",
@@ -827,7 +827,7 @@
     "isLeapMonth": false,
     "color": "#E63946",
     "image": "/festivals/oa-tookachi.webp",
-    "imageCredit": "663highland · CC BY 2.5 · https://commons.wikimedia.org/wiki/File:131027_Shuri_Castle_Festival_Naha_Okinawa_pref_Japan02s8.jpg",
+    "imageCredit": "Blue Lotus · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Okinawa_soba_and_goya_chanpuru.jpg",
     "titles": {
       "zh-CN": "米寿",
       "zh-TW": "米壽",
