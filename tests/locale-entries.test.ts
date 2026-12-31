@@ -63,7 +63,7 @@ describe("per-entry metadata fields", () => {
     expect(APP_NAMES["zh-CN"]).toBe("农历宝");
     expect(APP_NAMES["zh-TW"]).toBe("農曆寶");
     expect(APP_NAMES.vi).toBe("Lịch Âm Bảo");
-    expect(APP_NAMES.ko).toBe("음력달력");
+    expect(APP_NAMES.ko).toBe("음력보감");
     expect(APP_NAMES.ja).toBe("旧暦宝典");
     expect(APP_NAMES.en).toBe("East Asian Calendar");
   });
@@ -110,7 +110,7 @@ describe("web app manifests", () => {
       zh: "农历宝",
       "zh-hant": "農曆寶",
       vi: "Lịch Âm Bảo",
-      ko: "음력달력",
+      ko: "음력보감",
       ja: "旧暦宝典",
       en: "East Asian Calendar",
     };

@@ -70,7 +70,7 @@ export const APP_SHORT_NAMES: Record<Locale, string> = {
   "zh-CN": "农历宝",
   "zh-TW": "農曆寶",
   vi: "Lịch Âm Bảo",
-  ko: "음력달력",
+  ko: "음력보감",
   ja: "旧暦宝典",
   en: "Calendar",
 };

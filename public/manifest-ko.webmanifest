@@ -1,6 +1,6 @@
 {
-  "name": "음력달력",
-  "short_name": "음력달력",
+  "name": "음력보감",
+  "short_name": "음력보감",
   "description": "동아시아 전통 달력 — 중국·한국·베트남·일본 구력.",
   "start_url": "/ko/",
   "id": "/ko/",
