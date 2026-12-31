@@ -32,7 +32,7 @@ describe("i18n key completeness", () => {
     expect(appNameFor("zh-TW")).toBe("農曆寶");
     expect(appNameFor("en")).toBe("East Asian Calendar");
     expect(appNameFor("ja")).toBe("旧暦宝典");
-    expect(appNameFor("ko")).toBe("음력달력");
+    expect(appNameFor("ko")).toBe("음력보감");
     expect(appNameFor("vi")).toBe("Lịch Âm Bảo");
   });
 

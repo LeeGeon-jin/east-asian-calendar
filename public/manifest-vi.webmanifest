@@ -1,0 +1,26 @@
+{
+  "name": "Lịch Âm Bảo",
+  "short_name": "Lịch Âm Bảo",
+  "description": "Lịch truyền thống Đông Á — lịch Trung Hoa, Hàn Quốc, Việt Nam và lịch Nhật cổ.",
+  "start_url": "/vi/",
+  "id": "/vi/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -75,7 +75,7 @@ East Asian Calendar puts the traditional date first. Each day shows the Gregoria
 | Simplified Chinese | 农历宝 |
 | Traditional Chinese | 農曆寶 |
 | Vietnamese | Lịch Âm Bảo |
-| Korean | 음력달력 |
+| Korean | 음력보감 |
 | Japanese | 旧暦宝典 |
 | English | East Asian Calendar |
 

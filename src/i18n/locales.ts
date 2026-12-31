@@ -6,7 +6,7 @@ export const APP_NAMES: Record<Locale, string> = {
   "zh-TW": "農曆寶",
   en: "East Asian Calendar",
   ja: "旧暦宝典",
-  ko: "음력달력",
+  ko: "음력보감",
   vi: "Lịch Âm Bảo",
 };
 
