@@ -182,7 +182,7 @@ describe("Wu-Yue (吴越) regional folk pack", () => {
     expect(hehua.hanzi.en).toBe("荷花生日");
     expect(hehua.hanzi.ja).toBe("荷花生日");
     expect(hehua.hanzi.ko).toBe("연꽃의 生日");
-    expect(hehua.hanzi.vi).toBe("𣈜𤽸蓮");
+    expect(hehua.hanzi.vi).toBe("𣈜𤽶蓮");
     expect(hehua.introductions["zh-CN"]).toMatch(/^荷花生日在六月廿四，又称观莲节，/);
     expect(hehua.introductions["zh-TW"]).toMatch(/^荷花生日在六月廿四，又稱觀蓮節，/);
     expect(hehua.introductions.en).toMatch(
