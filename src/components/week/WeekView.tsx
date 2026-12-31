@@ -7,6 +7,8 @@ import {
   formatGregorianDayNumber,
   formatRokuyoCompact,
   formatRokuyoForDate,
+  formatSonEomneunNalCompact,
+  formatSonEomneunNalForDate,
   formatSolarDateWithDayStem,
   formatTraditionalDateTitle,
   formatTraditionalDay,
@@ -71,6 +73,7 @@ type StripPaneProps = {
   system: CalendarSystem;
   locale: Locale;
   sideBySide: boolean;
+  showSonEomneunNal: boolean;
   showRokuyo: boolean;
   t: Translate;
   onSelectDay: (ymd: string) => void;
@@ -84,6 +87,7 @@ function WeekStripPane({
   system,
   locale,
   sideBySide,
+  showSonEomneunNal,
   showRokuyo,
   t,
   onSelectDay,
@@ -100,6 +104,9 @@ function WeekStripPane({
         const dow = headerOrder[i];
         const circle = dayCircleClass(isSel, isToday);
         const contrastOnCircle = isSel;
+        const sonEomneunNal = showSonEomneunNal
+          ? formatSonEomneunNalCompact(ymd)
+          : null;
         // Compact strip cells use the 2-char Japanese form (no truncation).
         const rokuyo = showRokuyo ? formatRokuyoCompact(ymd, system) : null;
         return (
@@ -159,6 +166,11 @@ function WeekStripPane({
                 {formatGregorianDayNumber(tr.solarDate)}
               </span>
             </span>
+            {sonEomneunNal ? (
+              <span className="max-w-full truncate text-[9px] leading-none text-[color:var(--foreground-secondary)]">
+                {sonEomneunNal}
+              </span>
+            ) : null}
             {rokuyo ? (
               <span className="max-w-full truncate text-[9px] leading-none text-[color:var(--foreground-secondary)]">
                 {rokuyo}
@@ -211,6 +223,9 @@ function DayPane({
   const timed = dayItems.filter((i) => !i.allDay);
   const localMinutes = now.getHours() * 60 + now.getMinutes();
   const showNow = ymd === today;
+  const sonEomneunNalLabel = settings.showSonEomneunNal
+    ? formatSonEomneunNalForDate(ymd, locale)
+    : null;
   const rokuyoLabel = settings.showRokuyo
     ? formatRokuyoForDate(ymd, system, locale, sideBySide)
     : null;
@@ -274,6 +289,7 @@ function DayPane({
           {formatSolarDateWithDayStem(trad.solarDate, locale, {
             showGanZhi: settings.showGanZhi,
             sideBySide,
+            sonEomneunNal: sonEomneunNalLabel,
             rokuyo: rokuyoLabel,
           })}
         </div>
@@ -482,6 +498,7 @@ export function WeekView({ onOpenDetail }: WeekViewProps) {
               system={system}
               locale={locale}
               sideBySide={sideBySide}
+              showSonEomneunNal={settings.showSonEomneunNal}
               showRokuyo={settings.showRokuyo}
               t={t}
               onSelectDay={setSelectedYmd}

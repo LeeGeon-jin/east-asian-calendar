@@ -421,6 +421,12 @@ export function SettingsSheet() {
               onChange={(v) => toggle("showSanfuShujiu", v)}
             />
             <Toggle
+              label={label("settings.festivals.sonEomneunNal")}
+              description={t("settings.festivals.sonEomneunNal.desc")}
+              checked={settings.showSonEomneunNal}
+              onChange={(v) => toggle("showSonEomneunNal", v)}
+            />
+            <Toggle
               label={label("settings.festivals.rokuyo")}
               checked={settings.showRokuyo}
               onChange={(v) => toggle("showRokuyo", v)}
@@ -951,20 +957,30 @@ function BackgroundPreview({
 function Toggle({
   checked,
   label,
+  description,
   onChange,
 }: {
   checked: boolean;
   label: string;
+  /** Optional short intro under the title (pack-style, no image). */
+  description?: string;
   onChange: (v: boolean) => void;
 }) {
   return (
-    <label className="flex cursor-pointer items-center justify-between gap-3 border-t border-[color:var(--separator)] py-3 text-[15px]">
-      <span className="min-w-0 flex-1 leading-snug break-words">{label}</span>
+    <label className="flex cursor-pointer items-start justify-between gap-3 border-t border-[color:var(--separator)] py-3 text-[15px]">
+      <span className="min-w-0 flex-1">
+        <span className="block leading-snug break-words">{label}</span>
+        {description ? (
+          <span className="mt-1 block text-[13px] leading-snug text-[color:var(--foreground-secondary)] break-words">
+            {description}
+          </span>
+        ) : null}
+      </span>
       <input
         type="checkbox"
         checked={checked}
         onChange={(e) => onChange(e.target.checked)}
-        className="shrink-0"
+        className="mt-1 shrink-0"
       />
     </label>
   );

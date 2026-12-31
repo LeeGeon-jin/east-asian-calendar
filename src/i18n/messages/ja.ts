@@ -45,6 +45,9 @@ const ja: Record<MessageKey, string> = {
   "settings.festivals.ganZhi": "日干支",
   "settings.festivals.hanziSideBySide": "伝統漢字を併記",
   "settings.festivals.sanfuShujiu": "三伏・数九",
+  "settings.festivals.sonEomneunNal": "손 없는 날",
+  "settings.festivals.sonEomneunNal.desc":
+    "韓国民間の日選び。人の営みを妨げるという霊「손」がいないとされる日（伝統暦の毎月9・10・19・20・29・30日）。引越しや婚礼などに選ばれる。",
   "settings.festivals.rokuyo": "六曜",
   "settings.packs.religions": "伝統宗教",
   "settings.packs.buddhist": "大乗仏教",

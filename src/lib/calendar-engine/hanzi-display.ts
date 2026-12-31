@@ -212,8 +212,9 @@ export function formatRokuyoCompact(
 }
 
 /**
- * Gregorian date line with optional day stem-branch and/or Rokuyo:
+ * Gregorian date line with optional day stem-branch, 손 없는 날, and/or Rokuyo:
  * `26-12-2026 · Giáp Tuất 甲戌 · Phật Diệt · 佛滅` / `2026-12-26 · 大安`.
+ * Regional annotation order: Korean marker before Japanese Rokuyo.
  */
 export function formatSolarDateWithDayStem(
   date: string | GregorianDate,
@@ -221,6 +222,8 @@ export function formatSolarDateWithDayStem(
   options: {
     showGanZhi: boolean;
     sideBySide: boolean;
+    /** 손 없는 날 label when the toggle is on and the day matches. */
+    sonEomneunNal?: string | null;
     /** Rokuyo label to append when the toggle is on (already localized). */
     rokuyo?: string | null;
   },
@@ -230,6 +233,7 @@ export function formatSolarDateWithDayStem(
   if (options.showGanZhi) {
     parts.push(formatDayStemBranch(solarDate, locale, options.sideBySide));
   }
+  if (options.sonEomneunNal) parts.push(options.sonEomneunNal);
   if (options.rokuyo) parts.push(options.rokuyo);
   return parts.join(" · ");
 }

@@ -4,6 +4,7 @@ import type { CalendarSystem } from "@/lib/calendar-engine";
 import type { Locale } from "@/i18n";
 import { resolveShowSanfuShujiu } from "@/lib/sanfu-shujiu-setting";
 import { resolveShowRokuyo } from "@/lib/rokuyo-setting";
+import { resolveShowSonEomneunNal } from "@/lib/son-eomneun-nal-setting";
 import { resolvePackOkinawaAmami } from "@/lib/okinawa-amami-setting";
 import { defaultWeekStartForLocale } from "@/lib/week-start";
 
@@ -66,6 +67,13 @@ export const SettingsSchema = z.object({
    * (on for cn/vi/kr, off for jp). Set true when the user toggles it.
    */
   showSanfuShujiuManual: z.boolean().default(false),
+  /** Korean 손 없는 날 day-selection marker. */
+  showSonEomneunNal: z.boolean().default(false),
+  /**
+   * When false, `showSonEomneunNal` follows the calendar-system default
+   * (on for kr, off for cn/vi/jp). Set true when the user toggles it.
+   */
+  showSonEomneunNalManual: z.boolean().default(false),
   /** Japanese Rokuyo (六曜) day labels. */
   showRokuyo: z.boolean().default(false),
   /**
@@ -115,6 +123,8 @@ export const DEFAULT_SETTINGS: AppSettings = {
   hanziSideBySide: true,
   showSanfuShujiu: true,
   showSanfuShujiuManual: false,
+  showSonEomneunNal: false,
+  showSonEomneunNalManual: false,
   showRokuyo: false,
   showRokuyoManual: false,
   xiaonianDay: 23,
@@ -214,6 +224,19 @@ export function finalizeSettings(parsed: AppSettings): AppSettings {
     const linked = resolveShowSanfuShujiu(next);
     if (linked !== next.showSanfuShujiu) {
       next = { ...next, showSanfuShujiu: linked };
+    }
+  }
+
+  if (!next.showSonEomneunNalManual) {
+    // Old rows without showSonEomneunNalManual: preserve an existing opt-in
+    // on systems whose default is off (cn/vi/jp) by treating it as manual.
+    if (next.showSonEomneunNal && next.calendarSystem !== "kr") {
+      next = { ...next, showSonEomneunNalManual: true };
+    } else {
+      const linked = resolveShowSonEomneunNal(next);
+      if (linked !== next.showSonEomneunNal) {
+        next = { ...next, showSonEomneunNal: linked };
+      }
     }
   }
 

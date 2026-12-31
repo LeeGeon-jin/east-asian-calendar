@@ -45,6 +45,9 @@ const zhTW: Record<MessageKey, string> = {
   "settings.festivals.ganZhi": "日干支",
   "settings.festivals.hanziSideBySide": "並列顯示傳統漢字 / 漢喃字",
   "settings.festivals.sanfuShujiu": "數伏、數九",
+  "settings.festivals.sonEomneunNal": "無鬼之日",
+  "settings.festivals.sonEomneunNal.desc":
+    "韓國民間擇日習俗，傳說這天惡鬼「손」不在（傳統曆每月9、10、19、20、29、30日），宜搬家、婚嫁等。",
   "settings.festivals.rokuyo": "日本六曜",
   "settings.packs.religions": "傳統宗教",
   "settings.packs.buddhist": "大乘佛教",

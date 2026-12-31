@@ -329,6 +329,11 @@ describe("ja / ko / vi strict traditional vocabulary", () => {
       remaining = remaining
         .replace(/\bOkinawa\b/g, " ")
         .replace(/\bAmami\b/g, " ");
+      // Korean customary name kept in Hangul (no attested Vietnamese form;
+      // same convention as keeping Okinawa / Amami as local names).
+      remaining = remaining
+        .replace(/손 없는 날/g, " ")
+        .replace(/손/g, " ");
       for (const word of remaining.match(/[\p{L}\p{M}]+/gu) ?? []) {
         // Vietnamese syllables use only the Vietnamese alphabet and have
         // restricted initial and final consonants.

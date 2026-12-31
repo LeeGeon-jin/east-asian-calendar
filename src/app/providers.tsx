@@ -30,6 +30,7 @@ import {
 import {
   defaultShowRokuyo,
   defaultShowSanfuShujiu,
+  defaultShowSonEomneunNal,
   defaultSystemForLocale,
 } from "@/lib/calendar-engine";
 import {
@@ -41,6 +42,7 @@ import {
 import { isAndroidNative } from "@/lib/native/platform";
 import { getSettingsSubpageNav } from "@/lib/native/settings-nav";
 import { withLinkedSanfuShujiu } from "@/lib/sanfu-shujiu-setting";
+import { withLinkedSonEomneunNal } from "@/lib/son-eomneun-nal-setting";
 import { withLinkedRokuyo } from "@/lib/rokuyo-setting";
 import {
   resolvePackOkinawaAmami,
@@ -142,11 +144,14 @@ export function AppProvider({ children }: { children: ReactNode }) {
           s.calendarSystem = defaultSystemForLocale(loc);
         }
         // No persisted row yet (shared DEFAULT_SETTINGS singleton) → seed weekStart,
-        // 数伏/数九, and Rokuyo from the linked calendar system.
+        // 数伏/数九, 손 없는 날, and Rokuyo from the linked calendar system.
         if (s === DEFAULT_SETTINGS) {
           s.weekStart = defaultWeekStartForLocale(loc);
           if (!s.showSanfuShujiuManual) {
             s.showSanfuShujiu = defaultShowSanfuShujiu(s.calendarSystem);
+          }
+          if (!s.showSonEomneunNalManual) {
+            s.showSonEomneunNal = defaultShowSonEomneunNal(s.calendarSystem);
           }
           if (!s.showRokuyoManual) {
             s.showRokuyo = defaultShowRokuyo(s.calendarSystem);
@@ -257,8 +262,9 @@ export function AppProvider({ children }: { children: ReactNode }) {
         locale: pathLocale ?? detectSystemLocale(navigator.language),
       };
     }
-    // Calendar system → 数伏/数九 & Rokuyo defaults unless manually overridden
+    // Calendar system → 数伏/数九, 손 없는 날 & Rokuyo defaults unless manually overridden
     patch = withLinkedSanfuShujiu(settings, patch);
+    patch = withLinkedSonEomneunNal(settings, patch);
     patch = withLinkedRokuyo(settings, patch);
     patch = withLinkedOkinawaAmami(settings, patch);
     const next = await saveSettings(patch);

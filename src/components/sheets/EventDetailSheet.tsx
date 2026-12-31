@@ -14,6 +14,7 @@ import {
   formatDetailDateLine,
   formatEventFormLabel,
   formatRokuyoForDate,
+  formatSonEomneunNalForDate,
   toTraditional,
 } from "@/lib/calendar-engine";
 import { itemsForGregorianDate } from "@/lib/day-items";
@@ -138,8 +139,22 @@ export function EventDetailSheet() {
                 includeTraditionalYear: item?.kind !== "festival",
                 sideBySide,
               });
-              if (!settings.showRokuyo) return line;
-              return `${line} · ${formatRokuyoForDate(selectedYmd, system, locale, sideBySide)}`;
+              const parts = [line];
+              if (settings.showSonEomneunNal) {
+                const son = formatSonEomneunNalForDate(selectedYmd, locale);
+                if (son) parts.push(son);
+              }
+              if (settings.showRokuyo) {
+                parts.push(
+                  formatRokuyoForDate(
+                    selectedYmd,
+                    system,
+                    locale,
+                    sideBySide,
+                  ),
+                );
+              }
+              return parts.join(" · ");
             })()}
           </div>
           <div
