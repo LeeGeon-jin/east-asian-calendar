@@ -47,7 +47,7 @@ const vi: Record<MessageKey, string> = {
   "settings.festivals.sanfuShujiu": "Tam phục · Sổ cửu",
   "settings.festivals.sonEomneunNal": "Ngày vắng quỷ",
   "settings.festivals.sonEomneunNal.desc":
-    "Tục chọn ngày dân gian Hàn Quốc. Ngày được cho là không có quý dữ lang thang (tiếng Hàn gọi là 「손」); theo lịch truyền thống là ngày 9, 10, 19, 20, 29, 30 — thường chọn để dọn nhà, cưới hỏi.",
+    "Tục chọn ngày dân gian Hàn Quốc. Ngày được cho là không có quỷ dữ lang thang (tiếng Hàn gọi là 「손」); theo lịch truyền thống là ngày 9, 10, 19, 20, 29, 30 — thường chọn để dọn nhà, cưới hỏi.",
   "settings.festivals.rokuyo": "Lục Diệu Nhật Bản",
   "settings.packs.religions": "Tôn giáo truyền thống",
   "settings.packs.buddhist": "Phật giáo Đại thừa",
