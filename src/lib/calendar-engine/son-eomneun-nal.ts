@@ -20,10 +20,10 @@ export const SON_EOMNEUN_NAL_DAYS = [9, 10, 19, 20, 29, 30] as const;
 export const SON_EOMNEUN_NAL_COMPACT = "손없는날";
 
 /**
- * Locale labels for the annotation. Korean Hangul is the customary name;
- * zh uses the National Folk Museum Chinese encyclopedia title 无鬼之日 /
- * 無鬼之日; English uses the encyclopedia romanization “Son eomneun nal”.
- * ja / vi keep Hangul (no widely attested local name found).
+ * Locale labels for the annotation (meaning translations; no transliteration
+ * where a meaning rendering is possible).
+ * ko keeps the customary Hangul name; zh uses the National Folk Museum
+ * Chinese encyclopedia title 无鬼之日 / 無鬼之日.
  *
  * Hanja / Hán Nôm: not paired. 표준국어대사전 lists the folk-spirit sense
  * 손3 without a Hanja parenthetical (unlike 孫 / 巽 / 損), and 설날-style
@@ -34,9 +34,9 @@ const SON_EOMNEUN_NAL_LABEL: Record<AppLocale, string> = {
   ko: "손 없는 날",
   "zh-CN": "无鬼之日",
   "zh-TW": "無鬼之日",
-  en: "Son eomneun nal",
-  ja: "손 없는 날",
-  vi: "손 없는 날",
+  en: "Day Without Evil Spirits",
+  ja: "悪鬼のいない日",
+  vi: "Ngày vắng quỷ",
 };
 
 /** True when a traditional day-of-month is a 손 없는 날. */

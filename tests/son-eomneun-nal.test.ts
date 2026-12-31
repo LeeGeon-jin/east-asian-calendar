@@ -84,13 +84,13 @@ describe("손 없는 날 day rule", () => {
 });
 
 describe("손 없는 날 labels", () => {
-  it("uses attested locale titles (no invented Hanja / Hán Nôm side)", () => {
+  it("uses meaning translations (no invented Hanja / Hán Nôm side)", () => {
     expect(sonEomneunNalName("ko")).toBe("손 없는 날");
     expect(sonEomneunNalName("zh-CN")).toBe("无鬼之日");
     expect(sonEomneunNalName("zh-TW")).toBe("無鬼之日");
-    expect(sonEomneunNalName("en")).toBe("Son eomneun nal");
-    expect(sonEomneunNalName("ja")).toBe("손 없는 날");
-    expect(sonEomneunNalName("vi")).toBe("손 없는 날");
+    expect(sonEomneunNalName("en")).toBe("Day Without Evil Spirits");
+    expect(sonEomneunNalName("ja")).toBe("悪鬼のいない日");
+    expect(sonEomneunNalName("vi")).toBe("Ngày vắng quỷ");
   });
 
   it("settings titles and descriptions exist in all 6 locales", () => {
@@ -103,11 +103,29 @@ describe("손 없는 날 labels", () => {
         table["settings.festivals.sonEomneunNal.desc"].length,
       ).toBeGreaterThan(0);
     }
-    expect(en["settings.festivals.sonEomneunNal"]).toBe("Son eomneun nal");
+    expect(en["settings.festivals.sonEomneunNal"]).toBe(
+      "Day Without Evil Spirits",
+    );
     expect(en["settings.festivals.sonEomneunNal"]).not.toMatch(/\bLunar\b/);
     expect(en["settings.festivals.sonEomneunNal.desc"]).not.toMatch(/\bLunar\b/);
+    // Meaning titles: no Hangul day-name and no romanization as the name.
+    expect(en["settings.festivals.sonEomneunNal"]).not.toMatch(/손|Son eomneun/i);
+    expect(ja["settings.festivals.sonEomneunNal"]).not.toMatch(/손|Son eomneun/i);
+    expect(vi["settings.festivals.sonEomneunNal"]).not.toMatch(/손|Son eomneun/i);
+    expect(en["settings.festivals.sonEomneunNal.desc"]).not.toMatch(
+      /Son eomneun|손 없는 날/i,
+    );
+    expect(ja["settings.festivals.sonEomneunNal.desc"]).not.toMatch(
+      /Son eomneun|손 없는 날/i,
+    );
+    expect(vi["settings.festivals.sonEomneunNal.desc"]).not.toMatch(
+      /Son eomneun|손 없는 날/i,
+    );
     expect(zhCN["settings.festivals.sonEomneunNal"]).toBe("无鬼之日");
+    expect(zhTW["settings.festivals.sonEomneunNal"]).toBe("無鬼之日");
     expect(ko["settings.festivals.sonEomneunNal"]).toBe("손 없는 날");
+    expect(ja["settings.festivals.sonEomneunNal"]).toBe("悪鬼のいない日");
+    expect(vi["settings.festivals.sonEomneunNal"]).toBe("Ngày vắng quỷ");
   });
 
   it("places the marker before Rokuyo on the Gregorian date line", () => {

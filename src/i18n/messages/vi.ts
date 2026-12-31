@@ -45,9 +45,9 @@ const vi: Record<MessageKey, string> = {
   "settings.festivals.ganZhi": "Can Chi ngày",
   "settings.festivals.hanziSideBySide": "Hiển thị chữ Hán / Nôm song song",
   "settings.festivals.sanfuShujiu": "Tam phục · Sổ cửu",
-  "settings.festivals.sonEomneunNal": "손 없는 날",
+  "settings.festivals.sonEomneunNal": "Ngày vắng quỷ",
   "settings.festivals.sonEomneunNal.desc":
-    "Tục chọn ngày dân gian Hàn Quốc. Ngày được cho là không có quý 「손」 (ngày 9, 10, 19, 20, 29, 30 theo lịch truyền thống), thường chọn để dọn nhà, cưới hỏi.",
+    "Tục chọn ngày dân gian Hàn Quốc. Ngày được cho là không có quý dữ lang thang (tiếng Hàn gọi là 「손」); theo lịch truyền thống là ngày 9, 10, 19, 20, 29, 30 — thường chọn để dọn nhà, cưới hỏi.",
   "settings.festivals.rokuyo": "Lục Diệu Nhật Bản",
   "settings.packs.religions": "Tôn giáo truyền thống",
   "settings.packs.buddhist": "Phật giáo Đại thừa",
