@@ -267,7 +267,7 @@ describe("festival / solar-term titles", () => {
       "vi",
     );
     expect(formatFestivalTitle(ram.title, ram.hanzi, true, "vi")).toBe(
-      "Rằm tháng Giêng · 𨷈𣎃正",
+      "Rằm tháng Giêng · 林𣎃正",
     );
 
     const vulan = localizeFestival(
@@ -283,7 +283,7 @@ describe("festival / solar-term titles", () => {
       "vi",
     );
     expect(formatFestivalTitle(hung.title, hung.hanzi, true, "vi")).toBe(
-      "Giỗ Tổ Hùng Vương · 𣐆祖雄王",
+      "Giỗ Tổ Hùng Vương · 杜祖雄王",
     );
   });
 
@@ -494,7 +494,7 @@ describe("festival / solar-term titles", () => {
     );
     expect(
       formatFestivalTitle(daeboreum.title, daeboreum.hanzi, true, "ko"),
-    ).toBe("정월대보름 · 正月 대보름");
+    ).toBe("정월대보름 · 正月大보름");
 
     const chuseok = localizeFestival(
       KOREAN_FESTIVALS.find((f) => f.id === "kr-chuseok")!,

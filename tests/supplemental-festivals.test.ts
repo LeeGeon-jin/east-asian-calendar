@@ -99,7 +99,7 @@ describe("supplemental traditional festivals", () => {
     );
   });
 
-  it("keeps pure native Korean Buddha's Birthday without Hanja; hybrids keep 靈登날", () => {
+  it("keeps pure native Korean Buddha's Birthday and Yeongdeungnal without Hanja", () => {
     const buddha = localizeFestival(
       KOREAN_FESTIVALS.find((f) => f.id === "kr-bucheonim")!,
       "ko",
@@ -113,9 +113,11 @@ describe("supplemental traditional festivals", () => {
       KOREAN_FESTIVALS.find((f) => f.id === "kr-yeongdeung")!,
       "ko",
     );
-    expect(
-      formatFestivalTitle(yeong.title, yeong.hanzi, true, "ko"),
-    ).toBe("영등날 · 靈登날");
+    // 표준국어대사전 lists 영등-날 with no Hanja parenthetical (unlike 正月大보름).
+    expect(yeong.hanzi).toBe("");
+    expect(formatFestivalTitle(yeong.title, yeong.hanzi, true, "ko")).toBe(
+      "영등날",
+    );
   });
 
   it("uses clean Japanese Kanji festival names without katakana titles", () => {
