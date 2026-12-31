@@ -1,0 +1,26 @@
+{
+  "name": "農曆寶",
+  "short_name": "農曆寶",
+  "description": "東亞傳統曆法日曆——中華、韓國、越南與日本舊曆。",
+  "start_url": "/zh-hant/",
+  "id": "/zh-hant/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "lang": "zh-TW",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

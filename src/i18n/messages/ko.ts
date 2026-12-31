@@ -1,7 +1,7 @@
 import type { MessageKey } from "./en";
 
 const ko: Record<MessageKey, string> = {
-  "appName": "음력달력",
+  "appName": "음력보감",
   "today": "오늘",
   "search": "검색",
   "add": "추가",

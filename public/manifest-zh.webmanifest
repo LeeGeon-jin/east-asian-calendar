@@ -1,0 +1,26 @@
+{
+  "name": "农历宝",
+  "short_name": "农历宝",
+  "description": "东亚传统历法日历——中华、韩国、越南与日本旧历。",
+  "start_url": "/zh/",
+  "id": "/zh/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
