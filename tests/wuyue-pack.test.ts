@@ -99,24 +99,24 @@ describe("Wu-Yue (吴越) regional folk pack", () => {
 
   it("renames festival titles in all 6 locales", () => {
     const taibo = WUYUE_FESTIVALS.find((f) => f.id === "jn-taibo-miaohui")!;
-    expect(taibo.titles["zh-CN"]).toBe("泰伯诞日");
-    expect(taibo.titles["zh-TW"]).toBe("泰伯誕日");
+    expect(taibo.titles["zh-CN"]).toBe("泰伯诞");
+    expect(taibo.titles["zh-TW"]).toBe("泰伯誕");
     expect(taibo.titles.en).toBe("Birthday of Taibo");
-    expect(taibo.titles.ja).toBe("泰伯の誕生日");
-    expect(taibo.titles.ko).toBe("태백 탄일");
-    expect(taibo.titles.vi).toBe("Ngày đản Thái Bá");
-    expect(taibo.hanzi["zh-CN"]).toBe("泰伯诞日");
-    expect(taibo.hanzi["zh-TW"]).toBe("泰伯誕日");
-    expect(taibo.hanzi.en).toBe("泰伯誕日");
-    expect(taibo.hanzi.ja).toBe("泰伯誕日");
-    expect(taibo.hanzi.ko).toBe("泰伯誕日");
-    expect(taibo.hanzi.vi).toBe("𣈜誕泰伯");
-    expect(taibo.introductions["zh-CN"]).toMatch(/^无锡泰伯诞日/);
-    expect(taibo.introductions["zh-TW"]).toMatch(/^無錫泰伯誕日/);
+    expect(taibo.titles.ja).toBe("泰伯の誕辰");
+    expect(taibo.titles.ko).toBe("태백탄");
+    expect(taibo.titles.vi).toBe("Đản Thái Bá");
+    expect(taibo.hanzi["zh-CN"]).toBe("泰伯诞");
+    expect(taibo.hanzi["zh-TW"]).toBe("泰伯誕");
+    expect(taibo.hanzi.en).toBe("泰伯誕");
+    expect(taibo.hanzi.ja).toBe("泰伯誕");
+    expect(taibo.hanzi.ko).toBe("泰伯誕");
+    expect(taibo.hanzi.vi).toBe("誕泰伯");
+    expect(taibo.introductions["zh-CN"]).toMatch(/^无锡泰伯诞/);
+    expect(taibo.introductions["zh-TW"]).toMatch(/^無錫泰伯誕/);
     expect(taibo.introductions.en).toMatch(/^The Birthday of Taibo/);
-    expect(taibo.introductions.ja).toMatch(/^無錫の泰伯の誕生日/);
-    expect(taibo.introductions.ko).toMatch(/^무석 태백 탄일은/);
-    expect(taibo.introductions.vi).toMatch(/^Ngày đản Thái Bá/);
+    expect(taibo.introductions.ja).toMatch(/^無錫の泰伯の誕辰/);
+    expect(taibo.introductions.ko).toMatch(/^무석 태백탄은/);
+    expect(taibo.introductions.vi).toMatch(/^Đản Thái Bá/);
 
     const xiyumiao = WUYUE_FESTIVALS.find((f) => f.id === "jn-xiyumiao")!;
     expect(xiyumiao.titles["zh-CN"]).toBe("游禹庙");
@@ -335,7 +335,7 @@ describe("Wu-Yue (吴越) regional folk pack", () => {
     );
     const hit = items.find((i) => i.id === "jn-taibo-miaohui");
     expect(hit).toBeTruthy();
-    expect(hit!.title).toBe("泰伯诞日");
+    expect(hit!.title).toBe("泰伯诞");
     expect(hit!.pack).toBe("wuyue");
     expect(hit!.color).toBe("#5B7B3A");
   });

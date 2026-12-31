@@ -6,28 +6,28 @@
     "color": "#5B7B3A",
     "image": "/festivals/jn-taibo-miaohui.webp",
     "titles": {
-      "zh-CN": "泰伯诞日",
-      "zh-TW": "泰伯誕日",
+      "zh-CN": "泰伯诞",
+      "zh-TW": "泰伯誕",
       "en": "Birthday of Taibo",
-      "ja": "泰伯の誕生日",
-      "ko": "태백 탄일",
-      "vi": "Ngày đản Thái Bá"
+      "ja": "泰伯の誕辰",
+      "ko": "태백탄",
+      "vi": "Đản Thái Bá"
     },
     "hanzi": {
-      "zh-CN": "泰伯诞日",
-      "zh-TW": "泰伯誕日",
-      "en": "泰伯誕日",
-      "ja": "泰伯誕日",
-      "ko": "泰伯誕日",
-      "vi": "𣈜誕泰伯"
+      "zh-CN": "泰伯诞",
+      "zh-TW": "泰伯誕",
+      "en": "泰伯誕",
+      "ja": "泰伯誕",
+      "ko": "泰伯誕",
+      "vi": "誕泰伯"
     },
     "introductions": {
-      "zh-CN": "无锡泰伯诞日在正月初九，集中于梅村、鸿山一带，纪念三让天下的吴泰伯。庙市香火、社戏与行会并陈，入选国家级非遗。乡人拜祖祈福，把江南开埠与礼让之德接到新岁开头。",
-      "zh-TW": "無錫泰伯誕日在正月初九，集中於梅村、鴻山一帶，紀念三讓天下的吳泰伯。廟市香火、社戲與行會並陳，入選國家級非遺。鄉人拜祖祈福，把江南開埠與禮讓之德接到新歲開頭。",
+      "zh-CN": "无锡泰伯诞在正月初九，集中于梅村、鸿山一带，纪念三让天下的吴泰伯。庙市香火、社戏与行会并陈，入选国家级非遗。乡人拜祖祈福，把江南开埠与礼让之德接到新岁开头。",
+      "zh-TW": "無錫泰伯誕在正月初九，集中於梅村、鴻山一帶，紀念三讓天下的吳泰伯。廟市香火、社戲與行會並陳，入選國家級非遺。鄉人拜祖祈福，把江南開埠與禮讓之德接到新歲開頭。",
       "en": "The Birthday of Taibo in Wuxi falls on the ninth of the first traditional month, centered on Meicun and Hongshan, honoring Wu Taibo who thrice yielded the realm. Market stalls, incense, folk plays and guild processions fill the grounds; it is national intangible heritage. Villagers pray to ancestors so Jiangnan’s founding courtesy opens the new year.",
-      "ja": "無錫の泰伯の誕生日は正月九日、梅村・鴻山一帯で呉の泰伯を祀ります。廟市・香火・社戲と行会が並び、国家級の無形文化遺産です。里人は祖を拝して江南開闢の譲りの徳を新しい歳の初めに迎えます。",
-      "ko": "무석 태백 탄일은 정월 초아흐레, 매촌·홍산 일대에서 세 번 양보한 오나라 태백을 기립니다. 묘시와 향화·사희·행회가 함께하며 국가급 무형유산입니다. 마을 사람들은 조상을 拜하며 강남 개척과 예양(禮讓)의 덕을 새 해 머리에 맞습니다.",
-      "vi": "Ngày đản Thái Bá ở Vô Tích nhằm mùng chín tháng Giêng, tập trung ở Mai Thôn, Hồng Sơn, tưởng niệm Ngô Thái Bá ba lần nhường thiên hạ. Chợ miếu, hương hỏa, hát xã và hội hàng cùng diễn ra, là di sản văn hóa phi vật thể cấp quốc gia. Dân làng bái tổ cầu phúc, đón đức khai mở Giang Nam và lễ nhượng vào đầu năm mới."
+      "ja": "無錫の泰伯の誕辰は正月九日、梅村・鴻山一帯で呉の泰伯を祀ります。廟市・香火・社戲と行会が並び、国家級の無形文化遺産です。里人は祖を拝して江南開闢の譲りの徳を新しい歳の初めに迎えます。",
+      "ko": "무석 태백탄은 정월 초아흐레, 매촌·홍산 일대에서 세 번 양보한 오나라 태백을 기립니다. 묘시와 향화·사희·행회가 함께하며 국가급 무형유산입니다. 마을 사람들은 조상을 拜하며 강남 개척과 예양(禮讓)의 덕을 새 해 머리에 맞습니다.",
+      "vi": "Đản Thái Bá ở Vô Tích nhằm mùng chín tháng Giêng, tập trung ở Mai Thôn, Hồng Sơn, tưởng niệm Ngô Thái Bá ba lần nhường thiên hạ. Chợ miếu, hương hỏa, hát xã và hội hàng cùng diễn ra, là di sản văn hóa phi vật thể cấp quốc gia. Dân làng bái tổ cầu phúc, đón đức khai mở Giang Nam và lễ nhượng vào đầu năm mới."
     },
     "system": "cn",
     "type": "festival",
