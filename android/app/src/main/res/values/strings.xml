@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Chinese Calendar</string>
-    <string name="title_activity_main">Chinese Calendar</string>
+    <string name="app_name">East Asian Calendar</string>
+    <string name="title_activity_main">East Asian Calendar</string>
     <string name="package_name">io.github.leegeonjin.eastasiancalendar</string>
     <string name="custom_url_scheme">io.github.leegeonjin.eastasiancalendar</string>
     <string name="webview_outdated">“%1$s” on this phone is too old to display the calendar properly. Please update it, then open the app again.</string>

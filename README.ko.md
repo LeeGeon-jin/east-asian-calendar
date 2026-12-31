@@ -77,7 +77,7 @@
 | 월남어 | Lịch Âm Bảo |
 | 한국어 | 음력달력 |
 | 일본어 | 旧暦宝典 |
-| 영어 | Chinese Calendar |
+| 영어 | East Asian Calendar |
 
 ## 바로 시작하기
 

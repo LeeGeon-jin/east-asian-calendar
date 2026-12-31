@@ -1,5 +1,5 @@
 const en = {
-  appName: "Chinese Calendar",
+  appName: "East Asian Calendar",
   today: "Today",
   search: "Search",
   add: "Add",

@@ -4,7 +4,7 @@ export type Locale = (typeof LOCALES)[number];
 export const APP_NAMES: Record<Locale, string> = {
   "zh-CN": "农历宝",
   "zh-TW": "農曆寶",
-  en: "Chinese Calendar",
+  en: "East Asian Calendar",
   ja: "旧暦宝典",
   ko: "음력달력",
   vi: "Lịch Âm Bảo",

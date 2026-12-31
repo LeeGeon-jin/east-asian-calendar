@@ -1,4 +1,4 @@
-# Chinese Calendar
+# East Asian Calendar
 
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [Tiếng Việt](README.vi.md) | [한국어](README.ko.md) | [日本語](README.ja.md) | **English**
 
@@ -6,7 +6,7 @@
 
 👉 **Try it now: <https://east-asian-calendar.vercel.app>** — free, open source, no ads, no sign-up. Opens right in your phone or computer browser. On Android, you can also download the APK from the [latest GitHub release](https://github.com/LeeGeon-jin/east-asian-calendar/releases/latest) and use it without a connection.
 
-Chinese Calendar puts the traditional date first. Each day shows the Gregorian date underneath, along with solar terms and traditional festivals. Tap a festival to see a photo and read where it comes from. Add a family birthday by its traditional date once, and it turns up on the right day every year. Everything you add stays on your device.
+East Asian Calendar puts the traditional date first. Each day shows the Gregorian date underneath, along with solar terms and traditional festivals. Tap a festival to see a photo and read where it comes from. Add a family birthday by its traditional date once, and it turns up on the right day every year. Everything you add stays on your device.
 
 <p align="center">
   <table>
@@ -77,7 +77,7 @@ Chinese Calendar puts the traditional date first. Each day shows the Gregorian d
 | Vietnamese | Lịch Âm Bảo |
 | Korean | 음력달력 |
 | Japanese | 旧暦宝典 |
-| English | Chinese Calendar |
+| English | East Asian Calendar |
 
 ## Quick start
 

@@ -77,7 +77,7 @@
 | 越南語 | Lịch Âm Bảo |
 | 韓国語 | 음력달력 |
 | 日本語 | 旧暦宝典 |
-| 英語 | Chinese Calendar |
+| 英語 | East Asian Calendar |
 
 ## はじめかた
 
