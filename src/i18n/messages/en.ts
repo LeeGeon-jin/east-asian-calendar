@@ -45,6 +45,9 @@ const en = {
   "settings.festivals.ganZhi": "Day Stem-Branch",
   "settings.festivals.hanziSideBySide": "Show traditional Hanzi / Han-Nom side-by-side",
   "settings.festivals.sanfuShujiu": "Sanfu & Shujiu",
+  "settings.festivals.sonEomneunNal": "Day Without Evil Spirits",
+  "settings.festivals.sonEomneunNal.desc":
+    "Korean folk day-selection custom. Days when a wandering evil spirit (손 in Korean) is said to be away (traditional calendar days 9, 10, 19, 20, 29, 30) — often chosen for moving or weddings.",
   "settings.festivals.rokuyo": "Japanese Rokuyo",
   "settings.packs.religions": "Traditional Religions",
   "settings.packs.buddhist": "Mahayana Buddhism",

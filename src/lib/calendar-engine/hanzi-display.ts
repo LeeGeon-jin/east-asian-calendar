@@ -212,8 +212,9 @@ export function formatRokuyoCompact(
 }
 
 /**
- * Gregorian date line with optional day stem-branch and/or Rokuyo:
+ * Gregorian date line with optional day stem-branch, 손 없는 날, and/or Rokuyo:
  * `26-12-2026 · Giáp Tuất 甲戌 · Phật Diệt · 佛滅` / `2026-12-26 · 大安`.
+ * Regional annotation order: Korean marker before Japanese Rokuyo.
  */
 export function formatSolarDateWithDayStem(
   date: string | GregorianDate,
@@ -221,6 +222,8 @@ export function formatSolarDateWithDayStem(
   options: {
     showGanZhi: boolean;
     sideBySide: boolean;
+    /** 손 없는 날 label when the toggle is on and the day matches. */
+    sonEomneunNal?: string | null;
     /** Rokuyo label to append when the toggle is on (already localized). */
     rokuyo?: string | null;
   },
@@ -230,6 +233,7 @@ export function formatSolarDateWithDayStem(
   if (options.showGanZhi) {
     parts.push(formatDayStemBranch(solarDate, locale, options.sideBySide));
   }
+  if (options.sonEomneunNal) parts.push(options.sonEomneunNal);
   if (options.rokuyo) parts.push(options.rokuyo);
   return parts.join(" · ");
 }
@@ -589,6 +593,8 @@ const UI_LABEL_SIDE: Partial<
     "settings.festivals.ganZhi": "干支𣈜", // Can Chi ngày — ngày=𣈜
     "settings.festivals.hanziSideBySide": "顯示𡨸漢 / 喃雙雙",
     "settings.festivals.sanfuShujiu": "數伏與數九",
+    // Ngày=𣈜, vắng=咏 (Wiktionary / hvdic first form), quỷ=鬼
+    "settings.festivals.sonEomneunNal": "𣈜咏鬼",
     "settings.festivals.rokuyo": "六曜日本",
     "settings.packs.religions": "宗教傳統", // Tôn giáo truyền thống
     "settings.packs.buddhist": "佛教大乘", // Phật giáo Đại thừa
@@ -691,6 +697,8 @@ const UI_LABEL_SIDE: Partial<
     "settings.festivals.ganZhi": "日干支",
     "settings.festivals.hanziSideBySide": "並列顯示傳統漢字 / 漢喃字",
     "settings.festivals.sanfuShujiu": "數伏與數九",
+    // Encyclopedia Chinese title (en chrome); vi uses Hán Nôm 𣈜咏鬼.
+    "settings.festivals.sonEomneunNal": "無鬼之日",
     "settings.festivals.rokuyo": "日本六曜",
     "settings.packs.religions": "傳統宗教",
     "settings.packs.buddhist": "大乘佛教",
@@ -1234,6 +1242,8 @@ export function vietnameseNomGlyphCorpus(): string {
   const stemsAndBranches = "甲乙丙丁戊己庚辛壬癸子丑寅卯辰巳午未申酉戌亥";
   // Rokuyo Hanzi paired in vi `hanziSideBySide` (佛滅, not Japanese 仏滅).
   const rokuyoHanzi = "大安赤口先勝友引先負佛滅";
+  // 손 없는 날 Vietnamese Hán Nôm (also in UI_LABEL_SIDE.vi; keep explicit).
+  const sonEomneunNalHanNom = "𣈜咏鬼";
   return [
     ...DAY_NOM_VI,
     ...MONTH_NOM_VI,
@@ -1241,6 +1251,7 @@ export function vietnameseNomGlyphCorpus(): string {
     ui,
     stemsAndBranches,
     rokuyoHanzi,
+    sonEomneunNalHanNom,
     "潤",
   ].join("");
 }

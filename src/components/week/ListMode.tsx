@@ -6,6 +6,7 @@ import {
   formatEventFormLabel,
   formatGregorianDate,
   formatRokuyoForDate,
+  formatSonEomneunNalForDate,
   formatTraditionalDateTitle,
   formatYmd,
   parseYmd,
@@ -129,10 +130,28 @@ export function ListMode({ onOpenDetail }: ListModeProps) {
                   </div>
                 )}
               </div>
-              <div className="shrink-0 text-[13px] text-[color:var(--foreground-secondary)]">
-                {settings.showRokuyo
-                  ? `${formatGregorianDate(ymd, locale)} · ${formatRokuyoForDate(ymd, system, locale, sideBySide)}`
-                  : formatGregorianDate(ymd, locale)}
+              <div
+                className={`shrink-0 text-[13px] text-[color:var(--foreground-secondary)]${
+                  locale === "vi" && sideBySide ? " font-nom" : ""
+                }`}
+              >
+                {(() => {
+                  const parts = [formatGregorianDate(ymd, locale)];
+                  if (settings.showSonEomneunNal) {
+                    const son = formatSonEomneunNalForDate(
+                      ymd,
+                      locale,
+                      sideBySide,
+                    );
+                    if (son) parts.push(son);
+                  }
+                  if (settings.showRokuyo) {
+                    parts.push(
+                      formatRokuyoForDate(ymd, system, locale, sideBySide),
+                    );
+                  }
+                  return parts.join(" · ");
+                })()}
               </div>
             </div>
             {items.length === 0 ? (

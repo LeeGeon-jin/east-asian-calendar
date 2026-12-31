@@ -45,6 +45,9 @@ const ko: Record<MessageKey, string> = {
   "settings.festivals.ganZhi": "일간지",
   "settings.festivals.hanziSideBySide": "전통 한자 병기",
   "settings.festivals.sanfuShujiu": "삼복·수구",
+  "settings.festivals.sonEomneunNal": "손 없는 날",
+  "settings.festivals.sonEomneunNal.desc":
+    "날짜에 따라 동서남북을 다니며 사람의 일을 방해한다는 귀신인 ‘손’이 없는 길일. 전통력 매월 9·10·19·20·29·30일.",
   "settings.festivals.rokuyo": "일본 육요",
   "settings.packs.religions": "전통 종교",
   "settings.packs.buddhist": "대승불교",

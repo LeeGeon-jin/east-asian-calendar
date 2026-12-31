@@ -329,6 +329,9 @@ describe("ja / ko / vi strict traditional vocabulary", () => {
       remaining = remaining
         .replace(/\bOkinawa\b/g, " ")
         .replace(/\bAmami\b/g, " ");
+      // Korean spirit name 「손」 may appear in the vi description gloss only
+      // (title uses a Vietnamese meaning translation).
+      remaining = remaining.replace(/손/g, " ");
       for (const word of remaining.match(/[\p{L}\p{M}]+/gu) ?? []) {
         // Vietnamese syllables use only the Vietnamese alphabet and have
         // restricted initial and final consonants.

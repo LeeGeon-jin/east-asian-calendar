@@ -45,3 +45,11 @@ export function defaultShowSanfuShujiu(system: CalendarSystem): boolean {
 export function defaultShowRokuyo(system: CalendarSystem): boolean {
   return system === "jp";
 }
+
+/**
+ * Default for the Korean 손 없는 날 (`showSonEomneunNal`) toggle by calendar
+ * system. On for Korean; off for Chinese / Vietnamese / Japanese.
+ */
+export function defaultShowSonEomneunNal(system: CalendarSystem): boolean {
+  return system === "kr";
+}

@@ -16,6 +16,7 @@ import {
   formatTraditionalDayCell,
   formatYearStemBranch,
   formatRokuyoCompact,
+  formatSonEomneunNalCompact,
   mondayBasedWeekday,
   monthTitleParts,
   todayInSystem,
@@ -460,8 +461,11 @@ export function MonthView({
                       : locale === "vi"
                         ? formatGregorianDayNumber(gregorian.day)
                         : String(gregorian.day);
-                  // Compact cells always use the 2-char Japanese form so
-                  // English romanizations (e.g. Butsumetsu) do not truncate.
+                  // Compact cells: Hangul 손없는날; Rokuyo keeps 2-char Japanese
+                  // so English romanizations (e.g. Butsumetsu) do not truncate.
+                  const sonEomneunNal = settings.showSonEomneunNal
+                    ? formatSonEomneunNalCompact(ymd)
+                    : null;
                   const rokuyo = settings.showRokuyo
                     ? formatRokuyoCompact(ymd, system)
                     : null;
@@ -515,6 +519,11 @@ export function MonthView({
                           {gLabel}
                         </span>
                       </div>
+                      {sonEomneunNal ? (
+                        <span className="mt-0.5 max-w-full truncate text-[9px] leading-none text-[color:var(--foreground-secondary)]">
+                          {sonEomneunNal}
+                        </span>
+                      ) : null}
                       {rokuyo ? (
                         <span className="mt-0.5 max-w-full truncate text-[9px] leading-none text-[color:var(--foreground-secondary)]">
                           {rokuyo}
