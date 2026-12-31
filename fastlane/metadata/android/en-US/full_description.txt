@@ -1,4 +1,4 @@
-Chinese Calendar keeps the traditional date next to the everyday one. Choose the Chinese, Vietnamese, Korean or Japanese calendar and browse it by month, week or year.
+East Asian Calendar keeps the traditional date next to the everyday one. Choose the Chinese, Vietnamese, Korean or Japanese calendar and browse it by month, week or year.
 
 Remember what matters
 • Birthdays and anniversaries that repeat by the traditional date, every year or every month

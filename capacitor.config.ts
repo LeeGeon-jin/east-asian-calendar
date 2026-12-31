@@ -2,7 +2,7 @@ import type { CapacitorConfig } from "@capacitor/cli";
 
 const config: CapacitorConfig = {
   appId: "io.github.leegeonjin.eastasiancalendar",
-  appName: "Chinese Calendar",
+  appName: "East Asian Calendar",
   webDir: "out",
   server: {
     androidScheme: "https",

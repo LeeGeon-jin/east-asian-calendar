@@ -3,13 +3,13 @@ import "./globals.css";
 import { AppProvider } from "./providers";
 
 export const metadata: Metadata = {
-  title: "Chinese Calendar",
+  title: "East Asian Calendar",
   description:
     "East Asian traditional calendar — Chinese, Korean, Vietnamese, and Japanese old calendar.",
-  applicationName: "Chinese Calendar",
+  applicationName: "East Asian Calendar",
   appleWebApp: {
     capable: true,
-    title: "Chinese Calendar",
+    title: "East Asian Calendar",
     statusBarStyle: "black-translucent",
   },
   formatDetection: { telephone: false },
