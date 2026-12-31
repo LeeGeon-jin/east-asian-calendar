@@ -32,6 +32,12 @@ import {
   defaultShowSanfuShujiu,
   defaultSystemForLocale,
 } from "@/lib/calendar-engine";
+import {
+  localeFromPathname,
+  replaceUrlForLocale,
+  resolveLocaleWithEntry,
+  syncDocumentLocaleChrome,
+} from "@/lib/locale-entries";
 import { isAndroidNative } from "@/lib/native/platform";
 import { getSettingsSubpageNav } from "@/lib/native/settings-nav";
 import { withLinkedSanfuShujiu } from "@/lib/sanfu-shujiu-setting";
@@ -93,15 +99,11 @@ function applyTheme(theme: AppSettings["theme"]) {
   }
 }
 
-function resolveLocale(settings: AppSettings): Locale {
-  if (settings.localeMode === "manual") return settings.locale;
-  return detectSystemLocale(navigator.language);
-}
-
 export function AppProvider({ children }: { children: ReactNode }) {
   const [settings, setSettings] = useState<AppSettings>(DEFAULT_SETTINGS);
   const [events, setEvents] = useState<UserEvent[]>([]);
   const [hydrated, setHydrated] = useState(false);
+  const [entryLocale, setEntryLocale] = useState<Locale | null>(null);
   const [view, setView] = useState<ViewMode>("month");
   const [weekMode, setWeekMode] = useState<WeekMode>("timeline");
   const [selectedYmd, setSelectedYmd] = useState(() => {
@@ -117,17 +119,25 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const [detailId, setDetailId] = useState<string | null>(null);
   const [editingEvent, setEditingEvent] = useState<UserEvent | null>(null);
 
-  const locale = useMemo(
-    () => (hydrated ? resolveLocale(settings) : settings.locale),
-    [settings, hydrated],
-  );
+  const locale = useMemo(() => {
+    if (!hydrated) return settings.locale;
+    return resolveLocaleWithEntry(
+      settings,
+      entryLocale,
+      detectSystemLocale(navigator.language),
+    );
+  }, [settings, hydrated, entryLocale]);
 
   useEffect(() => {
     (async () => {
+      const pathLocale = localeFromPathname(window.location.pathname);
+      setEntryLocale(pathLocale);
       const s = await getSettings();
-      // First visit: sync calendar system / week start from detected locale
+      // First visit / system mode: entry path wins over navigator when present;
+      // a saved manual choice is left untouched (resolved later via localeMode).
       if (s.localeMode === "system") {
-        const loc = detectSystemLocale(navigator.language);
+        const loc =
+          pathLocale ?? detectSystemLocale(navigator.language);
         if (s.calendarSystem === "cn" && loc !== "en" && loc !== "zh-CN" && loc !== "zh-TW") {
           s.calendarSystem = defaultSystemForLocale(loc);
         }
@@ -166,8 +176,16 @@ export function AppProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (!hydrated) return;
     applyTheme(settings.theme);
-    document.title = APP_NAMES[locale];
+    syncDocumentLocaleChrome(locale, window.location.pathname);
   }, [settings.theme, locale, hydrated]);
+
+  // Manual language choice → sync the URL to that entry without remounting.
+  useEffect(() => {
+    if (!hydrated || isAndroidNative()) return;
+    if (settings.localeMode !== "manual") return;
+    replaceUrlForLocale(settings.locale);
+    setEntryLocale(settings.locale);
+  }, [hydrated, settings.localeMode, settings.locale]);
 
   // Android shell only; every effect below is a no-op on the web.
   const system = settings.calendarSystem;
@@ -230,9 +248,14 @@ export function AppProvider({ children }: { children: ReactNode }) {
       const linkedWeek = defaultWeekStartForLocale(loc);
       if (!patch.weekStart) patch = { ...patch, weekStart: linkedWeek };
     }
-    // The stored locale can lag the device language; locale-linked defaults need it current.
+    // Keep the stored locale current for locale-linked defaults: entry path
+    // wins over navigator while localeMode is still "system".
     if ((patch.localeMode ?? settings.localeMode) === "system") {
-      patch = { ...patch, locale: detectSystemLocale(navigator.language) };
+      const pathLocale = localeFromPathname(window.location.pathname);
+      patch = {
+        ...patch,
+        locale: pathLocale ?? detectSystemLocale(navigator.language),
+      };
     }
     // Calendar system → 数伏/数九 & Rokuyo defaults unless manually overridden
     patch = withLinkedSanfuShujiu(settings, patch);
