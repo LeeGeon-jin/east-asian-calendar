@@ -130,11 +130,19 @@ export function ListMode({ onOpenDetail }: ListModeProps) {
                   </div>
                 )}
               </div>
-              <div className="shrink-0 text-[13px] text-[color:var(--foreground-secondary)]">
+              <div
+                className={`shrink-0 text-[13px] text-[color:var(--foreground-secondary)]${
+                  locale === "vi" && sideBySide ? " font-nom" : ""
+                }`}
+              >
                 {(() => {
                   const parts = [formatGregorianDate(ymd, locale)];
                   if (settings.showSonEomneunNal) {
-                    const son = formatSonEomneunNalForDate(ymd, locale);
+                    const son = formatSonEomneunNalForDate(
+                      ymd,
+                      locale,
+                      sideBySide,
+                    );
                     if (son) parts.push(son);
                   }
                   if (settings.showRokuyo) {

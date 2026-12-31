@@ -1,12 +1,15 @@
 import { describe, expect, it } from "vitest";
 import {
   defaultShowSonEomneunNal,
+  formatSettingsLabel,
   formatSolarDateWithDayStem,
+  formatSonEomneunNal,
   formatSonEomneunNalCompact,
   formatSonEomneunNalForDate,
   getMonthLength,
   isSonEomneunNal,
   isSonEomneunNalDay,
+  SON_EOMNEUN_NAL_HAN_NOM,
   sonEomneunNalName,
   toGregorian,
   toTraditional,
@@ -91,6 +94,47 @@ describe("손 없는 날 labels", () => {
     expect(sonEomneunNalName("en")).toBe("Day Without Evil Spirits");
     expect(sonEomneunNalName("ja")).toBe("悪鬼のいない日");
     expect(sonEomneunNalName("vi")).toBe("Ngày vắng quỷ");
+  });
+
+  it("pairs Vietnamese with Hán Nôm 𣈜咏鬼 when side-by-side is on", () => {
+    expect(SON_EOMNEUN_NAL_HAN_NOM).toBe("𣈜咏鬼");
+    expect(formatSonEomneunNal("vi", true)).toBe("Ngày vắng quỷ · 𣈜咏鬼");
+    expect(formatSonEomneunNal("vi", false)).toBe("Ngày vắng quỷ");
+    // ko: all native morphemes — no Hanja pair (stdict 손3 has none).
+    expect(formatSonEomneunNal("ko", true)).toBe("손 없는 날");
+    expect(formatSonEomneunNal("en", true)).toBe("Day Without Evil Spirits");
+    expect(formatSonEomneunNal("ja", true)).toBe("悪鬼のいない日");
+    expect(formatSonEomneunNalForDate("2026-02-25", "vi", true)).toBe(
+      "Ngày vắng quỷ · 𣈜咏鬼",
+    );
+    expect(formatSonEomneunNalForDate("2026-02-25", "ko", true)).toBe(
+      "손 없는 날",
+    );
+    expect(
+      formatSettingsLabel(
+        "settings.festivals.sonEomneunNal",
+        "Ngày vắng quỷ",
+        "vi",
+        true,
+      ),
+    ).toBe("Ngày vắng quỷ · 𣈜咏鬼");
+    expect(
+      formatSettingsLabel(
+        "settings.festivals.sonEomneunNal",
+        "Day Without Evil Spirits",
+        "en",
+        true,
+      ),
+    ).toBe("Day Without Evil Spirits · 無鬼之日");
+    // Settings ko stays Hangul-only (no UI_LABEL_SIDE.ko entry).
+    expect(
+      formatSettingsLabel(
+        "settings.festivals.sonEomneunNal",
+        "손 없는 날",
+        "ko",
+        true,
+      ),
+    ).toBe("손 없는 날");
   });
 
   it("settings titles and descriptions exist in all 6 locales", () => {

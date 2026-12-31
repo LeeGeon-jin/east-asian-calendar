@@ -20,15 +20,24 @@ export const SON_EOMNEUN_NAL_DAYS = [9, 10, 19, 20, 29, 30] as const;
 export const SON_EOMNEUN_NAL_COMPACT = "손없는날";
 
 /**
+ * Vietnamese Hán Nôm for `Ngày vắng quỷ` when `hanziSideBySide` is on:
+ * ngày=𣈜 (app corpus), vắng=咏 (first form on en.wiktionary / hvdic),
+ * quỷ=鬼 (Sino-Vietnamese).
+ *
+ * Sources:
+ * - https://en.wiktionary.org/wiki/vắng (Chữ Nôm: 咏, 問, 永, 𫴇)
+ * - https://hvdic.thivien.net/nom/vắng (first result 咏)
+ *
+ * Korean stays Hangul-only (all native morphemes; stdict lists no Hanja for
+ * the folk-spirit 손3). Japanese already uses kanji/kana — no parallel.
+ */
+export const SON_EOMNEUN_NAL_HAN_NOM = "𣈜咏鬼";
+
+/**
  * Locale labels for the annotation (meaning translations; no transliteration
  * where a meaning rendering is possible).
  * ko keeps the customary Hangul name; zh uses the National Folk Museum
  * Chinese encyclopedia title 无鬼之日 / 無鬼之日.
- *
- * Hanja / Hán Nôm: not paired. 표준국어대사전 lists the folk-spirit sense
- * 손3 without a Hanja parenthetical (unlike 孫 / 巽 / 損), and 설날-style
- * native Korean festival titles use an empty ko hanzi side. No attested
- * Vietnamese Hán Nôm form was found.
  */
 const SON_EOMNEUN_NAL_LABEL: Record<AppLocale, string> = {
   ko: "손 없는 날",
@@ -63,9 +72,23 @@ export function isSonEomneunNal(date: string | GregorianDate): boolean {
   return isSonEomneunNalDay(trad.day);
 }
 
-/** Localized label for settings / detail lines (primary only; no Hanzi pair). */
+/** Localized primary label (no Hán Nôm / Hanja pair). */
 export function sonEomneunNalName(locale: AppLocale = "ko"): string {
   return SON_EOMNEUN_NAL_LABEL[locale] ?? SON_EOMNEUN_NAL_LABEL.ko;
+}
+
+/**
+ * Locale-aware label. When `hanziSideBySide` is on for Vietnamese, pairs with
+ * `𣈜咏鬼` via ` · ` (same mechanism as festival / Rokuyo titles).
+ * ko / en / ja stay primary-only.
+ */
+export function formatSonEomneunNal(
+  locale: AppLocale,
+  sideBySide: boolean,
+): string {
+  const primary = sonEomneunNalName(locale);
+  if (!sideBySide || locale !== "vi") return primary;
+  return `${primary} · ${SON_EOMNEUN_NAL_HAN_NOM}`;
 }
 
 /**
@@ -75,9 +98,10 @@ export function sonEomneunNalName(locale: AppLocale = "ko"): string {
 export function formatSonEomneunNalForDate(
   date: string | GregorianDate,
   locale: AppLocale = "ko",
+  sideBySide = false,
 ): string | null {
   if (!isSonEomneunNal(date)) return null;
-  return sonEomneunNalName(locale);
+  return formatSonEomneunNal(locale, sideBySide);
 }
 
 /** Compact Hangul for month / week strip cells; null when not matching. */

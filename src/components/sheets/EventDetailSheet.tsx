@@ -141,7 +141,11 @@ export function EventDetailSheet() {
               });
               const parts = [line];
               if (settings.showSonEomneunNal) {
-                const son = formatSonEomneunNalForDate(selectedYmd, locale);
+                const son = formatSonEomneunNalForDate(
+                  selectedYmd,
+                  locale,
+                  sideBySide,
+                );
                 if (son) parts.push(son);
               }
               if (settings.showRokuyo) {

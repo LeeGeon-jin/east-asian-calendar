@@ -224,7 +224,7 @@ function DayPane({
   const localMinutes = now.getHours() * 60 + now.getMinutes();
   const showNow = ymd === today;
   const sonEomneunNalLabel = settings.showSonEomneunNal
-    ? formatSonEomneunNalForDate(ymd, locale)
+    ? formatSonEomneunNalForDate(ymd, locale, sideBySide)
     : null;
   const rokuyoLabel = settings.showRokuyo
     ? formatRokuyoForDate(ymd, system, locale, sideBySide)
@@ -285,7 +285,11 @@ function DayPane({
             · {t(`weekday.${weekdayIdx}` as MessageKey)}
           </div>
         )}
-        <div className="text-[16px] text-[color:var(--foreground-secondary)]">
+        <div
+          className={`text-[16px] text-[color:var(--foreground-secondary)]${
+            locale === "vi" && sideBySide ? " font-nom" : ""
+          }`}
+        >
           {formatSolarDateWithDayStem(trad.solarDate, locale, {
             showGanZhi: settings.showGanZhi,
             sideBySide,

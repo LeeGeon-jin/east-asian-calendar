@@ -1479,6 +1479,14 @@ describe("Settings sheet side-by-side labels", () => {
       ),
     ).toBe("Can Chi ngày · 干支𣈜");
     expect(
+      formatSettingsLabel(
+        "settings.festivals.sonEomneunNal",
+        "Ngày vắng quỷ",
+        "vi",
+        true,
+      ),
+    ).toBe("Ngày vắng quỷ · 𣈜咏鬼");
+    expect(
       formatSettingsLabel("settings.weekStart", "Ngày đầu tuần", "vi", true),
     ).toBe("Ngày đầu tuần · 𣈜頭旬");
     expect(
@@ -1672,6 +1680,14 @@ describe("Settings sheet side-by-side labels", () => {
         true,
       ),
     ).toBe("Japanese Rokuyo · 日本六曜");
+    expect(
+      formatSettingsLabel(
+        "settings.festivals.sonEomneunNal",
+        "Day Without Evil Spirits",
+        "en",
+        true,
+      ),
+    ).toBe("Day Without Evil Spirits · 無鬼之日");
     expect(
       formatSettingsLabel(
         "settings.festivals.hanziSideBySide",
