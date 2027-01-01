@@ -68,6 +68,28 @@ describe("Okinawa·Amami festival copy", () => {
     }
   });
 
+  it("uses local katakana titles in Japanese with kanji kept in hanzi.ja", () => {
+    const expected: Record<string, { title: string; hanzi: string }> = {
+      "oa-muchi": { title: "ムーチー", hanzi: "鬼餅" },
+      "oa-arasetsu": { title: "アラセツ", hanzi: "新節" },
+      "oa-shibasashi": { title: "シバサシ", hanzi: "柴差し" },
+    };
+    for (const [id, { title, hanzi }] of Object.entries(expected)) {
+      const entry = entries.find((e) => e.id === id);
+      expect(entry, id).toBeTruthy();
+      expect(entry!.titles.ja).toBe(title);
+      expect(entry!.hanzi.ja).toBe(hanzi);
+      expect(entry!.introductions.ja.startsWith(title) || entry!.introductions.ja.includes(title)).toBe(
+        true,
+      );
+      // Hiragana glosses that only restated the old kanji title must not remain.
+      expect(entry!.introductions.ja).not.toMatch(/鬼餅（むうちい）|新節（あらせつ）|柴差し（しばさし）/);
+    }
+    const dunga = entries.find((e) => e.id === "oa-dunga")!;
+    expect(dunga.introductions.ja).toContain("シバサシ");
+    expect(dunga.introductions.ja).not.toContain("柴差し");
+  });
+
   it("avoids 琉球 / Lưu Cầu / 류구 in titles, hanzi, and pack-facing names", () => {
     for (const entry of entries) {
       for (const field of ["titles", "hanzi"] as const) {
